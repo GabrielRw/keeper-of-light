@@ -1,0 +1,30 @@
+[package]
+name = "pai-adapters-model"
+description = "Local model adapters (llama.cpp via llama-cpp-2, Metal) implementing pai-application ports."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+pai-application.workspace = true
+pai-domain.workspace = true
+# ADR-0003: in-process llama.cpp with Metal. Pinned: the crate pins the llama.cpp revision.
+llama-cpp-2 = { version = "=0.1.161", features = ["metal"] }
+sha2.workspace = true
+# Render each GGUF's own chat template (ADR-0003 rule 2); pycompat for HF templates.
+minijinja = { version = "3", features = ["loop_controls"] }
+minijinja-contrib = { version = "3", features = ["pycompat"] }
+thiserror.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+# Explicit, user-initiated model downloads only (PRIVACY §9). rustls: no OpenSSL.
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+
+[dev-dependencies]
+tempfile.workspace = true
+pai-application = { workspace = true, features = ["testing"] }
+uuid.workspace = true
+
+[lints]
+workspace = true

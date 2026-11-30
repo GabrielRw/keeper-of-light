@@ -1,0 +1,1404 @@
+{
+  "entries": [
+    {
+      "entry": "e001",
+      "error": null,
+      "proposals": [
+        {
+          "end": 274,
+          "kept": true,
+          "kind": "decision",
+          "quote": "J'ai envie de tenir ce journal tous les jours cette année, au moins quelques lignes.",
+          "start": 190,
+          "statement": "Decides to keep a daily journal for the year."
+        },
+        {
+          "end": 391,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Objectifs flous : mieux dormir, reprendre la poterie, courir régulièrement, et arrêter de dire oui à tout au boulot.",
+          "start": 275,
+          "statement": "Plans to improve sleep, resume pottery, run regularly, and stop saying yes to everything at work."
+        },
+        {
+          "end": 130,
+          "kept": true,
+          "kind": "event",
+          "quote": "depuis qu'on est revenus de Bretagne",
+          "start": 94,
+          "statement": "Returns from a trip to Brittany."
+        },
+        {
+          "end": 189,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Pistache boude depuis qu'on est revenus de Bretagne, elle dort sur le pull de Thomas et refuse de me regarder.",
+          "start": 79,
+          "statement": "Experiences the pet Pistache sulking and sleeping on Thomas's sweater."
+        }
+      ],
+      "seconds": 21.859917875
+    },
+    {
+      "entry": "e002",
+      "error": null,
+      "proposals": [],
+      "seconds": 3.289599667
+    },
+    {
+      "entry": "e003",
+      "error": null,
+      "proposals": [],
+      "seconds": 3.350085875
+    },
+    {
+      "entry": "e005",
+      "error": null,
+      "proposals": [
+        {
+          "end": 17,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Réveillée à 4h10.",
+          "start": 0,
+          "statement": "Se réveille à 4h10."
+        },
+        {
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "experience",
+          "quote": "Encore.",
+          "statement": "Subit ce réveil régulièrement."
+        },
+        {
+          "end": 75,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Le plafond est très intéressant à cette heure-là.",
+          "start": 26,
+          "statement": "Trouve le plafond intéressant à cette heure-là."
+        }
+      ],
+      "seconds": 13.425061583
+    },
+    {
+      "entry": "e010",
+      "error": null,
+      "proposals": [
+        {
+          "end": 66,
+          "kept": true,
+          "kind": "event",
+          "quote": "J'ai raconté le message de la recruteuse à Thomas pendant le dîner",
+          "start": 0,
+          "statement": "Raconte des messages de recruteuse à Thomas."
+        },
+        {
+          "end": 153,
+          "kept": true,
+          "kind": "experience",
+          "quote": "« Lyon ? Et tu ferais quoi, tu mangerais des quenelles tous les soirs ? »",
+          "start": 84,
+          "statement": "Réagit avec humour aux questions sur un déménagement à Lyon."
+        },
+        {
+          "end": 184,
+          "kept": true,
+          "kind": "preference",
+          "quote": "On est passés à autre chose.",
+          "start": 156,
+          "statement": "Préfère passer à autre chose après une discussion légère."
+        },
+        {
+          "end": 199,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Pâtes au pesto",
+          "start": 185,
+          "statement": "Aime manger des pâtes au pesto."
+        },
+        {
+          "end": 213,
+          "kept": true,
+          "kind": "decision",
+          "quote": "série, dodo.",
+          "start": 201,
+          "statement": "Choisit de se coucher tôt."
+        }
+      ],
+      "seconds": 23.18442375
+    },
+    {
+      "entry": "e012",
+      "error": null,
+      "proposals": [
+        {
+          "end": 201,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Je suis designer depuis huit ans.",
+          "start": 168,
+          "statement": "Travaille comme designer depuis huit ans."
+        },
+        {
+          "end": 231,
+          "kept": true,
+          "kind": "event",
+          "quote": "j'ai bu une bière tiède",
+          "start": 208,
+          "statement": "Boit une bière tiède au bureau."
+        },
+        {
+          "end": 142,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Bastien, le nouveau lead design system, m'a expliqué pendant vingt minutes why every spacing must be a multiple of 4.",
+          "start": 25,
+          "statement": "Écoute les explications de Bastien sur les multiples de 4 pour l'espacement."
+        }
+      ],
+      "seconds": 17.123884
+    },
+    {
+      "entry": "e016",
+      "error": null,
+      "proposals": [
+        {
+          "end": 56,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Course ce matin aux Buttes-Chaumont : 8 km en 46 minutes",
+          "start": 0,
+          "statement": "Runs 8 km in 46 minutes."
+        },
+        {
+          "end": 119,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Les genoux ont tenu.",
+          "start": 99,
+          "statement": "Has strong knees."
+        },
+        {
+          "end": 278,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Je veux m'inscrire à une course de 10 km en octobre, ça me ferait un objectif.",
+          "start": 200,
+          "statement": "Plans to sign up for a 10 km race in October."
+        },
+        {
+          "end": 199,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Il y avait plein de gens qui faisaient du tai-chi près du temple de la Sibylle.",
+          "start": 120,
+          "statement": "Enjoys tai-chi practitioners."
+        }
+      ],
+      "seconds": 21.733520833
+    },
+    {
+      "entry": "e017",
+      "error": null,
+      "proposals": [
+        {
+          "end": 31,
+          "kept": true,
+          "kind": "event",
+          "quote": "Called my brother Hugo tonight.",
+          "start": 0,
+          "statement": "Calls brother Hugo."
+        },
+        {
+          "end": 51,
+          "kept": true,
+          "kind": "experience",
+          "quote": "He sounds restless.",
+          "start": 32,
+          "statement": "Notices Hugo sounds restless."
+        },
+        {
+          "end": 110,
+          "kept": true,
+          "kind": "story",
+          "quote": "He's been at the port authority in Marseille for six years",
+          "start": 52,
+          "statement": "Knows Hugo has worked at the port authority in Marseille for six years."
+        },
+        {
+          "end": 173,
+          "kept": true,
+          "kind": "idea",
+          "quote": "says he's thinking of quitting to open a bike repair shop.",
+          "start": 115,
+          "statement": "Thinks Hugo might quit to open a bike repair shop."
+        },
+        {
+          "end": 230,
+          "kept": true,
+          "kind": "fact",
+          "quote": "He's been fixing bikes for friends in his garage forever",
+          "start": 174,
+          "statement": "Has been fixing bikes for friends in his garage forever."
+        },
+        {
+          "end": 250,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "so it's not crazy.",
+          "start": 232,
+          "statement": "Considers Hugo's plan not crazy."
+        }
+      ],
+      "seconds": 29.642968875
+    },
+    {
+      "entry": "e018",
+      "error": null,
+      "proposals": [
+        {
+          "end": 41,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Started Spanish on Duolingo this morning!",
+          "start": 0,
+          "statement": "Plans to learn Spanish using Duolingo."
+        },
+        {
+          "end": 174,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Ten minutes a day.",
+          "start": 156,
+          "statement": "Prefers a ten-minute daily study session."
+        },
+        {
+          "end": 101,
+          "kept": true,
+          "kind": "event",
+          "quote": "Thomas and I keep talking about going to Mexico next spring",
+          "start": 42,
+          "statement": "Discusses a trip to Mexico with Thomas."
+        },
+        {
+          "end": 212,
+          "kept": true,
+          "kind": "experience",
+          "quote": "The little owl is weirdly motivating.",
+          "start": 175,
+          "statement": "Finds the little owl on the app motivating."
+        },
+        {
+          "end": 259,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "Honestly I think this app might be all I need.",
+          "start": 213,
+          "statement": "Believes the app might be sufficient for learning."
+        }
+      ],
+      "seconds": 25.468914208
+    },
+    {
+      "entry": "e021",
+      "error": null,
+      "proposals": [
+        {
+          "end": 428,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Coupe budgétaire de 20 % sur l'ensemble des équipes produit et marketing. Gel des embauches jusqu'à nouvel ordre.",
+          "start": 315,
+          "statement": "A vécu une journée difficile marquée par une coupe budgétaire de 20 % et des gel d'embauches."
+        },
+        {
+          "end": 1718,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Je vais devoir le regarder dans les yeux tous les jours en sachant ça. Je déteste cette position.",
+          "start": 1621,
+          "statement": "Déteste la position de devoir regarder Noé dans les yeux en sachant que son contrat ne sera pas renouvelé."
+        },
+        {
+          "end": 1213,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "Je me demande si le projet va survivre à tout ça, vu qu'il ne rapporte rien pour l'instant.",
+          "start": 1122,
+          "statement": "Estime que le projet Boussole risque de ne pas survivre à la situation financière actuelle car il ne rapporte rien."
+        },
+        {
+          "end": 1121,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Impossible de me concentrer.",
+          "start": 1093,
+          "statement": "A eu du mal à se concentrer sur son travail après-midi suite à l'annonce des coupes budgétaires."
+        },
+        {
+          "end": 1008,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "Bastien a dit très fort que c'était « une opportunité pour se concentrer sur l'essentiel », ce qui m'a un peu énervée. Facile à dire quand on vient d'arriver avec un CDI tout neuf.",
+          "start": 828,
+          "statement": "Trouve que Bastien est facile à énerver quand il dit que la coupe est une opportunité alors qu'il vient d'obtenir un CDI."
+        },
+        {
+          "end": 1448,
+          "kept": true,
+          "kind": "event",
+          "quote": "En fait elle voulait me rassurer : mon poste n'est pas menacé, l'équipe design n'est pas touchée « pour l'instant ».",
+          "start": 1332,
+          "statement": "A reçu une assurance de la part de Sophie concernant la sécurité de son poste et de l'équipe design."
+        }
+      ],
+      "seconds": 51.746178667
+    },
+    {
+      "entry": "e023",
+      "error": null,
+      "proposals": [
+        {
+          "end": 177,
+          "kept": true,
+          "kind": "event",
+          "quote": "proposing it",
+          "start": 165,
+          "statement": "Propose a new button variant for the Boussole onboarding."
+        },
+        {
+          "end": 194,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "He's so rigid.",
+          "start": 180,
+          "statement": "Considers Bastien rigid."
+        },
+        {
+          "end": 223,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "Rules for the sake of rules.",
+          "start": 195,
+          "statement": "Believes Bastien follows rules for the sake of rules."
+        },
+        {
+          "end": 274,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "I don't think I'm going to enjoy working with him.",
+          "start": 224,
+          "statement": "Does not expect to enjoy working with Bastien."
+        }
+      ],
+      "seconds": 20.957834792
+    },
+    {
+      "entry": "e026",
+      "error": null,
+      "proposals": [
+        {
+          "end": 129,
+          "kept": true,
+          "kind": "experience",
+          "quote": "J'ai mangé ma salade en silence.",
+          "start": 97,
+          "statement": "Mange sa salade en silence lors de réunions où l'on parle de réductions."
+        },
+        {
+          "end": 96,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Rumeurs partout, nobody knows anything.",
+          "start": 57,
+          "statement": "Écoute les rumeurs sur les coupures sans savoir ce qui est vrai."
+        }
+      ],
+      "seconds": 14.628751709
+    },
+    {
+      "entry": "e040",
+      "error": null,
+      "proposals": [
+        {
+          "end": 137,
+          "kept": true,
+          "kind": "preference",
+          "quote": "At least it's not coffee.",
+          "start": 112,
+          "statement": "Prefers afternoon matcha latte to coffee."
+        },
+        {
+          "end": 111,
+          "kept": true,
+          "kind": "experience",
+          "quote": "My favourite ten minutes of the day.",
+          "start": 75,
+          "statement": "Enjoys a ten-minute break at Kissa café."
+        }
+      ],
+      "seconds": 12.888570291
+    },
+    {
+      "entry": "e041",
+      "error": null,
+      "proposals": [
+        {
+          "end": 104,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Je me réveille toujours entre 4h et 4h30, et impossible de me rendormir.",
+          "start": 32,
+          "statement": "Se réveille entre 4h et 4h30 et ne peut plus s'endormir."
+        },
+        {
+          "end": 254,
+          "kept": true,
+          "kind": "decision",
+          "quote": "On a mis le téléphone dans la cuisine ce soir.",
+          "start": 208,
+          "statement": "Place le téléphone dans la cuisine une heure avant de dormir."
+        },
+        {
+          "end": 304,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "Je pense que c'est le stress du boulot.",
+          "start": 265,
+          "statement": "Attribue les troubles du sommeil au stress du travail."
+        },
+        {
+          "end": 207,
+          "kept": true,
+          "kind": "preference",
+          "quote": "J'ai lu des trucs sur l'hygiène du sommeil : pas d'écran une heure avant, chambre à 18°, pas d'alcool.",
+          "start": 105,
+          "statement": "Suit des conseils d'hygiène du sommeil comme la température de la chambre."
+        }
+      ],
+      "seconds": 28.886004833
+    },
+    {
+      "entry": "e044",
+      "error": null,
+      "proposals": [
+        {
+          "end": 219,
+          "kept": true,
+          "kind": "preference",
+          "quote": "I'm starting to think this app is a game, not a teacher.",
+          "start": 163,
+          "statement": "Considère l'application Duolingo comme un jeu plutôt qu'un véritable enseignant."
+        },
+        {
+          "end": 25,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Duolingo streak: 12 days.",
+          "start": 0,
+          "statement": "A maintenu une série de 12 jours sur Duolingo."
+        },
+        {
+          "end": 71,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Spanish I can actually speak: zero sentences.",
+          "start": 26,
+          "statement": "Est incapable de former des phrases en espagnol."
+        },
+        {
+          "end": 122,
+          "kept": true,
+          "kind": "event",
+          "quote": "I tried to tell Thomas what I did today in Spanish",
+          "start": 72,
+          "statement": "A tenté de raconter à Thomas ce qu'il avait fait en espagnol."
+        },
+        {
+          "end": 162,
+          "kept": true,
+          "kind": "experience",
+          "quote": "and only managed 'yo como una manzana'.",
+          "start": 123,
+          "statement": "N'a réussi à dire qu'une seule phrase en espagnol."
+        },
+        {
+          "end": 267,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "It rewards me for showing up, not for learning.",
+          "start": 220,
+          "statement": "Croit que l'application récompense la présence plutôt que l'apprentissage."
+        }
+      ],
+      "seconds": 34.458783333
+    },
+    {
+      "entry": "e054",
+      "error": null,
+      "proposals": [
+        {
+          "end": 243,
+          "kept": true,
+          "kind": "experience",
+          "quote": "He explained that for a teacher, moving isn't just quitting: he'd have to ask for a 'mutation' to the Lyon académie, and with his points it could take years.",
+          "start": 86,
+          "statement": "Discusses the high personal cost of moving for a teaching career."
+        },
+        {
+          "end": 404,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "He said 'I'm not saying no, I'm saying it costs me more than it costs you.' That's true and I hate it.",
+          "start": 302,
+          "statement": "Feels resentment toward the financial and professional sacrifices required for relocation."
+        },
+        {
+          "end": 55,
+          "kept": true,
+          "kind": "event",
+          "quote": "Long talk with Thomas about Lyon tonight, the real one.",
+          "start": 0,
+          "statement": "Had a long conversation with Thomas about Lyon."
+        }
+      ],
+      "seconds": 22.919110375
+    },
+    {
+      "entry": "e062",
+      "error": null,
+      "proposals": [
+        {
+          "end": 168,
+          "kept": true,
+          "kind": "experience",
+          "quote": "On a marché, pas couru (Thomas dit que la course c'est « mon truc à moi »).",
+          "start": 93,
+          "statement": "Prefers walking over running during hikes."
+        },
+        {
+          "end": 92,
+          "kept": true,
+          "kind": "event",
+          "quote": "Grande randonnée en forêt de Fontainebleau avec Thomas : 14 km autour des gorges d'Apremont.",
+          "start": 0,
+          "statement": "Hiked 14 km around the gorges d'Apremont in the Fontainebleau forest."
+        },
+        {
+          "end": 413,
+          "kept": true,
+          "kind": "decision",
+          "quote": "On n'a pas parlé de Lyon une seule fois.",
+          "start": 373,
+          "statement": "Chose to avoid talking about Lyon during the outing."
+        },
+        {
+          "end": 449,
+          "kept": true,
+          "kind": "value",
+          "quote": "C'était volontaire et c'était bien.",
+          "start": 414,
+          "statement": "Values intentional silence and presence in nature."
+        },
+        {
+          "end": 277,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Des rochers partout, des grimpeurs avec leurs crash pads, une odeur de champignons et de feuilles mouillées.",
+          "start": 169,
+          "statement": "Enjoys the smell of mushrooms and wet leaves."
+        },
+        {
+          "end": 372,
+          "kept": true,
+          "kind": "preference",
+          "quote": "On a pique-niqué sur un gros rocher plat : sandwichs comté-cornichons, pommes, thermos de thé.",
+          "start": 278,
+          "statement": "Picks a flat rock for picnics."
+        }
+      ],
+      "seconds": 38.747461125
+    },
+    {
+      "entry": "e069",
+      "error": null,
+      "proposals": [
+        {
+          "end": 96,
+          "kept": true,
+          "kind": "event",
+          "quote": "Premier tandem d'espagnol tonight with Mateo, un mec de Valence qui veut améliorer son français.",
+          "start": 0,
+          "statement": "A un premier tandem d'espagnol avec Mateo."
+        },
+        {
+          "end": 348,
+          "kept": true,
+          "kind": "preference",
+          "quote": "This is SO much better than the app.",
+          "start": 312,
+          "statement": "Préfère les échanges linguistiques en direct aux applications."
+        },
+        {
+          "end": 245,
+          "kept": true,
+          "kind": "experience",
+          "quote": "J'ai plus parlé en une heure qu'en trois semaines de Duolingo.",
+          "start": 183,
+          "statement": "A parlé plus en une heure qu'en trois semaines de Duolingo."
+        },
+        {
+          "end": 384,
+          "kept": true,
+          "kind": "decision",
+          "quote": "On recommence la semaine prochaine.",
+          "start": 349,
+          "statement": "Compte recommencer la semaine prochaine."
+        },
+        {
+          "end": 311,
+          "kept": true,
+          "kind": "experience",
+          "quote": "He corrected me gently, I corrected his « je suis excité » (lol).",
+          "start": 246,
+          "statement": "A corrigé gentiment la phrase « je suis excité » de Mateo."
+        },
+        {
+          "end": 182,
+          "kept": true,
+          "kind": "value",
+          "quote": "On s'est retrouvés dans un café à Oberkampf : 45 min en espagnol, 45 min en français.",
+          "start": 97,
+          "statement": "Vaut l'effort de se retrouver dans un café à Oberkampf pour pratiquer."
+        }
+      ],
+      "seconds": 37.392427375
+    },
+    {
+      "entry": "e071",
+      "error": null,
+      "proposals": [
+        {
+          "end": 186,
+          "kept": true,
+          "kind": "preference",
+          "quote": "I love when he loves his job.",
+          "start": 157,
+          "statement": "Admire colleagues who love their work."
+        },
+        {
+          "end": 30,
+          "kept": true,
+          "kind": "event",
+          "quote": "Thomas made a mushroom risotto",
+          "start": 0,
+          "statement": "Eats mushroom risotto prepared by Thomas."
+        },
+        {
+          "end": 79,
+          "kept": true,
+          "kind": "experience",
+          "quote": "talked about his terminale class for an hour",
+          "start": 35,
+          "statement": "Listens to colleagues talk about their classes for an hour."
+        }
+      ],
+      "seconds": 18.244568292
+    },
+    {
+      "entry": "e075",
+      "error": null,
+      "proposals": [
+        {
+          "end": 156,
+          "kept": true,
+          "kind": "preference",
+          "quote": "POUR : +10k de salaire ; un vrai poste de lead avec une équipe ; une boîte qui investit au lieu de couper ; des loyers plus bas",
+          "start": 29,
+          "statement": "Prefers a salary increase of 10k, a lead position with a team, and lower rents."
+        },
+        {
+          "end": 250,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Marseille et Hugo à 1h40 de train ; la Croix-Rousse.",
+          "start": 198,
+          "statement": "Values the Croix-Rousse neighborhood and plans to move to Marseille."
+        },
+        {
+          "end": 195,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Léa part de toute façon",
+          "start": 172,
+          "statement": "Decides to leave Léa behind."
+        },
+        {
+          "end": 310,
+          "kept": true,
+          "kind": "fact",
+          "quote": "CONTRE : Thomas et sa mutation qui peut prendre des années",
+          "start": 252,
+          "statement": "Is concerned about Thomas's potential mutation which could take years."
+        },
+        {
+          "end": 377,
+          "kept": true,
+          "kind": "value",
+          "quote": "mon parcours de course",
+          "start": 355,
+          "statement": "Values their running training routine."
+        },
+        {
+          "end": 501,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "recommencer de zéro socialement à 34 ans ; partir peut-être pour fuir le boulot plutôt que pour aller vers quelque chose.",
+          "start": 380,
+          "statement": "Fears starting over socially at 34 and considers moving to escape work rather than pursue something new."
+        }
+      ],
+      "seconds": 40.440060917
+    },
+    {
+      "entry": "e080",
+      "error": null,
+      "proposals": [
+        {
+          "end": 85,
+          "kept": true,
+          "kind": "event",
+          "quote": "Thomas rentre épuisé du lycée de Montreuil, une réunion parents-profs qui a dégénéré.",
+          "start": 0,
+          "statement": "Retourne épuisé du lycée de Montreuil après une réunion parents-profs qui a dégénéré."
+        },
+        {
+          "end": 137,
+          "kept": true,
+          "kind": "experience",
+          "quote": "On a mangé des œufs au plat devant une série nulle.",
+          "start": 86,
+          "statement": "Mange des œufs au plat devant une série nulle."
+        }
+      ],
+      "seconds": 19.134985375
+    },
+    {
+      "entry": "e090",
+      "error": null,
+      "proposals": [
+        {
+          "end": 139,
+          "kept": true,
+          "kind": "event",
+          "quote": "Heavy talk with Thomas tonight. He said that if I really want Lyon, he'll follow, take a year of unpaid leave if needed, and figure it out.",
+          "start": 0,
+          "statement": "Discusses moving to Lyon with Thomas."
+        },
+        {
+          "end": 240,
+          "kept": true,
+          "kind": "preference",
+          "quote": "I said I didn't want him to sacrifice anything.",
+          "start": 193,
+          "statement": "Does not want Thomas to sacrifice anything."
+        },
+        {
+          "end": 326,
+          "kept": true,
+          "kind": "experience",
+          "quote": "We went to bed without deciding anything.",
+          "start": 285,
+          "statement": "Went to bed without deciding anything."
+        },
+        {
+          "end": 366,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "He said 'that's what couples do sometimes'. We went to bed without deciding anything. I keep thinking about the face he made.",
+          "start": 241,
+          "statement": "Thinks Thomas's willingness to sacrifice is sad."
+        }
+      ],
+      "seconds": 26.821532
+    },
+    {
+      "entry": "e096",
+      "error": null,
+      "proposals": [],
+      "seconds": 5.379707792
+    },
+    {
+      "entry": "e101",
+      "error": null,
+      "proposals": [
+        {
+          "end": 32,
+          "kept": true,
+          "kind": "event",
+          "quote": "Anniversaire de Thomas, 36 ans !",
+          "start": 0,
+          "statement": "Celebrate Thomas's 36th birthday."
+        },
+        {
+          "end": 83,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Je lui ai offert les deux mugs bleus de l'atelier.",
+          "start": 33,
+          "statement": "Makes blue mugs in the workshop."
+        },
+        {
+          "end": 330,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Dîner au restaurant géorgien de la rue de la Fontaine-au-Roi : khatchapouri, khinkalis, un vin orange très bizarre.",
+          "start": 215,
+          "statement": "Dines at a Georgian restaurant on the rue de la Fontaine-au-Roi."
+        },
+        {
+          "end": 399,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "Il m'a dit « quelle que soit ta décision, cette année était belle ».",
+          "start": 331,
+          "statement": "Believes the year was beautiful regardless of the decision made."
+        }
+      ],
+      "seconds": 28.295594542
+    },
+    {
+      "entry": "e104",
+      "error": null,
+      "proposals": [
+        {
+          "end": 1042,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Donc voilà ce que j'ai décidé : je refuse l'offre d'Orsa.",
+          "start": 985,
+          "statement": "Refuse l'offre d'Orsa."
+        },
+        {
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "decision",
+          "quote": "Et lundi, je demande un rendez-vous à Sophie pour lui proposer de passer à 80 %, avec mes vendredis libres.",
+          "statement": "Demande un rendez-vous à Sophie pour négocier un temps partiel à 80 %."
+        },
+        {
+          "end": 1230,
+          "kept": true,
+          "kind": "preference",
+          "quote": "pour avoir du temps pour la poterie, l'espagnol et peut-être des projets perso.",
+          "start": 1151,
+          "statement": "Veut du temps pour la poterie, l'espagnol et des projets personnels."
+        },
+        {
+          "end": 983,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "Si je reste, je veux que ce soit un choix et pas une résignation.",
+          "start": 918,
+          "statement": "Considère que rester ne doit pas être une résignation mais un choix."
+        },
+        {
+          "end": 577,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Ce qui me pousse vers Lyon, honnêtement, c'est surtout ce qui ne va pas ici : les coupes, Boussole en pause, le salaire gelé, la sensation de stagner.",
+          "start": 427,
+          "statement": "Se sent poussée vers Lyon par la stagnation et le gel du salaire actuels."
+        },
+        {
+          "end": 1389,
+          "kept": true,
+          "kind": "event",
+          "quote": "J'ai écrit le mail à Julien et je l'ai envoyé à 10h58, avant de pouvoir changer d'avis.",
+          "start": 1302,
+          "statement": "Envoie un mail de remerciement à Julien après avoir refusé l'offre."
+        }
+      ],
+      "seconds": 49.459718666
+    },
+    {
+      "entry": "e113",
+      "error": null,
+      "proposals": [
+        {
+          "end": 1345,
+          "kept": true,
+          "kind": "decision",
+          "quote": "So I stopped. No caffeine after 2pm, starting last Thursday.",
+          "start": 1285,
+          "statement": "Stopped drinking caffeine after 2pm."
+        },
+        {
+          "end": 582,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Every day I bought a matcha latte after 3pm, I woke up between 3:50 and 4:30.",
+          "start": 505,
+          "statement": "Discovered that late matcha lattes cause waking up between 3:50 and 4:30."
+        },
+        {
+          "end": 887,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "The 'weekends are better' thing I'd been blaming on work stress was actually just... no matcha.",
+          "start": 792,
+          "statement": "Realized the 'weekends are better' sleep pattern was actually just the absence of matcha."
+        },
+        {
+          "end": 286,
+          "kept": true,
+          "kind": "preference",
+          "quote": "I went back through the sleep tracker data for the last six weeks and cross-checked with my calendar and my bank statements",
+          "start": 163,
+          "statement": "Prefers to verify personal habits by cross-checking sleep tracker data with bank statements."
+        },
+        {
+          "end": 1774,
+          "kept": true,
+          "kind": "event",
+          "quote": "I texted Léa a screenshot of the graph and she replied 'je t'envoie ma facture'.",
+          "start": 1694,
+          "statement": "Texted Léa a screenshot of the graph showing the correlation between matcha and insomnia."
+        },
+        {
+          "end": 1502,
+          "kept": true,
+          "kind": "experience",
+          "quote": "But the last three nights I slept straight through until 6:10, 6:40 and 6:25.",
+          "start": 1425,
+          "statement": "Slept straight through until 6:10, 6:40 and 6:25 for three nights in a row after stopping the habit."
+        }
+      ],
+      "seconds": 48.888711584
+    },
+    {
+      "entry": "e114",
+      "error": null,
+      "proposals": [
+        {
+          "end": 125,
+          "kept": true,
+          "kind": "preference",
+          "quote": "I said no thanks, plus de caféine l'après-midi.",
+          "start": 78,
+          "statement": "Refuse afternoon coffee to avoid caffeine."
+        },
+        {
+          "end": 28,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Team lunch annulé, as usual.",
+          "start": 0,
+          "statement": "Has team lunches cancelled as usual."
+        },
+        {
+          "end": 77,
+          "kept": true,
+          "kind": "event",
+          "quote": "Bastien m'a apporté un café sans que je demande.",
+          "start": 29,
+          "statement": "Accepts coffee offered by Bastien despite saying no."
+        }
+      ],
+      "seconds": 18.205356458
+    },
+    {
+      "entry": "e115",
+      "error": null,
+      "proposals": [
+        {
+          "end": 50,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Remplacé le matcha de 16h par une tisane verveine.",
+          "start": 0,
+          "statement": "Choisit de remplacer le matcha de 16h par une tisane verveine."
+        },
+        {
+          "end": 83,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Les collègues se moquent de moi.",
+          "start": 51,
+          "statement": "Se fait moquer par les collègues."
+        },
+        {
+          "end": 97,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Je dors, moi.",
+          "start": 84,
+          "statement": "Dort."
+        }
+      ],
+      "seconds": 19.585371792
+    },
+    {
+      "entry": "e125",
+      "error": null,
+      "proposals": [
+        {
+          "end": 91,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Four days of sun, et j'ai dormi d'une traite every single night.",
+          "start": 27,
+          "statement": "Dort d'une traite après des journées ensoleillées."
+        },
+        {
+          "end": 110,
+          "kept": true,
+          "kind": "preference",
+          "quote": "No matcha, no 4am.",
+          "start": 92,
+          "statement": "Évite le matcha et les réveils à 4h du matin."
+        },
+        {
+          "end": 164,
+          "kept": true,
+          "kind": "idea",
+          "quote": "Hugo's logo already in my head : une roue, une vague.",
+          "start": 111,
+          "statement": "Imagine un logo composé d'une roue et d'une vague."
+        },
+        {
+          "end": 275,
+          "kept": true,
+          "kind": "event",
+          "quote": "Mme Benali a laissé un mot : « elle a mangé une olive, désolée ».",
+          "start": 210,
+          "statement": "Reçoit un message d'une collègue expliquant qu'un animal a mangé une olive."
+        }
+      ],
+      "seconds": 28.901466084
+    },
+    {
+      "entry": "e130",
+      "error": null,
+      "proposals": [
+        {
+          "end": 253,
+          "kept": true,
+          "kind": "preference",
+          "quote": "real conversation beats the app by miles.",
+          "start": 212,
+          "statement": "Prefers real conversation over language apps."
+        },
+        {
+          "end": 181,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Came home and cancelled my Duolingo Super subscription.",
+          "start": 126,
+          "statement": "Cancelled a Duolingo Super subscription."
+        },
+        {
+          "end": 25,
+          "kept": true,
+          "kind": "event",
+          "quote": "Fourth tandem with Mateo.",
+          "start": 0,
+          "statement": "Had a fourth tandem session with Mateo."
+        },
+        {
+          "end": 125,
+          "kept": true,
+          "kind": "experience",
+          "quote": "We talked for 30 minutes about our families, entirely in Spanish, and I only checked my phone once.",
+          "start": 26,
+          "statement": "Spoke entirely in Spanish with Mateo for 30 minutes."
+        },
+        {
+          "end": 317,
+          "kept": true,
+          "kind": "event",
+          "quote": "Bad news: Mateo goes back to Valencia for good in mid-December.",
+          "start": 254,
+          "statement": "Learns that Mateo is moving back to Valencia for good in mid-December."
+        },
+        {
+          "end": 354,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Need to find another tandem partner.",
+          "start": 318,
+          "statement": "Plans to find another tandem partner."
+        }
+      ],
+      "seconds": 33.977832167
+    },
+    {
+      "entry": "e132",
+      "error": null,
+      "proposals": [
+        {
+          "end": 85,
+          "kept": true,
+          "kind": "event",
+          "quote": "J'ai dessiné des roues et des vagues à côté de lui.",
+          "start": 34,
+          "statement": "Draws wheels and waves next to Thomas while he corrects copies."
+        },
+        {
+          "end": 129,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Pistache s'est assise sur nos deux travaux.",
+          "start": 86,
+          "statement": "Sits on the user's drawings and Thomas's work together."
+        },
+        {
+          "end": 150,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "Chat très équitable.",
+          "start": 130,
+          "statement": "Considers the cat very fair."
+        }
+      ],
+      "seconds": 19.947629917
+    },
+    {
+      "entry": "e133",
+      "error": null,
+      "proposals": [
+        {
+          "end": 647,
+          "kept": true,
+          "kind": "event",
+          "quote": "I asked: 80%, four days a week, Fridays off, from January. Lower salary, of course, prorated.",
+          "start": 554,
+          "statement": "Negotiated a reduced workload of 80% and Fridays off starting January 4th."
+        },
+        {
+          "end": 284,
+          "kept": true,
+          "kind": "experience",
+          "quote": "I was so nervous I'd rewritten the sentence nine times.",
+          "start": 229,
+          "statement": "Felt intense nervousness before a one-on-one meeting with Sophie."
+        },
+        {
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "value",
+          "quote": "I explained it's not about working less hard but about having room to breathe.",
+          "statement": "Believes that having room to breathe is more important than working harder."
+        },
+        {
+          "end": 1462,
+          "kept": true,
+          "kind": "event",
+          "quote": "when she escalated my request, she also used the moment to fight for Noé, arguing that the design team couldn't lose its junior while a senior was going part-time.",
+          "start": 1299,
+          "statement": "Advocated for a junior colleague named Noé to keep his contract extended until June."
+        },
+        {
+          "end": 1669,
+          "kept": true,
+          "kind": "experience",
+          "quote": "I almost cried in the corridor. That secret had been sitting on my chest since September.",
+          "start": 1580,
+          "statement": "Felt a deep emotional release upon learning that Noé's contract was secured."
+        },
+        {
+          "end": 383,
+          "kept": true,
+          "kind": "decision",
+          "quote": "I hadn't planned to, but it felt dishonest not to.",
+          "start": 333,
+          "statement": "Decided to be honest with Sophie about the Orsa offer despite not planning to mention it."
+        }
+      ],
+      "seconds": 45.505631667
+    },
+    {
+      "entry": "e137",
+      "error": null,
+      "proposals": [
+        {
+          "end": 51,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Ran 10 km in the rain this morning along the canal.",
+          "start": 0,
+          "statement": "Runs 10 km in the rain along the canal."
+        },
+        {
+          "end": 124,
+          "kept": true,
+          "kind": "experience",
+          "quote": "then a sharp pain on the outside of my left knee.",
+          "start": 75,
+          "statement": "Experiences sharp pain on the outside of the left knee during runs."
+        },
+        {
+          "end": 267,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Decided: no running for at least a week.",
+          "start": 227,
+          "statement": "Decides to stop running for at least a week."
+        },
+        {
+          "end": 281,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Walking only.",
+          "start": 268,
+          "statement": "Prefers walking over running when injured."
+        },
+        {
+          "end": 179,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "Probably the IT band, Léa says",
+          "start": 149,
+          "statement": "Believes the injury is likely the IT band."
+        },
+        {
+          "end": 226,
+          "kept": true,
+          "kind": "value",
+          "quote": "Léa says (by text, on a Sunday morning, she's a saint).",
+          "start": 171,
+          "statement": "Values advice from Léa."
+        }
+      ],
+      "seconds": 30.814038834
+    },
+    {
+      "entry": "e143",
+      "error": null,
+      "proposals": [
+        {
+          "end": 26,
+          "kept": true,
+          "kind": "decision",
+          "quote": "I was wrong about Bastien.",
+          "start": 0,
+          "statement": "Revises past judgments about colleagues."
+        },
+        {
+          "end": 218,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Today we paired for three hours on the onboarding components and it was the best working session I've had all year.",
+          "start": 103,
+          "statement": "Paired with Bastien for three hours on onboarding components."
+        },
+        {
+          "end": 548,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "Lesson: rigid on the surface isn't the same as closed.",
+          "start": 494,
+          "statement": "Believes that rigid behavior on the surface does not mean being closed."
+        },
+        {
+          "end": 305,
+          "kept": true,
+          "kind": "value",
+          "quote": "His 'rules' are actually there so people like me can move fast without breaking things",
+          "start": 219,
+          "statement": "Appreciates rules that allow moving fast without breaking things."
+        },
+        {
+          "end": 493,
+          "kept": true,
+          "kind": "event",
+          "quote": "He also defended my work in October when nobody else did.",
+          "start": 436,
+          "statement": "Defended their work in October when nobody else did."
+        },
+        {
+          "end": 435,
+          "kept": true,
+          "kind": "preference",
+          "quote": "he added my 6px radius to the library as a token, with my name in the description.",
+          "start": 353,
+          "statement": "Values colleagues who add personal touches to shared libraries."
+        }
+      ],
+      "seconds": 36.158354459
+    },
+    {
+      "entry": "e145",
+      "error": null,
+      "proposals": [
+        {
+          "end": 104,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Grasse mat jusqu'à 8h (!!). Thomas corrige ses copies, moi je finis le logo de Hugo.",
+          "start": 20,
+          "statement": "Fait la grasse matinée le jour de la Toussaint."
+        },
+        {
+          "end": 104,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Thomas corrige ses copies, moi je finis le logo de Hugo.",
+          "start": 48,
+          "statement": "Termine le logo de Hugo."
+        },
+        {
+          "end": 146,
+          "kept": true,
+          "kind": "story",
+          "quote": "Pistache dort sur les copies, évidemment.",
+          "start": 105,
+          "statement": "Laisse Pistache dormir sur les copies."
+        }
+      ],
+      "seconds": 20.053071709
+    },
+    {
+      "entry": "e148",
+      "error": null,
+      "proposals": [
+        {
+          "end": 55,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Decision made with Thomas tonight: Mexico is happening.",
+          "start": 0,
+          "statement": "Plans a two-week trip to Mexico in April."
+        },
+        {
+          "end": 240,
+          "kept": true,
+          "kind": "event",
+          "quote": "We booked the flights before we could chicken out, 740 € each with a stopover in Madrid.",
+          "start": 152,
+          "statement": "Books flights to Mexico City and Oaxaca with a stopover in Madrid."
+        },
+        {
+          "end": 271,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Now my Spanish has a deadline.",
+          "start": 241,
+          "statement": "Feels a sense of urgency to improve Spanish skills."
+        },
+        {
+          "end": 318,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Need to find a new tandem before Mateo leaves.",
+          "start": 272,
+          "statement": "Decides to find a new tandem instructor before Mateo leaves."
+        }
+      ],
+      "seconds": 25.025705958
+    }
+  ],
+  "extractor": "qwen3.5-9b-q4_k_m/memories-v3",
+  "total_seconds": 936.544264958
+}

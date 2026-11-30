@@ -1,0 +1,13 @@
+{
+  "about": "Hand grades of every kept proposal, in order, per entry: o = accurate and worth keeping (would approve, maybe after a small edit), t = true but trivial, w = wrong (false, distorted, or about someone else). Graded by Claude while building the eval; the owner may regrade.",
+  "grades": {
+    "e001": "oootto", "e002": "w", "e003": "t", "e005": "ow", "e010": "otw",
+    "e012": "wotttt", "e016": "oto", "e017": "owooo", "e018": "ooto", "e021": "tooooo",
+    "e023": "too", "e026": "tto", "e040": "", "e041": "oooooo", "e044": "oowot",
+    "e054": "wotwtw", "e062": "owto", "e069": "ootooo", "e071": "otww", "e075": "wowowo",
+    "e080": "tw", "e090": "oowoto", "e096": "", "e101": "otw", "e104": "oooooo",
+    "e113": "ootoot", "e114": "otww", "e115": "ott", "e125": "owowt", "e130": "oowow",
+    "e132": "otw", "e133": "oooooo", "e137": "ooooot", "e143": "ooooow", "e145": "wow",
+    "e148": "owwooo"
+  }
+}

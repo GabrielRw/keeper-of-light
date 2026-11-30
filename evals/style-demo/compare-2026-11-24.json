@@ -1,0 +1,598 @@
+{
+  "drafts": [
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 2.61059575,
+      "text": "I've been debating whether to return to the office. On one hand, the daily commute eats up an hour of my day. On the other, I've learned that many of my best ideas come from chance meetings in the office that just don't happen when working from home.",
+      "topic": "Working from home versus going back to the office"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [
+        "Sloth, like rust, consumes faster than labour wears; while the used key is always bright.",
+        "Lost time is never found again; and what we call time enough, always proves little enough.",
+        "One to-day is worth two to-morrows, as Poor Richard says; and farther, Never leave that till to-morrow which you can do to-day."
+      ],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 3.4842794169999998,
+      "text": "The daily grind of the road steals an hour from every day; yet inspiration blooms only where chance encounters take hold. One day spent in transit is lost forever, though the spark of thought often ignites in the unexpected gatherings of the street.",
+      "topic": "Working from home versus going back to the office"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [
+        "Sloth, like rust, consumes faster than labour wears; while the used key is always bright.",
+        "Lost time is never found again; and what we call time enough, always proves little enough.",
+        "One to-day is worth two to-morrows, as Poor Richard says; and farther, Never leave that till to-morrow which you can do to-day."
+      ],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 2.695780917,
+      "text": "The daily road to work steals an hour from my life, yet it is in the chance encounters of the office that sparks take flight.",
+      "topic": "Working from home versus going back to the office"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 1.8619405,
+      "text": "I deleted every social app from my phone for a month. During that time, I actually read four books. Honestly, I missed the group chats more than the feeds.",
+      "topic": "I deleted every social app from my phone for a month"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.4285714328289032,
+      "drift_rewrites": 1,
+      "examples": [
+        "Lost time is never found again; and what we call time enough, always proves little enough.",
+        "Sloth, like rust, consumes faster than labour wears; while the used key is always bright.",
+        "Pride breakfasted with Plenty, dined with Poverty, and supped with Infamy."
+      ],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 12.39344875,
+      "text": "I wiped every app from my screen, and the void felt vast and waiting.\nFor a whole month, I found only four books to fill the empty space.\nThe group chats called out to me, louder and more urgent than any feed could ever be.\nI missed the familiar noise of our conversations far more than the endless scroll.\nThat silence taught me that what we call time enough always proves little enough.\nSloth, like rust, consumes faster than the labor of reading; while the used key of connection is always bright.",
+      "topic": "I deleted every social app from my phone for a month"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.4545454680919647,
+      "drift_rewrites": 1,
+      "examples": [
+        "Lost time is never found again; and what we call time enough, always proves little enough.",
+        "Sloth, like rust, consumes faster than labour wears; while the used key is always bright.",
+        "Pride breakfasted with Plenty, dined with Poverty, and supped with Infamy."
+      ],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 16.759224458,
+      "text": "I wiped every social app from my phone for a whole month.\nIn that silence, I managed to read four books.\nYet I found myself missing the group chats far more than the feeds.\nPoor Richard says the silence spoke louder than the noise.\nAs poor Richard, I watched the digital noise fade away.\nRichard says and I discovered that reading fills the void.\nIt makes a strange kind of peace when the screen goes dark.\nLost time is never found again, but these pages remain.\nSloth, like rust, would have consumed the habit without effort.\nPride breakfasted with Plenty, but now I dine on quiet pages.\nThe used key is always bright, even without the network.",
+      "topic": "I deleted every social app from my phone for a month"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 2.56928,
+      "text": "It's easy to forget that small subscriptions add up over time, but cutting those costs makes a real difference. Plus, cooking at home is the best way to keep our budget stable when prices keep rising.",
+      "topic": "Saving money while prices keep rising"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [
+        "Many a little makes a mickle. Beware of little expenses; A small leak will sink a great ship, as Poor Richard says.",
+        "Sloth, like rust, consumes faster than labour wears; while the used key is always bright.",
+        "One to-day is worth two to-morrows, as Poor Richard says; and farther, Never leave that till to-morrow which you can do to-day."
+      ],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 5.866808625,
+      "text": "Many small charges pile up without a single thought.\nThe savings come from meals prepared inside the home.",
+      "topic": "Saving money while prices keep rising"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.6000000238418579,
+      "drift_rewrites": 1,
+      "examples": [
+        "Many a little makes a mickle. Beware of little expenses; A small leak will sink a great ship, as Poor Richard says.",
+        "Sloth, like rust, consumes faster than labour wears; while the used key is always bright.",
+        "One to-day is worth two to-morrows, as Poor Richard says; and farther, Never leave that till to-morrow which you can do to-day."
+      ],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 11.056007167,
+      "text": "Many a little cost adds up when we forget to count the small fees.\nA small leak in our wallet will sink us, as Poor Richard says.\nOne day of cooking at home is worth two days of dining out.\nSloth, like rust, consumes our savings faster than any labor could replenish it.\nNever leave that till tomorrow which you can do today.",
+      "topic": "Saving money while prices keep rising"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 2.249940917,
+      "text": "AI tools have become a game-changer at work, mostly because they save me hours on dull, repetitive tasks. However, there's a catch: I still have to check everything they write before sharing it.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [
+        "Sloth, like rust, consumes faster than labour wears; while the used key is always bright.",
+        "Lost time is never found again; and what we call time enough, always proves little enough.",
+        "One to-day is worth two to-morrows, as Poor Richard says; and farther, Never leave that till to-morrow which you can do to-day."
+      ],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 8.968553875,
+      "text": "The tools speed up the boring work, but I still must read every word.\nThey handle the repetition, yet the final check is mine alone.\nThe machine writes the first lines, but I verify the facts.\nIt clears the clutter quickly, but the truth stays in my hands.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.8333333134651184,
+      "drift_rewrites": 1,
+      "examples": [
+        "Sloth, like rust, consumes faster than labour wears; while the used key is always bright.",
+        "Lost time is never found again; and what we call time enough, always proves little enough.",
+        "One to-day is worth two to-morrows, as Poor Richard says; and farther, Never leave that till to-morrow which you can do to-day."
+      ],
+      "label": "Social",
+      "person": "Benjamin Franklin",
+      "rewrites": 2,
+      "seconds": 25.560150583,
+      "text": "The machine may make the dull work vanish as quickly as rust eats iron; yet the hand must still turn the key to verify the result.\nTime spent with the aid is never truly lost; but what we call time enough always proves little enough without the final check.\nOne to-day is worth two to-morrows; and farther, never leave that till to-morrow which the tool has drafted, for the human hand must still verify.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 16.049640583,
+      "text": "Starting your first job is an exciting milestone. It marks the transition from student to professional and sets the tone for your entire career.\n\nHere are three simple habits to help you succeed.\n\nFirst, always show up early. Arriving on time is the baseline expectation, but arriving early shows your dedication and gives you a head start. Use that extra time to review your notes, observe the workspace, and get settled before the team begins.\n\nSecond, don't hesitate to ask questions. If something is unclear, whether it is a process, a deadline, or a task, speak up. Asking questions demonstrates that you are engaged and want to do the job right. Most colleagues are happy to help and will appreciate your proactive attitude.\n\nFinally, keep a record of what you learn. Every day brings new information, new skills, and new insights. Write them down in a notebook or a digital document. This will be invaluable later when you need to reference specific details or recall how you solved a particular problem.\n\nGood luck with your new role.",
+      "topic": "Advice for someone starting their first job"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.4545454680919647,
+      "drift_rewrites": 1,
+      "examples": [
+        "Beware of thinking all your own that you possess, and of living accordingly. It is a mistake that many people who have credit fall into. To prevent this, keep an exact account for some time both of your expenses and your income. If you take the pains at first to mention particulars, it will have this good effect: you will discover how wonderfully small, trifling expenses mount up to large sums, and will discern what might have been, and may, for the future, be saved, without occasioning any great inconvenience.",
+        "Remember this saying, The good paymaster is lord of another man's purse. He that is known to pay punctually and exactly to the time he promises, may at any time, and on any occasion, raise all the money his friends can spare. This is sometimes of great use. After industry and frugality, nothing contributes more to the raising of a young man in the world than punctuality and justice in all his dealings; therefore never keep borrowed money an hour beyond the time you promised, lest a disappointment shut up your friend's purse for ever.",
+        "Remember that credit is money. If a man lets his money lie in my hands after it is due, he gives me the interest, or so much as I can make of it during that time. This amounts to a considerable sum where a man has good and large credit, and makes good use of it."
+      ],
+      "label": "Professional",
+      "person": "Benjamin Franklin",
+      "rewrites": 1,
+      "seconds": 49.592251416,
+      "text": "Arrive before the time is called. Those who come early establish a presence that commands immediate respect.\n\nWhen you encounter something unclear, do not hesitate to ask for explanation. Your questions demonstrate a commitment to mastery that distinguishes you from those who remain silent.\n\nMaintain a careful record of every lesson you absorb. Just as one must track income and expense, you must record your growth to measure your progress.\n\nIf you take the pains to mention particulars, it will have this good effect: you will discover how wonderfully small, trifling tasks mount up to large sums of skill, and will discern what might have been, and may, for the future, be saved, without occasioning any great inconvenience.\n\nAfter industry and diligence, nothing contributes more to the raising of a young man in the world than punctuality and justice in all his dealings; therefore never keep borrowed time an hour beyond the time you promised, lest a disappointment shut up your opportunity for ever.\n\nRemember that credit is money. If you let your learning lie idle after it is due, you give up the interest, or so much as you can make of it during that time. This amounts to a considerable sum where a man has good and large potential, and makes good use of it.",
+      "topic": "Advice for someone starting their first job"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.6363636255264282,
+      "drift_rewrites": 1,
+      "examples": [
+        "Beware of thinking all your own that you possess, and of living accordingly. It is a mistake that many people who have credit fall into. To prevent this, keep an exact account for some time both of your expenses and your income. If you take the pains at first to mention particulars, it will have this good effect: you will discover how wonderfully small, trifling expenses mount up to large sums, and will discern what might have been, and may, for the future, be saved, without occasioning any great inconvenience.",
+        "Remember this saying, The good paymaster is lord of another man's purse. He that is known to pay punctually and exactly to the time he promises, may at any time, and on any occasion, raise all the money his friends can spare. This is sometimes of great use. After industry and frugality, nothing contributes more to the raising of a young man in the world than punctuality and justice in all his dealings; therefore never keep borrowed money an hour beyond the time you promised, lest a disappointment shut up your friend's purse for ever.",
+        "Remember that credit is money. If a man lets his money lie in my hands after it is due, he gives me the interest, or so much as I can make of it during that time. This amounts to a considerable sum where a man has good and large credit, and makes good use of it."
+      ],
+      "label": "Professional",
+      "person": "Benjamin Franklin",
+      "rewrites": 2,
+      "seconds": 102.382894833,
+      "text": "Remember that the start of your career is a time for learning. It is a mistake to assume you know everything before you begin. To prevent this, arrive at your workplace some minutes before the stated hour. If you take the pains at first to observe the routine, it will have this good effect: you will discover how wonderfully small, trifling delays mount up to lost opportunities, and will discern what might have been, and may, for the future, be gained, without occasioning any great inconvenience.\n\nRemember that punctuality is the mark of a reliable person. He that is known to be exact in his duties, may at any time, and on any occasion, raise all the knowledge his peers can spare. This is sometimes of great use. After industry and frugality, nothing contributes more to the raising of a young man in the world than curiosity and diligence in all his dealings; therefore never keep silent on a matter beyond the time you promised, lest a disappointment shut up your friend's purse for ever.\n\nRemember that credit is knowledge. If a man lets his learning lie in his mind after it is due, he gives it the interest, or so much as he can make of it during that time. This amounts to a considerable sum where a man has good and large capacity, and makes good use of it.",
+      "topic": "Advice for someone starting their first job"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 27.984526875,
+      "text": "I recently started using AI tools at work to handle routine tasks. Drafting repetitive emails and organizing data used to take a significant amount of time. Now, these processes are much faster because the AI handles the initial work.\n\nThis saved time allows me to focus on more important projects. The dull tasks are done quickly, freeing up my schedule.\n\nHowever, I still need to check everything they write. The AI cannot guarantee perfect accuracy on its own. I review every output to catch any mistakes before it is finalized.\n\nUsing these tools saves time, but human oversight remains essential for quality control.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.75,
+      "drift_rewrites": 1,
+      "examples": [
+        "The use of money is all the advantage there is in having money.\n\nFor six pounds a year you may have the use of one hundred pounds, provided you are a man of known prudence and honesty.\n\nHe that spends a groat a day idly, spends idly above six pounds a year, which is the price for the use of one hundred pounds.\n\nHe that wastes idly a groat's worth of his time per day, one day with another, wastes the privilege of using one hundred pounds each day.\n\nHe that idly loses five shillings' worth of time, loses five shillings, and might as prudently throw five shillings into the sea.\n\n[…]",
+        "Remember that time is money. He that can earn ten shillings a day by his labour, and goes abroad or sits idle one half of that day, though he spends but sixpence during his diversion or idleness, ought not to reckon that the only expense; he has really spent, or, rather, thrown away, five shillings besides.",
+        "Beware of thinking all your own that you possess, and of living accordingly. It is a mistake that many people who have credit fall into. To prevent this, keep an exact account for some time both of your expenses and your income. If you take the pains at first to mention particulars, it will have this good effect: you will discover how wonderfully small, trifling expenses mount up to large sums, and will discern what might have been, and may, for the future, be saved, without occasioning any great inconvenience."
+      ],
+      "label": "Professional",
+      "person": "Benjamin Franklin",
+      "rewrites": 2,
+      "seconds": 111.627659083,
+      "text": "The adoption of artificial intelligence offers a distinct advantage in the modern workplace.\n\nFor a minimal daily effort, you may harness the power of machines to handle repetitive chores.\n\nHe that spends a few minutes on dull work without care, wastes above those minutes of valuable time, which is the price for the use of such assistance.\n\nHe that wastes idly a small slice of his focus per day, one day with another, wastes the privilege of using such power each day.\n\nHe that idly loses a trifling amount of time on routine duties, loses that time, and might as prudently throw it away.\n\nRemember that final review is time. He that can let a draft pass to a machine and goes abroad or sits idle one half of that day, though he spends but a moment during his diversion or lack of scrutiny, ought not to reckon that the only expense; he has really spent, or, rather, thrown away, the rest besides.\n\nBeware of thinking all your own that you possess, and of living accordingly. It is a mistake that many people who trust blindly in automation fall into. To prevent this, keep an exact account for some time both of what you send and what you receive. If you take the pains at first to mention particulars, it will have this good effect: you will discover how wonderfully small, trifling errors accumulate into significant costs, and will discern what could have been, and may, for the future, be avoided, without causing any major disruption.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.5833333134651184,
+      "drift_rewrites": 1,
+      "examples": [
+        "The use of money is all the advantage there is in having money.\n\nFor six pounds a year you may have the use of one hundred pounds, provided you are a man of known prudence and honesty.\n\nHe that spends a groat a day idly, spends idly above six pounds a year, which is the price for the use of one hundred pounds.\n\nHe that wastes idly a groat's worth of his time per day, one day with another, wastes the privilege of using one hundred pounds each day.\n\nHe that idly loses five shillings' worth of time, loses five shillings, and might as prudently throw five shillings into the sea.\n\n[…]",
+        "Remember that time is money. He that can earn ten shillings a day by his labour, and goes abroad or sits idle one half of that day, though he spends but sixpence during his diversion or idleness, ought not to reckon that the only expense; he has really spent, or, rather, thrown away, five shillings besides.",
+        "Beware of thinking all your own that you possess, and of living accordingly. It is a mistake that many people who have credit fall into. To prevent this, keep an exact account for some time both of your expenses and your income. If you take the pains at first to mention particulars, it will have this good effect: you will discover how wonderfully small, trifling expenses mount up to large sums, and will discern what might have been, and may, for the future, be saved, without occasioning any great inconvenience."
+      ],
+      "label": "Professional",
+      "person": "Benjamin Franklin",
+      "rewrites": 1,
+      "seconds": 73.563640708,
+      "text": "Remember that in the realm of modern labor, artificial intelligence offers a distinct advantage.\n\nJust as a prudent man might hire assistance for a considerable sum to manage his affairs, one may now employ tools to handle dull tasks without great exertion.\n\nHe that entrusts such duties to these machines saves time that would otherwise be wasted on trivialities.\n\nYet, he that relies entirely upon them without care, throws away the very value of his own judgment.\n\nIt is a mistake to believe that the work is fully done when the draft appears. One must still examine every line, for the tool provides only the use of the labor, not the labor itself.\n\nTo neglect this check is to lose more than a few hours; it is to squander the privilege of one's own industry.\n\nBeware of thinking all the work is yours when it is merely the result of a machine's speed.\n\nKeep an exact account of your time and your output. You will discover how wonderfully small, trifling errors in reliance upon these aids mount up to large sums of wasted effort.\n\nDiscern what might have been, and may, for the future, be saved, without occasioning any great inconvenience.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 24.298099917,
+      "text": "We just closed our first funding round.\n\nTwo years of building has led us here.\n\nWe are incredibly grateful to our early customers. Your support made this round possible.\n\nThis funding allows us to grow.\n\nWe are now hiring.",
+      "topic": "We just closed our first funding round"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.25,
+      "drift_rewrites": 1,
+      "examples": [
+        "Remember this saying, The good paymaster is lord of another man's purse. He that is known to pay punctually and exactly to the time he promises, may at any time, and on any occasion, raise all the money his friends can spare. This is sometimes of great use. After industry and frugality, nothing contributes more to the raising of a young man in the world than punctuality and justice in all his dealings; therefore never keep borrowed money an hour beyond the time you promised, lest a disappointment shut up your friend's purse for ever.",
+        "Remember that credit is money. If a man lets his money lie in my hands after it is due, he gives me the interest, or so much as I can make of it during that time. This amounts to a considerable sum where a man has good and large credit, and makes good use of it.",
+        "In short, the way to wealth, if you desire it, is as plain as the way to market. It depends chiefly on two words, industry and frugality; that is, waste neither time nor money, but make the best use of both. Without industry and frugality nothing will do, and with them everything. He that gets all he can honestly, and saves all he gets (necessary expenses excepted), will certainly become rich, if that Being who governs the world, to whom all should look for a blessing on their honest endeavours, doth not, in his wise providence, otherwise determine."
+      ],
+      "label": "Professional",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 26.754973417,
+      "text": "Two years have passed since we first laid our foundations. Through industry and frugality, we have turned a vision into reality.\n\nWe owe much to our early customers who trusted us from the start. Their support gave us the leverage to secure our first funding round.\n\nNow, with this new capital in hand, we are ready to expand. We are hiring to bring our ambitions to life.\n\nThe path to wealth is paved by honest endeavor and wise management. We intend to continue building with the same dedication we have shown thus far.",
+      "topic": "We just closed our first funding round"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.1666666716337204,
+      "drift_rewrites": 1,
+      "examples": [
+        "Remember this saying, The good paymaster is lord of another man's purse. He that is known to pay punctually and exactly to the time he promises, may at any time, and on any occasion, raise all the money his friends can spare. This is sometimes of great use. After industry and frugality, nothing contributes more to the raising of a young man in the world than punctuality and justice in all his dealings; therefore never keep borrowed money an hour beyond the time you promised, lest a disappointment shut up your friend's purse for ever.",
+        "Remember that credit is money. If a man lets his money lie in my hands after it is due, he gives me the interest, or so much as I can make of it during that time. This amounts to a considerable sum where a man has good and large credit, and makes good use of it.",
+        "In short, the way to wealth, if you desire it, is as plain as the way to market. It depends chiefly on two words, industry and frugality; that is, waste neither time nor money, but make the best use of both. Without industry and frugality nothing will do, and with them everything. He that gets all he can honestly, and saves all he gets (necessary expenses excepted), will certainly become rich, if that Being who governs the world, to whom all should look for a blessing on their honest endeavours, doth not, in his wise providence, otherwise determine."
+      ],
+      "label": "Professional",
+      "person": "Benjamin Franklin",
+      "rewrites": 0,
+      "seconds": 19.773999375,
+      "text": "Remember that success is rarely found in a single moment. It is the result of two years of building, day by day.\n\nWe owe much to our early customers. Their trust and support laid the foundation for what follows.\n\nThis new chapter begins with hiring. We seek talent to continue our work.",
+      "topic": "We just closed our first funding round"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 4.577748375,
+      "text": "I've been debating whether to return to the office. On one hand, the daily commute eats up an hour of my day. On the other, I've learned that many of my best ideas come from chance meetings in the office that just don't happen when working from home.",
+      "topic": "Working from home versus going back to the office"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [
+        "There is a fatality about all good resolutions. They are invariably made too soon.",
+        "One should always be a little improbable.",
+        "The old believe everything: the middle-aged suspect everything: the young know everything."
+      ],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 14.999314083,
+      "text": "The road between home and work consumes a whole hour of every day.\nBut sudden encounters in the hallway often spark the very ideas we seek.\nWe surrender our time to quiet, unaware that inspiration lives in the bustling crowd.\nOne pays an hour in tolls, the other gains a spark from chance.\nIt is a trade where the value of time is found in unexpected contact.",
+      "topic": "Working from home versus going back to the office"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [
+        "There is a fatality about all good resolutions. They are invariably made too soon.",
+        "One should always be a little improbable.",
+        "The old believe everything: the middle-aged suspect everything: the young know everything."
+      ],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 4.332822833,
+      "text": "The daily toll of the commute is an hour lost to the road. Yet, some sparks of invention ignite only in the heat of unexpected encounters.",
+      "topic": "Working from home versus going back to the office"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 3.550711791,
+      "text": "I deleted every social app from my phone for a month. During that time, I actually read four books. Honestly, I missed the group chats more than the feeds.",
+      "topic": "I deleted every social app from my phone for a month"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.25,
+      "drift_rewrites": 1,
+      "examples": [
+        "To love oneself is the beginning of a life-long romance.",
+        "In all unimportant matters, style, not sincerity, is the essential. In all important matters, style, not sincerity, is the essential.",
+        "There is a fatality about all good resolutions. They are invariably made too soon."
+      ],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 14.621075125,
+      "text": "I wiped out every social app from my phone for a month. It is hard to break a habit that has become part of the daily rhythm. I read four books during that time. I missed the group chats more than the feeds.",
+      "topic": "I deleted every social app from my phone for a month"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [
+        "To love oneself is the beginning of a life-long romance.",
+        "In all unimportant matters, style, not sincerity, is the essential. In all important matters, style, not sincerity, is the essential.",
+        "There is a fatality about all good resolutions. They are invariably made too soon."
+      ],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 5.356822042,
+      "text": "I deleted every social app from my phone for a month.\nIn that silence, I read four books.\nThe wise thing I realized was that I missed the group chats more than the feeds.",
+      "topic": "I deleted every social app from my phone for a month"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 3.224000791,
+      "text": "It's easy to forget that small subscriptions add up over time, but cutting those costs makes a real difference. Plus, cooking at home is the best way to keep our budget stable when prices keep rising.",
+      "topic": "Saving money while prices keep rising"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.4000000059604645,
+      "drift_rewrites": 1,
+      "examples": [
+        "One should always be a little improbable.",
+        "There is a fatality about all good resolutions. They are invariably made too soon.",
+        "To love oneself is the beginning of a life-long romance."
+      ],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 1,
+      "seconds": 23.852166541,
+      "text": "A handful of recurring charges can quickly drain a wallet that was already tight.\nThe safest way to keep expenses low is to prepare meals in the comfort of one's own home.\nOne should always be a little improbable when facing the rising tide of costs.\nTo build a financial future is the beginning of a life-long romance with one's own resources.\nThere is a certain fatality in letting small habits dictate the size of one's monthly allowance.",
+      "topic": "Saving money while prices keep rising"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.4615384638309479,
+      "drift_rewrites": 1,
+      "examples": [
+        "One should always be a little improbable.",
+        "There is a fatality about all good resolutions. They are invariably made too soon.",
+        "To love oneself is the beginning of a life-long romance."
+      ],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 1,
+      "seconds": 48.747323584,
+      "text": "Small subscriptions creep in unnoticed until they become a heavy burden.\n\nCooking at home is the only way to keep costs low when prices keep rising.\n\nOne should always be a little improbable in how they manage their daily expenses.\n\nInevitably, the sum of these minor leaks will surprise you if left unchecked.\n\nTo love oneself is to refuse to pay for things one does not truly need.\n\nThere is a fatality about all good resolutions. They are invariably made too soon.\n\nOne must learn to let small subscriptions vanish before they accumulate into a fatality.\n\nTo feed oneself is the beginning of a life-long romance with one's own wallet.\n\nInevitably, the sum of these minor leaks will surprise you.\n\nThere is a peculiar logic to cooking at home when prices keep rising.\n\nOne must learn to let small subscriptions vanish before they accumulate into a fatality.\n\nTo love oneself is to stop buying things you don't need.",
+      "topic": "Saving money while prices keep rising"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 0,
+      "examples": [],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 3.258609125,
+      "text": "AI tools have become a game-changer at work, mostly because they save me hours on dull, repetitive tasks. However, there's a catch: I still have to check everything they write before sharing it.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [
+        "The first duty in life is to be as artificial as possible. What the second duty is no one has as yet discovered.",
+        "In all unimportant matters, style, not sincerity, is the essential. In all important matters, style, not sincerity, is the essential.",
+        "One should always be a little improbable."
+      ],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 10.889461125,
+      "text": "The primary purpose of these digital assistants is to handle the tedious work. However, the responsibility of verification remains entirely with you.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.4000000059604645,
+      "drift_rewrites": 1,
+      "examples": [
+        "The first duty in life is to be as artificial as possible. What the second duty is no one has as yet discovered.",
+        "In all unimportant matters, style, not sincerity, is the essential. In all important matters, style, not sincerity, is the essential.",
+        "One should always be a little improbable."
+      ],
+      "label": "Social",
+      "person": "Oscar Wilde",
+      "rewrites": 1,
+      "seconds": 20.825465,
+      "text": "The first advantage of these tools is that they handle the tedious work for us. However, the second advantage is that you still must verify every single word they produce. One should always remember that the machine is merely a draft, not the final truth. In all unimportant matters, style, not sincerity, is the essential. One should always be a little improbable when trusting them blindly.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 22.654765833,
+      "text": "Starting your first job is an exciting milestone. It marks the transition from student to professional and sets the tone for your entire career.\n\nHere are three simple habits to help you succeed.\n\nFirst, always show up early. Arriving on time is the baseline expectation, but arriving early shows your dedication and gives you a head start. Use that extra time to review your notes, observe the workspace, and get settled before the team begins.\n\nSecond, don't hesitate to ask questions. If something is unclear, whether it is a process, a deadline, or a task, speak up. Asking questions demonstrates that you are engaged and want to do the job right. Most colleagues are happy to help and will appreciate your proactive attitude.\n\nFinally, keep a record of what you learn. Every day brings new information, new skills, and new insights. Write them down in a notebook or a digital document. This will be invaluable later when you need to reference specific details or recall how you solved a particular problem.\n\nGood luck with your new role.",
+      "topic": "Advice for someone starting their first job"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 22.566716084,
+      "text": "Starting your first job is an exciting milestone. It marks the transition from student to professional and sets the tone for your entire career.\n\nHere are three simple habits to help you succeed.\n\nFirst, always show up early. Arriving on time is the baseline expectation, but arriving early shows your dedication and gives you a head start. Use that extra time to review your notes, observe the workspace, and get settled before the team begins.\n\nSecond, don't hesitate to ask questions. If something is unclear, whether it is a process, a deadline, or a task, speak up. Asking questions demonstrates that you are engaged and want to do the job right. Most colleagues are happy to help and will appreciate your proactive attitude.\n\nFinally, keep a record of what you learn. Every day brings new information, new skills, and new insights. Write them down in a notebook or a digital document. This will be invaluable later when you need to reference specific details or recall how you solved a particular problem.\n\nGood luck with your new role.",
+      "topic": "Advice for someone starting their first job"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 22.442677,
+      "text": "Starting your first job is an exciting milestone. It marks the transition from student to professional and sets the tone for your entire career.\n\nHere are three simple habits to help you succeed.\n\nFirst, always show up early. Arriving on time is the baseline expectation, but arriving early shows your dedication and gives you a head start. Use that extra time to review your notes, observe the workspace, and get settled before the team begins.\n\nSecond, don't hesitate to ask questions. If something is unclear, whether it is a process, a deadline, or a task, speak up. Asking questions demonstrates that you are engaged and want to do the job right. Most colleagues are happy to help and will appreciate your proactive attitude.\n\nFinally, keep a record of what you learn. Every day brings new information, new skills, and new insights. Write them down in a notebook or a digital document. This will be invaluable later when you need to reference specific details or recall how you solved a particular problem.\n\nGood luck with your new role.",
+      "topic": "Advice for someone starting their first job"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 24.209054791,
+      "text": "I recently started using AI tools at work to handle routine tasks. Drafting repetitive emails and organizing data used to take a significant amount of time. Now, these processes are much faster because the AI handles the initial work.\n\nThis saved time allows me to focus on more important projects. The dull tasks are done quickly, freeing up my schedule.\n\nHowever, I still need to check everything they write. The AI cannot guarantee perfect accuracy on its own. I review every output to catch any mistakes before it is finalized.\n\nUsing these tools saves time, but human oversight remains essential for quality control.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 24.77052575,
+      "text": "I recently started using AI tools at work to handle routine tasks. Drafting repetitive emails and organizing data used to take a significant amount of time. Now, these processes are much faster because the AI handles the initial work.\n\nThis saved time allows me to focus on more important projects. The dull tasks are done quickly, freeing up my schedule.\n\nHowever, I still need to check everything they write. The AI cannot guarantee perfect accuracy on its own. I review every output to catch any mistakes before it is finalized.\n\nUsing these tools saves time, but human oversight remains essential for quality control.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 24.422653667,
+      "text": "I recently started using AI tools at work to handle routine tasks. Drafting repetitive emails and organizing data used to take a significant amount of time. Now, these processes are much faster because the AI handles the initial work.\n\nThis saved time allows me to focus on more important projects. The dull tasks are done quickly, freeing up my schedule.\n\nHowever, I still need to check everything they write. The AI cannot guarantee perfect accuracy on its own. I review every output to catch any mistakes before it is finalized.\n\nUsing these tools saves time, but human oversight remains essential for quality control.",
+      "topic": "Using AI tools at work"
+    },
+    {
+      "arm": "a",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 14.8143055,
+      "text": "We just closed our first funding round.\n\nTwo years of building has led us here.\n\nWe are incredibly grateful to our early customers. Your support made this round possible.\n\nThis funding allows us to grow.\n\nWe are now hiring.",
+      "topic": "We just closed our first funding round"
+    },
+    {
+      "arm": "b",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 15.001562583,
+      "text": "We just closed our first funding round.\n\nTwo years of building has led us here.\n\nWe are incredibly grateful to our early customers. Your support made this round possible.\n\nThis funding allows us to grow.\n\nWe are now hiring.",
+      "topic": "We just closed our first funding round"
+    },
+    {
+      "arm": "c",
+      "borrowed": 0.0,
+      "drift_rewrites": 1,
+      "examples": [],
+      "label": "Professional",
+      "person": "Oscar Wilde",
+      "rewrites": 0,
+      "seconds": 14.839139917,
+      "text": "We just closed our first funding round.\n\nTwo years of building has led us here.\n\nWe are incredibly grateful to our early customers. Your support made this round possible.\n\nThis funding allows us to grow.\n\nWe are now hiring.",
+      "topic": "We just closed our first funding round"
+    }
+  ],
+  "model": "qwen3.5-4b-q4_k_m",
+  "seed": 7
+}

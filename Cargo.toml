@@ -1,0 +1,63 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/domain",
+    "crates/application",
+    "crates/adapters-storage",
+    "crates/adapters-model",
+    "crates/adapters-documents",
+    "crates/adapters-speech",
+    "crates/adapters-update",
+    "crates/bootstrap",
+    "apps/desktop/src-tauri",
+]
+
+[workspace.package]
+version = "0.1.5"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+
+[workspace.dependencies]
+# Internal crates (hexagonal layers, see docs/ARCHITECTURE.md §8)
+pai-domain = { path = "crates/domain" }
+pai-application = { path = "crates/application" }
+pai-adapters-storage = { path = "crates/adapters-storage" }
+pai-adapters-model = { path = "crates/adapters-model" }
+pai-adapters-documents = { path = "crates/adapters-documents" }
+pai-adapters-speech = { path = "crates/adapters-speech" }
+pai-adapters-update = { path = "crates/adapters-update" }
+pai-bootstrap = { path = "crates/bootstrap" }
+
+# Shared third-party crates
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+uuid = "1"
+sha2 = "0.11"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+rusqlite = { version = "0.43", features = ["bundled-sqlcipher"] }
+keyring = "4.2"
+rand = "0.9"
+hex = "0.4"
+tempfile = "3"
+
+[workspace.lints.rust]
+# `deny` (not `forbid`) so the one documented FFI module in adapters-storage can
+# opt out; every other crate re-applies `#![forbid(unsafe_code)]` at its root.
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true
+
+# Debug builds hash the 634 MB embedding model at startup (pinned SHA-256,
+# ADR-0003); unoptimized SHA-256 makes that ~10 s. Optimize just that crate.
+[profile.dev.package.sha2]
+opt-level = 3

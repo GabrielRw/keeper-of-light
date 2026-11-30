@@ -1,0 +1,22 @@
+[package]
+name = "pai-adapters-speech"
+description = "Local speech-to-text adapter (NVIDIA Parakeet TDT 0.6B v2 via parakeet-rs / ONNX Runtime, CPU) implementing pai-application ports."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+build = "build.rs"
+
+[dependencies]
+pai-application.workspace = true
+# ADR 0013: Parakeet TDT on ONNX Runtime, CPU provider. Pinned: the crate pins
+# the `ort` release candidate, which pins the ONNX Runtime build it links.
+# Default features = CPU + ort's prebuilt static ONNX Runtime (fetched once at
+# build time, never at run time).
+parakeet-rs = { version = "=0.4.4" }
+
+[dev-dependencies]
+pai-application = { workspace = true, features = ["testing"] }
+
+[lints]
+workspace = true

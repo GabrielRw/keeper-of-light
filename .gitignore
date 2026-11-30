@@ -1,0 +1,34 @@
+# --- Build output ---
+/target/
+**/target/
+**/node_modules/
+**/dist/
+**/.tanstack/
+apps/desktop/src-tauri/gen/
+
+# --- Secrets: never commit ---
+.env
+.env.*
+!.env.example
+*.key
+
+# --- Large model files (download with spikes/s1-inference/download_models.sh) ---
+/models/
+*.gguf
+
+# --- Local data and spike scratch ---
+spikes/s2-storage/data/*
+!spikes/s2-storage/data/.keep
+*.db
+*.db-wal
+*.db-shm
+*.dmg
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log
+evals/journal-v1/runs/.grade-todo.json
+evals/longmemeval/data/

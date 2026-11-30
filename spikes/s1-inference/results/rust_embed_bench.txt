@@ -1,0 +1,6 @@
+[s1] RESULT embed model=Qwen3-Embedding-0.6B-Q8_0.gguf chunks=128 tokens_per_chunk=256 seqs_per_batch=1 total_s=18.02 chunks_per_s=7.1 tokens_per_s=1819
+[s1] RESULT embed model=Qwen3-Embedding-0.6B-Q8_0.gguf chunks=128 tokens_per_chunk=256 seqs_per_batch=8 total_s=19.28 chunks_per_s=6.6 tokens_per_s=1700
+[s1] RESULT embed model=Qwen3-Embedding-0.6B-Q8_0.gguf chunks=128 tokens_per_chunk=256 seqs_per_batch=16 total_s=20.44 chunks_per_s=6.3 tokens_per_s=1603
+[s1] RESULT embed model=bge-m3-Q8_0.gguf chunks=128 tokens_per_chunk=256 seqs_per_batch=1 total_s=11.01 chunks_per_s=11.6 tokens_per_s=2977
+[s1] RESULT embed model=bge-m3-Q8_0.gguf chunks=128 tokens_per_chunk=256 seqs_per_batch=8 total_s=12.17 chunks_per_s=10.5 tokens_per_s=2694
+[s1] RESULT embed model=bge-m3-Q8_0.gguf chunks=128 tokens_per_chunk=256 seqs_per_batch=16 total_s=11.88 chunks_per_s=10.8 tokens_per_s=2757

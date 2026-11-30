@@ -1,0 +1,15 @@
+--- socket:
+srwxr-xr-x@ 1 gabriel  staff  0 Nov 15 18:18 /var/folders/6j/clvwy6m91fb_nk3735yz6l_m0000gn/T//s1-llama.sock
+--- TCP listeners owned by llama-server (expect none):
+none
+--- /health:
+{"status":"ok"}
+--- streaming chat completion:
+data: {"choices":[{"finish_reason":null,"index":0,"delta":{"role":"assistant","content":null}}],"created":1794763103,"id":"chatcmpl-gGYZ4SK1ruEN0PKYgRGKjMx7FAo5YOah","model":"/Volumes/Crucial X9/Development/Personal AI/spikes/s1-inference/../../models/Qwen3.5-4B-Q4_K_M.gguf","system_fingerprint":"b11960-8642541b2","object":"chat.completion.chunk"}
+
+data: {"choices":[{"finish_reason":null,"index":0,"delta":{"content":"Bonjour"}}],"created":1794763103,"id":"chatcmpl-gGYZ4SK1ruEN0PKYgRGKjMx7FAo5YOah","model":"/Volumes/Crucial X9/Development/Personal AI/spikes/s1-inference/../../models/Qwen3.5-4B-Q4_K_M.gguf","system_fingerprint":"b11960-8642541b2","object":"chat.completion.chunk"}
+
+data: {"choices":[{"finish_reason":null,"index":0,"delta":{"content":" !"}}],"created":1794763103,"id":"chatcmpl-gGYZ4SK1ruEN0PKYgRGKjMx7FAo5YOah","model":"/Volumes/Crucial X9/Development/Personal AI/spikes/s1-inference/../../models/Qwen3.5-4B-Q4_K_M.gguf","system_fingerprint":"b11960-8642541b2","object":"chat.completion.chunk"}
+--- non-streaming timings:
+Bonjour ! Comment puis-je vous aider aujourd'hui ?
+{'cache_n': 15, 'prompt_n': 4, 'prompt_ms': 49.999, 'prompt_per_token_ms': 12.49975, 'prompt_per_second': 80.00160003200064, 'predicted_n': 12, 'predicted_ms': 405.309, 'predicted_per_token_ms': 36.846272727272726, 'predicted_per_second': 27.13978717472348}

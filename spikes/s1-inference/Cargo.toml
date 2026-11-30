@@ -1,0 +1,13 @@
+[package]
+name = "s1-inference"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+llama-cpp-2 = { version = "=0.1.161", features = ["metal"] }
+anyhow = "1"
+
+[profile.release]
+debug = false
+strip = true

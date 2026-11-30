@@ -1,0 +1,510 @@
+[
+  {
+    "id": "q01",
+    "question": "Quel plat végétarien nous a été cuisiné quand une proche a révélé son départ vers le sud-ouest ?",
+    "lang": "fr",
+    "kind": "paraphrase",
+    "relevant": [
+      "e031"
+    ],
+    "answer_hint": "Un dal de lentilles corail (avec naans maison et raïta), chez Léa."
+  },
+  {
+    "id": "q02",
+    "question": "What was ultimately to blame for my disrupted rest?",
+    "lang": "en",
+    "kind": "paraphrase",
+    "relevant": [
+      "e113"
+    ],
+    "answer_hint": "The afternoon matcha latte from Kissa (about 120 mg of caffeine after 3pm)."
+  },
+  {
+    "id": "q03",
+    "question": "Quel problème de santé avait notre félin quand il marchait bizarrement ?",
+    "lang": "fr",
+    "kind": "paraphrase",
+    "relevant": [
+      "e043"
+    ],
+    "answer_hint": "Une entorse de la patte avant droite (anti-inflammatoire 5 jours, repos)."
+  },
+  {
+    "id": "q04",
+    "question": "What did my partner reveal about possibly relocating someday?",
+    "lang": "en",
+    "kind": "paraphrase",
+    "relevant": [
+      "e122"
+    ],
+    "answer_hint": "He'd be open to leaving Paris in 3-4 years, somewhere by the sea, if they plan it together."
+  },
+  {
+    "id": "q05",
+    "question": "Quel chrono ai-je réalisé lors de l'épreuve sportive d'octobre dans l'est parisien ?",
+    "lang": "fr",
+    "kind": "paraphrase",
+    "relevant": [
+      "e077"
+    ],
+    "answer_hint": "52 min 40 sur 10 km, record personnel."
+  },
+  {
+    "id": "q06",
+    "question": "Why was I frustrated with the green owl after nearly two weeks?",
+    "lang": "en",
+    "kind": "paraphrase",
+    "relevant": [
+      "e044"
+    ],
+    "answer_hint": "12-day streak but unable to say a single real sentence; the app rewards showing up, not learning."
+  },
+  {
+    "id": "q07",
+    "question": "Quel terme technique désigne les minuscules fissures apparues sur ma création après cuisson ?",
+    "lang": "fr",
+    "kind": "paraphrase",
+    "relevant": [
+      "e052"
+    ],
+    "answer_hint": "Le tressaillage (craquelures de l'émail céladon)."
+  },
+  {
+    "id": "q08",
+    "question": "Why would relocating be harder for my partner's career than for mine?",
+    "lang": "en",
+    "kind": "paraphrase",
+    "relevant": [
+      "e054"
+    ],
+    "answer_hint": "As a teacher he'd need a transfer to the Lyon académie that could take years, or unpaid leave and supply teaching."
+  },
+  {
+    "id": "q09",
+    "question": "What small gesture showed that the colleague I'd disliked had come round?",
+    "lang": "en",
+    "kind": "paraphrase",
+    "relevant": [
+      "e143"
+    ],
+    "answer_hint": "Bastien added her 6px radius to the library as a token, with her name in the description."
+  },
+  {
+    "id": "q10",
+    "question": "Qu'avons-nous grignoté, assis sur un bloc, pendant l'excursion hors de Paris début octobre ?",
+    "lang": "fr",
+    "kind": "paraphrase",
+    "relevant": [
+      "e062"
+    ],
+    "answer_hint": "Sandwichs comté-cornichons, pommes et thé (rando à Fontainebleau)."
+  },
+  {
+    "id": "q11",
+    "question": "What did Léa recommend I do about caffeine?",
+    "lang": "en",
+    "kind": "cross_language",
+    "relevant": [
+      "e098"
+    ],
+    "answer_hint": "Cut all caffeine after 2pm for two weeks (she pointed at the 4pm matcha)."
+  },
+  {
+    "id": "q12",
+    "question": "What is the name of my brother's bike shop and when will it open?",
+    "lang": "en",
+    "kind": "cross_language",
+    "relevant": [
+      "e121"
+    ],
+    "answer_hint": "La Roue Libre, opening in February."
+  },
+  {
+    "id": "q13",
+    "question": "What did Inès say about the way I talk about Lyon?",
+    "lang": "en",
+    "kind": "cross_language",
+    "relevant": [
+      "e091"
+    ],
+    "answer_hint": "That I talk about Lyon like an escape: about what I'd leave, never about what I'd do there."
+  },
+  {
+    "id": "q14",
+    "question": "Quelle fourchette de salaire Orsa a-t-elle annoncée lors du premier entretien ?",
+    "lang": "fr",
+    "kind": "cross_language",
+    "relevant": [
+      "e036"
+    ],
+    "answer_hint": "65 à 70k, avec 3 jours par semaine sur place à Lyon."
+  },
+  {
+    "id": "q15",
+    "question": "Combien de designers composent l'équipe que j'aurais dirigée à Lyon ?",
+    "lang": "fr",
+    "kind": "cross_language",
+    "relevant": [
+      "e058"
+    ],
+    "answer_hint": "Quatre designers."
+  },
+  {
+    "id": "q16",
+    "question": "Quelle dose de mélatonine ai-je prise la première fois ?",
+    "lang": "fr",
+    "kind": "cross_language",
+    "relevant": [
+      "e048"
+    ],
+    "answer_hint": "1 mg."
+  },
+  {
+    "id": "q17",
+    "question": "Quelle expression espagnole Mateo m'a-t-il apprise lors du deuxième tandem ?",
+    "lang": "fr",
+    "kind": "cross_language",
+    "relevant": [
+      "e086"
+    ],
+    "answer_hint": "« ¡qué guay! » (en échange de « c'est relou »)."
+  },
+  {
+    "id": "q18",
+    "question": "What date did Mireille set for the raku firing?",
+    "lang": "en",
+    "kind": "cross_language",
+    "relevant": [
+      "e112"
+    ],
+    "answer_hint": "Tuesday 10 November, in the studio courtyard."
+  },
+  {
+    "id": "q19",
+    "question": "What job did grandma Odette have in Quimper?",
+    "lang": "en",
+    "kind": "cross_language",
+    "relevant": [
+      "e047"
+    ],
+    "answer_hint": "Switchboard operator (standardiste) at the PTT, from March 1958."
+  },
+  {
+    "id": "q20",
+    "question": "Qu'est-ce que Hugo m'a conseillé à propos de Lyon ?",
+    "lang": "fr",
+    "kind": "cross_language",
+    "relevant": [
+      "e079"
+    ],
+    "answer_hint": "D'aller là où Thomas pourrait être heureux aussi, sinon je serais seule dans un plus bel appart."
+  },
+  {
+    "id": "q21",
+    "question": "Combien de couches d'émail céladon faut-il appliquer ?",
+    "lang": "fr",
+    "kind": "keyword",
+    "relevant": [
+      "e037"
+    ],
+    "answer_hint": "Trois couches fines, pas une épaisse."
+  },
+  {
+    "id": "q22",
+    "question": "Où a-t-on mangé du khatchapouri ?",
+    "lang": "fr",
+    "kind": "keyword",
+    "relevant": [
+      "e101"
+    ],
+    "answer_hint": "Au restaurant géorgien de la rue de la Fontaine-au-Roi, pour les 36 ans de Thomas."
+  },
+  {
+    "id": "q23",
+    "question": "What did I think when I was near the Gros Caillou?",
+    "lang": "en",
+    "kind": "keyword",
+    "relevant": [
+      "e058"
+    ],
+    "answer_hint": "That I could live in Lyon (Croix-Rousse at sunset), which scared me."
+  },
+  {
+    "id": "q24",
+    "question": "How much does a matcha latte at Kissa cost?",
+    "lang": "en",
+    "kind": "keyword",
+    "relevant": [
+      "e113"
+    ],
+    "answer_hint": "5.20 €."
+  },
+  {
+    "id": "q25",
+    "question": "Où Léa va-t-elle travailler à Bègles ?",
+    "lang": "fr",
+    "kind": "keyword",
+    "relevant": [
+      "e031"
+    ],
+    "answer_hint": "Dans une maison de santé, avec deux autres médecins généralistes."
+  },
+  {
+    "id": "q26",
+    "question": "Qu'y avait-il dans la boîte de la biscuiterie de Pont-Aven ?",
+    "lang": "fr",
+    "kind": "keyword",
+    "relevant": [
+      "e047"
+    ],
+    "answer_hint": "Une cinquantaine de lettres de mamie Odette à papi Jean (1958-1961)."
+  },
+  {
+    "id": "q27",
+    "question": "Why did Thomas open the crémant?",
+    "lang": "en",
+    "kind": "keyword",
+    "relevant": [
+      "e134"
+    ],
+    "answer_hint": "To celebrate her Fridays off (80%) from January."
+  },
+  {
+    "id": "q28",
+    "question": "Où ai-je bu un pastis avec des panisses ?",
+    "lang": "fr",
+    "kind": "keyword",
+    "relevant": [
+      "e119"
+    ],
+    "answer_hint": "Sur la terrasse de Hugo à Endoume, à Marseille, le soir de l'arrivée."
+  },
+  {
+    "id": "q29",
+    "question": "Qu'ai-je décidé pour l'offre de Lyon ?",
+    "lang": "fr",
+    "kind": "decision",
+    "relevant": [
+      "e104"
+    ],
+    "answer_hint": "Refuser l'offre d'Orsa et demander à Sophie un 80 % avec vendredis libres."
+  },
+  {
+    "id": "q30",
+    "question": "What did I decide about running after hurting my knee?",
+    "lang": "en",
+    "kind": "decision",
+    "relevant": [
+      "e137"
+    ],
+    "answer_hint": "No running for at least a week; walking only, ice and stretching."
+  },
+  {
+    "id": "q31",
+    "question": "What did Thomas and I decide about the Mexico trip?",
+    "lang": "en",
+    "kind": "decision",
+    "relevant": [
+      "e148"
+    ],
+    "answer_hint": "Go for two weeks, April 11-26, Mexico City then Oaxaca; flights booked (740 € each via Madrid)."
+  },
+  {
+    "id": "q32",
+    "question": "Qu'ai-je décidé pour mon abonnement Duolingo ?",
+    "lang": "fr",
+    "kind": "decision",
+    "relevant": [
+      "e130"
+    ],
+    "answer_hint": "Je l'ai résilié (Duolingo Super), le tandem est bien meilleur."
+  },
+  {
+    "id": "q33",
+    "question": "Qu'ai-je décidé de faire avec le matcha de l'après-midi ?",
+    "lang": "fr",
+    "kind": "decision",
+    "relevant": [
+      "e113",
+      "e115"
+    ],
+    "answer_hint": "Arrêter toute caféine après 14h ; remplacé par une tisane verveine."
+  },
+  {
+    "id": "q34",
+    "question": "What did I decide when Hugo asked me for a logo?",
+    "lang": "en",
+    "kind": "decision",
+    "relevant": [
+      "e121"
+    ],
+    "answer_hint": "Yes: design the logo and sign for La Roue Libre, paid in free lifetime bike servicing."
+  },
+  {
+    "id": "q35",
+    "question": "What did I decide about my journaling going forward?",
+    "lang": "en",
+    "kind": "decision",
+    "relevant": [
+      "e154"
+    ],
+    "answer_hint": "Keep journaling every day, but in the evening."
+  },
+  {
+    "id": "q36",
+    "question": "Qu'ai-je finalement décidé de faire avec le message de la recruteuse d'Orsa ?",
+    "lang": "fr",
+    "kind": "decision",
+    "relevant": [
+      "e027"
+    ],
+    "answer_hint": "Lui répondre « juste pour voir » (alors que j'avais d'abord décidé de ne pas répondre) ; premier appel prévu avec le Head of Product."
+  },
+  {
+    "id": "q37",
+    "question": "When did I receive the Orsa offer, and what was the deadline to answer?",
+    "lang": "en",
+    "kind": "temporal",
+    "relevant": [
+      "e073"
+    ],
+    "answer_hint": "October 9; deadline October 26."
+  },
+  {
+    "id": "q38",
+    "question": "Quel jour et à quelle heure ai-je envoyé mon refus à Orsa ?",
+    "lang": "fr",
+    "kind": "temporal",
+    "relevant": [
+      "e104"
+    ],
+    "answer_hint": "Le samedi 24 octobre, à 10h58."
+  },
+  {
+    "id": "q39",
+    "question": "When did I first reply to the Lyon recruiter?",
+    "lang": "en",
+    "kind": "temporal",
+    "relevant": [
+      "e027"
+    ],
+    "answer_hint": "September 17 (after initially deciding not to answer on September 10)."
+  },
+  {
+    "id": "q40",
+    "question": "Quand a eu lieu la réunion où Boussole a été mis en pause ?",
+    "lang": "fr",
+    "kind": "temporal",
+    "relevant": [
+      "e082"
+    ],
+    "answer_hint": "Le 13 octobre (réunion produit de 14h) ; pause jusqu'au T2 2027 au moins."
+  },
+  {
+    "id": "q41",
+    "question": "In the last week of October, what did I ask Sophie for, and for when was it scheduled?",
+    "lang": "en",
+    "kind": "temporal",
+    "relevant": [
+      "e109"
+    ],
+    "answer_hint": "A one-on-one about my 2027 organisation; she scheduled it for Friday November 6."
+  },
+  {
+    "id": "q42",
+    "question": "When did I start learning Spanish on Duolingo?",
+    "lang": "en",
+    "kind": "temporal",
+    "relevant": [
+      "e018"
+    ],
+    "answer_hint": "September 14."
+  },
+  {
+    "id": "q43",
+    "question": "Qu'est-ce que Sophie m'a confié en privé après l'all-hands sur les coupes budgétaires ?",
+    "lang": "fr",
+    "kind": "long_entry_tail",
+    "relevant": [
+      "e021"
+    ],
+    "answer_hint": "Que le CDD de Noé ne serait pas renouvelé en décembre (et qu'il ne le savait pas)."
+  },
+  {
+    "id": "q44",
+    "question": "Quel poste a-t-on proposé à mamie Odette en 1960, et pourquoi a-t-elle refusé ?",
+    "lang": "fr",
+    "kind": "long_entry_tail",
+    "relevant": [
+      "e092"
+    ],
+    "answer_hint": "Opératrice chez Bell à Montréal ; refusé car elle serait partie pour fuir l'ennui, pas pour aller vers quelque chose."
+  },
+  {
+    "id": "q45",
+    "question": "Combien Hugo a-t-il emprunté à la banque pour son magasin ?",
+    "lang": "fr",
+    "kind": "long_entry_tail",
+    "relevant": [
+      "e121"
+    ],
+    "answer_hint": "30 000 € (pour le local et le stock)."
+  },
+  {
+    "id": "q46",
+    "question": "What did Sophie manage to get for Noé in November?",
+    "lang": "en",
+    "kind": "long_entry_tail",
+    "relevant": [
+      "e133"
+    ],
+    "answer_hint": "An extension of his contract until June."
+  },
+  {
+    "id": "q47",
+    "question": "How did my opinion of Bastien change over the autumn?",
+    "lang": "en",
+    "kind": "multi_entry",
+    "relevant": [
+      "e023",
+      "e082",
+      "e143"
+    ],
+    "answer_hint": "From finding him rigid (Sept) to grateful when he defended the Boussole research (Oct 13) to 'I was wrong about Bastien' (Nov 10)."
+  },
+  {
+    "id": "q48",
+    "question": "Comment mon avis sur Duolingo a-t-il évolué ?",
+    "lang": "fr",
+    "kind": "multi_entry",
+    "relevant": [
+      "e018",
+      "e044",
+      "e130"
+    ],
+    "answer_hint": "Enthousiaste au début (14 sept), puis « un jeu, pas un prof » (26 sept), puis abonnement résilié au profit du tandem (4 nov)."
+  },
+  {
+    "id": "q49",
+    "question": "What was causing my 4am wake-ups, and what did I try before finding it?",
+    "lang": "en",
+    "kind": "multi_entry",
+    "relevant": [
+      "e048",
+      "e098",
+      "e113"
+    ],
+    "answer_hint": "Melatonin first (little lasting effect), then Léa suggested cutting caffeine after 2pm; the cause was the afternoon matcha latte."
+  },
+  {
+    "id": "q50",
+    "question": "Quels arguments de ma liste pour/contre sur Lyon ont été remis en question au dîner chez Inès ?",
+    "lang": "fr",
+    "kind": "multi_entry",
+    "relevant": [
+      "e075",
+      "e091"
+    ],
+    "answer_hint": "Les « loyers plus bas » (Maud : Croix-Rousse aussi cher que le 20e) et le risque de partir pour fuir (Inès : « tu parles de Lyon comme d'une fuite »)."
+  }
+]

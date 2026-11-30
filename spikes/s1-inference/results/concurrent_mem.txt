@@ -1,0 +1,30 @@
+baseline: PhysMem: 23G used (2952M wired, 6651M compressor), 837M unused.
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    53261.
+Pages active:                                 432524.
+Pages inactive:                               431450.
+Pages speculative:                              1356.
+Pages throttled:                                   0.
+Pages wired down:                             188885.
+Pages purgeable:                                9625.
+"Translation faults":                      281360590.
+Pages copy-on-write:                         7833438.
+Pages zero filled:                         408501931.
+Pages reactivated:                          44119212.
+during (9B chat + bge-m3 embed): PhysMem: 23G used (3802M wired, 6583M compressor), 105M unused.
+  PID    RSS COMMAND
+92289 1624704 ./target/release/s1-inference chat ../../models/Qwen3.5-9B-Q4_K_M.gguf Voici trois entrM-CM-)es de mon jou
+92290 2866704 ./target/release/s1-inference embed-bench ../../models/bge-m3-Q8_0.gguf 256 256 8
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     8326.
+Pages active:                                 432285.
+Pages inactive:                               429483.
+Pages speculative:                              1707.
+Pages throttled:                                   0.
+Pages wired down:                             239929.
+Pages purgeable:                                4897.
+"Translation faults":                      281827893.
+Pages copy-on-write:                         7837892.
+Pages zero filled:                         408870584.
+Pages reactivated:                          44119460.
+after: PhysMem: 22G used (3054M wired, 6784M compressor), 1016M unused.

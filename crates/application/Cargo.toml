@@ -1,0 +1,22 @@
+[package]
+name = "pai-application"
+description = "Use cases and port traits for Keeper of Light AI. Depends only on pai-domain."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[features]
+# In-memory fakes and the port contract suites, for tests in this and other crates.
+testing = []
+
+[dependencies]
+pai-domain.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+pai-application = { path = ".", features = ["testing"] }
+
+[lints]
+workspace = true

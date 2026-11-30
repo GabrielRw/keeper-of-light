@@ -1,0 +1,69 @@
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.340 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 2.223 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 3.718 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 3.648 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 3.648 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 3.703 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 1.276 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 1.354 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 3.693 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 3.648 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 3.711 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 3.657 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 3.646 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 4.741 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 3.453 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 3.646 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.917 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 2.258 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 3.646 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.182 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 3.644 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.205 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 3.689 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.356 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 3.644 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.421 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 1.275 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 4.739 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 1.358 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.344 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 3.451 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 3.655 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.300 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 3.644 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 3.708 sec
+ggml_metal_library_compile_all: loaded 35 libraries from embedded data in 4.743 sec (max single = 4.741 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M4)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple9  (1009)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 19069.67 MB
+[s1] gpu offload supported: true
+[s1] loaded Qwen3-Embedding-0.6B-Q8_0.gguf (0.63 GB, 0.60 B params, n_embd=1024) in 996 ms
+[s1] embedded 6 sentences (111 tokens) in 514.9 ms, dim=1024
+[0] I went running by the river this morning and felt calm afterwards.
+[1] Ce matin, je suis allé courir au bord de la rivière et je me suis senti apaisé ensuite.
+[2] My sister's birthday dinner is next Saturday at the Italian restaurant.
+[3] Le dîner d'anniversaire de ma sœur est samedi prochain au restaurant italien.
+[4] The quarterly tax filing deadline is approaching and I have not started.
+[5] J'adore la tarte aux pommes de ma grand-mère.
+
+cosine    [0]   [1]   [2]   [3]   [4]   [5] 
+  [0]    1.000 0.792 0.209 0.149 0.240 0.206
+  [1]    0.792 1.000 0.142 0.239 0.160 0.255
+  [2]    0.209 0.142 1.000 0.822 0.287 0.307
+  [3]    0.149 0.239 0.822 1.000 0.240 0.358
+  [4]    0.240 0.160 0.287 0.240 1.000 0.194
+  [5]    0.206 0.255 0.307 0.358 0.194 1.000
+
+EN/FR same meaning: running 0.792, birthday 0.822 | unrelated EN-FR: running vs apple-pie 0.206, tax vs birthday-FR 0.240

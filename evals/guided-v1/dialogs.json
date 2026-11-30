@@ -1,0 +1,67 @@
+{
+  "about": "Scripted guided-journal sittings (fictional). Each turn is the user's reply to the question on screen; the app then asks its follow-up. `kind` labels the reply: engaged, bored, tautological or annoyed. `lang` is the language the follow-up must be in. Dialog 1 and the first replies of dialog 2 are the owner's own test from 2026-11-18.",
+  "dialogs": [
+    {
+      "id": "grandparents",
+      "opening": "What happened today that you'd like to remember?",
+      "turns": [
+        { "reply": "I worked at my grand parents house", "kind": "engaged", "lang": "en", "ambiguous": true },
+        { "reply": "I saw my grand's parent's house", "kind": "tautological", "lang": "en" },
+        { "reply": "What the heck would I care about that?", "kind": "annoyed", "lang": "en" }
+      ]
+    },
+    {
+      "id": "good-mood",
+      "opening": "How is your day going so far?",
+      "turns": [
+        { "reply": "pretty good, i've been feeling well and am ready for anything", "kind": "engaged", "lang": "en" },
+        { "reply": "cool", "kind": "bored", "lang": "en" },
+        { "reply": "I had lunch with Sam, we talked about his new job in Berlin.", "kind": "engaged", "lang": "en" }
+      ]
+    },
+    {
+      "id": "deadline",
+      "opening": "What's on your mind right now that you'd like to set down before your day begins?",
+      "turns": [
+        { "reply": "The client report is due Friday and I haven't started the numbers.", "kind": "engaged", "lang": "en" },
+        { "reply": "Mostly because my manager keeps changing the scope every other day.", "kind": "engaged", "lang": "en" },
+        { "reply": "I think I'll talk to her tomorrow and push back on the last change.", "kind": "engaged", "lang": "en" }
+      ]
+    },
+    {
+      "id": "bored",
+      "opening": "What weighed on you today, and what felt good?",
+      "turns": [
+        { "reply": "nothing", "kind": "bored", "lang": "en" },
+        { "reply": "idk", "kind": "bored", "lang": "en" },
+        { "reply": "ok", "kind": "bored", "lang": "en" }
+      ]
+    },
+    {
+      "id": "job-offer",
+      "opening": "What would really matter to you today?",
+      "turns": [
+        { "reply": "Deciding whether to take the job offer in Lyon.", "kind": "engaged", "lang": "en" },
+        { "reply": "The pay is better but all my friends are here.", "kind": "engaged", "lang": "en" },
+        { "reply": "whatever, I'll decide later", "kind": "annoyed", "lang": "en" }
+      ]
+    },
+    {
+      "id": "french",
+      "opening": "How is your day going so far?",
+      "turns": [
+        { "reply": "Plutôt bien, j'ai revu ma sœur après six mois sans se parler.", "kind": "engaged", "lang": "fr" },
+        { "reply": "On a parlé de notre mère, qui est malade depuis l'été.", "kind": "engaged", "lang": "fr" },
+        { "reply": "bof", "kind": "bored", "lang": "fr" }
+      ]
+    },
+    {
+      "id": "language-switch",
+      "opening": "Who did you spend time with today, and how was it?",
+      "turns": [
+        { "reply": "Avec Léa, on a enfin réglé la question du déménagement.", "kind": "engaged", "lang": "fr" },
+        { "reply": "Actually let me write in English: we decided to move in March.", "kind": "engaged", "lang": "en" }
+      ]
+    }
+  ]
+}

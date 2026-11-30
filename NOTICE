@@ -1,0 +1,57 @@
+Keeper of Light AI
+Third-party attributions
+
+---
+
+Calendar view layout and styling (apps/desktop/src/features/calendar)
+
+Adapted from DeepTutor's calendar (web/features/calendar)
+https://github.com/HKUDS/DeepTutor
+Copyright 2025 Data Intelligence Lab, The University of Hong Kong
+Licensed under the Apache License, Version 2.0
+https://www.apache.org/licenses/LICENSE-2.0
+
+Changes: rewritten as a read-only view on this app's React components,
+Tailwind tokens and Hugeicons. Drag-and-drop, event editing, tasks,
+recurrence and reminders were not carried over. Files that adapt the
+layout say so in a header comment.
+
+---
+
+Speech model for dictation (downloaded on request, not bundled)
+
+NVIDIA Parakeet TDT 0.6B v2
+https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2
+Copyright NVIDIA Corporation
+Licensed under the Creative Commons Attribution 4.0 International licence
+https://creativecommons.org/licenses/by/4.0/
+
+Changes: int8 ONNX export by istupakov
+(https://huggingface.co/istupakov/parakeet-tdt-0.6b-v2-onnx), used unmodified
+through parakeet-rs (MIT OR Apache-2.0) and ONNX Runtime (MIT).
+
+---
+
+Demo writing profiles (crates/bootstrap/demo-profiles/people.json, ADR 0012)
+
+Short excerpts of public-domain writing, bundled so a new owner can try
+Style Studio. Public domain in the United States and in countries with a
+copyright term of life plus 70 years or less. No licence applies; credited
+anyway. Taken from Project Gutenberg plain texts with every reference to
+Project Gutenberg removed; the source pages are listed for reference.
+
+Benjamin Franklin (1706–1790)
+  Memoirs of Benjamin Franklin, Vol. II (Harper & Brothers, 1860):
+  Advice to a Young Tradesman, Necessary Hints to Those That Would Be Rich,
+  The Way to Wealth, The Whistle, The Ephemera, The Handsome and Deformed
+  Leg, On True Happiness, The Waste of Life, The Art of Procuring Pleasant
+  Dreams, and letters.
+  https://www.gutenberg.org/ebooks/40236
+
+Oscar Wilde (1854–1900)
+  Miscellanies (1908): Phrases and Philosophies for the Use of the Young
+  https://www.gutenberg.org/ebooks/14062
+  Intentions (1891): The Decay of Lying, The Critic as Artist
+  https://www.gutenberg.org/ebooks/887
+  The Soul of Man under Socialism (1891)
+  https://www.gutenberg.org/ebooks/1017

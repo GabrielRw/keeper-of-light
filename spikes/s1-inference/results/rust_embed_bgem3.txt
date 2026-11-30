@@ -1,0 +1,16 @@
+[0] I went running by the river this morning and felt calm afterwards.
+[1] Ce matin, je suis allé courir au bord de la rivière et je me suis senti apaisé ensuite.
+[2] My sister's birthday dinner is next Saturday at the Italian restaurant.
+[3] Le dîner d'anniversaire de ma sœur est samedi prochain au restaurant italien.
+[4] The quarterly tax filing deadline is approaching and I have not started.
+[5] J'adore la tarte aux pommes de ma grand-mère.
+
+cosine    [0]   [1]   [2]   [3]   [4]   [5] 
+  [0]    1.000 0.910 0.407 0.415 0.491 0.407
+  [1]    0.910 1.000 0.403 0.432 0.468 0.411
+  [2]    0.407 0.403 1.000 0.931 0.479 0.496
+  [3]    0.415 0.432 0.931 1.000 0.441 0.514
+  [4]    0.491 0.468 0.479 0.441 1.000 0.418
+  [5]    0.407 0.411 0.496 0.514 0.418 1.000
+
+EN/FR same meaning: running 0.910, birthday 0.931 | unrelated EN-FR: running vs apple-pie 0.407, tax vs birthday-FR 0.441

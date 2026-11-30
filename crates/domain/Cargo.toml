@@ -1,0 +1,15 @@
+[package]
+name = "pai-domain"
+description = "Pure business rules for Keeper of Light AI. No I/O, no frameworks, no vendor SDKs."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+uuid.workspace = true
+sha2.workspace = true
+
+[lints]
+workspace = true

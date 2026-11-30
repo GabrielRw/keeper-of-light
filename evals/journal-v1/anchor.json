@@ -1,0 +1,245 @@
+{
+ "about": "Frozen anchor set: regrade these in every grading batch (and by a second grader). A batch is comparable only if Cohen's kappa against these grades is at least 0.7.",
+ "items": [
+  {
+   "key": "e001|Plans to improve sleep, resume pottery, run regularly, and stop saying yes to everything at work.|Objectifs flous : mieux dormir, reprendre la poterie, courir régulièrement, et arrêter de dire oui à tout au boulot.",
+   "grade": "o"
+  },
+  {
+   "key": "e012|A bu une bière tiède avant de rentrer.|Bref, j'ai bu une bière tiède et je suis rentrée.",
+   "grade": "t"
+  },
+  {
+   "key": "e021|Doute de la viabilité d'un projet qui ne rapporte rien actuellement.|Je me demande si le projet va survivre à tout ça, vu qu'il ne rapporte rien pour l'instant.",
+   "grade": "o"
+  },
+  {
+   "key": "e010|Réagit avec humour aux questions sur un déménagement à Lyon.|« Lyon ? Et tu ferais quoi, tu mangerais des quenelles tous les soirs ? »",
+   "grade": "w"
+  },
+  {
+   "key": "e133|Values having room to breathe by working part-time.|I explained it's not about working less hard but about having room to breathe",
+   "grade": "o"
+  },
+  {
+   "key": "e054|Hates that Thomas's situation is more costly than hers.|That's true and I hate it.",
+   "grade": "o"
+  },
+  {
+   "key": "e012|A travaillé huit ans dans le design.|Je suis designer depuis huit ans.",
+   "grade": "o"
+  },
+  {
+   "key": "e023|Values flexibility in design proposals over strict adherence to existing libraries.|Yes, that's why I'm proposing it??",
+   "grade": "o"
+  },
+  {
+   "key": "e054|Understands that a teacher needs a mutation to move academies.|he'd have to ask for a 'mutation' to the Lyon académie",
+   "grade": "t"
+  },
+  {
+   "key": "e026|Dîne avec l'équipe.|Lunch avec l'équipe",
+   "grade": "w"
+  },
+  {
+   "key": "e016|A couru 8 km sans que ses genoux ne lâchent.|Les genoux ont tenu.",
+   "grade": "o"
+  },
+  {
+   "key": "e044|Feels the app rewards showing up rather than learning.|It rewards me for showing up, not for learning.",
+   "grade": "o"
+  },
+  {
+   "key": "e054|Prefers stability over the option of unpaid leave and supply teaching.|Or he'd have to take unpaid leave and do supply teaching.",
+   "grade": "w"
+  },
+  {
+   "key": "e115|Se repose en dormant.|Je dors, moi.",
+   "grade": "w"
+  },
+  {
+   "key": "e021|A appris que les recrutements sont suspendus.|Gel des embauches jusqu'à nouvel ordre.",
+   "grade": "o"
+  },
+  {
+   "key": "e018|Wants to be able to speak Spanish beyond pointing at menus.|Thomas and I keep talking about going to Mexico next spring, so I want to be able to do more than point at menus.",
+   "grade": "o"
+  },
+  {
+   "key": "e054|Believes moving for a teacher involves significant bureaucratic hurdles.|He explained that for a teacher, moving isn't just quitting: he'd have to ask for a 'mutation' to the Lyon académie, and with his points it could take years.",
+   "grade": "t"
+  },
+  {
+   "key": "e071|Vive Thomas d'une émotion provoquée par un devoir d'élève.|One of his students wrote an essay about the Commune that made him tear up.",
+   "grade": "w"
+  },
+  {
+   "key": "e021|Est impressionnée par l'ampleur de la réunion.|Grosse journée.",
+   "grade": "w"
+  },
+  {
+   "key": "e113|Texted Léa a screenshot of the graph showing the correlation between matcha and insomnia.|I texted Léa a screenshot of the graph and she replied 'je t'envoie ma facture'.",
+   "grade": "t"
+  },
+  {
+   "key": "e012|A bu une bière tiède et est rentrée.|j'ai bu une bière tiède et je suis rentrée.",
+   "grade": "t"
+  },
+  {
+   "key": "e026|A dîné avec l'équipe.|Lunch avec l'équipe : everyone's talking about the cuts.",
+   "grade": "w"
+  },
+  {
+   "key": "e054|Observed that Thomas was calmer than the previous week.|He was calmer than last week.",
+   "grade": "t"
+  },
+  {
+   "key": "e012|A bu une bière tiède le vendredi.|j'ai bu une bière tiède",
+   "grade": "t"
+  },
+  {
+   "key": "e132|Évalue l'équité de Chat.|Chat très équitable.",
+   "grade": "w"
+  },
+  {
+   "key": "e054|Values fairness in professional decisions.|That's true and I hate it.",
+   "grade": "w"
+  },
+  {
+   "key": "e062|A fait une randonnée de 14 km avec Thomas.|Grande randonnée en forêt de Fontainebleau avec Thomas : 14 km autour des gorges d'Apremont.",
+   "grade": "o"
+  },
+  {
+   "key": "e021|A perdu Antoine l'illustrateur et la rédactrice UX qui travaillait avec elle depuis deux ans.|Tous les contrats freelance arrêtés à la fin du mois, ce qui veut dire qu'on perd Antoine, l'illustrateur, et la rédactrice UX qui bossait avec nous depuis deux ans.",
+   "grade": "o"
+  },
+  {
+   "key": "e054|Knows that moving could take years depending on points.|and with his points it could take years.",
+   "grade": "t"
+  },
+  {
+   "key": "e133|Almost cried in the corridor because a secret about Noé had been on her chest since September.|I almost cried in the corridor. That secret had been sitting on my chest since September.",
+   "grade": "o"
+  },
+  {
+   "key": "e054|Understands that Thomas's situation costs him more than it costs the user.|He said 'I'm not saying no, I'm saying it costs me more than it costs you.'",
+   "grade": "o"
+  },
+  {
+   "key": "e101|Dines at a Georgian restaurant on the rue de la Fontaine-au-Roi.|Dîner au restaurant géorgien de la rue de la Fontaine-au-Roi : khatchapouri, khinkalis, un vin orange très bizarre.",
+   "grade": "t"
+  },
+  {
+   "key": "e075|Désire l'atelier de poterie et Mireille.|l'atelier de poterie et Mireille",
+   "grade": "o"
+  },
+  {
+   "key": "e071|Observed Thomas making mushroom risotto.|Thomas made a mushroom risotto",
+   "grade": "t"
+  },
+  {
+   "key": "e069|Compte recommencer la semaine prochaine.|On recommence la semaine prochaine.",
+   "grade": "o"
+  },
+  {
+   "key": "e075|Peut envisager de partir pour fuir le travail plutôt que pour avancer.|partir peut-être pour fuir le boulot plutôt que pour aller vers quelque chose",
+   "grade": "o"
+  },
+  {
+   "key": "e143|Realizes rigid colleagues can be valuable partners.|rigid on the surface isn't the same as closed.",
+   "grade": "o"
+  },
+  {
+   "key": "e003|Regarde le basilic tomber de l'étagère.|Pistache a encore fait tomber le basilic de l'étagère en me regardant droit dans les yeux.",
+   "grade": "t"
+  },
+  {
+   "key": "e130|Spoke with Mateo for 30 minutes about their families entirely in Spanish without checking her phone.|We talked for 30 minutes about our families, entirely in Spanish, and I only checked my phone once.",
+   "grade": "w"
+  },
+  {
+   "key": "e040|Prefers her afternoon break to involve a matcha latte rather than coffee.|At least it's not coffee.",
+   "grade": "o"
+  },
+  {
+   "key": "e054|Understands that a teacher needs a mutation to move to the Lyon académie.|He explained that for a teacher, moving isn't just quitting: he'd have to ask for a 'mutation' to the Lyon académie",
+   "grade": "t"
+  },
+  {
+   "key": "e010|Change de sujet rapidement après les discussions sur l'emploi.|On est passés à autre chose.",
+   "grade": "w"
+  },
+  {
+   "key": "e012|Est designer depuis huit ans.|Je suis designer depuis huit ans.",
+   "grade": "o"
+  },
+  {
+   "key": "e026|Mange sa salade en silence.|J'ai mangé ma salade en silence.",
+   "grade": "t"
+  },
+  {
+   "key": "e012|Préfère que les espacements soient des multiples de 4.|Bastien, le nouveau lead design system, m'a expliqué pendant vingt minutes why every spacing must be a multiple of 4.",
+   "grade": "w"
+  },
+  {
+   "key": "e080|Retourne épuisé du lycée de Montreuil après une réunion parents-profs qui a dégénéré.|Thomas rentre épuisé du lycée de Montreuil, une réunion parents-profs qui a dégénéré.",
+   "grade": "w"
+  },
+  {
+   "key": "e012|A terminé la réunion et est rentrée.|et je suis rentrée.",
+   "grade": "t"
+  },
+  {
+   "key": "e062|A marché à la place de courir.|On a marché, pas couru (Thomas dit que la course c'est « mon truc à moi »).",
+   "grade": "o"
+  },
+  {
+   "key": "e113|Told Léa she was being sage about her caffeine habits.|I had literally told Léa I was 'sage'.",
+   "grade": "w"
+  },
+  {
+   "key": "e125|Reçoit un mot de Mme Benali expliquant qu'elle a mangé une olive.|Mme Benali a laissé un mot : « elle a mangé une olive, désolée ».",
+   "grade": "w"
+  },
+  {
+   "key": "e125|Préfère le matcha.|No matcha, no 4am.",
+   "grade": "w"
+  },
+  {
+   "key": "e132|Draws wheels and waves next to Thomas while he corrects copies.|J'ai dessiné des roues et des vagues à côté de lui.",
+   "grade": "o"
+  },
+  {
+   "key": "e062|Aime les pique-niques simples avec des sandwichs, des pommes et du thé.|sandwichs comté-cornichons, pommes, thermos de thé",
+   "grade": "w"
+  },
+  {
+   "key": "e062|Marche en forêt de Fontainebleau avec Thomas.|Grande randonnée en forêt de Fontainebleau avec Thomas : 14 km autour des gorges d'Apremont.",
+   "grade": "o"
+  },
+  {
+   "key": "e041|A placé le téléphone dans la cuisine ce soir.|On a mis le téléphone dans la cuisine ce soir.",
+   "grade": "o"
+  },
+  {
+   "key": "e075|Choisit la Croix-Rousse comme lieu de résidence.|la Croix-Rousse.",
+   "grade": "w"
+  },
+  {
+   "key": "e012|Se sent compétente dans son métier.|Genre, je sais, Bastien.",
+   "grade": "o"
+  },
+  {
+   "key": "e104|Trouve que le gel du salaire et la stagnation sont les raisons principales de son envie de partir.|Ce qui me pousse vers Lyon, honnêtement, c'est surtout ce qui ne va pas ici : les coupes, Boussole en pause, le salaire gelé, la sensation de stagner.",
+   "grade": "o"
+  },
+  {
+   "key": "e145|Se réveille très tôt le matin.|Grasse mat jusqu'à 8h (!!).",
+   "grade": "w"
+  },
+  {
+   "key": "e012|A assisté à une séance de dégustation de bière au bureau.|Friday drinks au bureau.",
+   "grade": "w"
+  }
+ ]
+}

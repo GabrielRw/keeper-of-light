@@ -1,0 +1,29 @@
+[package]
+name = "pai-bootstrap"
+description = "Composition root: builds the application container from concrete adapters."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+pai-application.workspace = true
+pai-domain.workspace = true
+pai-adapters-storage.workspace = true
+pai-adapters-model.workspace = true
+pai-adapters-documents.workspace = true
+pai-adapters-speech.workspace = true
+pai-adapters-update.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
+rand.workspace = true
+uuid = { workspace = true, features = ["v7"] }
+
+[dev-dependencies]
+tempfile.workspace = true
+pai-application = { workspace = true, features = ["testing"] }
+
+[lints]
+workspace = true

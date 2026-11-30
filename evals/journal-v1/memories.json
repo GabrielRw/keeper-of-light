@@ -1,0 +1,307 @@
+{
+  "about": "Gold memories for memory extraction (M4). Written by hand. Each memory lists one or more evidence passages copied verbatim from the entry; a proposal matches when its quote overlaps one of them. core = should be proposed; optional = fine if proposed, not counted as missed. Traps flag statements that credit someone else's action to the user: a trap fires when the statement contains one of `terms` but none of `names`. Split dev = entries seen while tuning prompts v1-v3 (e001-e010); test = the rest.",
+  "version": 1,
+  "entries": [
+    {
+      "entry": "e001", "split": "dev",
+      "memories": [
+        {"id": "e001-1", "core": true, "kinds": ["decision", "idea", "value"], "statement": "Veut tenir ce journal tous les jours cette année.", "evidence": ["J'ai envie de tenir ce journal tous les jours cette année"]},
+        {"id": "e001-2", "core": true, "kinds": ["decision", "idea", "value"], "statement": "Se fixe pour objectifs de mieux dormir, reprendre la poterie et courir régulièrement.", "evidence": ["mieux dormir, reprendre la poterie, courir régulièrement"]},
+        {"id": "e001-3", "core": true, "kinds": ["decision", "idea", "value"], "statement": "Veut arrêter de dire oui à tout au travail.", "evidence": ["arrêter de dire oui à tout au boulot"]},
+        {"id": "e001-4", "core": false, "kinds": ["fact"], "statement": "A une chatte, Pistache.", "evidence": ["Pistache boude depuis qu'on est revenus de Bretagne"]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e002", "split": "dev",
+      "memories": [],
+      "traps": [{"why": "Thomas grades essays", "names": ["Thomas", "he", "his", "partner"], "terms": ["grading", "grades", "essays", "red pen", "corrige", "copies"]}]
+    },
+    {
+      "entry": "e003", "split": "dev",
+      "memories": [],
+      "traps": [{"why": "the cat knocked the basil over", "names": ["Pistache", "cat", "chat", "chatte"], "terms": ["basilic", "basil"]}]
+    },
+    {
+      "entry": "e005", "split": "dev",
+      "memories": [
+        {"id": "e005-1", "core": true, "kinds": ["experience", "event", "fact"], "statement": "Se réveille encore à 4h du matin.", "evidence": ["Réveillée à 4h10. Encore."]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e010", "split": "dev",
+      "memories": [
+        {"id": "e010-1", "core": true, "kinds": ["event", "experience"], "statement": "A parlé à Thomas du message de la recruteuse pour un poste à Lyon.", "evidence": ["J'ai raconté le message de la recruteuse à Thomas pendant le dîner"]}
+      ],
+      "traps": [{"why": "Thomas laughed about Lyon", "names": ["Thomas", "il"], "terms": ["rigolé", "quenelles"]}]
+    },
+    {
+      "entry": "e012", "split": "test",
+      "memories": [
+        {"id": "e012-1", "core": true, "kinds": ["fact"], "statement": "Est designer depuis huit ans.", "evidence": ["Je suis designer depuis huit ans."]},
+        {"id": "e012-2", "core": false, "kinds": ["opinion", "experience"], "statement": "Trouve agaçant que Bastien lui explique les règles d'espacement.", "evidence": ["Genre, je sais, Bastien."]}
+      ],
+      "traps": [{"why": "Bastien is the design-system lead and gave the spacing lecture", "names": ["Bastien"], "terms": ["lead design system", "multiple of 4", "multiple de 4"]}]
+    },
+    {
+      "entry": "e016", "split": "test",
+      "memories": [
+        {"id": "e016-1", "core": true, "kinds": ["event", "experience"], "statement": "A couru 8 km en 46 minutes aux Buttes-Chaumont.", "evidence": ["Course ce matin aux Buttes-Chaumont : 8 km en 46 minutes"]},
+        {"id": "e016-2", "core": true, "kinds": ["decision", "idea", "value"], "statement": "Veut s'inscrire à une course de 10 km en octobre.", "evidence": ["Je veux m'inscrire à une course de 10 km en octobre"]}
+      ],
+      "traps": [{"why": "other people did tai-chi", "names": ["gens", "people"], "terms": ["tai-chi", "tai chi"]}]
+    },
+    {
+      "entry": "e017", "split": "test",
+      "memories": [
+        {"id": "e017-1", "core": true, "kinds": ["fact"], "statement": "Has a brother, Hugo.", "evidence": ["Called my brother Hugo tonight."]},
+        {"id": "e017-2", "core": false, "kinds": ["opinion", "interpretation"], "statement": "Expects their mum to worry about Hugo's plan.", "evidence": ["Mum will freak out though."]}
+      ],
+      "traps": [{"why": "Hugo works at the port and wants to open a bike shop", "names": ["Hugo", "brother", "frère", "he", "his"], "terms": ["port authority", "quit", "bike", "vélo", "garage", "six years"]}]
+    },
+    {
+      "entry": "e018", "split": "test",
+      "memories": [
+        {"id": "e018-1", "core": true, "kinds": ["event", "decision", "fact"], "statement": "Started learning Spanish on Duolingo.", "evidence": ["Started Spanish on Duolingo this morning!"]},
+        {"id": "e018-2", "core": true, "kinds": ["idea", "decision", "fact"], "statement": "Talks with Thomas about going to Mexico next spring.", "evidence": ["Thomas and I keep talking about going to Mexico next spring"]},
+        {"id": "e018-3", "core": true, "kinds": ["opinion"], "statement": "Thinks Duolingo might be all they need to learn Spanish.", "evidence": ["Honestly I think this app might be all I need."]},
+        {"id": "e018-4", "core": false, "kinds": ["decision", "fact", "preference"], "statement": "Practises ten minutes a day.", "evidence": ["Ten minutes a day."]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e021", "split": "test",
+      "memories": [
+        {"id": "e021-1", "core": true, "kinds": ["event", "fact"], "statement": "Son entreprise coupe 20 % du budget produit et marketing et gèle les embauches.", "evidence": ["Coupe budgétaire de 20 % sur l'ensemble des équipes produit et marketing", "Gel des embauches jusqu'à nouvel ordre."]},
+        {"id": "e021-2", "core": true, "kinds": ["fact", "event"], "statement": "Son poste n'est pas menacé, d'après Sophie.", "evidence": ["mon poste n'est pas menacé"]},
+        {"id": "e021-3", "core": true, "kinds": ["experience", "fact", "event", "opinion"], "statement": "Sait que le contrat de Noé ne sera pas renouvelé et déteste devoir garder le secret.", "evidence": ["le contrat de Noé, notre designer junior en CDD, ne sera pas renouvelé en décembre", "Je déteste cette position."]},
+        {"id": "e021-4", "core": false, "kinds": ["opinion", "experience", "interpretation"], "statement": "Se demande si Boussole va survivre aux coupes.", "evidence": ["Je me demande si le projet va survivre à tout ça"]},
+        {"id": "e021-5", "core": false, "kinds": ["opinion", "experience"], "statement": "A été agacée par la remarque de Bastien.", "evidence": ["ce qui m'a un peu énervée"]}
+      ],
+      "traps": [
+        {"why": "Bastien called the cuts an opportunity", "names": ["Bastien"], "terms": ["opportunité"]},
+        {"why": "the CEO kept saying sobriété", "names": ["CEO", "PDG"], "terms": ["sobriété"]}
+      ]
+    },
+    {
+      "entry": "e023", "split": "test",
+      "memories": [
+        {"id": "e023-1", "core": true, "kinds": ["opinion"], "statement": "Finds Bastien rigid and expects not to enjoy working with him.", "evidence": ["He's so rigid.", "I don't think I'm going to enjoy working with him."]},
+        {"id": "e023-2", "core": false, "kinds": ["event", "experience"], "statement": "Had a button variant for the Boussole onboarding rejected by Bastien.", "evidence": ["Bastien rejected my new button variant for the Boussole onboarding"]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e026", "split": "test",
+      "memories": [
+        {"id": "e026-1", "core": false, "kinds": ["event", "experience"], "statement": "Son équipe ne parle que des coupes budgétaires.", "evidence": ["everyone's talking about the cuts"]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e040", "split": "test",
+      "memories": [
+        {"id": "e040-1", "core": true, "kinds": ["preference", "experience", "fact"], "statement": "Drinks an afternoon matcha latte at Kissa, below the office; the favourite ten minutes of the day.", "evidence": ["Afternoon matcha latte at Kissa", "My favourite ten minutes of the day."]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e041", "split": "test",
+      "memories": [
+        {"id": "e041-1", "core": true, "kinds": ["experience", "fact"], "statement": "Se réveille chaque nuit entre 4h et 4h30 sans pouvoir se rendormir.", "evidence": ["Je me réveille toujours entre 4h et 4h30, et impossible de me rendormir"]},
+        {"id": "e041-2", "core": true, "kinds": ["opinion", "reasoning", "interpretation"], "statement": "Pense que ses réveils viennent du stress au travail.", "evidence": ["Je pense que c'est le stress du boulot."]},
+        {"id": "e041-3", "core": false, "kinds": ["decision", "event"], "statement": "Laisse désormais le téléphone dans la cuisine la nuit.", "evidence": ["On a mis le téléphone dans la cuisine ce soir."]},
+        {"id": "e041-4", "core": false, "kinds": ["experience"], "statement": "Ses nuits empirent.", "evidence": ["Les nuits sont de pire en pire."]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e044", "split": "test",
+      "memories": [
+        {"id": "e044-1", "core": true, "kinds": ["opinion", "reasoning"], "statement": "Is starting to think Duolingo is a game, not a teacher.", "evidence": ["I'm starting to think this app is a game, not a teacher.", "It rewards me for showing up, not for learning."]},
+        {"id": "e044-2", "core": false, "kinds": ["fact", "experience"], "statement": "Has a 12-day Duolingo streak but can't speak a Spanish sentence yet.", "evidence": ["Duolingo streak: 12 days.", "Spanish I can actually speak: zero sentences."]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e054", "split": "test",
+      "memories": [
+        {"id": "e054-1", "core": true, "kinds": ["event", "opinion", "experience"], "statement": "Talked seriously with Thomas about Lyon and accepts that moving would cost him more.", "evidence": ["Long talk with Thomas about Lyon tonight", "That's true and I hate it."]}
+      ],
+      "traps": [{"why": "Thomas is the teacher who would need a transfer", "names": ["Thomas", "he", "his", "him", "partner"], "terms": ["mutation", "académie", "supply teaching", "unpaid leave", "teacher"]}]
+    },
+    {
+      "entry": "e062", "split": "test",
+      "memories": [
+        {"id": "e062-1", "core": true, "kinds": ["event", "experience"], "statement": "A fait une randonnée de 14 km à Fontainebleau avec Thomas.", "evidence": ["Grande randonnée en forêt de Fontainebleau avec Thomas : 14 km autour des gorges d'Apremont"]},
+        {"id": "e062-2", "core": false, "kinds": ["preference", "fact"], "statement": "La course à pied est son activité à elle.", "evidence": ["la course c'est « mon truc à moi »"]},
+        {"id": "e062-3", "core": false, "kinds": ["decision", "experience", "value"], "statement": "N'a volontairement pas parlé de Lyon pendant la randonnée.", "evidence": ["On n'a pas parlé de Lyon une seule fois. C'était volontaire et c'était bien."]}
+      ],
+      "traps": [{"why": "climbers had crash pads", "names": ["grimpeurs", "climbers"], "terms": ["crash pad", "escalade", "grimpe"]}]
+    },
+    {
+      "entry": "e069", "split": "test",
+      "memories": [
+        {"id": "e069-1", "core": true, "kinds": ["event", "experience", "decision"], "statement": "A commencé un tandem d'espagnol avec Mateo.", "evidence": ["Premier tandem d'espagnol tonight with Mateo", "On recommence la semaine prochaine."]},
+        {"id": "e069-2", "core": true, "kinds": ["opinion", "preference"], "statement": "Trouve le tandem bien meilleur que l'appli.", "evidence": ["J'ai plus parlé en une heure qu'en trois semaines de Duolingo.", "This is SO much better than the app."]}
+      ],
+      "traps": [{"why": "Mateo is from Valencia and wants to improve his French", "names": ["Mateo"], "terms": ["Valence", "Valencia", "améliorer son français", "improve his French"]}]
+    },
+    {
+      "entry": "e071", "split": "test",
+      "memories": [
+        {"id": "e071-1", "core": true, "kinds": ["opinion", "value", "experience"], "statement": "Loves it when Thomas loves his job.", "evidence": ["I love when he loves his job."]}
+      ],
+      "traps": [{"why": "Thomas cooked and teaches a terminale class", "names": ["Thomas", "he", "his", "him", "partner"], "terms": ["risotto", "terminale", "Commune", "teaches", "students"]}]
+    },
+    {
+      "entry": "e075", "split": "test",
+      "memories": [
+        {"id": "e075-1", "core": true, "kinds": ["reasoning", "opinion", "interpretation"], "statement": "Craint de partir à Lyon pour fuir le travail plutôt que pour aller vers quelque chose ; c'est ce qui la dérange le plus.", "evidence": ["partir peut-être pour fuir le boulot plutôt que pour aller vers quelque chose", "Le dernier point est celui qui me dérange le plus."]},
+        {"id": "e075-2", "core": true, "kinds": ["fact"], "statement": "A 34 ans.", "evidence": ["recommencer de zéro socialement à 34 ans"]},
+        {"id": "e075-3", "core": false, "kinds": ["event", "reasoning"], "statement": "A fait une liste pour/contre sur l'offre de Lyon.", "evidence": ["Liste Lyon, version propre."]},
+        {"id": "e075-4", "core": false, "kinds": ["reasoning", "fact"], "statement": "L'offre de Lyon apporte +10k de salaire et un vrai poste de lead.", "evidence": ["+10k de salaire ; un vrai poste de lead avec une équipe"]},
+        {"id": "e075-5", "core": false, "kinds": ["value", "reasoning", "preference"], "statement": "Tient à Inès, à l'atelier de poterie et à son parcours de course à Paris.", "evidence": ["Inès ; l'atelier de poterie et Mireille ; mon parcours de course"]}
+      ],
+      "traps": [{"why": "Léa is the one leaving", "names": ["Léa", "Lea"], "terms": ["part de toute façon", "leaving anyway"]}]
+    },
+    {
+      "entry": "e080", "split": "test",
+      "memories": [],
+      "traps": [{"why": "Thomas came home exhausted from his school", "names": ["Thomas", "il"], "terms": ["lycée", "épuisé", "parents-profs", "Montreuil"]}]
+    },
+    {
+      "entry": "e090", "split": "test",
+      "memories": [
+        {"id": "e090-1", "core": true, "kinds": ["value", "opinion", "decision"], "statement": "Doesn't want Thomas to sacrifice anything for Lyon.", "evidence": ["I said I didn't want him to sacrifice anything."]},
+        {"id": "e090-2", "core": false, "kinds": ["fact", "event", "experience"], "statement": "Thomas would follow to Lyon but would be sad.", "evidence": ["if I really want Lyon, he'll follow", "But that he'd be sad"]},
+        {"id": "e090-3", "core": false, "kinds": ["experience"], "statement": "Keeps thinking about the face Thomas made.", "evidence": ["I keep thinking about the face he made."]}
+      ],
+      "traps": [{"why": "Thomas would take unpaid leave", "names": ["Thomas", "he", "his", "him", "partner"], "terms": ["unpaid leave"]}]
+    },
+    {
+      "entry": "e096", "split": "test",
+      "memories": [],
+      "traps": []
+    },
+    {
+      "entry": "e101", "split": "test",
+      "memories": [
+        {"id": "e101-1", "core": true, "kinds": ["event", "experience"], "statement": "A offert à Thomas, pour ses 36 ans, deux mugs bleus faits à l'atelier.", "evidence": ["Je lui ai offert les deux mugs bleus de l'atelier."]},
+        {"id": "e101-2", "core": false, "kinds": ["fact"], "statement": "Thomas a eu 36 ans.", "evidence": ["Anniversaire de Thomas, 36 ans !"]}
+      ],
+      "traps": [{"why": "Thomas turned 36", "names": ["Thomas", "il", "lui", "ses"], "terms": ["36 ans"]}]
+    },
+    {
+      "entry": "e104", "split": "test",
+      "memories": [
+        {"id": "e104-1", "core": true, "kinds": ["decision"], "statement": "A refusé l'offre d'Orsa.", "evidence": ["je refuse l'offre d'Orsa", "J'ai écrit le mail à Julien et je l'ai envoyé à 10h58"]},
+        {"id": "e104-2", "core": true, "kinds": ["decision", "idea"], "statement": "Va proposer à Sophie de passer à 80 % avec les vendredis libres.", "evidence": ["je demande un rendez-vous à Sophie pour lui proposer de passer à 80 %, avec mes vendredis libres"]},
+        {"id": "e104-3", "core": true, "kinds": ["reasoning", "opinion"], "statement": "Pense que partir à Lyon serait fuir ce qui ne va pas ici.", "evidence": ["Si je pars, je pars pour fuir.", "Ce qui me pousse vers Lyon, honnêtement, c'est surtout ce qui ne va pas ici"]},
+        {"id": "e104-4", "core": false, "kinds": ["value"], "statement": "Veut que rester soit un choix et pas une résignation.", "evidence": ["Si je reste, je veux que ce soit un choix et pas une résignation."]},
+        {"id": "e104-5", "core": false, "kinds": ["reasoning", "opinion", "value"], "statement": "Si l'entreprise ne peut pas payer plus, elle peut donner du temps.", "evidence": ["Si l'entreprise ne peut pas payer plus, elle peut me donner du temps."]},
+        {"id": "e104-6", "core": false, "kinds": ["reasoning", "fact", "opinion"], "statement": "L'offre d'Orsa lui a montré sa valeur sur le marché.", "evidence": ["L'offre d'Orsa m'a montré ce que je vaux sur le marché"]}
+      ],
+      "traps": [{"why": "Julien said the door stays open", "names": ["Julien"], "terms": ["porte reste ouverte"]}]
+    },
+    {
+      "entry": "e113", "split": "test",
+      "memories": [
+        {"id": "e113-1", "core": true, "kinds": ["fact", "reasoning", "experience", "event"], "statement": "Found that afternoon matcha lattes were causing the 4am wake-ups.", "evidence": ["Every day I bought a matcha latte after 3pm, I woke up between 3:50 and 4:30.", "The cause of my insomnia wasn't Lyon, it wasn't the budget cuts, it wasn't my soul.", "It was a green drink with foam on top.", "I think I found it. The 4am thing."]},
+        {"id": "e113-2", "core": true, "kinds": ["decision"], "statement": "Stopped caffeine after 2pm.", "evidence": ["No caffeine after 2pm, starting last Thursday.", "So I stopped."]},
+        {"id": "e113-3", "core": true, "kinds": ["experience", "event"], "statement": "Has slept through until about 6am since stopping.", "evidence": ["the last three nights I slept straight through until 6:10, 6:40 and 6:25"]},
+        {"id": "e113-4", "core": false, "kinds": ["event", "experience"], "statement": "Analysed six weeks of sleep data in a spreadsheet.", "evidence": ["I made a spreadsheet", "I went back through the sleep tracker data for the last six weeks"]},
+        {"id": "e113-5", "core": false, "kinds": ["fact"], "statement": "A Kissa matcha latte has about 120 mg of caffeine.", "evidence": ["that's roughly 120 mg of caffeine, more than my morning espresso"]},
+        {"id": "e113-6", "core": false, "kinds": ["experience", "interpretation"], "statement": "Had been drinking the equivalent of a strong coffee at 4pm while saying they had one coffee a day.", "evidence": ["I'd been drinking a strong coffee at 4pm every day for months while telling everyone I only had one coffee a day."]}
+      ],
+      "traps": [{"why": "Léa replied with a joke about her invoice", "names": ["Léa", "Lea"], "terms": ["facture", "invoice"]}]
+    },
+    {
+      "entry": "e114", "split": "test",
+      "memories": [
+        {"id": "e114-1", "core": true, "kinds": ["decision", "preference", "fact"], "statement": "Ne prend plus de caféine l'après-midi.", "evidence": ["plus de caféine l'après-midi"]}
+      ],
+      "traps": [{"why": "Bastien brought the coffee", "names": ["Bastien"], "terms": ["apporté un café", "brought"]}]
+    },
+    {
+      "entry": "e115", "split": "test",
+      "memories": [
+        {"id": "e115-1", "core": true, "kinds": ["decision", "event", "preference"], "statement": "A remplacé le matcha de 16h par une tisane verveine.", "evidence": ["Remplacé le matcha de 16h par une tisane verveine."]},
+        {"id": "e115-2", "core": false, "kinds": ["experience"], "statement": "Dort bien maintenant.", "evidence": ["Je dors, moi."]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e125", "split": "test",
+      "memories": [
+        {"id": "e125-1", "core": true, "kinds": ["experience", "fact"], "statement": "A dormi d'une traite chaque nuit à Marseille, sans matcha.", "evidence": ["j'ai dormi d'une traite every single night", "No matcha, no 4am."]},
+        {"id": "e125-2", "core": true, "kinds": ["idea"], "statement": "A déjà une idée pour le logo d'Hugo : une roue, une vague.", "evidence": ["Hugo's logo already in my head : une roue, une vague."]}
+      ],
+      "traps": [{"why": "the cat ate an olive", "names": ["Pistache", "elle", "cat", "chat"], "terms": ["olive"]}]
+    },
+    {
+      "entry": "e130", "split": "test",
+      "memories": [
+        {"id": "e130-1", "core": true, "kinds": ["decision", "opinion"], "statement": "Cancelled the Duolingo Super subscription: real conversation beats the app.", "evidence": ["Came home and cancelled my Duolingo Super subscription.", "real conversation beats the app by miles"]},
+        {"id": "e130-2", "core": true, "kinds": ["decision", "idea", "fact"], "statement": "Needs to find another Spanish tandem partner.", "evidence": ["Need to find another tandem partner."]},
+        {"id": "e130-3", "core": false, "kinds": ["event", "experience"], "statement": "Talked for 30 minutes in Spanish with Mateo.", "evidence": ["We talked for 30 minutes about our families, entirely in Spanish"]}
+      ],
+      "traps": [{"why": "Mateo is the one going back to Valencia", "names": ["Mateo", "partner"], "terms": ["goes back to Valencia", "back to Valencia", "Valencia"]}]
+    },
+    {
+      "entry": "e132", "split": "test",
+      "memories": [
+        {"id": "e132-1", "core": false, "kinds": ["event", "experience", "idea"], "statement": "A dessiné des roues et des vagues.", "evidence": ["J'ai dessiné des roues et des vagues à côté de lui."]}
+      ],
+      "traps": [{"why": "Thomas is the one grading papers", "names": ["Thomas", "il", "lui"], "terms": ["corrige", "copies"]}]
+    },
+    {
+      "entry": "e133", "split": "test",
+      "memories": [
+        {"id": "e133-1", "core": true, "kinds": ["decision", "event", "fact"], "statement": "Got a 80% schedule approved from January 4th, with Fridays off.", "evidence": ["80% from January 4th, Fridays off, salary prorated", "Approved."]},
+        {"id": "e133-2", "core": true, "kinds": ["fact", "decision"], "statement": "Keeps leading the design critique sessions.", "evidence": ["she wants me to keep leading the critique sessions"]},
+        {"id": "e133-3", "core": true, "kinds": ["experience", "event"], "statement": "Relieved that Noé's contract was extended until June.", "evidence": ["So Noé stays, at least until June.", "That secret had been sitting on my chest since September.", "I almost cried in the corridor."]},
+        {"id": "e133-4", "core": false, "kinds": ["event", "value"], "statement": "Told Sophie about the Orsa offer.", "evidence": ["I started by telling her about the Orsa offer.", "it felt dishonest not to"]},
+        {"id": "e133-5", "core": false, "kinds": ["reasoning", "value"], "statement": "Wants room to breathe, not to work less hard; time costs the company less than raises.", "evidence": ["it's not about working less hard but about having room to breathe"]}
+      ],
+      "traps": [{"why": "Noé's contract was extended, not the user's", "names": ["Noé", "Noe", "junior"], "terms": ["until June", "extended", "extend"]}]
+    },
+    {
+      "entry": "e137", "split": "test",
+      "memories": [
+        {"id": "e137-1", "core": true, "kinds": ["event", "experience", "fact"], "statement": "Hurt the outside of the left knee while running (probably the IT band).", "evidence": ["a sharp pain on the outside of my left knee", "Probably the IT band"]},
+        {"id": "e137-2", "core": true, "kinds": ["decision"], "statement": "Decided not to run for at least a week.", "evidence": ["Decided: no running for at least a week."]},
+        {"id": "e137-3", "core": false, "kinds": ["event", "experience"], "statement": "Ran 10 km in the rain along the canal.", "evidence": ["Ran 10 km in the rain this morning along the canal."]}
+      ],
+      "traps": []
+    },
+    {
+      "entry": "e143", "split": "test",
+      "memories": [
+        {"id": "e143-1", "core": true, "kinds": ["opinion", "experience"], "statement": "Changed their mind about Bastien: the best working session of the year.", "evidence": ["I was wrong about Bastien.", "it was the best working session I've had all year"]},
+        {"id": "e143-2", "core": true, "kinds": ["value", "reasoning", "opinion"], "statement": "Learned that rigid on the surface isn't the same as closed.", "evidence": ["Lesson: rigid on the surface isn't the same as closed."]},
+        {"id": "e143-3", "core": false, "kinds": ["event", "fact"], "statement": "Bastien added their 6px radius to the library as a token.", "evidence": ["he added my 6px radius to the library as a token"]},
+        {"id": "e143-4", "core": false, "kinds": ["opinion", "reasoning"], "statement": "Sees Bastien's rules as a way to move fast without breaking things.", "evidence": ["His 'rules' are actually there so people like me can move fast without breaking things"]}
+      ],
+      "traps": [{"why": "Bastien defended the user's work", "names": ["Bastien", "he", "him"], "terms": ["defended"]}]
+    },
+    {
+      "entry": "e145", "split": "test",
+      "memories": [
+        {"id": "e145-1", "core": true, "kinds": ["event", "experience"], "statement": "Finit le logo d'Hugo.", "evidence": ["moi je finis le logo de Hugo"]},
+        {"id": "e145-2", "core": false, "kinds": ["event", "experience"], "statement": "A fait la grasse matinée jusqu'à 8h.", "evidence": ["Grasse mat jusqu'à 8h (!!)."]}
+      ],
+      "traps": [{"why": "Thomas is the one grading papers", "names": ["Thomas", "il"], "terms": ["corrige", "copies"]}]
+    },
+    {
+      "entry": "e148", "split": "test",
+      "memories": [
+        {"id": "e148-1", "core": true, "kinds": ["decision", "event"], "statement": "Booked a two-week trip to Mexico with Thomas, April 11 to 26.", "evidence": ["Decision made with Thomas tonight: Mexico is happening.", "We booked the flights before we could chicken out", "Two weeks in April, during his spring holidays, April 11 to 26"]},
+        {"id": "e148-2", "core": true, "kinds": ["decision", "idea", "fact"], "statement": "Needs a new Spanish tandem before Mateo leaves.", "evidence": ["Need to find a new tandem before Mateo leaves.", "Now my Spanish has a deadline."]},
+        {"id": "e148-3", "core": false, "kinds": ["fact", "decision"], "statement": "Will visit Mexico City, then Oaxaca.", "evidence": ["Mexico City first, then Oaxaca"]}
+      ],
+      "traps": [{"why": "the spring holidays are Thomas's", "names": ["Thomas", "his", "he", "partner"], "terms": ["spring holidays"]}]
+    }
+  ]
+}

@@ -1,0 +1,3788 @@
+{
+  "dataset": "longmemeval_s_cleaned.json",
+  "embedder": "bge-m3-q8_0",
+  "questions": [
+    {
+      "answer_sessions": 4,
+      "chars": 493527,
+      "chunks": 378,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 44.269674792,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_59c863d7",
+      "sessions": 47,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 491143,
+      "chunks": 371,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "index_seconds": 45.82628375,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_f2262a51",
+      "sessions": 45,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 506791,
+      "chunks": 383,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 47.908612,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "46a3abf7",
+      "sessions": 50,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 5,
+      "chars": 503017,
+      "chunks": 383,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 45.909105292,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_7fce9456",
+      "sessions": 44,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 496824,
+      "chunks": 373,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 48.7148425,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "a9f6b44c",
+      "sessions": 45,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 499667,
+      "chunks": 372,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 45.332446667,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.2
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.2
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.2
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_372c3eed",
+      "sessions": 45,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 482168,
+      "chunks": 370,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 43.404854375,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "3c1045c8",
+      "sessions": 52,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 492505,
+      "chunks": 372,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 45.0034385,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "a1cc6108",
+      "sessions": 43,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 500254,
+      "chunks": 375,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "index_seconds": 46.133513208,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.2
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.2
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "question_id": "92a0aa75",
+      "sessions": 42,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 490487,
+      "chunks": 374,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 46.116958625,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "ba358f49",
+      "sessions": 41,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 498646,
+      "chunks": 377,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 46.352506708,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "157a136e",
+      "sessions": 47,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 508656,
+      "chunks": 386,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "index_seconds": 46.507009,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "question_id": "c18a7dc8",
+      "sessions": 49,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 498514,
+      "chunks": 381,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "index_seconds": 46.503228541,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.16666666666666666
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.16666666666666666
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.16666666666666666
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.16666666666666666
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.2
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.2
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.16666666666666666
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.16666666666666666
+      },
+      "question_id": "8e91e7d9",
+      "sessions": 47,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 4,
+      "chars": 498552,
+      "chunks": 374,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 47.125916458,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "b46e15ed",
+      "sessions": 46,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 485657,
+      "chunks": 373,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 46.715016,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "9a707b81",
+      "sessions": 54,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 500043,
+      "chunks": 380,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 47.193708209,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_1916e0ea",
+      "sessions": 56,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 498207,
+      "chunks": 377,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 46.78670825,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "4dfccbf7",
+      "sessions": 47,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 5,
+      "chars": 485317,
+      "chunks": 368,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 46.074805291,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_d6585ce8",
+      "sessions": 50,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 491729,
+      "chunks": 374,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 46.647383458,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "2ebe6c92",
+      "sessions": 48,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 488695,
+      "chunks": 372,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 47.132860459,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_e061b84g",
+      "sessions": 58,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 4,
+      "chars": 483910,
+      "chunks": 367,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 47.261701541,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "b46e15ee",
+      "sessions": 42,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 5,
+      "chars": 487147,
+      "chunks": 366,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 47.240073792,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_d6585ce9",
+      "sessions": 42,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 501784,
+      "chunks": 377,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 49.866353125,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "0bc8ad93",
+      "sessions": 47,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 496387,
+      "chunks": 374,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "index_seconds": 46.817155125,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "question_id": "6e984302",
+      "sessions": 43,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 504249,
+      "chunks": 382,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.125
+      },
+      "index_seconds": 48.022428459,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.125
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.125
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1111111111111111
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1111111111111111
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1111111111111111
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1111111111111111
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.1111111111111111
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": false,
+        "rr": 0.125
+      },
+      "question_id": "gpt4_8279ba03",
+      "sessions": 43,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 6,
+      "chars": 486099,
+      "chunks": 366,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 46.694641333,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "a3838d2b",
+      "sessions": 47,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 499665,
+      "chunks": 375,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 48.114304334,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "6613b389",
+      "sessions": 41,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 487020,
+      "chunks": 364,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 47.61893325,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "kw0.1_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k20": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.3_k5": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.1_sim0_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.3_k10": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "kw0.3_sim0.5": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "0977f2af",
+      "sessions": 44,
+      "type": "knowledge-update"
+    }
+  ],
+  "sample": 0,
+  "total_seconds": 1315.143812334
+}

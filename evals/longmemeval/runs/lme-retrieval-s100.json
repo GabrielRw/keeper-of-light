@@ -1,0 +1,3608 @@
+{
+  "dataset": "longmemeval_s_cleaned.json",
+  "embedder": "bge-m3-q8_0",
+  "questions": [
+    {
+      "answer_sessions": 2,
+      "chars": 498511,
+      "chunks": 372,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "index_seconds": 45.668889125,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "question_id": "dad224aa",
+      "sessions": 48,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 501747,
+      "chunks": 378,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 54.216449291,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "ba61f0b9",
+      "sessions": 45,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 480099,
+      "chunks": 363,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 50.092865542,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "41698283",
+      "sessions": 45,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 477201,
+      "chunks": 361,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 51.404323167,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "6aeb4375",
+      "sessions": 47,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 499844,
+      "chunks": 379,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 51.683463292,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "e61a7584",
+      "sessions": 50,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 489526,
+      "chunks": 370,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 50.1352425,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "ed4ddc30",
+      "sessions": 46,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 497534,
+      "chunks": 383,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 51.748142333,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "e66b632c",
+      "sessions": 47,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 487067,
+      "chunks": 372,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 50.396131125,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "4d6b87c8",
+      "sessions": 52,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 502980,
+      "chunks": 379,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 53.670898875,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "08e075c7",
+      "sessions": 45,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 500495,
+      "chunks": 382,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 53.3195305,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "eace081b",
+      "sessions": 47,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 502702,
+      "chunks": 383,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.166864125,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "dfde3500",
+      "sessions": 47,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 484287,
+      "chunks": 369,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 50.922443417,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "10e09553",
+      "sessions": 45,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 502522,
+      "chunks": 378,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.508212,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "b6019101",
+      "sessions": 49,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 493999,
+      "chunks": 370,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 51.5384665,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "72e3ee87",
+      "sessions": 51,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 485123,
+      "chunks": 369,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.1602705,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "6a1eabeb",
+      "sessions": 40,
+      "type": "knowledge-update"
+    },
+    {
+      "answer_sessions": 5,
+      "chars": 493420,
+      "chunks": 370,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 53.684563792,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_ab202e7f",
+      "sessions": 46,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 4,
+      "chars": 499146,
+      "chunks": 383,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 56.35584775,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "d851d5ba",
+      "sessions": 46,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 496824,
+      "chunks": 373,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 53.106611292,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "a9f6b44c",
+      "sessions": 45,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 489803,
+      "chunks": 372,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 51.9115075,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "edced276",
+      "sessions": 46,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 5,
+      "chars": 482680,
+      "chunks": 366,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 54.984529042,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_194be4b3",
+      "sessions": 44,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 490487,
+      "chunks": 374,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 57.75519025,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "ba358f49",
+      "sessions": 41,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 5,
+      "chars": 503017,
+      "chunks": 383,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.30941,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_7fce9456",
+      "sessions": 44,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 498857,
+      "chunks": 384,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 56.345017417,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "60bf93ed",
+      "sessions": 51,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 4,
+      "chars": 497518,
+      "chunks": 380,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 54.136865125,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_15e38248",
+      "sessions": 46,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 504770,
+      "chunks": 390,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.445065583,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "720133ac",
+      "sessions": 47,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 501369,
+      "chunks": 380,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 50.959444667,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "ef9cf60a",
+      "sessions": 54,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 491405,
+      "chunks": 374,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 54.661850542,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "9ee3ecd6",
+      "sessions": 50,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 498871,
+      "chunks": 381,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.505844625,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "3fe836c9",
+      "sessions": 45,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 490137,
+      "chunks": 366,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.0350235,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "129d1232",
+      "sessions": 48,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 4,
+      "chars": 496441,
+      "chunks": 379,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 50.702925625,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_d84a3211",
+      "sessions": 48,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 494778,
+      "chunks": 376,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 62.720841583,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "cc06de0d",
+      "sessions": 42,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 506260,
+      "chunks": 386,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 62.583993666,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "9d25d4e0",
+      "sessions": 44,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 499114,
+      "chunks": 378,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 58.928874708,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "7405e8b1",
+      "sessions": 48,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 487823,
+      "chunks": 368,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 61.139711,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "bc149d6b",
+      "sessions": 46,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 499099,
+      "chunks": 378,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 53.895435916,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "37f165cf",
+      "sessions": 45,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 496274,
+      "chunks": 381,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.236547459,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "55241a1f",
+      "sessions": 49,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 475243,
+      "chunks": 361,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "index_seconds": 52.548419791,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "question_id": "3fdac837",
+      "sessions": 44,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 492792,
+      "chunks": 370,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 59.519031167,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "0ea62687",
+      "sessions": 43,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 513582,
+      "chunks": 390,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 63.163514292,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_5501fe77",
+      "sessions": 45,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 4,
+      "chars": 486490,
+      "chunks": 373,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.389711792,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "2e6d26dc",
+      "sessions": 54,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 490714,
+      "chunks": 367,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 50.715257042,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "a96c20ee",
+      "sessions": 51,
+      "type": "multi-session"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 498282,
+      "chunks": 378,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 50.998837625,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "41275add",
+      "sessions": 53,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 491999,
+      "chunks": 374,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 66.819390917,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "71a3fd6b",
+      "sessions": 44,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 502195,
+      "chunks": 384,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 73.134804042,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "58470ed2",
+      "sessions": 50,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 493185,
+      "chunks": 368,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 65.99876075,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "89527b6b",
+      "sessions": 45,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 492992,
+      "chunks": 374,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 62.735293584,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "c7cf7dfd",
+      "sessions": 51,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 504247,
+      "chunks": 381,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 65.112846167,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "b759caee",
+      "sessions": 53,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 502918,
+      "chunks": 390,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 68.08970525,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "18dcd5a5",
+      "sessions": 50,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 484014,
+      "chunks": 375,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 65.897269625,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "c8f1aeed",
+      "sessions": 50,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 494528,
+      "chunks": 373,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 65.568420167,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "1903aded",
+      "sessions": 47,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 488721,
+      "chunks": 370,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 36.9413545,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "352ab8bd",
+      "sessions": 49,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 494905,
+      "chunks": 368,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 48.908695458,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "4c36ccef",
+      "sessions": 49,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 500577,
+      "chunks": 382,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 69.211214709,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "8b9d4367",
+      "sessions": 53,
+      "type": "single-session-assistant"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 490644,
+      "chunks": 371,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "index_seconds": 51.981293041,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.3333333333333333
+      },
+      "question_id": "1d4e3b97",
+      "sessions": 45,
+      "type": "single-session-preference"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 491198,
+      "chunks": 372,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "index_seconds": 58.727820834,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": false,
+        "any@5": false,
+        "rr": 0.0
+      },
+      "question_id": "d6233ab6",
+      "sessions": 44,
+      "type": "single-session-preference"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 478824,
+      "chunks": 362,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 63.78180975,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.2
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "question_id": "d24813b1",
+      "sessions": 44,
+      "type": "single-session-preference"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 492185,
+      "chunks": 369,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 63.110133625,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "38146c39",
+      "sessions": 46,
+      "type": "single-session-preference"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 502066,
+      "chunks": 378,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.123864958,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "1da05512",
+      "sessions": 47,
+      "type": "single-session-preference"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 510121,
+      "chunks": 387,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 57.822091916,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "75f70248",
+      "sessions": 42,
+      "type": "single-session-preference"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 480266,
+      "chunks": 366,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.476772042,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "0862e8bf",
+      "sessions": 50,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 485457,
+      "chunks": 368,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.307717583,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "21436231",
+      "sessions": 50,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 496862,
+      "chunks": 377,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 60.704789333,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "4fd1909e",
+      "sessions": 55,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 488636,
+      "chunks": 377,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.51532125,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "36580ce8",
+      "sessions": 55,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 492942,
+      "chunks": 374,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.278656958,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "c5e8278d",
+      "sessions": 44,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 493230,
+      "chunks": 373,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "index_seconds": 52.624131083,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "question_id": "8550ddae",
+      "sessions": 42,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 492438,
+      "chunks": 371,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.17256475,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "60d45044",
+      "sessions": 51,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 488611,
+      "chunks": 367,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 57.332533916,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "58ef2f1c",
+      "sessions": 50,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 498510,
+      "chunks": 378,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 51.87884,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "d52b4f67",
+      "sessions": 52,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 491222,
+      "chunks": 379,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 51.521836,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "001be529",
+      "sessions": 51,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 491152,
+      "chunks": 375,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.17540925,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "6ade9755",
+      "sessions": 51,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 501632,
+      "chunks": 375,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 49.776263375,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "7527f7e2",
+      "sessions": 45,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 491916,
+      "chunks": 370,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "index_seconds": 48.882308833,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.2
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "question_id": "e01b8e2f",
+      "sessions": 53,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 503305,
+      "chunks": 385,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 48.540321125,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "1e043500",
+      "sessions": 50,
+      "type": "single-session-user"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 506683,
+      "chunks": 379,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 49.010375208,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "b29f3365",
+      "sessions": 50,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 494460,
+      "chunks": 373,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 48.448740583,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_4ef30696",
+      "sessions": 49,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 484780,
+      "chunks": 365,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.651209584,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_7ca326fa",
+      "sessions": 54,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 496400,
+      "chunks": 375,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.833434708,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_b4a80587",
+      "sessions": 47,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 492761,
+      "chunks": 369,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.470476542,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "2ebe6c90",
+      "sessions": 43,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 491729,
+      "chunks": 374,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 53.041555375,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "2ebe6c92",
+      "sessions": 48,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 495730,
+      "chunks": 377,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 53.25949475,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "b9cfe692",
+      "sessions": 48,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 489169,
+      "chunks": 375,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.654591084,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "370a8ff4",
+      "sessions": 46,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 485590,
+      "chunks": 366,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 56.399729583,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_70e84552",
+      "sessions": 48,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 492510,
+      "chunks": 374,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 53.586819458,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_4edbafa2",
+      "sessions": 41,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 483071,
+      "chunks": 365,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 48.219870292,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_2f584639",
+      "sessions": 45,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 494289,
+      "chunks": 370,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 49.2517925,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_c27434e8",
+      "sessions": 51,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 496311,
+      "chunks": 379,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 52.440624208,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_ec93e27f",
+      "sessions": 47,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 5,
+      "chars": 484439,
+      "chunks": 368,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 54.028891334,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_f420262c",
+      "sessions": 47,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 5,
+      "chars": 493494,
+      "chunks": 371,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.954417917,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_f420262d",
+      "sessions": 43,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 502671,
+      "chunks": 383,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 60.550509708,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_6ed717ea",
+      "sessions": 46,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 501715,
+      "chunks": 377,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 53.023547708,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_1e4a8aeb",
+      "sessions": 48,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 487514,
+      "chunks": 371,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 55.50086675,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.25
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_1e4a8aec",
+      "sessions": 50,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 504190,
+      "chunks": 382,
+      "fused": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 49.237507292,
+      "keyword": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_e072b769",
+      "sessions": 45,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 6,
+      "chars": 481167,
+      "chunks": 366,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 46.526349333,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_7abb270c",
+      "sessions": 48,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 508790,
+      "chunks": 381,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 50.103095334,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_93f6379c",
+      "sessions": 42,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 3,
+      "chars": 499665,
+      "chunks": 375,
+      "fused": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 54.1504015,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "6613b389",
+      "sessions": 41,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 484414,
+      "chunks": 361,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 59.444991458,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_8e165409",
+      "sessions": 47,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 4,
+      "chars": 483910,
+      "chunks": 367,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 57.101983875,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "b46e15ee",
+      "sessions": 42,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 4,
+      "chars": 498552,
+      "chunks": 374,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 51.396969209,
+      "keyword": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": false,
+        "all@5": false,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "b46e15ed",
+      "sessions": 46,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 1,
+      "chars": 503295,
+      "chunks": 379,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "index_seconds": 61.543200167,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": false,
+        "any@10": true,
+        "any@5": true,
+        "rr": 0.5
+      },
+      "meaning": {
+        "all@1": true,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_af6db32f",
+      "sessions": 42,
+      "type": "temporal-reasoning"
+    },
+    {
+      "answer_sessions": 2,
+      "chars": 489438,
+      "chunks": 375,
+      "fused": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "index_seconds": 59.449583625,
+      "keyword": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "meaning": {
+        "all@1": false,
+        "all@10": true,
+        "all@5": true,
+        "any@1": true,
+        "any@10": true,
+        "any@5": true,
+        "rr": 1.0
+      },
+      "question_id": "gpt4_78cf46a3",
+      "sessions": 49,
+      "type": "temporal-reasoning"
+    }
+  ],
+  "sample": 100,
+  "total_seconds": 2700.797945375
+}

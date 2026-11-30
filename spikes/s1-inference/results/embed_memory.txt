@@ -1,0 +1,34 @@
+== bge-m3-Q8_0 spb=1
+load_tensors:   CPU_Mapped model buffer size =   291.41 MiB
+load_tensors:  MTL0_Mapped model buffer size =   307.23 MiB
+sched_reserve:       MTL0 compute buffer size =    17.94 MiB
+sched_reserve:        CPU compute buffer size =    10.51 MiB
+[s1] RESULT embed model=bge-m3-Q8_0.gguf chunks=32 tokens_per_chunk=256 seqs_per_batch=1 total_s=2.51 chunks_per_s=12.7 tokens_per_s=3262
+          1082408960  maximum resident set size
+           465241624  peak memory footprint
+== bge-m3-Q8_0 spb=8
+load_tensors:   CPU_Mapped model buffer size =   291.41 MiB
+load_tensors:  MTL0_Mapped model buffer size =   307.23 MiB
+sched_reserve:       MTL0 compute buffer size =    64.64 MiB
+sched_reserve:        CPU compute buffer size =    48.05 MiB
+[s1] RESULT embed model=bge-m3-Q8_0.gguf chunks=32 tokens_per_chunk=256 seqs_per_batch=8 total_s=2.66 chunks_per_s=12.0 tokens_per_s=3083
+          2938847232  maximum resident set size
+          2315602824  peak memory footprint
+== Qwen3-Embedding-0.6B-Q8_0 spb=1
+load_tensors:   CPU_Mapped model buffer size =   157.37 MiB
+load_tensors:  MTL0_Mapped model buffer size =   603.87 MiB
+llama_kv_cache:       MTL0 KV buffer size =    56.00 MiB
+sched_reserve:       MTL0 compute buffer size =   304.74 MiB
+sched_reserve:        CPU compute buffer size =     8.52 MiB
+[s1] RESULT embed model=Qwen3-Embedding-0.6B-Q8_0.gguf chunks=32 tokens_per_chunk=256 seqs_per_batch=1 total_s=6.44 chunks_per_s=5.0 tokens_per_s=1272
+           987086848  maximum resident set size
+           370017720  peak memory footprint
+== Qwen3-Embedding-0.6B-Q8_0 spb=8
+load_tensors:   CPU_Mapped model buffer size =   157.37 MiB
+load_tensors:  MTL0_Mapped model buffer size =   603.87 MiB
+llama_kv_cache:       MTL0 KV buffer size =   224.00 MiB
+sched_reserve:       MTL0 compute buffer size =  1217.98 MiB
+sched_reserve:        CPU compute buffer size =    33.08 MiB
+[s1] RESULT embed model=Qwen3-Embedding-0.6B-Q8_0.gguf chunks=32 tokens_per_chunk=256 seqs_per_batch=8 total_s=6.29 chunks_per_s=5.1 tokens_per_s=1301
+          2314715136  maximum resident set size
+          1696680360  peak memory footprint

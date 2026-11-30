@@ -1,0 +1,330 @@
+{
+  "people": [
+    {
+      "key": "franklin",
+      "name": "Benjamin Franklin",
+      "about": "Printer, scientist and statesman (1706–1790): plain, practical advice with a dry wit.",
+      "credit": "Benjamin Franklin (1706–1790). Excerpts from Memoirs of Benjamin Franklin, Vol. II (Harper, 1860).",
+      "licence": "Public domain",
+      "sources": [
+        {
+          "title": "Memoirs of Benjamin Franklin, Vol. II (1860)",
+          "url": "https://www.gutenberg.org/ebooks/40236"
+        }
+      ],
+      "samples": [
+        {
+          "label": "professional",
+          "title": "Time is money",
+          "text": "Remember that time is money. He that can earn ten shillings a day by his labour, and goes abroad or sits idle one half of that day, though he spends but sixpence during his diversion or idleness, ought not to reckon that the only expense; he has really spent, or, rather, thrown away, five shillings besides.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "professional",
+          "title": "Credit is money",
+          "text": "Remember that credit is money. If a man lets his money lie in my hands after it is due, he gives me the interest, or so much as I can make of it during that time. This amounts to a considerable sum where a man has good and large credit, and makes good use of it.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "professional",
+          "title": "Money is prolific",
+          "text": "Remember that money is of the prolific, generating nature. Money can beget money, and its offspring can beget more, and so on. Five shillings turned is six, turned again it is seven and threepence, and so on till it becomes a hundred pounds. The more there is of it, the more it produces every turning, so that the profits rise quicker and quicker. He that kills a breeding-sow, destroys all her offspring to the thousandth generation. He that murders a crown, destroys all that it might have produced, even scores of pounds.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "professional",
+          "title": "The good paymaster",
+          "text": "Remember this saying, The good paymaster is lord of another man's purse. He that is known to pay punctually and exactly to the time he promises, may at any time, and on any occasion, raise all the money his friends can spare. This is sometimes of great use. After industry and frugality, nothing contributes more to the raising of a young man in the world than punctuality and justice in all his dealings; therefore never keep borrowed money an hour beyond the time you promised, lest a disappointment shut up your friend's purse for ever.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "professional",
+          "title": "The sound of your hammer",
+          "text": "The most trifling actions that affect a man's credit are to be regarded. The sound of your hammer at five in the morning or nine at night, heard by a creditor, makes him easy six months longer; but if he sees you at a billiard-table, or hears your voice at a tavern when you should be at work, he sends for his money the next day; demands it, before he can receive it, in a lump.\n\nIt shows, besides, that you are mindful of what you owe; it makes you appear a careful as well as an honest man, and that still increases your credit.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "professional",
+          "title": "Keep an exact account",
+          "text": "Beware of thinking all your own that you possess, and of living accordingly. It is a mistake that many people who have credit fall into. To prevent this, keep an exact account for some time both of your expenses and your income. If you take the pains at first to mention particulars, it will have this good effect: you will discover how wonderfully small, trifling expenses mount up to large sums, and will discern what might have been, and may, for the future, be saved, without occasioning any great inconvenience.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "professional",
+          "title": "Industry and frugality",
+          "text": "In short, the way to wealth, if you desire it, is as plain as the way to market. It depends chiefly on two words, industry and frugality; that is, waste neither time nor money, but make the best use of both. Without industry and frugality nothing will do, and with them everything. He that gets all he can honestly, and saves all he gets (necessary expenses excepted), will certainly become rich, if that Being who governs the world, to whom all should look for a blessing on their honest endeavours, doth not, in his wise providence, otherwise determine.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "professional",
+          "title": "The use of money",
+          "text": "The use of money is all the advantage there is in having money.\n\nFor six pounds a year you may have the use of one hundred pounds, provided you are a man of known prudence and honesty.\n\nHe that spends a groat a day idly, spends idly above six pounds a year, which is the price for the use of one hundred pounds.\n\nHe that wastes idly a groat's worth of his time per day, one day with another, wastes the privilege of using one hundred pounds each day.\n\nHe that idly loses five shillings' worth of time, loses five shillings, and might as prudently throw five shillings into the sea.\n\nHe that loses five shillings, not only loses that sum, but all the advantage that might be made by turning it in dealing, which, by the time that a young man becomes old, will amount to a considerable sum of money.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "Time",
+          "text": "Lost time is never found again; and what we call time enough, always proves little enough.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "Early to bed",
+          "text": "Drive thy business, let not that drive thee; and Early to bed and early to rise, makes a man healthy, wealthy, and wise, as Poor Richard says.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "Little strokes",
+          "text": "Little strokes fell great oaks.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "Today",
+          "text": "One to-day is worth two to-morrows, as Poor Richard says; and farther, Never leave that till to-morrow which you can do to-day.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "A small leak",
+          "text": "Many a little makes a mickle. Beware of little expenses; A small leak will sink a great ship, as Poor Richard says.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "Borrowing",
+          "text": "If you would know the value of money, go and try to borrow some; for he that goes a borrowing goes a sorrowing, as Poor Richard says.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "Experience",
+          "text": "Experience keeps a dear school, but fools will learn in no other, as Poor Richard says, and scarce in that; for it is true, We may give advice, but we cannot give conduct.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "Pride",
+          "text": "Pride breakfasted with Plenty, dined with Poverty, and supped with Infamy.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "The sleeping fox",
+          "text": "The sleeping fox catches no poultry.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "social",
+          "title": "The used key",
+          "text": "Sloth, like rust, consumes faster than labour wears; while the used key is always bright.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "text_messages",
+          "title": "No news for you",
+          "text": "I wrote to you a few days since by a special messenger, and enclosed letters for all our wives and sweethearts, expecting to hear from you by his return, and to have the northern newspapers and English letters per the packet; but he is just now returned without a scrap for poor us. So I had a good mind not to write to you by this opportunity; but I never can be ill-natured enough, even when there is the most occasion. The messenger says he left the letters at your house, and saw you afterward at Mr. Dentie's, and told you when he would go, and that he lodged at Honey's, next door to you, and yet you did not write; so let Goody Smith give one more just judgment, and say what should be done to you; I think I won't tell you that we are well, nor that we expect to return about the middle of the week, nor will I send you a word of news; that's poz. My duty to mother, love to the children, and to Miss Betsey and Gracey, &c., &c.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "text_messages",
+          "title": "To Mr. Strahan",
+          "text": "You are a member of Parliament, and one of that majority which has doomed my country to destruction. You have begun to burn our towns and murder our people. Look upon your hands! they are stained with the blood of your relations! You and I were long friends: you are now my enemy, and--I am yours,",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "text_messages",
+          "title": "Leaving Europe",
+          "text": "I cannot quit the coasts of Europe without taking leave of my ever dear friend Mr. Hartley. We were long fellow-labourers in the best of all works, the work of peace. I leave you still in the field, but, having finished my day's task, I am going home to go to bed. Wish me a good night's rest, as I do you a pleasant evening. Adieu! and believe me ever yours most affectionately,",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "text_messages",
+          "title": "Please leave it out",
+          "text": "During our long acquaintance you have shown many instances of your regard for me, yet I must now desire you to add one more to the number, which is that if you publish your ingenious discourse on the moral sense, you will totally omit and suppress that extravagant encomium on your friend Franklin, which hurt me exceedingly in the unexpected hearing, and will mortify me beyond conception if it should appear from the press.\n\nConfiding in your compliance with this earnest request, I am ever, my dear friend, yours most affectionately,",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "text_messages",
+          "title": "Roast beef at the fort",
+          "text": "We have enjoyed your roast beef, and this day began on the roast veal; all agree that they are both the best that ever were of the kind. Your citizens, that have their dinners hot and hot, know nothing of good eating; we find it in much greater perfection when the kitchen is fourscore miles from the dining-room.\n\nThe apples are extremely welcome, and do bravely to eat after our salt pork; the minced pies are not yet come to hand, but suppose we shall find them among the things expected up from Bethlehem on Tuesday; the capillaire is excellent, but none of us having taken cold as yet, we have only tasted it.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "text_messages",
+          "title": "Well-aired sheets",
+          "text": "As to our lodging, 'tis on deal feather beds, in warm blankets, and much more comfortable than when we lodged at our inn the first night after we left home; for the woman being about to put very damp sheets on the bed, we desired her to air them first; half an hour afterward she told us the bed was ready and the sheets well aired. I got into bed, but jumped out immediately, finding them as cold as death, and partly frozen. She had aired them indeed, but it was out upon the hedge. I was forced to wrap myself up in my greatcoat and woollen trousers; everything else about the bed was shockingly dirty.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "text_messages",
+          "title": "Old folks and old trees",
+          "text": "I wrote a few lines to you yesterday, but omitted to answer yours relating to sister Dowse. As having their own way is one of the greatest comforts of life to old people, I think their friends should endeavour to accommodate them in that as well as anything else. When they have long lived in a house, it becomes natural to them; they are almost as closely connected with it as the tortoise with his shell: they die if you tear them out of it. Old folks and old trees, if you remove them, 'tis ten to one that you kill them, so let our good old sister be no more importuned on that head: we are growing old fast ourselves, and shall expect the same kind of indulgences; if we give them, we shall have a right to receive them in our turn.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "essays",
+          "title": "The Whistle",
+          "text": "When I was a child of seven years old, my friends, on a holyday, filled my pocket with coppers. I went directly to a shop where they sold toys for children; and, being charmed with the sound of a whistle that I met by the way in the hands of another boy, I voluntarily offered and gave all my money for one. I then came home and went whistling all over the house, much pleased with my whistle, but disturbing all the family. My brothers, and sisters, and cousins, understanding the bargain I had made, told me I had given four times as much for it as it was worth; put me in mind of what good things I might have bought with the rest of the money; and laughed at me so much for my folly, that I cried with vexation; and the reflection gave me more chagrin than the whistle gave me pleasure.\n\nThis, however, was afterward of use to me, the impression continuing on my mind; so that often, when I was tempted to buy some unnecessary thing, I said to myself, Don't give too much for the whistle; and I saved my money.\n\nAs I grew up, came into the world, and observed the actions of men, I thought I met with many, very many, who gave too much for the whistle.\n\nAs I grew up, came into the world, and observed the actions of men, I thought I met with many, very many, who gave too much for the whistle.\n\nIn short, I conceive that great part of the miseries of mankind are brought upon them by the false estimates they have made of the value of things, and by their giving too much for their whistles.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "essays",
+          "title": "The Ephemera",
+          "text": "\"It was,\" said he, \"the opinion of learned philosophers of our race, who lived and flourished long before my time, that this vast world, the Moulin Joy, could not itself subsist more than eighteen hours; and I think there was some foundation for that opinion, since, by the apparent motion of the great luminary that gives life to all nature, and which in my time has evidently declined considerably towards the ocean at the end of our earth, it must then finish its course, be extinguished in the waters that surround us, and leave the world in cold and darkness, necessarily producing universal death and destruction. I have lived seven of those hours, a great age, being no less than four hundred and twenty minutes of time. How very few of us continue so long! I have seen generations born, flourish, and expire! My present friends are the children and grandchildren of the friends of my youth, who are now, alas, no more! And I must soon follow them; for, by the course of nature, though still in health, I cannot expect to live above seven or eight minutes longer. What now avails all my toil and labour in amassing honey-dew on this leaf, which I cannot live to enjoy? What the political struggles I have been engaged in for the good of my compatriot inhabitants of this bush, or my philosophical studies for the benefit of our race in general! for, in politics, what can laws do without morals? Our present race of ephemeræ will in a course of minutes become corrupt like those of other and older bushes, and, consequently, as wretched. And in philosophy how small our progress! Alas! art is long and life is short! My friends would comfort me with the idea of a name they say I shall leave behind me; and they tell me I have lived long enough to nature and to glory. But what will fame be to an ephemera who no longer exists? And what will become of all history in the eighteenth hour, when the world itself, even the whole Moulin Joly, shall come to its end and be buried in universal ruin?\n\nTo me, after all my eager pursuits, no solid pleasures now remain but the reflection of a long life spent in meaning well, the sensible conversation of a few good lady ephemeræ, and now and then a kind smile and a tune from the ever amiable Brillante.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "essays",
+          "title": "The handsome and deformed leg",
+          "text": "There are two sorts of people in the world, who, with equal degrees of health and wealth, and the other comforts of life, become, the one happy and the other miserable. This arises very much from the different views in which they consider things, persons, and events, and the effect of those different views upon their own minds.\n\nIn whatever situation men can be placed, they may find conveniences and inconveniences; in whatever company, they may find persons and conversation more or less pleasing; at whatever table, they may meet with meats and drinks of better and worse taste, dishes better and worse dressed; in whatever climate, they will find good and bad weather; under whatever government, they may find good and bad laws, and good and bad administration of those laws; in whatever poem or work of genius, they may see faults and beauties; in almost every face and every person, they may discover fine features and defects, good and bad qualities.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "essays",
+          "title": "On true happiness",
+          "text": "Reason represents things to us not only as they are at present, but as they are in their whole nature and tendency; passion only regards them in the former light. When this governs us, we are regardless of the future, and are only affected with the present. It is impossible ever to enjoy ourselves rightly, if our conduct be not such as to preserve the harmony and order of our faculties, and the original frame and constitution of our minds; all true happiness, as all that is truly beautiful, can only result from order.\n\nWhile there is a conflict between the two principles of passion and reason, we must be miserable in proportion to the struggle; and when the victory is gained, and reason so far subdued as seldom to trouble us with its remonstrances, the happiness we have then is not the happiness of our rational nature, but the happiness only of the inferior and sensual part of us, and, consequently, a very low and imperfect happiness to what the other would have afforded us.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "essays",
+          "title": "The waste of life",
+          "text": "Anergus was a gentleman of a good estate; he was bred to no business, and could not contrive how to waste his hours agreeably; he had no relish for any of the proper works of life, nor any taste at all for the improvements of the mind; he spent, generally, ten hours of the four-and-twenty in his bed; he dozed away two or three more on his couch, and as many were dissolved in good liquor every evening, if he met with company of his own humour. Five or six of the rest he sauntered away with much indolence; the chief business of them was to contrive his meals, and to feed his fancy beforehand with the promise of a dinner and supper; not that he was so absolute a glutton or so entirely devoted to his appetite, but, chiefly because he knew not how to employ his thoughts better, he let them rove about the sustenance of his body. Thus he had made a shift to wear off ten years since the paternal estate fell into his hands; and yet, according to the abuse of words in our day, he was called a man of virtue, because he was scarce ever known to be quite drunken, nor was his nature much inclined to licentiousness.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        },
+        {
+          "label": "essays",
+          "title": "Pleasant dreams",
+          "text": "As a great part of our life is spent in sleep, during which we have sometimes pleasant and some times painful dreams, it becomes of some consequence to obtain the one kind and avoid the other, for, whether real or imaginary, pain is pain and pleasure is pleasure. If we can sleep without dreaming, it is well that painful dreams are avoided. If, while we sleep, we can have any pleasing dreams, it is, as the French say, autant de gagné, so much added to the pleasure of life.",
+          "source": "https://www.gutenberg.org/ebooks/40236"
+        }
+      ]
+    },
+    {
+      "key": "wilde",
+      "name": "Oscar Wilde",
+      "about": "Playwright and critic (1854–1900): paradox, epigram and polished argument.",
+      "credit": "Oscar Wilde (1854–1900). Excerpts from Miscellanies (1908), Intentions (1891) and The Soul of Man under Socialism (1891).",
+      "licence": "Public domain",
+      "sources": [
+        {
+          "title": "Miscellanies (1908): Phrases and Philosophies for the Use of the Young",
+          "url": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "title": "Intentions (1891)",
+          "url": "https://www.gutenberg.org/ebooks/887"
+        },
+        {
+          "title": "The Soul of Man under Socialism (1891)",
+          "url": "https://www.gutenberg.org/ebooks/1017"
+        }
+      ],
+      "samples": [
+        {
+          "label": "social",
+          "title": "The first duty",
+          "text": "The first duty in life is to be as artificial as possible. What the second duty is no one has as yet discovered.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "social",
+          "title": "Style",
+          "text": "In all unimportant matters, style, not sincerity, is the essential. In all important matters, style, not sincerity, is the essential.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "social",
+          "title": "Telling the truth",
+          "text": "If one tells the truth one is sure, sooner or later, to be found out.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "social",
+          "title": "Good resolutions",
+          "text": "There is a fatality about all good resolutions. They are invariably made too soon.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "social",
+          "title": "Improbable",
+          "text": "One should always be a little improbable.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "social",
+          "title": "Contradiction",
+          "text": "The well-bred contradict other people. The wise contradict themselves.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "social",
+          "title": "Examinations",
+          "text": "In examinations the foolish ask questions that the wise cannot answer.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "social",
+          "title": "Old, middle-aged, young",
+          "text": "The old believe everything: the middle-aged suspect everything: the young know everything.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "social",
+          "title": "A life-long romance",
+          "text": "To love oneself is the beginning of a life-long romance.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "social",
+          "title": "Obscure",
+          "text": "Only the great masters of style ever succeed in being obscure.",
+          "source": "https://www.gutenberg.org/ebooks/14062"
+        },
+        {
+          "label": "essays",
+          "title": "Enjoy Nature!",
+          "text": "Enjoy Nature! I am glad to say that I have entirely lost that faculty. People tell us that Art makes us love Nature more than we loved her before; that it reveals her secrets to us; and that after a careful study of Corot and Constable we see things in her that had escaped our observation. My own experience is that the more we study Art, the less we care for Nature. What Art really reveals to us is Nature’s lack of design, her curious crudities, her extraordinary monotony, her absolutely unfinished condition. Nature has good intentions, of course, but, as Aristotle once said, she cannot carry them out. When I look at a landscape I cannot help seeing all its defects. It is fortunate for us, however, that Nature is so imperfect, as otherwise we should have no art at all. Art is our spirited protest, our gallant attempt to teach Nature her proper place. As for the infinite variety of Nature, that is a pure myth. It is not to be found in Nature herself. It resides in the imagination, or fancy, or cultivated blindness of the man who looks at her.",
+          "source": "https://www.gutenberg.org/ebooks/887"
+        },
+        {
+          "label": "essays",
+          "title": "Talking about a thing",
+          "text": "More difficult to do a thing than to talk about it? Not at all. That is a gross popular error. It is very much more difficult to talk about a thing than to do it. In the sphere of actual life that is of course obvious. Anybody can make history. Only a great man can write it. There is no mode of action, no form of emotion, that we do not share with the lower animals. It is only by language that we rise above them, or above each other—by language, which is the parent, and not the child, of thought. Action, indeed, is always easy, and when presented to us in its most aggravated, because most continuous form, which I take to be that of real industry, becomes simply the refuge of people who have nothing whatsoever to do. No, Ernest, don’t talk about action. It is a blind thing dependent on external influences, and moved by an impulse of whose nature it is unconscious. It is a thing incomplete in its essence, because limited by accident, and ignorant of its direction, being always at variance with its aim. Its basis is the lack of imagination. It is the last resource of those who know not how to dream.",
+          "source": "https://www.gutenberg.org/ebooks/887"
+        },
+        {
+          "label": "essays",
+          "title": "Converting oneself",
+          "text": "Ah! it is so easy to convert others. It is so difficult to convert oneself. To arrive at what one really believes, one must speak through lips different from one’s own. To know the truth one must imagine myriads of falsehoods. For what is Truth? In matters of religion, it is simply the opinion that has survived. In matters of science, it is the ultimate sensation. In matters of art, it is one’s last mood. And you see now, Ernest, that the critic has at his disposal as many objective forms of expression as the artist has. Ruskin put his criticism into imaginative prose, and is superb in his changes and contradictions; and Browning put his into blank verse and made painter and poet yield us their secret; and M. Renan uses dialogue, and Mr. Pater fiction, and Rossetti translated into sonnet-music the colour of Giorgione and the design of Ingres, and his own design and colour also, feeling, with the instinct of one who had many modes of utterance; that the ultimate art is literature, and the finest and fullest medium that of words.",
+          "source": "https://www.gutenberg.org/ebooks/887"
+        },
+        {
+          "label": "essays",
+          "title": "A little sincerity",
+          "text": "A little sincerity is a dangerous thing, and a great deal of it is absolutely fatal. The true critic will, indeed, always be sincere in his devotion to the principle of beauty, but he will seek for beauty in every age and in each school, and will never suffer himself to be limited to any settled custom of thought or stereotyped mode of looking at things. He will realise himself in many forms, and by a thousand different ways, and will ever be curious of new sensations and fresh points of view. Through constant change, and through constant change alone, he will find his true unity. He will not consent to be the slave of his own opinions. For what is mind but motion in the intellectual sphere? The essence of thought, as the essence of life, is growth. You must not be frightened by word, Ernest. What people call insincerity is simply a method by which we can multiply our personalities.",
+          "source": "https://www.gutenberg.org/ebooks/887"
+        },
+        {
+          "label": "essays",
+          "title": "The use of criticism",
+          "text": "Hours ago, Ernest, you asked me the use of Criticism. You might just as well have asked me the use of thought. It is Criticism, as Arnold points out, that creates the intellectual atmosphere of the age. It is Criticism, as I hope to point out myself some day, that makes the mind a fine instrument. We, in our educational system, have burdened the memory with a load of unconnected facts, and laboriously striven to impart our laboriously-acquired knowledge. We teach people how to remember, we never teach them how to grow. It has never occurred to us to try and develop in the mind a more subtle quality of apprehension and discernment. The Greeks did this, and when we come in contact with the Greek critical intellect, we cannot but be conscious that, while our subject-matter is in every respect larger and more varied than theirs, theirs is the only method by which this subject-matter can be interpreted. England has done one thing; it has invented and established Public Opinion, which is an attempt to organise the ignorance of the community, and to elevate it to the dignity of physical force. But Wisdom has always been hidden from it. Considered as an instrument of thought, the English mind is coarse and undeveloped. The only thing that can purify it is the growth of the critical instinct.",
+          "source": "https://www.gutenberg.org/ebooks/887"
+        },
+        {
+          "label": "essays",
+          "title": "Unpractical",
+          "text": "It will, of course, be said that such a scheme as is set forth here is quite unpractical, and goes against human nature. This is perfectly true. It is unpractical, and it goes against human nature. This is why it is worth carrying out, and that is why one proposes it. For what is a practical scheme? A practical scheme is either a scheme that is already in existence, or a scheme that could be carried out under existing conditions. But it is exactly the existing conditions that one objects to; and any scheme that could accept these conditions is wrong and foolish. The conditions will be done away with, and human nature will change. The only thing that one really knows about human nature is that it changes. Change is the one quality we can predicate of it. The systems that fail are those that rely on the permanency of human nature, and not on its growth and development. The error of Louis XIV. was that he thought human nature would always be the same. The result of his error was the French Revolution. It was an admirable result. All the results of the mistakes of governments are quite admirable.",
+          "source": "https://www.gutenberg.org/ebooks/1017"
+        },
+        {
+          "label": "essays",
+          "title": "Neither pain nor pleasure",
+          "text": "Nor will man miss it. For what man has sought for is, indeed, neither pain nor pleasure, but simply Life. Man has sought to live intensely, fully, perfectly. When he can do so without exercising restraint on others, or suffering it ever, and his activities are all pleasurable to him, he will be saner, healthier, more civilised, more himself. Pleasure is Nature’s test, her sign of approval. When man is happy, he is in harmony with himself and his environment. The new Individualism, for whose service Socialism, whether it wills it or not, is working, will be perfect harmony. It will be what the Greeks sought for, but could not, except in Thought, realise completely, because they had slaves, and fed them; it will be what the Renaissance sought for, but could not realise completely except in Art, because they had slaves, and starved them. It will be complete, and through it each man will attain to his perfection. The new Individualism is the new Hellenism.",
+          "source": "https://www.gutenberg.org/ebooks/1017"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[package]
+name = "pai-adapters-storage"
+description = "Encrypted local storage adapters (SQLCipher) implementing pai-application ports."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+pai-application.workspace = true
+pai-domain.workspace = true
+rusqlite.workspace = true
+# Pinned: pre-1.0 (ADR-0004). Linked against the SQLCipher build (one SQLite).
+sqlite-vec = "=0.1.9"
+keyring.workspace = true
+hex.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+pai-application = { workspace = true, features = ["testing"] }
+tempfile.workspace = true
+
+[lints]
+workspace = true
