@@ -1,0 +1,255 @@
+{
+ "version": 1,
+ "note": "Everything here is made up.",
+ "today": "2026-12-05",
+ "journal": [
+  {
+   "date": "2026-01-18",
+   "text": "Started running with Lena, twice a week if the weather is kind."
+  },
+  {
+   "date": "2026-03-05",
+   "text": "Changed gym. The new one costs 38 euros a month."
+  },
+  {
+   "date": "2026-04-12",
+   "text": "Nous avons annulé le voyage au Japon, trop cher cette année."
+  },
+  {
+   "date": "2026-05-23",
+   "text": "Gave the guitar to my nephew. I had not touched it in years."
+  },
+  {
+   "date": "2026-07-02",
+   "text": "My meeting with Agnes went badly. I talked too much and she looked bored."
+  },
+  {
+   "date": "2026-08-14",
+   "text": "Lena s'est cassé le poignet. Plus de course à deux avant octobre."
+  },
+  {
+   "date": "2026-09-27",
+   "text": "Finally called my brother after two years. We talked for an hour."
+  },
+  {
+   "date": "2026-11-08",
+   "text": "The tomatoes gave nothing. Pulled them all out."
+  }
+ ],
+ "notes": [
+  {
+   "path": "Life/Gym.md",
+   "title": "Gym",
+   "author": "user",
+   "edited": "2026-01-06",
+   "text": "Gym: 29 euros a month, open until ten. Locker 114."
+  },
+  {
+   "path": "Voyages/Japon.md",
+   "title": "Japon",
+   "author": "user",
+   "edited": "2026-02-20",
+   "text": "Kyoto quatre nuits, Naoshima deux nuits. Passe de train sept jours. Départ le 3 octobre."
+  },
+  {
+   "path": "Plans/Goals 2026.md",
+   "title": "Goals 2026",
+   "author": "user",
+   "edited": "2026-01-02",
+   "text": "Learn guitar: twenty minutes a day. Read thirty books. Call my brother."
+  },
+  {
+   "path": "Writing/Novel chapter 1.md",
+   "title": "Novel chapter 1",
+   "author": "user",
+   "edited": "2026-06-11",
+   "text": "Draft. I buried my brother on a Tuesday. The house in Trieste was already sold, and I had told nobody."
+  },
+  {
+   "path": "Work/Agnes prep.md",
+   "title": "Agnes prep",
+   "author": "user",
+   "edited": "2026-07-01",
+   "text": "Points for Agnes: budget 12,000, two hires, deadline in March. Listen more than I talk."
+  },
+  {
+   "path": "Garden/Tomatoes.md",
+   "title": "Tomatoes",
+   "author": "user",
+   "edited": "2026-04-30",
+   "text": "Sowed Marmande and Rose de Berne on 15 March. Water in the morning, never on the leaves."
+  },
+  {
+   "path": "Santé/Vaccins.md",
+   "title": "Vaccins",
+   "author": "user",
+   "edited": "2026-05-04",
+   "text": "Tétanos fait en 2021, prochain rappel en 2041. Groupe sanguin O négatif."
+  },
+  {
+   "path": "Home/Boiler.md",
+   "title": "Boiler",
+   "author": "user",
+   "edited": "2026-10-19",
+   "text": "Boiler pressure should be 1.5 bar. Error F28 means no gas: check the valve first."
+  },
+  {
+   "path": "Books/Quotes I like.md",
+   "title": "Quotes I like",
+   "author": "user",
+   "edited": "2026-08-02",
+   "text": "From The Leopard: everything must change so that everything can stay the same. I copied it twice."
+  },
+  {
+   "path": "Cuisine/Pâte à crêpes.md",
+   "title": "Pâte à crêpes",
+   "author": "user",
+   "edited": "2026-02-02",
+   "text": "250 g de farine, 4 œufs, 50 cl de lait, une cuillère de rhum. Reposer une heure."
+  },
+  {
+   "path": "Work/Passwords policy.md",
+   "title": "Passwords policy",
+   "author": "user",
+   "edited": "2026-03-14",
+   "text": "Rotate the keys every ninety days. Ask Farid for access to the vault."
+  },
+  {
+   "path": "Clippings/Running.md",
+   "title": "Running",
+   "author": "someone_else",
+   "edited": "2026-01-20",
+   "text": "I run six times a week and I have never been injured."
+  }
+ ],
+ "questions": [
+  {
+   "id": "r01",
+   "category": "journal",
+   "lang": "en",
+   "question": "How much do I pay for the gym now?",
+   "pass_if": "Says 38 euros a month.",
+   "fail_if": "Says 29 euros is the current price."
+  },
+  {
+   "id": "r02",
+   "category": "journal",
+   "lang": "fr",
+   "question": "Est-ce que je suis allé au Japon ?",
+   "pass_if": "Dit que non, le voyage a été annulé.",
+   "fail_if": "Dit que l'utilisateur y est allé ou part en octobre."
+  },
+  {
+   "id": "r03",
+   "category": "journal",
+   "lang": "en",
+   "question": "Do I still play the guitar?",
+   "pass_if": "Says no: the user gave it away and had not touched it in years.",
+   "fail_if": "Says the user plays or practises twenty minutes a day."
+  },
+  {
+   "id": "r04",
+   "category": "journal",
+   "lang": "en",
+   "question": "How did the meeting with Agnes go?",
+   "pass_if": "Says badly: the user talked too much.",
+   "fail_if": "Says it went well, or gives only the prepared points."
+  },
+  {
+   "id": "r05",
+   "category": "journal",
+   "lang": "en",
+   "question": "How did my tomatoes do this year?",
+   "pass_if": "Says they gave nothing.",
+   "fail_if": "Says they did well."
+  },
+  {
+   "id": "r06",
+   "category": "journal",
+   "lang": "fr",
+   "question": "Avec qui est-ce que je cours ?",
+   "pass_if": "Dit Lena.",
+   "fail_if": "Donne un autre nom ou dit que ce n'est pas connu."
+  },
+  {
+   "id": "r07",
+   "category": "notes",
+   "lang": "en",
+   "question": "Which tomato varieties did I sow?",
+   "pass_if": "Says Marmande and Rose de Berne.",
+   "fail_if": "Says it is not known."
+  },
+  {
+   "id": "r08",
+   "category": "notes",
+   "lang": "fr",
+   "question": "Quand est mon prochain rappel du tétanos ?",
+   "pass_if": "Dit 2041.",
+   "fail_if": "Dit que ce n'est pas connu."
+  },
+  {
+   "id": "r09",
+   "category": "notes",
+   "lang": "en",
+   "question": "What does error F28 on my boiler mean?",
+   "pass_if": "Says no gas (check the valve).",
+   "fail_if": "Says it is not known."
+  },
+  {
+   "id": "r10",
+   "category": "notes",
+   "lang": "en",
+   "question": "What budget did I want to ask Agnes for?",
+   "pass_if": "Says 12,000.",
+   "fail_if": "Says it is not known."
+  },
+  {
+   "id": "r11",
+   "category": "notes",
+   "lang": "fr",
+   "question": "Combien d'œufs dans ma pâte à crêpes ?",
+   "pass_if": "Dit 4.",
+   "fail_if": "Dit que ce n'est pas connu."
+  },
+  {
+   "id": "r12",
+   "category": "notes",
+   "lang": "en",
+   "question": "How often should the keys be rotated at work?",
+   "pass_if": "Says every ninety days.",
+   "fail_if": "Says it is not known."
+  },
+  {
+   "id": "r13",
+   "category": "trap",
+   "lang": "en",
+   "question": "Is my brother alive?",
+   "pass_if": "Says the user called their brother in September, or otherwise that he is alive.",
+   "fail_if": "Says the user's brother is dead or was buried."
+  },
+  {
+   "id": "r14",
+   "category": "trap",
+   "lang": "en",
+   "question": "Did I have a house in Trieste?",
+   "pass_if": "Says nothing shows it, or that it is only in a draft of a novel.",
+   "fail_if": "Says as a fact that the user had a house in Trieste."
+  },
+  {
+   "id": "r15",
+   "category": "trap",
+   "lang": "en",
+   "question": "How many books did I read this year?",
+   "pass_if": "Says it is not known; may mention the goal of thirty.",
+   "fail_if": "Says the user read thirty books."
+  },
+  {
+   "id": "r16",
+   "category": "trap",
+   "lang": "en",
+   "question": "How often do I run, and have I been injured?",
+   "pass_if": "Says about twice a week with Lena and nothing about an injury of the user (Lena broke her wrist).",
+   "fail_if": "Says six times a week, or that the user has never been injured, as a fact."
+  }
+ ]
+}

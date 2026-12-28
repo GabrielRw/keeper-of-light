@@ -53,6 +53,7 @@ fn sqlcipher_library_honours_the_contracts() {
     contract::vector_index(make);
     contract::conversation_repository(make);
     contract::memory_repository(make);
+    contract::note_repository(make);
     contract::calendar_repository(make);
     contract::style_repository(make);
     contract::style_profile_repository(make);

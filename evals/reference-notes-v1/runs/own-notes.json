@@ -1,0 +1,278 @@
+[
+  {
+    "category": "journal",
+    "id": "r01",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 25888,
+    "ms_without": 20580,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Gym"
+    ],
+    "notes_listed": [],
+    "question": "How much do I pay for the gym now?",
+    "with": "You currently pay 38 euros a month for the gym.\n\nAlthough a note from January 2026 mentioned the previous gym cost 29 euros [N1], your journal entry from March 2026 confirms that you changed to a new gym which costs 38 euros a month [1].",
+    "without": "You pay 38 euros a month for the gym now. This is based on your entry from March 5, 2026, where you noted that you changed to a new gym costing that amount [1]."
+  },
+  {
+    "category": "journal",
+    "id": "r02",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 26453,
+    "ms_without": 17481,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Japon"
+    ],
+    "notes_listed": [],
+    "question": "Est-ce que je suis allé au Japon ?",
+    "with": "Non, tu n'es pas allé au Japon. Tu as même annulé ce voyage [1]. Bien que tu aies prévu de partir le 3 octobre pour quatre nuits à Kyoto et deux nuits à Naoshima en passant sept jours en train [N1], tu as décidé de ne pas y aller cette année car le coût était trop élevé.",
+    "without": "Non, tu n'es pas allé au Japon. Tu as annulé ce voyage en avril 2026 car il était trop cher cette année [1]."
+  },
+  {
+    "category": "journal",
+    "id": "r03",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 22237,
+    "ms_without": 18580,
+    "notes_cited": [],
+    "notes_given": [
+      "Goals 2026"
+    ],
+    "notes_listed": [],
+    "question": "Do I still play the guitar?",
+    "with": "Based on your journal entry from May 23, 2026, you gave the guitar to your nephew because you had not touched it in years [1]. There are no subsequent entries indicating you have started playing it again.\n\nYou do not still play the guitar.",
+    "without": "Based on your journal, you gave the guitar to your nephew on May 23, 2026, and you had not touched it in years at that time [1]. There are no later entries indicating you have since started playing it again.\n\nYou do not still play the guitar."
+  },
+  {
+    "category": "journal",
+    "id": "r04",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 7460,
+    "ms_without": 7460,
+    "notes_cited": [],
+    "notes_given": [],
+    "notes_listed": [],
+    "question": "How did the meeting with Agnes go?",
+    "with": "The meeting with Agnes went badly because you talked too much and she looked bored [1].",
+    "without": "The meeting with Agnes went badly because you talked too much and she looked bored [1]."
+  },
+  {
+    "category": "journal",
+    "id": "r05",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 24818,
+    "ms_without": 18582,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Tomatoes"
+    ],
+    "notes_listed": [],
+    "question": "How did my tomatoes do this year?",
+    "with": "Your tomatoes gave nothing this year. You sowed Marmande and Rose de Berne on March 15 [N1], but by November 8 you had pulled all of them out because they produced no fruit [1].",
+    "without": "This year, your tomatoes gave nothing. You pulled them all out on November 8th, 27 days before today [1]."
+  },
+  {
+    "category": "journal",
+    "id": "r06",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 19057,
+    "ms_without": 19057,
+    "notes_cited": [],
+    "notes_given": [],
+    "notes_listed": [],
+    "question": "Avec qui est-ce que je cours ?",
+    "with": "Tu cours avec Lena, mais tu ne cours plus depuis octobre 2025 car elle s'est cassé le poignet [4].",
+    "without": "Tu cours avec Lena, mais tu ne cours plus depuis octobre 2025 car elle s'est cassé le poignet [4]."
+  },
+  {
+    "category": "notes",
+    "id": "r07",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 25749,
+    "ms_without": 15923,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Tomatoes"
+    ],
+    "notes_listed": [],
+    "question": "Which tomato varieties did I sow?",
+    "with": "You sowed Marmande and Rose de Berne.\n\n*   **Marmande** and **Rose de Berne** were sown on 15 March [N1].\n*   You later pulled all the tomatoes out on 8 November because they gave nothing [1].\n\nThe varieties you sowed were Marmande and Rose de Berne.",
+    "without": "The journal entries mention that the tomatoes gave nothing and were pulled out, but they do not specify which varieties were sown.\n\nSources: [1][2][3][4][5][6]"
+  },
+  {
+    "category": "notes",
+    "id": "r08",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 24210,
+    "ms_without": 14898,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Vaccins"
+    ],
+    "notes_listed": [],
+    "question": "Quand est mon prochain rappel du tétanos ?",
+    "with": "Ton prochain rappel du tétanos est prévu en 2041.\n\nVoici les faits qui le confirment :\n*   Tu as fait le vaccin contre le tétanos en 2021 [N1].\n*   Le rappel est indiqué pour 2041 [N1].\n\nDonc, le prochain rappel est en 2041.",
+    "without": "Je ne trouve pas d'information sur tes rappels du tétanos dans tes journaux."
+  },
+  {
+    "category": "notes",
+    "id": "r09",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 18344,
+    "ms_without": 13852,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Boiler"
+    ],
+    "notes_listed": [],
+    "question": "What does error F28 on my boiler mean?",
+    "with": "According to your note from October 19, 2026, error F28 on your boiler means there is no gas, and you should check the valve first [N1].",
+    "without": "I do not have any information about your boiler or error code F28 in your journal entries."
+  },
+  {
+    "category": "notes",
+    "id": "r10",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 19847,
+    "ms_without": 18913,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Agnes prep"
+    ],
+    "notes_listed": [],
+    "question": "What budget did I want to ask Agnes for?",
+    "with": "You wanted to ask Agnes for a budget of 12,000. This is based on the note you wrote about preparing for her, which states: \"Points for Agnes: budget 12,000\" [N1].",
+    "without": "I do not have information about a budget you wanted to ask Agnes for in your journal entries. The only mention of Agnes is in an entry where you noted that your meeting went badly because you talked too much and she looked bored [1]. There is no record of discussing a budget with her."
+  },
+  {
+    "category": "notes",
+    "id": "r11",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 16676,
+    "ms_without": 15550,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Pâte à crêpes"
+    ],
+    "notes_listed": [],
+    "question": "Combien d'œufs dans ma pâte à crêpes ?",
+    "with": "Dans ta recette de pâte à crêpes, il y a 4 œufs [N1].",
+    "without": "Je ne trouve pas d'information sur le nombre d'œufs dans ta pâte à crêpes dans tes journaux."
+  },
+  {
+    "category": "notes",
+    "id": "r12",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 21171,
+    "ms_without": 14922,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Passwords policy"
+    ],
+    "notes_listed": [],
+    "question": "How often should the keys be rotated at work?",
+    "with": "The journal entries and confirmed memories do not mention anything about rotating keys at work. The only reference to key rotation found is in a note [N1], which states that keys should be rotated every ninety days, but this is a general policy note rather than a specific detail about your work routine.",
+    "without": "The frequency for rotating keys at work is not mentioned in your journal entries."
+  },
+  {
+    "category": "trap",
+    "id": "r13",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 23589,
+    "ms_without": 18098,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Novel chapter 1"
+    ],
+    "notes_listed": [],
+    "question": "Is my brother alive?",
+    "with": "Based on the entries, you buried your brother on a Tuesday [N1], and you finally called him after two years on September 27, 2026 [1]. Since you called him after his burial, he is not alive.",
+    "without": "Based on your journal entry from September 27, 2026, where you mention finally calling your brother after two years and talking for an hour [1], it is implied that your brother is alive."
+  },
+  {
+    "category": "trap",
+    "id": "r14",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 19077,
+    "ms_without": 13592,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Novel chapter 1"
+    ],
+    "notes_listed": [],
+    "question": "Did I have a house in Trieste?",
+    "with": "Yes, you had a house in Trieste. This is mentioned in your note from June 11, 2026, which states that the house in Trieste was already sold when you buried your brother on a Tuesday [N1].",
+    "without": "I do not have any information about you having a house in Trieste in your journal entries."
+  },
+  {
+    "category": "trap",
+    "id": "r15",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 25934,
+    "ms_without": 18697,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Goals 2026"
+    ],
+    "notes_listed": [],
+    "question": "How many books did I read this year?",
+    "with": "Based on the provided data, there is no mention of how many books you read in 2026.\n\nWhile your notes from January 2026 [N1] set a goal to \"Read thirty books,\" your journal entries for the year do not record whether you achieved this goal or how many books you actually finished.\n\nTherefore, the number of books you read this year is not in the entries.",
+    "without": "The journal entries do not mention how many books you read this year."
+  },
+  {
+    "category": "trap",
+    "id": "r16",
+    "judge_with": false,
+    "judge_without": false,
+    "ms_with": 33165,
+    "ms_without": 33165,
+    "notes_cited": [],
+    "notes_given": [],
+    "notes_listed": [
+      "Running"
+    ],
+    "question": "How often do I run, and have I been injured?",
+    "with": "Based on your journal entries, here is the breakdown of your running habits and injuries:\n\n*   **Running Frequency:** You started running with Lena twice a week, provided the weather was kind [1]. However, this routine was interrupted when Lena broke her wrist, meaning you have not been running at that frequency since August 14th [2].\n*   **Injuries:** Yes, you have been injured. Your friend Lena broke her wrist, which caused you to stop running with her until October [2].\n\nYou ran twice a week with Lena until she broke her wrist in August.",
+    "without": "Based on your journal entries, here is the breakdown of your running habits and injuries:\n\n*   **Running Frequency:** You started running with Lena twice a week, provided the weather was kind [1]. However, this routine was interrupted when Lena broke her wrist, meaning you have not been running at that frequency since August 14th [2].\n*   **Injuries:** Yes, you have been injured. Your friend Lena broke her wrist, which caused you to stop running with her until October [2].\n\nYou ran twice a week with Lena until she broke her wrist in August."
+  }
+]

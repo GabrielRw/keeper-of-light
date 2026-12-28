@@ -140,6 +140,12 @@ struct LibraryState {
     date_mentions: Vec<(SourceId, DateMention)>,
     /// source → resolver id
     date_jobs: HashMap<SourceId, String>,
+    premise_checks: Vec<crate::ports::StoredPremiseCheck>,
+    /// Reference notes with their plugin and hash (ADR 0022).
+    notes: Vec<(String, String, pai_domain::note::ReferenceNote)>,
+    note_chunks: Vec<(ChunkId, pai_domain::ids::NoteId, String, String)>,
+    note_vectors: BTreeMap<ChunkId, Vec<f32>>,
+    note_model: Option<(String, usize)>,
 }
 
 impl LibraryState {
@@ -342,12 +348,26 @@ impl JournalRepository for InMemoryLibrary {
             s.chunks.remove(&k);
             s.vectors.remove(&k);
         }
-        // Memories with evidence from this source are derived from it: erase
-        // them, and every answer that was given the source or those memories.
-        let derived: Vec<ClaimId> = s
+        // Memories lose their evidence from this source. Those left with none
+        // are erased; those another entry still supports are kept, marked for
+        // review and re-dated. Answers given any of them are erased.
+        let affected: Vec<ClaimId> = s
             .claims
             .iter()
             .filter(|c| c.evidence.iter().any(|e| e.source_id == id))
+            .map(|c| c.id)
+            .collect();
+        for c in s.claims.iter_mut().filter(|c| affected.contains(&c.id)) {
+            c.evidence.retain(|e| e.source_id != id);
+            if let Some(first) = c.evidence.iter().min_by_key(|e| e.written_at.unix_ms()) {
+                c.as_of = first.written_at;
+                c.needs_review = true;
+            }
+        }
+        let derived: Vec<ClaimId> = s
+            .claims
+            .iter()
+            .filter(|c| affected.contains(&c.id) && c.evidence.is_empty())
             .map(|c| c.id)
             .collect();
         s.claims.retain(|c| !derived.contains(&c.id));
@@ -356,7 +376,7 @@ impl JournalRepository for InMemoryLibrary {
                 c.superseded_by = None;
             }
         }
-        for c in &derived {
+        for c in &affected {
             s.claim_vectors.remove(c);
         }
         s.candidates.retain(|c| c.evidence.source_id != id);
@@ -367,7 +387,7 @@ impl JournalRepository for InMemoryLibrary {
         s.segments.remove(&id);
         s.messages.retain(|m| {
             !m.evidence.iter().any(|e| e.source_id == id)
-                && !m.memories.iter().any(|r| derived.contains(&r.claim_id))
+                && !m.memories.iter().any(|r| affected.contains(&r.claim_id))
         });
         Ok(s.entries.len() < before)
     }
@@ -887,6 +907,44 @@ impl VectorIndex for InMemoryLibrary {
     }
 }
 
+impl crate::ports::PremiseCheckRepository for InMemoryLibrary {
+    fn save_premise_check(&self, c: &crate::ports::StoredPremiseCheck) -> Result<(), RepoError> {
+        let mut s = self.0.lock().unwrap();
+        if !s.messages.iter().any(|m| m.id == c.answer_id) {
+            return Err(RepoError::Conflict("no such answer".into()));
+        }
+        s.premise_checks.retain(|x| x.answer_id != c.answer_id);
+        s.premise_checks.push(c.clone());
+        Ok(())
+    }
+
+    /// Checks whose answer is gone are gone too, as with the cascade.
+    fn list_premise_checks(&self, limit: u32) -> Result<Vec<crate::ports::PremiseCheckRecord>, RepoError> {
+        let s = self.0.lock().unwrap();
+        let mut out: Vec<crate::ports::PremiseCheckRecord> = s
+            .premise_checks
+            .iter()
+            .filter_map(|c| {
+                let answer = s.messages.iter().find(|m| m.id == c.answer_id)?;
+                let question = s.messages.iter().rfind(|m| {
+                    m.conversation_id == answer.conversation_id
+                        && m.role == AgentRole::User
+                        && m.created_at.unix_ms() <= answer.created_at.unix_ms()
+                })?;
+                Some(crate::ports::PremiseCheckRecord {
+                    check: c.clone(),
+                    conversation_id: answer.conversation_id,
+                    question: question.content.clone(),
+                    asked_at: question.created_at,
+                })
+            })
+            .collect();
+        out.sort_by_key(|r| std::cmp::Reverse(r.asked_at.unix_ms()));
+        out.truncate(limit as usize);
+        Ok(out)
+    }
+}
+
 impl ConversationRepository for InMemoryLibrary {
     fn create_conversation(&self, c: &Conversation) -> Result<(), RepoError> {
         let mut s = self.0.lock().unwrap();
@@ -948,6 +1006,204 @@ impl ConversationRepository for InMemoryLibrary {
         s.conversations.retain(|c| c.id != id);
         s.messages.retain(|m| m.conversation_id != id);
         Ok(s.conversations.len() < before)
+    }
+}
+
+impl LibraryState {
+    fn set_note_chunks(&mut self, id: pai_domain::ids::NoteId, n: &crate::ports::NewNote) {
+        self.drop_note_chunks(id);
+        for text in &n.chunks {
+            self.next_chunk += 1;
+            let chunk = ChunkId(self.next_chunk);
+            self.note_chunks
+                .push((chunk, id, n.input.title.clone(), text.clone()));
+        }
+    }
+
+    fn drop_note_chunks(&mut self, id: pai_domain::ids::NoteId) {
+        self.note_chunks.retain(|c| c.1 != id);
+        let left: Vec<ChunkId> = self.note_chunks.iter().map(|c| c.0).collect();
+        self.note_vectors.retain(|c, _| left.contains(c));
+    }
+}
+
+impl crate::ports::NoteRepository for InMemoryLibrary {
+    fn save_notes(
+        &self,
+        plugin: &str,
+        notes: &[crate::ports::NewNote],
+        missing: &[String],
+    ) -> Result<pai_domain::note::NoteChanges, RepoError> {
+        let mut s = self.0.lock().unwrap();
+        let mut done = pai_domain::note::NoteChanges::default();
+        for n in notes {
+            let hash = n.hash.as_hex().to_owned();
+            let mine = |x: &&mut (String, String, pai_domain::note::ReferenceNote)| x.0 == plugin;
+            let there = s
+                .notes
+                .iter_mut()
+                .filter(mine)
+                .position(|x| x.2.path == n.input.path);
+            let at = there.or_else(|| {
+                s.notes
+                    .iter_mut()
+                    .filter(mine)
+                    .position(|x| x.1 == hash && missing.contains(&x.2.path))
+            });
+            let Some(at) = at else {
+                s.notes.push((
+                    plugin.to_owned(),
+                    hash,
+                    pai_domain::note::ReferenceNote {
+                        id: n.id,
+                        path: n.input.path.clone(),
+                        title: n.input.title.clone(),
+                        text: n.input.text.clone(),
+                        author: n.input.author,
+                        modified_ms: n.input.modified_ms,
+                    },
+                ));
+                s.set_note_chunks(n.id, n);
+                done.added += 1;
+                continue;
+            };
+            let row = s.notes.iter_mut().filter(mine).nth(at).expect("found above");
+            let (id, same) = (row.2.id, row.1 == hash);
+            let same_title = row.2.title == n.input.title;
+            row.1 = hash;
+            row.2.path = n.input.path.clone();
+            row.2.title = n.input.title.clone();
+            row.2.text = n.input.text.clone();
+            row.2.author = n.input.author;
+            row.2.modified_ms = n.input.modified_ms;
+            if !(same && same_title) {
+                s.set_note_chunks(id, n);
+            }
+            match (there.is_none(), same) {
+                (true, _) => done.moved += 1,
+                (false, true) => done.unchanged += 1,
+                (false, false) => done.updated += 1,
+            }
+        }
+        Ok(done)
+    }
+
+    fn note_paths(&self, plugin: &str) -> Result<Vec<String>, RepoError> {
+        let s = self.0.lock().unwrap();
+        let mut v: Vec<String> = s
+            .notes
+            .iter()
+            .filter(|n| n.0 == plugin)
+            .map(|n| n.2.path.clone())
+            .collect();
+        v.sort();
+        Ok(v)
+    }
+
+    fn delete_notes(&self, plugin: &str, paths: &[String]) -> Result<u32, RepoError> {
+        let mut s = self.0.lock().unwrap();
+        let ids: Vec<_> = s
+            .notes
+            .iter()
+            .filter(|n| n.0 == plugin && paths.contains(&n.2.path))
+            .map(|n| n.2.id)
+            .collect();
+        for id in &ids {
+            s.drop_note_chunks(*id);
+            s.notes.retain(|n| n.2.id != *id);
+            s.messages
+                .retain(|m| !m.notes.iter().any(|r| r.given && r.note_id == *id));
+            for m in &mut s.messages {
+                m.notes.retain(|r| r.note_id != *id);
+            }
+        }
+        Ok(ids.len() as u32)
+    }
+
+    fn get_note(
+        &self,
+        id: pai_domain::ids::NoteId,
+    ) -> Result<Option<pai_domain::note::ReferenceNote>, RepoError> {
+        let s = self.0.lock().unwrap();
+        Ok(s.notes.iter().find(|n| n.2.id == id).map(|n| n.2.clone()))
+    }
+
+    fn search_note_words(
+        &self,
+        query: &SearchQuery,
+        limit: u32,
+    ) -> Result<Vec<pai_domain::ids::NoteId>, RepoError> {
+        let s = self.0.lock().unwrap();
+        let terms: Vec<String> = query.terms().iter().map(|t| fold(t)).collect();
+        let mut hits: Vec<(usize, pai_domain::ids::NoteId)> = s
+            .note_chunks
+            .iter()
+            .filter_map(|(_, id, title, text)| {
+                let all: Vec<String> = words(&format!("{title} {text}")).map(fold).collect();
+                let n = terms.iter().filter(|t| all.contains(t)).count();
+                (n > 0).then_some((n, *id))
+            })
+            .collect();
+        hits.sort_by_key(|h| std::cmp::Reverse(h.0));
+        Ok(hits.into_iter().take(limit as usize).map(|h| h.1).collect())
+    }
+
+    fn use_note_model(&self, model_id: &str, dimensions: usize) -> Result<(), RepoError> {
+        let mut s = self.0.lock().unwrap();
+        let model = Some((model_id.to_owned(), dimensions));
+        if s.note_model != model {
+            s.note_vectors.clear();
+            s.note_model = model;
+        }
+        Ok(())
+    }
+
+    fn pending_note_chunks(&self, limit: u32) -> Result<Vec<PendingChunk>, RepoError> {
+        let s = self.0.lock().unwrap();
+        Ok(s.note_chunks
+            .iter()
+            .filter(|c| !s.note_vectors.contains_key(&c.0))
+            .take(limit as usize)
+            .map(|c| PendingChunk {
+                chunk_id: c.0,
+                text: format!("{}\n{}", c.2, c.3),
+            })
+            .collect())
+    }
+
+    fn pending_note_count(&self) -> Result<u64, RepoError> {
+        let s = self.0.lock().unwrap();
+        Ok((s.note_chunks.len() - s.note_vectors.len()) as u64)
+    }
+
+    fn store_note_vectors(&self, vectors: &[(ChunkId, Vec<f32>)]) -> Result<u32, RepoError> {
+        let mut s = self.0.lock().unwrap();
+        let mut stored = 0;
+        for (id, v) in vectors {
+            if s.note_chunks.iter().any(|c| c.0 == *id) {
+                s.note_vectors.insert(*id, v.clone());
+                stored += 1;
+            }
+        }
+        Ok(stored)
+    }
+
+    fn nearest_notes(&self, query: &[f32], k: u32) -> Result<Vec<crate::ports::NoteHit>, RepoError> {
+        let s = self.0.lock().unwrap();
+        let mut hits: Vec<crate::ports::NoteHit> = s
+            .note_chunks
+            .iter()
+            .filter_map(|c| {
+                Some(crate::ports::NoteHit {
+                    note_id: c.1,
+                    similarity: crate::memory::cosine(query, s.note_vectors.get(&c.0)?),
+                    text: c.3.clone(),
+                })
+            })
+            .collect();
+        hits.sort_by(|a, b| b.similarity.total_cmp(&a.similarity));
+        hits.truncate(k as usize);
+        Ok(hits)
     }
 }
 
@@ -1144,7 +1400,7 @@ impl MemoryRepository for InMemoryLibrary {
         let s = self.0.lock().unwrap();
         Ok(s.claims
             .iter()
-            .filter(|c| c.superseded_by.is_none())
+            .filter(|c| c.superseded_by.is_none() && !c.needs_review)
             .filter_map(|c| {
                 s.claim_vectors
                     .get(&c.id)
@@ -1164,6 +1420,17 @@ impl MemoryRepository for InMemoryLibrary {
             .claim_vectors
             .insert(id, (model_id.to_owned(), vector.to_vec()));
         Ok(())
+    }
+
+    fn confirm_claim(&self, id: ClaimId, statement: &str) -> Result<bool, RepoError> {
+        let mut s = self.0.lock().unwrap();
+        let Some(c) = s.claims.iter_mut().find(|c| c.id == id) else {
+            return Ok(false);
+        };
+        c.statement = statement.to_owned();
+        c.needs_review = false;
+        s.claim_vectors.remove(&id);
+        Ok(true)
     }
 
     fn forget_claim(&self, id: ClaimId) -> Result<bool, RepoError> {
@@ -1220,6 +1487,14 @@ impl FakeExtractor {
         self
     }
 
+    /// What the last proposal's quote shows (did, habit, feels_or_thinks…).
+    pub fn showing(mut self, occurrence: pai_domain::memory::Occurrence) -> Self {
+        if let Some((_, raw)) = self.rules.last_mut() {
+            raw.occurrence = Some(occurrence.code().to_owned());
+        }
+        self
+    }
+
     /// Fail on entries containing `trigger` (to test retries).
     pub fn failing_on(mut self, trigger: &str) -> Self {
         self.fail_on = Some(trigger.into());
@@ -1248,6 +1523,7 @@ impl MemoryExtractor for FakeExtractor {
 /// A chat model for tests: replies with a fixed text, word by word, and
 /// remembers the last prompt it received.
 pub struct FakeChat {
+    model_id: String,
     reply: String,
     /// Replies used first, one per call, before falling back to `reply`.
     queue: Mutex<std::collections::VecDeque<String>>,
@@ -1259,11 +1535,18 @@ pub struct FakeChat {
 impl FakeChat {
     pub fn replying(reply: &str) -> Self {
         Self {
+            model_id: "fake-chat-v1".into(),
             reply: reply.into(),
             queue: Mutex::new(std::collections::VecDeque::new()),
             last: Mutex::new(Vec::new()),
             max_prompt_chars: None,
         }
+    }
+
+    /// Answers under another model's id.
+    pub fn with_model_id(mut self, id: &str) -> Self {
+        self.model_id = id.into();
+        self
     }
 
     /// Fails prompts longer than `chars` characters, like a full context window.
@@ -1295,7 +1578,7 @@ impl FakeChat {
 
 impl InferenceModel for FakeChat {
     fn model_id(&self) -> &str {
-        "fake-chat-v1"
+        &self.model_id
     }
 
     fn generate(
@@ -1794,6 +2077,207 @@ pub mod contract {
         assert!(find("cafe", &all).is_empty());
     }
 
+    /// Every `NoteRepository` (with its journal and conversations) must pass this.
+    pub fn note_repository<
+        R: crate::ports::NoteRepository
+            + JournalRepository
+            + VectorIndex
+            + KeywordSearch
+            + ConversationRepository,
+    >(
+        make: impl Fn() -> R,
+    ) {
+        use pai_domain::ids::{AgentMessageId, NoteId};
+        use pai_domain::note::{NoteChanges, NoteInput};
+        use pai_domain::privacy::Authorship;
+
+        use crate::ports::{NewNote, NoteRef};
+
+        let repo = make();
+        let note = |n: u128, path: &str, text: &str| NewNote {
+            id: NoteId::from_uuid(Uuid::from_u128(n)),
+            hash: pai_domain::source::ContentHash::of_text(text),
+            chunks: vec![text.to_owned()],
+            input: NoteInput {
+                path: path.into(),
+                title: path.trim_end_matches(".md").into(),
+                text: text.into(),
+                author: Authorship::Unknown,
+                modified_ms: Some(T),
+            },
+        };
+        let id = |n: u128| NoteId::from_uuid(Uuid::from_u128(n));
+        let changes = |added, updated, moved, unchanged| NoteChanges {
+            added,
+            updated,
+            moved,
+            unchanged,
+        };
+        let entry = save(&repo, 1, "Du levain dans la cuisine");
+        let q = |t: &str| SearchQuery::parse(t).unwrap();
+
+        // Saving, and saving the same again.
+        let first = [
+            note(10, "a.md", "levain et farine"),
+            note(11, "b.md", "les anneaux"),
+        ];
+        assert_eq!(repo.save_notes("p", &first, &[]).unwrap(), changes(2, 0, 0, 0));
+        assert_eq!(
+            repo.save_notes("p", &[note(12, "a.md", "levain et farine")], &[])
+                .unwrap(),
+            changes(0, 0, 0, 1)
+        );
+        assert_eq!(repo.note_paths("p").unwrap(), ["a.md", "b.md"]);
+        assert!(repo.note_paths("other").unwrap().is_empty());
+        assert_eq!(repo.get_note(id(10)).unwrap().unwrap().text, "levain et farine");
+        assert!(repo.get_note(id(12)).unwrap().is_none(), "the first id stays");
+
+        // Vectors, and the journal's index does not see any of it.
+        assert_eq!(repo.pending_note_count().unwrap(), 2);
+        repo.use_note_model("m", 2).unwrap();
+        repo.use_model("m", 2).unwrap();
+        let pending = repo.pending_note_chunks(10).unwrap();
+        assert_eq!(
+            pending[0].text, "a\nlevain et farine",
+            "a passage is embedded with its title"
+        );
+        let vectors = [
+            (pending[0].chunk_id, vec![1.0, 0.0]),
+            (pending[1].chunk_id, vec![0.0, 1.0]),
+        ];
+        assert_eq!(repo.store_note_vectors(&vectors).unwrap(), 2);
+        assert_eq!(repo.pending_note_count().unwrap(), 0);
+        let near = repo.nearest_notes(&[1.0, 0.1], 5).unwrap();
+        assert_eq!(near[0].note_id, id(10));
+        assert_eq!(near[0].text, "levain et farine");
+        assert!(near[0].similarity > near[1].similarity);
+        assert_eq!(repo.pending_chunks(10).unwrap().len(), 1, "only the entry");
+        assert!(
+            repo.nearest(&[1.0, 0.0], &ScopeFilter::all(), 5)
+                .unwrap()
+                .is_empty()
+        );
+        let hits = repo
+            .search_keywords(&q("levain"), &ScopeFilter::all(), 5)
+            .unwrap();
+        assert_eq!(hits.len(), 1);
+        assert_eq!(hits[0].entry_id, entry.entry.id);
+        assert_eq!(repo.search_note_words(&q("LEVAIN"), 5).unwrap(), [id(10)]);
+        assert_eq!(
+            repo.search_note_words(&q("b"), 5).unwrap(),
+            [id(11)],
+            "titles are searched"
+        );
+
+        // An answer that was given both notes.
+        let conversation = Conversation {
+            id: ConversationId::from_uuid(Uuid::from_u128(900)),
+            title: "t".into(),
+            created_at: at(T, 60),
+        };
+        repo.create_conversation(&conversation).unwrap();
+        let refs = vec![
+            NoteRef {
+                note_id: id(10),
+                number: 1,
+                given: true,
+                cited: true,
+            },
+            NoteRef {
+                note_id: id(11),
+                number: 2,
+                given: true,
+                cited: false,
+            },
+        ];
+        repo.append_message(&AgentMessage {
+            id: AgentMessageId::from_uuid(Uuid::from_u128(901)),
+            conversation_id: conversation.id,
+            role: AgentRole::Assistant,
+            content: "[N1]".into(),
+            created_at: at(T, 60),
+            evidence: Vec::new(),
+            memories: Vec::new(),
+            notes: refs.clone(),
+            generation: None,
+        })
+        .unwrap();
+        let answers = || repo.get_messages(conversation.id).unwrap().unwrap();
+        assert_eq!(answers()[0].notes, refs);
+
+        // New text: same note, old words gone, vector pending, answer kept.
+        assert_eq!(
+            repo.save_notes("p", &[note(13, "a.md", "seigle")], &[]).unwrap(),
+            changes(0, 1, 0, 0)
+        );
+        assert!(repo.search_note_words(&q("levain"), 5).unwrap().is_empty());
+        assert_eq!(repo.pending_note_count().unwrap(), 1);
+        assert_eq!(repo.nearest_notes(&[1.0, 0.0], 5).unwrap().len(), 1);
+        assert_eq!(repo.get_note(id(10)).unwrap().unwrap().text, "seigle");
+        assert_eq!(answers().len(), 1);
+
+        // Moved: same note. The same text under a path still there is a copy.
+        let gone = ["a.md".to_owned()];
+        assert_eq!(
+            repo.save_notes("p", &[note(14, "sub/a.md", "seigle")], &gone)
+                .unwrap(),
+            changes(0, 0, 1, 0)
+        );
+        assert_eq!(repo.get_note(id(10)).unwrap().unwrap().path, "sub/a.md");
+        assert_eq!(
+            repo.save_notes("p", &[note(15, "copy.md", "seigle")], &[])
+                .unwrap(),
+            changes(1, 0, 0, 0)
+        );
+        assert_eq!(
+            repo.delete_notes("p", &gone).unwrap(),
+            0,
+            "moved, so nothing is there"
+        );
+        assert_eq!(answers().len(), 1);
+
+        // Erasing takes the answer with it, and only this plugin's notes.
+        assert_eq!(repo.delete_notes("other", &["b.md".into()]).unwrap(), 0);
+        assert_eq!(repo.delete_notes("p", &["b.md".into()]).unwrap(), 1);
+        assert!(answers().is_empty());
+        assert!(repo.get_note(id(11)).unwrap().is_none());
+        assert!(repo.nearest_notes(&[0.0, 1.0], 5).unwrap().is_empty());
+        assert!(repo.get_entry(entry.entry.id).unwrap().is_some());
+
+        // Said to be the owner's later: the label follows, nothing is redone.
+        let mut mine = note(16, "copy.md", "seigle");
+        mine.input.author = Authorship::User;
+        assert_eq!(repo.save_notes("p", &[mine], &[]).unwrap(), changes(0, 0, 0, 1));
+        assert_eq!(repo.get_note(id(15)).unwrap().unwrap().author, Authorship::User);
+
+        // A note that was only listed: erasing it leaves the answer.
+        repo.append_message(&AgentMessage {
+            id: AgentMessageId::from_uuid(Uuid::from_u128(902)),
+            conversation_id: conversation.id,
+            role: AgentRole::Assistant,
+            content: "[1]".into(),
+            created_at: at(T, 60),
+            evidence: Vec::new(),
+            memories: Vec::new(),
+            notes: vec![NoteRef {
+                note_id: id(15),
+                number: 1,
+                given: false,
+                cited: false,
+            }],
+            generation: None,
+        })
+        .unwrap();
+        assert!(!answers()[0].notes[0].given);
+        assert_eq!(repo.delete_notes("p", &["copy.md".into()]).unwrap(), 1);
+        assert_eq!(answers().len(), 1);
+        assert!(answers()[0].notes.is_empty());
+
+        // Another model: every vector is due again.
+        repo.use_note_model("m2", 3).unwrap();
+        assert_eq!(repo.pending_note_count().unwrap(), 1);
+    }
+
     /// Every `ConversationRepository` (on top of its journal) must pass this.
     pub fn conversation_repository<R: JournalRepository + ConversationRepository>(make: impl Fn() -> R) {
         use pai_domain::ids::AgentMessageId;
@@ -1817,6 +2301,7 @@ pub mod contract {
                 created_at: at(T + ms, 60),
                 evidence,
                 memories: Vec::new(),
+                notes: Vec::new(),
                 generation: (role == AgentRole::Assistant).then(|| {
                     (
                         "model-x".to_string(),
@@ -1934,6 +2419,7 @@ pub mod contract {
             created_at: at(ms, 60),
             evidence: Vec::new(),
             memories: Vec::new(),
+            notes: Vec::new(),
             generation: None,
         };
         repo.append_message(&msg(1, AgentRole::User, T + HOUR)).unwrap();
@@ -1991,6 +2477,8 @@ pub mod contract {
             approved_at: at(T + 40 * HOUR, 60),
             evidence: vec![kept.evidence.clone()],
             superseded_by: None,
+            needs_review: false,
+            scope: None,
         };
         repo.approve_as_new(kept.id, &claim).unwrap();
 
@@ -2228,6 +2716,8 @@ pub mod contract {
             approved_at: at(T + 20_000 + n as i64, 60),
             evidence: vec![c.evidence.clone()],
             superseded_by: None,
+            needs_review: false,
+            scope: None,
         };
         let m1 = claim(1, &c1);
         repo.approve_as_new(c1.id, &m1).unwrap();
@@ -2295,6 +2785,7 @@ pub mod contract {
                 number: 1,
                 cited: true,
             }],
+            notes: Vec::new(),
             generation: None,
         };
         repo.append_message(&answer(1, m2.id)).unwrap();
@@ -2307,11 +2798,24 @@ pub mod contract {
         assert!(repo.get_messages(conv.id).unwrap().unwrap().is_empty());
         assert!(!repo.forget_claim(m2.id).unwrap());
 
-        // Forgetting a source erases its candidates, memories with evidence
-        // from it (m1 had evidence from both entries) and answers using them.
+        // Forgetting a source erases its candidates, its evidence and the
+        // answers that used its memories. m1 has evidence from both entries:
+        // it stays on the other one's, out of answers until reviewed.
         repo.append_message(&answer(2, m1.id)).unwrap();
         repo.forget_source(cafe.source.id).unwrap();
-        assert_eq!(repo.get_claim(m1.id).unwrap(), None);
+        let m1_after = repo
+            .get_claim(m1.id)
+            .unwrap()
+            .expect("still supported by the other entry");
+        assert!(m1_after.needs_review);
+        assert!(!m1_after.evidence.is_empty());
+        assert!(m1_after.evidence.iter().all(|e| e.source_id != cafe.source.id));
+        assert!(
+            repo.claim_vectors("emb")
+                .unwrap()
+                .iter()
+                .all(|v| v.claim_id != m1.id)
+        );
         assert!(repo.candidates_for_source(cafe.source.id).unwrap().is_empty());
         assert!(repo.get_messages(conv.id).unwrap().unwrap().is_empty());
         assert_eq!(

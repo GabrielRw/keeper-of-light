@@ -1,0 +1,3938 @@
+[
+ {
+  "id": "c0000",
+  "entry": 321,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0001",
+  "entry": 375,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0002",
+  "entry": 305,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0003",
+  "entry": 240,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0004",
+  "entry": 143,
+  "item": "o_new",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0005",
+  "entry": 10,
+  "item": "a_help",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0006",
+  "entry": 185,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0007",
+  "entry": 339,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0008",
+  "entry": 57,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0009",
+  "entry": 99,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0010",
+  "entry": 70,
+  "item": "e_quiet",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0011",
+  "entry": 223,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0012",
+  "entry": 230,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0013",
+  "entry": 118,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0014",
+  "entry": 402,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0015",
+  "entry": 184,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0016",
+  "entry": 316,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0017",
+  "entry": 446,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0018",
+  "entry": 129,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0019",
+  "entry": 176,
+  "item": "c_mess",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0020",
+  "entry": 169,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0021",
+  "entry": 169,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0022",
+  "entry": 381,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0023",
+  "entry": 448,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0024",
+  "entry": 442,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0025",
+  "entry": 470,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0026",
+  "entry": 415,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0027",
+  "entry": 128,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0028",
+  "entry": 378,
+  "item": "c_mess",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0029",
+  "entry": 200,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0030",
+  "entry": 315,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0031",
+  "entry": 168,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0032",
+  "entry": 72,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0033",
+  "entry": 375,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0034",
+  "entry": 17,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0035",
+  "entry": 123,
+  "item": "s_shrug",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0036",
+  "entry": 171,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0037",
+  "entry": 385,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0038",
+  "entry": 386,
+  "item": "a_blunt",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0039",
+  "entry": 481,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0040",
+  "entry": 67,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0041",
+  "entry": 120,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0042",
+  "entry": 203,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0043",
+  "entry": 79,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0044",
+  "entry": 102,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0045",
+  "entry": 134,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0046",
+  "entry": 290,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0047",
+  "entry": 28,
+  "item": "c_plan",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0048",
+  "entry": 88,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0049",
+  "entry": 87,
+  "item": "o_routine",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0050",
+  "entry": 195,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0051",
+  "entry": 459,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0052",
+  "entry": 384,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0053",
+  "entry": 31,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0054",
+  "entry": 361,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0055",
+  "entry": 98,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0056",
+  "entry": 426,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0057",
+  "entry": 344,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0058",
+  "entry": 340,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0059",
+  "entry": 132,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0060",
+  "entry": 388,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0061",
+  "entry": 136,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0062",
+  "entry": 33,
+  "item": "c_plan",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0063",
+  "entry": 326,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0064",
+  "entry": 474,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0065",
+  "entry": 265,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0066",
+  "entry": 138,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0067",
+  "entry": 323,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0068",
+  "entry": 212,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0069",
+  "entry": 362,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0070",
+  "entry": 55,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0071",
+  "entry": 52,
+  "item": "a_help",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0072",
+  "entry": 78,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0073",
+  "entry": 136,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0074",
+  "entry": 356,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0075",
+  "entry": 410,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0076",
+  "entry": 177,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0077",
+  "entry": 160,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0078",
+  "entry": 432,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0079",
+  "entry": 249,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0080",
+  "entry": 33,
+  "item": "o_new",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0081",
+  "entry": 146,
+  "item": "o_idea",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0082",
+  "entry": 454,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0083",
+  "entry": 100,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0084",
+  "entry": 446,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0085",
+  "entry": 235,
+  "item": "o_pass",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0086",
+  "entry": 438,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0087",
+  "entry": 182,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0088",
+  "entry": 267,
+  "item": "s_upset",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0089",
+  "entry": 67,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0090",
+  "entry": 215,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0091",
+  "entry": 173,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0092",
+  "entry": 76,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0093",
+  "entry": 90,
+  "item": "e_seek",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0094",
+  "entry": 167,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0095",
+  "entry": 376,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0096",
+  "entry": 205,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0097",
+  "entry": 380,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0098",
+  "entry": 216,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0099",
+  "entry": 300,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0100",
+  "entry": 141,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0101",
+  "entry": 109,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0102",
+  "entry": 401,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0103",
+  "entry": 6,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0104",
+  "entry": 237,
+  "item": "o_pass",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0105",
+  "entry": 365,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0106",
+  "entry": 384,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0107",
+  "entry": 101,
+  "item": "c_mess",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0108",
+  "entry": 451,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0109",
+  "entry": 62,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0110",
+  "entry": 19,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0111",
+  "entry": 455,
+  "item": "a_blunt",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0112",
+  "entry": 181,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0113",
+  "entry": 154,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0114",
+  "entry": 271,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0115",
+  "entry": 412,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0116",
+  "entry": 335,
+  "item": "a_blunt",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0117",
+  "entry": 27,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0118",
+  "entry": 54,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0119",
+  "entry": 177,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0120",
+  "entry": 199,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0121",
+  "entry": 186,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0122",
+  "entry": 217,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0123",
+  "entry": 106,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0124",
+  "entry": 204,
+  "item": "c_plan",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0125",
+  "entry": 222,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0126",
+  "entry": 438,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0127",
+  "entry": 192,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0128",
+  "entry": 412,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0129",
+  "entry": 348,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0130",
+  "entry": 346,
+  "item": "s_upset",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0131",
+  "entry": 447,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0132",
+  "entry": 355,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0133",
+  "entry": 78,
+  "item": "c_done",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0134",
+  "entry": 25,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0135",
+  "entry": 220,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0136",
+  "entry": 383,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0137",
+  "entry": 25,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0138",
+  "entry": 331,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0139",
+  "entry": 365,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0140",
+  "entry": 58,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0141",
+  "entry": 101,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0142",
+  "entry": 112,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0143",
+  "entry": 84,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0144",
+  "entry": 159,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0145",
+  "entry": 120,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0146",
+  "entry": 416,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0147",
+  "entry": 208,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0148",
+  "entry": 439,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0149",
+  "entry": 463,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0150",
+  "entry": 360,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0151",
+  "entry": 468,
+  "item": "c_plan",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0152",
+  "entry": 348,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0153",
+  "entry": 13,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0154",
+  "entry": 292,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0155",
+  "entry": 109,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0156",
+  "entry": 195,
+  "item": "o_new",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0157",
+  "entry": 62,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0158",
+  "entry": 91,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0159",
+  "entry": 207,
+  "item": "a_blunt",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0160",
+  "entry": 202,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0161",
+  "entry": 458,
+  "item": "o_new",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0162",
+  "entry": 352,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0163",
+  "entry": 31,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0164",
+  "entry": 4,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0165",
+  "entry": 339,
+  "item": "s_worry",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0166",
+  "entry": 192,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0167",
+  "entry": 416,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0168",
+  "entry": 344,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0169",
+  "entry": 137,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0170",
+  "entry": 247,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0171",
+  "entry": 409,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0172",
+  "entry": 342,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0173",
+  "entry": 300,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0174",
+  "entry": 224,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0175",
+  "entry": 171,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0176",
+  "entry": 296,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0177",
+  "entry": 360,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0178",
+  "entry": 175,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0179",
+  "entry": 126,
+  "item": "s_worry",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0180",
+  "entry": 449,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0181",
+  "entry": 234,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0182",
+  "entry": 180,
+  "item": "c_done",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0183",
+  "entry": 274,
+  "item": "e_seek",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0184",
+  "entry": 419,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0185",
+  "entry": 144,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0186",
+  "entry": 118,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0187",
+  "entry": 286,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0188",
+  "entry": 165,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0189",
+  "entry": 262,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0190",
+  "entry": 239,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0191",
+  "entry": 388,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0192",
+  "entry": 70,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0193",
+  "entry": 71,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0194",
+  "entry": 441,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0195",
+  "entry": 340,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0196",
+  "entry": 217,
+  "item": "s_calm",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0197",
+  "entry": 297,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0198",
+  "entry": 187,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0199",
+  "entry": 197,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0200",
+  "entry": 283,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0201",
+  "entry": 397,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0202",
+  "entry": 283,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0203",
+  "entry": 4,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0204",
+  "entry": 73,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0205",
+  "entry": 382,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0206",
+  "entry": 205,
+  "item": "s_shrug",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0207",
+  "entry": 17,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0208",
+  "entry": 92,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0209",
+  "entry": 167,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0210",
+  "entry": 33,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0211",
+  "entry": 412,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0212",
+  "entry": 438,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0213",
+  "entry": 471,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0214",
+  "entry": 435,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0215",
+  "entry": 235,
+  "item": "c_delay",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0216",
+  "entry": 22,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0217",
+  "entry": 332,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0218",
+  "entry": 112,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0219",
+  "entry": 25,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0220",
+  "entry": 6,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0221",
+  "entry": 352,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0222",
+  "entry": 450,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0223",
+  "entry": 241,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0224",
+  "entry": 259,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0225",
+  "entry": 156,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0226",
+  "entry": 9,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0227",
+  "entry": 190,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0228",
+  "entry": 381,
+  "item": "a_yield",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0229",
+  "entry": 443,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0230",
+  "entry": 58,
+  "item": "e_seek",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0231",
+  "entry": 120,
+  "item": "s_calm",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0232",
+  "entry": 96,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0233",
+  "entry": 354,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0234",
+  "entry": 413,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0235",
+  "entry": 285,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0236",
+  "entry": 172,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0237",
+  "entry": 178,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0238",
+  "entry": 130,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0239",
+  "entry": 118,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0240",
+  "entry": 364,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0241",
+  "entry": 391,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0242",
+  "entry": 170,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0243",
+  "entry": 482,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0244",
+  "entry": 315,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0245",
+  "entry": 64,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0246",
+  "entry": 461,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0247",
+  "entry": 124,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0248",
+  "entry": 153,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0249",
+  "entry": 467,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0250",
+  "entry": 194,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0251",
+  "entry": 436,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0252",
+  "entry": 263,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0253",
+  "entry": 35,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0254",
+  "entry": 306,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0255",
+  "entry": 115,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0256",
+  "entry": 443,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0257",
+  "entry": 470,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0258",
+  "entry": 104,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0259",
+  "entry": 353,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0260",
+  "entry": 246,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0261",
+  "entry": 88,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0262",
+  "entry": 443,
+  "item": "e_group",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0263",
+  "entry": 86,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0264",
+  "entry": 277,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0265",
+  "entry": 61,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0266",
+  "entry": 177,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0267",
+  "entry": 407,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0268",
+  "entry": 308,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0269",
+  "entry": 465,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0270",
+  "entry": 266,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0271",
+  "entry": 115,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0272",
+  "entry": 461,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0273",
+  "entry": 376,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0274",
+  "entry": 119,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0275",
+  "entry": 321,
+  "item": "o_idea",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0276",
+  "entry": 168,
+  "item": "s_worry",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0277",
+  "entry": 351,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0278",
+  "entry": 438,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0279",
+  "entry": 475,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0280",
+  "entry": 64,
+  "item": "o_pass",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0281",
+  "entry": 189,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0282",
+  "entry": 225,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0283",
+  "entry": 160,
+  "item": "c_delay",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0284",
+  "entry": 48,
+  "item": "e_seek",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0285",
+  "entry": 59,
+  "item": "c_done",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0286",
+  "entry": 329,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0287",
+  "entry": 413,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0288",
+  "entry": 42,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0289",
+  "entry": 140,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0290",
+  "entry": 230,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0291",
+  "entry": 353,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0292",
+  "entry": 216,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0293",
+  "entry": 477,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0294",
+  "entry": 113,
+  "item": "e_quiet",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0295",
+  "entry": 138,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0296",
+  "entry": 194,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0297",
+  "entry": 73,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0298",
+  "entry": 82,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0299",
+  "entry": 97,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0300",
+  "entry": 40,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0301",
+  "entry": 73,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0302",
+  "entry": 296,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0303",
+  "entry": 211,
+  "item": "c_plan",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0304",
+  "entry": 372,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0305",
+  "entry": 261,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0306",
+  "entry": 42,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0307",
+  "entry": 194,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0308",
+  "entry": 90,
+  "item": "s_shrug",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0309",
+  "entry": 403,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0310",
+  "entry": 102,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0311",
+  "entry": 174,
+  "item": "a_self",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0312",
+  "entry": 300,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0313",
+  "entry": 411,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0314",
+  "entry": 225,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0315",
+  "entry": 129,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0316",
+  "entry": 163,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0317",
+  "entry": 334,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0318",
+  "entry": 41,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0319",
+  "entry": 427,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0320",
+  "entry": 201,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0321",
+  "entry": 98,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0322",
+  "entry": 355,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0323",
+  "entry": 304,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0324",
+  "entry": 469,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0325",
+  "entry": 430,
+  "item": "e_seek",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0326",
+  "entry": 349,
+  "item": "o_pass",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0327",
+  "entry": 38,
+  "item": "a_yield",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0328",
+  "entry": 238,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0329",
+  "entry": 170,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0330",
+  "entry": 417,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0331",
+  "entry": 36,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0332",
+  "entry": 75,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0333",
+  "entry": 417,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0334",
+  "entry": 386,
+  "item": "o_idea",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0335",
+  "entry": 294,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0336",
+  "entry": 55,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0337",
+  "entry": 149,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0338",
+  "entry": 159,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0339",
+  "entry": 366,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0340",
+  "entry": 237,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0341",
+  "entry": 312,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0342",
+  "entry": 26,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0343",
+  "entry": 389,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0344",
+  "entry": 63,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0345",
+  "entry": 447,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0346",
+  "entry": 18,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0347",
+  "entry": 446,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0348",
+  "entry": 430,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0349",
+  "entry": 129,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0350",
+  "entry": 76,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0351",
+  "entry": 184,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0352",
+  "entry": 228,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0353",
+  "entry": 22,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0354",
+  "entry": 422,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0355",
+  "entry": 339,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0356",
+  "entry": 473,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0357",
+  "entry": 144,
+  "item": "e_group",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0358",
+  "entry": 238,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0359",
+  "entry": 62,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0360",
+  "entry": 423,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0361",
+  "entry": 4,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0362",
+  "entry": 69,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0363",
+  "entry": 65,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0364",
+  "entry": 73,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0365",
+  "entry": 160,
+  "item": "c_mess",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0366",
+  "entry": 335,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0367",
+  "entry": 37,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0368",
+  "entry": 393,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0369",
+  "entry": 214,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0370",
+  "entry": 446,
+  "item": "c_mess",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0371",
+  "entry": 246,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0372",
+  "entry": 209,
+  "item": "s_calm",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0373",
+  "entry": 417,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0374",
+  "entry": 370,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0375",
+  "entry": 102,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0376",
+  "entry": 53,
+  "item": "a_yield",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0377",
+  "entry": 58,
+  "item": "o_idea",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0378",
+  "entry": 384,
+  "item": "a_yield",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0379",
+  "entry": 213,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0380",
+  "entry": 354,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0381",
+  "entry": 191,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0382",
+  "entry": 191,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0383",
+  "entry": 107,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0384",
+  "entry": 224,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0385",
+  "entry": 456,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0386",
+  "entry": 341,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0387",
+  "entry": 122,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0388",
+  "entry": 306,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0389",
+  "entry": 422,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0390",
+  "entry": 418,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0391",
+  "entry": 257,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0392",
+  "entry": 59,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0393",
+  "entry": 96,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0394",
+  "entry": 430,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0395",
+  "entry": 464,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0396",
+  "entry": 453,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0397",
+  "entry": 167,
+  "item": "c_done",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0398",
+  "entry": 61,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0399",
+  "entry": 58,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0400",
+  "entry": 406,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0401",
+  "entry": 428,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0402",
+  "entry": 94,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0403",
+  "entry": 368,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0404",
+  "entry": 379,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0405",
+  "entry": 100,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0406",
+  "entry": 82,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0407",
+  "entry": 474,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0408",
+  "entry": 273,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0409",
+  "entry": 154,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0410",
+  "entry": 343,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0411",
+  "entry": 70,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0412",
+  "entry": 204,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0413",
+  "entry": 357,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0414",
+  "entry": 89,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0415",
+  "entry": 460,
+  "item": "s_shrug",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0416",
+  "entry": 126,
+  "item": "c_done",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0417",
+  "entry": 356,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0418",
+  "entry": 245,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0419",
+  "entry": 57,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0420",
+  "entry": 93,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0421",
+  "entry": 238,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0422",
+  "entry": 467,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0423",
+  "entry": 158,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0424",
+  "entry": 420,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0425",
+  "entry": 240,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0426",
+  "entry": 406,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0427",
+  "entry": 452,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0428",
+  "entry": 2,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0429",
+  "entry": 407,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0430",
+  "entry": 281,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0431",
+  "entry": 370,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0432",
+  "entry": 166,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0433",
+  "entry": 422,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0434",
+  "entry": 265,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0435",
+  "entry": 244,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0436",
+  "entry": 418,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0437",
+  "entry": 0,
+  "item": "a_blunt",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0438",
+  "entry": 348,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0439",
+  "entry": 86,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0440",
+  "entry": 108,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0441",
+  "entry": 308,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0442",
+  "entry": 406,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0443",
+  "entry": 50,
+  "item": "a_yield",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0444",
+  "entry": 227,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0445",
+  "entry": 304,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0446",
+  "entry": 52,
+  "item": "e_quiet",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0447",
+  "entry": 161,
+  "item": "c_delay",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0448",
+  "entry": 112,
+  "item": "a_help",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0449",
+  "entry": 456,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0450",
+  "entry": 57,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0451",
+  "entry": 373,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0452",
+  "entry": 313,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0453",
+  "entry": 407,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0454",
+  "entry": 347,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0455",
+  "entry": 6,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0456",
+  "entry": 107,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0457",
+  "entry": 270,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0458",
+  "entry": 64,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0459",
+  "entry": 449,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0460",
+  "entry": 369,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0461",
+  "entry": 148,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0462",
+  "entry": 342,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0463",
+  "entry": 320,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0464",
+  "entry": 99,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0465",
+  "entry": 406,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0466",
+  "entry": 154,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0467",
+  "entry": 391,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0468",
+  "entry": 253,
+  "item": "o_idea",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0469",
+  "entry": 129,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0470",
+  "entry": 237,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0471",
+  "entry": 129,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0472",
+  "entry": 324,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0473",
+  "entry": 426,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0474",
+  "entry": 193,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0475",
+  "entry": 432,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0476",
+  "entry": 228,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0477",
+  "entry": 327,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0478",
+  "entry": 260,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0479",
+  "entry": 245,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0480",
+  "entry": 325,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0481",
+  "entry": 338,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0482",
+  "entry": 223,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0483",
+  "entry": 95,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0484",
+  "entry": 108,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0485",
+  "entry": 291,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0486",
+  "entry": 27,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0487",
+  "entry": 460,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0488",
+  "entry": 328,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0489",
+  "entry": 236,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0490",
+  "entry": 206,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0491",
+  "entry": 444,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0492",
+  "entry": 272,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0493",
+  "entry": 3,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0494",
+  "entry": 369,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0495",
+  "entry": 410,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0496",
+  "entry": 440,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0497",
+  "entry": 277,
+  "item": "a_yield",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0498",
+  "entry": 159,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0499",
+  "entry": 169,
+  "item": "c_mess",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0500",
+  "entry": 250,
+  "item": "c_done",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0501",
+  "entry": 140,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0502",
+  "entry": 63,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0503",
+  "entry": 304,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0504",
+  "entry": 426,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0505",
+  "entry": 107,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0506",
+  "entry": 413,
+  "item": "s_calm",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0507",
+  "entry": 84,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0508",
+  "entry": 164,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0509",
+  "entry": 174,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0510",
+  "entry": 425,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0511",
+  "entry": 443,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0512",
+  "entry": 240,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0513",
+  "entry": 380,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0514",
+  "entry": 15,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0515",
+  "entry": 262,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0516",
+  "entry": 224,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0517",
+  "entry": 374,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0518",
+  "entry": 85,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0519",
+  "entry": 475,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0520",
+  "entry": 316,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0521",
+  "entry": 284,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0522",
+  "entry": 356,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0523",
+  "entry": 309,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0524",
+  "entry": 85,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0525",
+  "entry": 238,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0526",
+  "entry": 149,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0527",
+  "entry": 161,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0528",
+  "entry": 25,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0529",
+  "entry": 422,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0530",
+  "entry": 124,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0531",
+  "entry": 260,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0532",
+  "entry": 45,
+  "item": "a_help",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0533",
+  "entry": 115,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0534",
+  "entry": 67,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0535",
+  "entry": 461,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0536",
+  "entry": 364,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0537",
+  "entry": 19,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0538",
+  "entry": 54,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0539",
+  "entry": 313,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0540",
+  "entry": 287,
+  "item": "a_yield",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0541",
+  "entry": 422,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0542",
+  "entry": 307,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0543",
+  "entry": 58,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0544",
+  "entry": 166,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0545",
+  "entry": 4,
+  "item": "s_worry",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0546",
+  "entry": 299,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0547",
+  "entry": 438,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0548",
+  "entry": 127,
+  "item": "s_worry",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0549",
+  "entry": 477,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0550",
+  "entry": 243,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0551",
+  "entry": 343,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0552",
+  "entry": 353,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0553",
+  "entry": 57,
+  "item": "s_calm",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0554",
+  "entry": 195,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0555",
+  "entry": 363,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0556",
+  "entry": 418,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0557",
+  "entry": 173,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0558",
+  "entry": 188,
+  "item": "a_yield",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0559",
+  "entry": 206,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0560",
+  "entry": 88,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0561",
+  "entry": 46,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0562",
+  "entry": 420,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0563",
+  "entry": 309,
+  "item": "s_calm",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0564",
+  "entry": 221,
+  "item": "a_help",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0565",
+  "entry": 392,
+  "item": "s_upset",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0566",
+  "entry": 436,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0567",
+  "entry": 96,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0568",
+  "entry": 155,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0569",
+  "entry": 304,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0570",
+  "entry": 276,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0571",
+  "entry": 237,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0572",
+  "entry": 391,
+  "item": "a_blunt",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0573",
+  "entry": 231,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0574",
+  "entry": 353,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0575",
+  "entry": 325,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0576",
+  "entry": 119,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0577",
+  "entry": 428,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0578",
+  "entry": 322,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0579",
+  "entry": 384,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0580",
+  "entry": 327,
+  "item": "o_pass",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0581",
+  "entry": 251,
+  "item": "s_upset",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0582",
+  "entry": 156,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0583",
+  "entry": 98,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0584",
+  "entry": 310,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0585",
+  "entry": 318,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0586",
+  "entry": 155,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0587",
+  "entry": 67,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0588",
+  "entry": 387,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0589",
+  "entry": 170,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0590",
+  "entry": 466,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0591",
+  "entry": 62,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0592",
+  "entry": 456,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0593",
+  "entry": 400,
+  "item": "c_plan",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0594",
+  "entry": 320,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0595",
+  "entry": 250,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0596",
+  "entry": 417,
+  "item": "o_new",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0597",
+  "entry": 137,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0598",
+  "entry": 424,
+  "item": "c_plan",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0599",
+  "entry": 388,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0600",
+  "entry": 355,
+  "item": "a_blunt",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0601",
+  "entry": 50,
+  "item": "e_quiet",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0602",
+  "entry": 58,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0603",
+  "entry": 319,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0604",
+  "entry": 373,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0605",
+  "entry": 324,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0606",
+  "entry": 25,
+  "item": "c_delay",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0607",
+  "entry": 273,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0608",
+  "entry": 143,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0609",
+  "entry": 400,
+  "item": "a_help",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0610",
+  "entry": 168,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0611",
+  "entry": 154,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0612",
+  "entry": 15,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0613",
+  "entry": 466,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0614",
+  "entry": 87,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0615",
+  "entry": 218,
+  "item": "a_blunt",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0616",
+  "entry": 86,
+  "item": "s_worry",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0617",
+  "entry": 102,
+  "item": "a_self",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0618",
+  "entry": 442,
+  "item": "e_quiet",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0619",
+  "entry": 212,
+  "item": "a_help",
+  "kind": "both_yes"
+ },
+ {
+  "id": "c0620",
+  "entry": 436,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0621",
+  "entry": 85,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0622",
+  "entry": 372,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0623",
+  "entry": 362,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0624",
+  "entry": 257,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0625",
+  "entry": 366,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0626",
+  "entry": 359,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0627",
+  "entry": 421,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0628",
+  "entry": 54,
+  "item": "s_shrug",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0629",
+  "entry": 67,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0630",
+  "entry": 109,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0631",
+  "entry": 59,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0632",
+  "entry": 43,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0633",
+  "entry": 79,
+  "item": "s_upset",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0634",
+  "entry": 118,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0635",
+  "entry": 207,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0636",
+  "entry": 271,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0637",
+  "entry": 55,
+  "item": "o_idea",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0638",
+  "entry": 391,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0639",
+  "entry": 257,
+  "item": "a_self",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0640",
+  "entry": 347,
+  "item": "c_mess",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0641",
+  "entry": 412,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0642",
+  "entry": 456,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0643",
+  "entry": 450,
+  "item": "o_pass",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0644",
+  "entry": 356,
+  "item": "o_routine",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0645",
+  "entry": 117,
+  "item": "a_help",
+  "kind": "both_no"
+ },
+ {
+  "id": "c0646",
+  "entry": 462,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0647",
+  "entry": 216,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0648",
+  "entry": 0,
+  "item": "c_done",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0649",
+  "entry": 345,
+  "item": "s_worry",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0650",
+  "entry": 446,
+  "item": "e_seek",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0651",
+  "entry": 404,
+  "item": "a_help",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0652",
+  "entry": 353,
+  "item": "e_group",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0653",
+  "entry": 174,
+  "item": "e_avoid",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0654",
+  "entry": 186,
+  "item": "a_yield",
+  "kind": "disagree"
+ },
+ {
+  "id": "c0655",
+  "entry": 245,
+  "item": "e_quiet",
+  "kind": "disagree"
+ }
+]

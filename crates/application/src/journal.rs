@@ -5,7 +5,9 @@
 //! - [`ListJournalDays`]: days that have entries, for the day picker.
 //! - [`GetJournalEntry`]: one entry by id.
 //! - [`EditJournalEntry`]: correct what the user wrote.
+//! - [`CaptureDatedNote`]: a note written elsewhere, on the day it was written.
 
+use pai_domain::DomainError;
 use pai_domain::ids::{JournalEntryId, JournalSessionId, SegmentId, SourceId, TurnId};
 use pai_domain::journal::{AskedQuestion, CaptureIds, PromptIds, capture_guided_answer, capture_text_entry};
 use pai_domain::privacy::{Authorship, ChangeOrigin, PrivacyScope};
@@ -91,6 +93,92 @@ impl<'a> CaptureJournalEntry<'a> {
         saved?;
 
         Ok(record_of(captured).into())
+    }
+}
+
+/// One note written elsewhere (a Google Keep note, ...), with when it was written.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct DatedNote {
+    pub text: String,
+    /// When the note was written, Unix milliseconds (UTC).
+    pub written_at_ms: i64,
+}
+
+/// What became of a dated note.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum DatedNoteOutcome {
+    Saved(JournalEntryId),
+    /// The same text is already in the journal on that day: nothing saved.
+    AlreadyThere(JournalEntryId),
+}
+
+impl DatedNoteOutcome {
+    pub fn entry_id(self) -> JournalEntryId {
+        match self {
+            Self::Saved(id) | Self::AlreadyThere(id) => id,
+        }
+    }
+}
+
+/// Save a note written elsewhere on the day it was written. Like any capture
+/// it starts Private Only and is then indexed and extracted. Saving the same
+/// note again adds nothing, so an import can be run twice.
+pub struct CaptureDatedNote<'a> {
+    deps: JournalDeps<'a>,
+}
+
+impl<'a> CaptureDatedNote<'a> {
+    pub fn new(deps: JournalDeps<'a>) -> Self {
+        Self { deps }
+    }
+
+    pub fn execute(&self, note: &DatedNote) -> Result<DatedNoteOutcome, AppError> {
+        let now = self.deps.clock.now();
+        // Before 1970 is no real note, and far-off values would overflow the
+        // day arithmetic.
+        if note.written_at_ms < 0 {
+            return Err(AppError::InvalidInput(DomainError::InvalidTimestamp(
+                "a note cannot be dated before 1970",
+            )));
+        }
+        // Today's offset: Keep keeps only UTC times.
+        let at = Timestamp::new(note.written_at_ms, now.offset_minutes())?;
+        if at.unix_ms() > now.unix_ms() {
+            return Err(AppError::InvalidInput(DomainError::InvalidTimestamp(
+                "a note cannot be dated in the future",
+            )));
+        }
+        let ids = CaptureIds {
+            source: SourceId::from_uuid(self.deps.ids.new_id()),
+            segment: SegmentId::from_uuid(self.deps.ids.new_id()),
+            entry: JournalEntryId::from_uuid(self.deps.ids.new_id()),
+            turn: TurnId::from_uuid(self.deps.ids.new_id()),
+        };
+        let mut captured = capture_text_entry(&note.text, at, ids)?;
+        if let Some(same) = self
+            .deps
+            .repo
+            .list_by_date(at.local_date())?
+            .into_iter()
+            .find(|r| r.text == captured.segment.text)
+        {
+            return Ok(DatedNoteOutcome::AlreadyThere(same.entry.id));
+        }
+        captured.source.imported_at = now;
+
+        let saved = self.deps.repo.save_capture(&captured);
+        let _ = self.deps.audit.record(AuditEvent {
+            operation: "journal.import",
+            target: captured.entry.id.to_string(),
+            at: now,
+            outcome: if saved.is_ok() {
+                AuditOutcome::Succeeded
+            } else {
+                AuditOutcome::Failed
+            },
+        });
+        saved?;
+        Ok(DatedNoteOutcome::Saved(captured.entry.id))
     }
 }
 
@@ -510,6 +598,68 @@ mod tests {
             GetJournalEntry::new(&w.repo).execute(first.id).unwrap().text,
             "avant"
         );
+    }
+
+    #[test]
+    fn a_dated_note_lands_on_its_day_once() {
+        let w = World::new();
+        let day_ms: i64 = 86_400_000;
+        let now = w.clock.now().unix_ms();
+        let note = DatedNote {
+            text: "Écrit il y a dix jours.".into(),
+            written_at_ms: now - 10 * day_ms,
+        };
+        let first = CaptureDatedNote::new(w.deps()).execute(&note).unwrap();
+        let DatedNoteOutcome::Saved(id) = first else {
+            panic!("expected a new entry, got {first:?}");
+        };
+
+        let day = ListJournalDay::new(&w.repo, &w.clock)
+            .execute(Some("2026-11-06".parse().unwrap()))
+            .unwrap();
+        assert_eq!(day.entries.len(), 1);
+        assert_eq!(day.entries[0].id, id);
+        assert_eq!(day.entries[0].scope, PrivacyScope::PrivateOnly);
+        assert_eq!(day.entries[0].created_at.unix_ms(), now - 10 * day_ms);
+
+        assert_eq!(
+            CaptureDatedNote::new(w.deps()).execute(&note).unwrap(),
+            DatedNoteOutcome::AlreadyThere(id)
+        );
+        let events = w.audit.events();
+        assert_eq!(events.len(), 1);
+        assert_eq!(events[0].operation, "journal.import");
+        assert!(!events[0].target.contains("jours"), "audit holds ids only");
+    }
+
+    #[test]
+    fn a_dated_note_must_have_text_and_a_past_date() {
+        let w = World::new();
+        let now = w.clock.now().unix_ms();
+        let save = |text: &str, written_at_ms| {
+            CaptureDatedNote::new(w.deps()).execute(&DatedNote {
+                text: text.into(),
+                written_at_ms,
+            })
+        };
+        assert_eq!(
+            save("  ", now - 1),
+            Err(AppError::InvalidInput(DomainError::EmptyEntry))
+        );
+        assert!(matches!(
+            save("Demain ?", now + 86_400_000),
+            Err(AppError::InvalidInput(DomainError::InvalidTimestamp(_)))
+        ));
+        for long_ago in [-1, i64::MIN] {
+            assert_eq!(
+                save("Hier ?", long_ago),
+                Err(AppError::InvalidInput(DomainError::InvalidTimestamp(
+                    "a note cannot be dated before 1970"
+                ))),
+                "{long_ago}"
+            );
+        }
+        assert!(ListJournalDays::new(&w.repo).execute(10).unwrap().is_empty());
     }
 
     #[test]

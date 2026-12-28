@@ -28,6 +28,8 @@ The architecture forbids an unauthenticated local HTTP service. Inference sits b
 
 Not chosen as a default: Qwen3.5-9B. It is too slow on the Air (10–13 tok/s, 5.5 s to first token).
 
+**Amendment (2026-12-28):** Ministral 3 8B Instruct Q4_K_M (5.2 GB, Apache-2.0) is an optional chat model, for people who prefer one by Mistral. It is not a quality upgrade: on 40 unseen questions it passed 36 against 38 for Qwen3.5-4B, too close to tell apart, at two thirds of the speed (`evals/chat-models-v1`). It needs wording of its own in the answer prompt (`AnswerWording`), or it agrees too easily with what a question assumes. Other prompts (finding memories, checking claims, drafting) are the standard ones.
+
 ### Runtime rules
 
 1. **Memory:** inference is capped at 8 GB. The default setup uses about 5 GB. Only one chat model is loaded at a time. The embedder is loaded lazily and unloaded when idle (idle unload not implemented yet; planned for M3), and embeds one sequence per batch (batching gave no speedup on Metal and raised memory).

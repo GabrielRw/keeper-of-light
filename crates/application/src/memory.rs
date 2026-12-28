@@ -9,6 +9,7 @@
 //! - [`ForgetMemory`], listing and status.
 
 use pai_domain::ids::{CandidateId, ClaimId};
+use pai_domain::inference::Scope;
 use pai_domain::memory::{
     Candidate, Claim, MemoryKind, Occurrence, Relation, ReviewStatus, fingerprint, validate, validate_edit,
 };
@@ -77,7 +78,7 @@ fn claim_vectors(
         .map(|v| (v.claim_id, v.vector))
         .collect();
     for claim in memories.list_claims(false, u32::MAX)? {
-        if have.iter().any(|(id, _)| *id == claim.id) {
+        if claim.needs_review || have.iter().any(|(id, _)| *id == claim.id) {
             continue;
         }
         let quote = claim.evidence.first().map_or("", |e| e.quote.as_str());
@@ -216,12 +217,15 @@ pub struct ApproveCandidate<'a> {
 
 impl ApproveCandidate<'_> {
     /// Approve a pending candidate, optionally with edited wording, as a new
-    /// memory, the same as an existing one, or an update of one.
+    /// memory, the same as an existing one, or an update of one. `scope` is
+    /// how often the owner says it is true (ADR 0019 phase 2); a "same as"
+    /// approval keeps the existing memory's scope.
     pub fn execute(
         &self,
         id: CandidateId,
         edited: Option<&str>,
         relation: Relation,
+        scope: Option<Scope>,
     ) -> Result<ClaimId, AppError> {
         let d = &self.deps;
         let candidate = d.memories.get_candidate(id)?.ok_or(AppError::NotFound)?;
@@ -243,6 +247,8 @@ impl ApproveCandidate<'_> {
             approved_at: now,
             evidence: vec![candidate.evidence.clone()],
             superseded_by: None,
+            needs_review: false,
+            scope,
         };
         let claim_id = match relation {
             Relation::New => {
@@ -310,6 +316,78 @@ impl ForgetMemory<'_> {
     }
 }
 
+/// The user checked a memory marked for review (an entry it rested on was
+/// edited or deleted) and keeps it, with its wording as is or rewritten.
+pub struct ConfirmMemory<'a> {
+    pub deps: MemoryDeps<'a>,
+}
+
+impl ConfirmMemory<'_> {
+    pub fn execute(&self, id: ClaimId, edited: Option<&str>) -> Result<Claim, AppError> {
+        let d = &self.deps;
+        let claim = d.memories.get_claim(id)?.ok_or(AppError::NotFound)?;
+        let statement = match edited {
+            Some(text) => validate_edit(text)?,
+            None => claim.statement.clone(),
+        };
+        let ok = d.memories.confirm_claim(id, &statement)?;
+        d.audit("memory.confirm", id.to_string(), ok);
+        d.memories.get_claim(id)?.ok_or(AppError::NotFound)
+    }
+}
+
+/// The Patterns view (anti-entropic modelling proposal, step 1): what the
+/// owner did next to how they said it felt, and what they said matters, from
+/// current memories only. Read-only and rule-based: no model call besides
+/// embedding memories that lack a vector, and nothing reaches answers.
+pub fn memory_patterns(
+    memories: &dyn MemoryRepository,
+    embedder: Option<&dyn EmbeddingModel>,
+) -> Result<pai_domain::patterns::Patterns, AppError> {
+    use pai_domain::patterns::{MemoryQuoteRef, find_patterns};
+
+    let claims: Vec<Claim> = memories
+        .list_claims(false, u32::MAX)?
+        .into_iter()
+        .filter(|c| !c.needs_review)
+        .collect();
+    // What each quote shows was recorded on the proposal it came from.
+    let approved = memories.list_candidates(ReviewStatus::Approved, u32::MAX)?;
+    let occurrence = |e: &pai_domain::memory::EvidenceSpan| {
+        approved
+            .iter()
+            .find(|c| {
+                c.evidence.source_id == e.source_id
+                    && c.evidence.byte_start == e.byte_start
+                    && c.evidence.byte_end == e.byte_end
+            })
+            .and_then(|c| c.occurrence)
+    };
+    let quotes: Vec<MemoryQuoteRef> = claims
+        .iter()
+        .flat_map(|c| {
+            c.evidence.iter().map(|e| MemoryQuoteRef {
+                claim: c.id,
+                kind: c.kind,
+                statement: c.statement.clone(),
+                source: e.source_id,
+                quote: e.quote.clone(),
+                written_at: e.written_at,
+                occurrence: occurrence(e),
+            })
+        })
+        .collect();
+    let vectors = match embedder {
+        Some(e) => claim_vectors(memories, e)?,
+        None => Vec::new(),
+    };
+    let vector = |id: ClaimId| vectors.iter().find(|(c, _)| *c == id).map(|(_, v)| v);
+    Ok(find_patterns(&quotes, |a, b| match (vector(a), vector(b)) {
+        (Some(x), Some(y)) => cosine(x, y) >= SIMILAR_TO_MEMORY,
+        _ => false,
+    }))
+}
+
 /// Review order within doubted and undoubted proposals: plans and decisions,
 /// then habits, feelings and opinions, unlabelled ones, and one-off events
 /// last (the eval found `did` proposals are the trivial ones: meals, a
@@ -358,6 +436,7 @@ pub fn relevant_memories(
     for (id, _) in scored.into_iter().take(limit) {
         if let Some(c) = memories.get_claim(id)?
             && c.superseded_by.is_none()
+            && !c.needs_review
         {
             out.push(c);
         }
@@ -385,6 +464,8 @@ pub fn kind_label(kind: MemoryKind) -> &'static str {
 #[cfg(test)]
 mod tests {
     use pai_domain::memory::Relation;
+
+    use crate::ports::JournalRepository as _;
 
     use super::*;
     use crate::journal::{CaptureJournalEntry, JournalDeps};
@@ -526,9 +607,11 @@ mod tests {
                 id,
                 Some("A refusé le poste à Lyon pour rester à Paris."),
                 Relation::New,
+                Some(Scope::Particular),
             )
             .unwrap();
         let c = w.lib.get_claim(claim).unwrap().unwrap();
+        assert_eq!(c.scope, Some(Scope::Particular), "the owner's scope is kept");
         assert_eq!(c.statement, "A refusé le poste à Lyon pour rester à Paris.");
         assert_eq!(c.evidence[0].quote, "je refuse le poste à Lyon");
         // Embedded for retrieval.
@@ -567,7 +650,7 @@ mod tests {
         ));
         let first = w.pending()[0].id;
         let older = ApproveCandidate { deps: w.deps() }
-            .execute(first, None, Relation::New)
+            .execute(first, None, Relation::New, None)
             .unwrap();
 
         w.consolidate(&x);
@@ -578,13 +661,149 @@ mod tests {
             .unwrap();
         assert_eq!(newer.similar_to, Some(older), "shown next to the existing memory");
         let updated = ApproveCandidate { deps: w.deps() }
-            .execute(newer.id, None, Relation::Updates(older))
+            .execute(newer.id, None, Relation::Updates(older), Some(Scope::Particular))
             .unwrap();
         assert_eq!(
             w.lib.get_claim(older).unwrap().unwrap().superseded_by,
             Some(updated)
         );
         assert_eq!(w.lib.list_claims(false, 10).unwrap().len(), 1);
+    }
+
+    /// Patterns view: an activity and how it felt, from the same entry,
+    /// across days; a declared value apart; pending proposals ignored.
+    #[test]
+    fn patterns_pair_what_was_done_with_how_it_felt() {
+        let w = World::new();
+        w.capture("Atelier vélo ce matin. J'ai perdu la notion du temps.");
+        w.clock.set(1_794_823_200_000 + 9 * 86_400_000, 60);
+        w.capture("Encore l'atelier vélo. J'ai perdu la notion du temps, encore.");
+        w.capture("La famille passe avant tout, je le répète souvent.");
+        let x = FakeExtractor::new("x1")
+            .propose(
+                "Atelier",
+                "event",
+                "Répare des vélos à l'atelier.",
+                "Atelier vélo ce matin",
+            )
+            .showing(Occurrence::Did)
+            .propose(
+                "Atelier",
+                "experience",
+                "Perd la notion du temps à l'atelier.",
+                "J'ai perdu la notion du temps",
+            )
+            .showing(Occurrence::FeelsOrThinks)
+            .propose(
+                "Encore",
+                "event",
+                "Répare des vélos à l'atelier.",
+                "Encore l'atelier vélo",
+            )
+            .showing(Occurrence::Did)
+            .propose(
+                "Encore",
+                "experience",
+                "Absorbé à l'atelier.",
+                "J'ai perdu la notion du temps, encore",
+            )
+            .showing(Occurrence::FeelsOrThinks)
+            .propose(
+                "famille",
+                "value",
+                "La famille passe avant tout.",
+                "La famille passe avant tout",
+            )
+            .propose("famille", "idea", "Pas encore relu.", "je le répète souvent");
+        w.consolidate(&x);
+        let pending = w.pending();
+        let mut first_activity = None;
+        for c in &pending {
+            if c.statement == "Pas encore relu." {
+                continue; // stays pending: never part of a pattern
+            }
+            let relation = match (c.kind, first_activity) {
+                (MemoryKind::Event, Some(older)) => Relation::SameAs(older),
+                _ => Relation::New,
+            };
+            let id = ApproveCandidate { deps: w.deps() }
+                .execute(c.id, None, relation, None)
+                .unwrap();
+            if c.kind == MemoryKind::Event && first_activity.is_none() {
+                first_activity = Some(id);
+            }
+        }
+
+        let p = memory_patterns(&w.lib, Some(&w.embedder)).unwrap();
+        assert_eq!(p.lived.len(), 1);
+        assert_eq!(p.lived[0].activity, "Répare des vélos à l'atelier.");
+        assert_eq!(p.lived[0].days, 2);
+        assert_eq!(p.lived[0].moments.len(), 2);
+        assert_eq!(p.declared.len(), 1);
+        assert_eq!(p.declared[0].statement, "La famille passe avant tout.");
+        // Without an embedding model, the same memory still groups its days.
+        assert_eq!(memory_patterns(&w.lib, None).unwrap().lived[0].days, 2);
+    }
+
+    /// Memory-research experiment 1: correcting one entry keeps a memory
+    /// another entry supports, out of answers until the owner checks it.
+    #[test]
+    fn a_memory_another_entry_supports_survives_and_waits_for_review() {
+        let w = World::new();
+        w.capture("Je refuse le poste à Lyon, Paris me va.");
+        w.capture("Toujours pas de Lyon pour moi, je reste à Paris.");
+        let x = FakeExtractor::new("x1")
+            .propose(
+                "refuse",
+                "decision",
+                "Reste à Paris plutôt que Lyon.",
+                "Je refuse le poste à Lyon",
+            )
+            .propose(
+                "Toujours",
+                "decision",
+                "Reste à Paris plutôt que Lyon.",
+                "je reste à Paris",
+            );
+        w.consolidate(&x);
+        let mut pending = w.pending();
+        pending.sort_by_key(|c| c.evidence.written_at.unix_ms());
+        let (first, second) = (pending[0].clone(), pending[1].clone());
+        let claim = ApproveCandidate { deps: w.deps() }
+            .execute(first.id, None, Relation::New, Some(Scope::Most))
+            .unwrap();
+        ApproveCandidate { deps: w.deps() }
+            .execute(second.id, None, Relation::SameAs(claim), Some(Scope::All))
+            .unwrap();
+        let q = w.embedder.embed_query("Lyon ?").unwrap();
+        let found = || relevant_memories(&w.lib, &w.embedder, &q, 0.5, 5).unwrap();
+        assert_eq!(found().len(), 1);
+
+        assert!(w.lib.forget_source(first.evidence.source_id).unwrap());
+        let kept = w
+            .lib
+            .get_claim(claim)
+            .unwrap()
+            .expect("the other entry still supports it");
+        assert!(kept.needs_review);
+        assert_eq!(
+            kept.scope,
+            Some(Scope::Most),
+            "\"same as\" keeps the memory's scope"
+        );
+        assert_eq!(kept.evidence, vec![second.evidence.clone()]);
+        assert!(found().is_empty(), "not in answers until checked");
+
+        let confirmed = ConfirmMemory { deps: w.deps() }
+            .execute(claim, Some("Reste à Paris."))
+            .unwrap();
+        assert!(!confirmed.needs_review);
+        assert_eq!(confirmed.statement, "Reste à Paris.");
+        assert_eq!(found()[0].id, claim, "back in answers, embedded again");
+
+        // Without other support, a memory goes with its entry.
+        assert!(w.lib.forget_source(second.evidence.source_id).unwrap());
+        assert!(w.lib.get_claim(claim).unwrap().is_none());
     }
 
     #[test]
@@ -603,5 +822,7 @@ mod tests {
     #[test]
     fn the_in_memory_fake_honours_the_memory_contract() {
         crate::testing::contract::memory_repository(InMemoryLibrary::default);
+
+        crate::testing::contract::note_repository(InMemoryLibrary::default);
     }
 }

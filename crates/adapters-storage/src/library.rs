@@ -26,6 +26,14 @@ const MIGRATIONS: &[&str] = &[
     include_str!("migrations/0014_writing_profiles.sql"),
     include_str!("migrations/0015_linkedin.sql"),
     include_str!("migrations/0016_demo_profiles.sql"),
+    include_str!("migrations/0017_plugins.sql"),
+    include_str!("migrations/0018_save_wisdom.sql"),
+    include_str!("migrations/0019_inference_graph.sql"),
+    include_str!("migrations/0020_memory_review.sql"),
+    include_str!("migrations/0021_memory_scope.sql"),
+    include_str!("migrations/0022_premise_checks.sql"),
+    include_str!("migrations/0023_questionnaire.sql"),
+    include_str!("migrations/0024_reference_notes.sql"),
 ];
 
 /// Page cache. Decrypting a page costs a cipher + HMAC, so keep many in RAM
@@ -63,6 +71,22 @@ pub enum LibraryError {
 pub struct Library {
     path: PathBuf,
     conn: Mutex<Connection>,
+}
+
+/// The library's file is checkpointed and no one can write to it while this
+/// lives (see [`Library::freeze`]).
+pub struct FrozenLibrary<'a> {
+    conn: MutexGuard<'a, Connection>,
+}
+
+impl FrozenLibrary<'_> {
+    /// Make this library read-only for the rest of the process, then release
+    /// it. Called once a copy has taken over: anything still holding the
+    /// library (a streaming answer, a background job) then fails to write,
+    /// instead of writing to a file the app no longer uses.
+    pub fn seal(self) -> Result<(), rusqlite::Error> {
+        self.conn.execute_batch("PRAGMA query_only = ON;")
+    }
 }
 
 impl std::fmt::Debug for Library {
@@ -130,6 +154,16 @@ impl Library {
         self.conn()
             .execute_batch("PRAGMA wal_checkpoint(TRUNCATE);")
             .map_err(|e| self.repo_error(e))
+    }
+
+    /// Fold the WAL into the main file and hold the only connection, so the
+    /// file on disk is complete and nothing writes to it until the guard is
+    /// dropped. Used to copy the library to another folder.
+    pub fn freeze(&self) -> Result<FrozenLibrary<'_>, RepoError> {
+        let conn = self.conn();
+        conn.execute_batch("PRAGMA wal_checkpoint(TRUNCATE);")
+            .map_err(|e| self.repo_error(e))?;
+        Ok(FrozenLibrary { conn })
     }
 
     pub(crate) fn conn(&self) -> MutexGuard<'_, Connection> {
@@ -354,5 +388,59 @@ mod tests {
         assert_eq!(mode, "wal");
         let locking: String = conn.query_row("PRAGMA locking_mode", [], |r| r.get(0)).unwrap();
         assert_eq!(locking, "exclusive");
+    }
+
+    #[test]
+    fn a_sealed_library_still_reads_but_refuses_writes() {
+        let tmp = tempfile::tempdir().unwrap();
+        let key = LibraryKey::from_bytes([5; 32]);
+        let lib = Library::open(&tmp.path().join("library.db"), &key, OpenMode::CreateIfMissing).unwrap();
+        lib.conn()
+            .execute_batch("CREATE TABLE moved(x TEXT); INSERT INTO moved VALUES ('kept');")
+            .unwrap();
+        lib.freeze().unwrap().seal().unwrap();
+        let x: String = lib
+            .conn()
+            .query_row("SELECT x FROM moved", [], |r| r.get(0))
+            .unwrap();
+        assert_eq!(x, "kept");
+        assert!(
+            lib.conn()
+                .execute_batch("INSERT INTO moved VALUES ('late');")
+                .is_err(),
+            "a write after the move must fail, not land in the old file"
+        );
+    }
+
+    #[test]
+    fn a_frozen_library_file_can_be_copied_alone() {
+        let tmp = tempfile::tempdir().unwrap();
+        let key = LibraryKey::from_bytes([5; 32]);
+        let path = tmp.path().join("library.db");
+        let lib = Library::open(&path, &key, OpenMode::CreateIfMissing).unwrap();
+        lib.conn()
+            .execute_batch("CREATE TABLE moved(x TEXT); INSERT INTO moved VALUES ('kept');")
+            .unwrap();
+        {
+            let _frozen = lib.freeze().unwrap();
+            let wal = tmp.path().join("library.db-wal");
+            assert!(
+                !wal.exists() || std::fs::metadata(&wal).unwrap().len() == 0,
+                "WAL folded in"
+            );
+            let copy = tmp.path().join("copy");
+            std::fs::create_dir(&copy).unwrap();
+            std::fs::copy(&path, copy.join("library.db")).unwrap();
+            let moved = Library::open(&copy.join("library.db"), &key, OpenMode::ExistingOnly).unwrap();
+            let x: String = moved
+                .conn()
+                .query_row("SELECT x FROM moved", [], |r| r.get(0))
+                .unwrap();
+            assert_eq!(x, "kept");
+        }
+        // Writable again once the guard is gone.
+        lib.conn()
+            .execute_batch("INSERT INTO moved VALUES ('after');")
+            .unwrap();
     }
 }

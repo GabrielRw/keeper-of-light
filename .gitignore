@@ -23,6 +23,7 @@ spikes/s2-storage/data/*
 *.db-wal
 *.db-shm
 *.dmg
+*.kolplugin
 
 # --- OS / editor ---
 .DS_Store

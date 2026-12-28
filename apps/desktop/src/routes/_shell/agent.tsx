@@ -15,8 +15,14 @@ import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Spinner } from "@/components/ui/spinner";
 import { Textarea } from "@/components/ui/textarea";
-import { AnswerText, type CitationTarget, type MemoryCitation } from "@/features/agent/answer-text";
+import {
+  AnswerText,
+  type CitationTarget,
+  type MemoryCitation,
+  type NoteCitation,
+} from "@/features/agent/answer-text";
 import { MemoriesUsed } from "@/features/agent/memories-used";
+import { NotesUsed } from "@/features/agent/notes-used";
 import { Sources } from "@/features/agent/sources";
 import { useVoice, VoicePicker } from "@/features/agent/voice-picker";
 import { LABELS } from "@/features/style/labels";
@@ -57,6 +63,7 @@ type Pending = {
   text: string;
   citations: CitationTarget[];
   memories: MemoryCitation[];
+  notes: NoteCitation[];
   phase: "searching" | "answering";
 };
 
@@ -88,7 +95,7 @@ function Agent() {
     if (!question || pending) return;
     setError(null);
     setDraft("");
-    setPending({ question, text: "", citations: [], memories: [], phase: "searching" });
+    setPending({ question, text: "", citations: [], memories: [], notes: [], phase: "searching" });
     try {
       const answer = await askAgent(conversationId ?? null, question, onEvent, voice);
       if (answer.generation?.stopped) toast("Answer stopped");
@@ -114,6 +121,7 @@ function Agent() {
               localDate: e.localDate,
             })),
             memories: event.memories.map((m) => ({ number: m.number, statement: m.memory.statement })),
+            notes: event.notes,
           },
       );
       if (!conversationId) navigate({ to: "/agent", search: { c: event.conversationId }, replace: true });
@@ -277,12 +285,14 @@ function Message({ message }: { message: AgentMessage }) {
         text={message.content}
         citations={citations}
         memories={message.memories.map((m) => ({ number: m.number, statement: m.memory.statement }))}
+        notes={message.notes}
       />
       {message.generation?.stopped && (
         <p className="text-xs text-muted-foreground">Stopped before the end.</p>
       )}
       <Sources evidence={message.evidence} />
       <MemoriesUsed memories={message.memories} />
+      <NotesUsed notes={message.notes} />
     </article>
   );
 }
@@ -293,7 +303,12 @@ function PendingAnswer({ pending }: { pending: Pending }) {
       <UserBubble text={pending.question} />
       <article className="flex flex-col gap-3" aria-label="Answer" aria-busy="true">
         {pending.text ? (
-          <AnswerText text={pending.text} citations={pending.citations} memories={pending.memories} />
+          <AnswerText
+            text={pending.text}
+            citations={pending.citations}
+            memories={pending.memories}
+            notes={pending.notes}
+          />
         ) : (
           <p className="flex items-center gap-2 text-sm text-muted-foreground">
             <Spinner />

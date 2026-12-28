@@ -1,0 +1,12 @@
+{
+  "id": "dev.keeper.hello-notes",
+  "name": "Hello Notes",
+  "version": "0.1.0",
+  "author": "Keeper of Light",
+  "description": "An example plugin: short notes kept in its own storage, a word count from its WebAssembly logic, and a button that adds a note to your journal.",
+  "api": 1,
+  "permissions": ["storage", "journal.write", "ui.sidebar"],
+  "ui": "ui/index.html",
+  "logic": "logic.wasm",
+  "key": "filled in by pack_plugin"
+}

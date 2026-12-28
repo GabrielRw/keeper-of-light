@@ -1,0 +1,400 @@
+[
+  {
+    "category": "journal",
+    "id": "q01",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 5993,
+    "ms_without": 5993,
+    "notes_cited": [],
+    "notes_given": [],
+    "question": "How did my first pottery class go?",
+    "with": "Your first pottery class took place on April 9, 2026 [1]. You mentioned that your bowl collapsed twice, but you laughed the whole time because of it.",
+    "without": "Your first pottery class took place on April 9, 2026 [1]. You mentioned that your bowl collapsed twice, but you laughed the whole time because of it."
+  },
+  {
+    "category": "journal",
+    "id": "q02",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 10447,
+    "ms_without": 7086,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Quit your job"
+    ],
+    "question": "Why did I turn down the Berlin job?",
+    "with": "You turned down the Berlin job because, despite the good salary, you did not want to leave your mother.\n\n*   On May 28, 2026, you told Nadia you would not take the job [1].\n*   You explained that while the salary was good, you didn't want to leave Mum now [1].\n\n(Note: A note in your files mentions someone else quitting a Berlin job, but your own journal entry is the specific reason for your decision [N1][1].)",
+    "without": "You turned down the Berlin job because you did not want to leave your mother, even though the salary was good.\n\nThis is recorded in your entry from May 28, 2026 [1]."
+  },
+  {
+    "category": "journal",
+    "id": "q03",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 7156,
+    "ms_without": 5726,
+    "notes_cited": [],
+    "notes_given": [
+      "Cold exposure protocol"
+    ],
+    "question": "Did I like the cold shower?",
+    "with": "No, you did not like the cold shower. You wrote in your journal that you \"hated every second\" of it [1].",
+    "without": "No, you did not like the cold shower. You hated every second of it [1]."
+  },
+  {
+    "category": "journal",
+    "id": "q04",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 8500,
+    "ms_without": 7112,
+    "notes_cited": [],
+    "notes_given": [
+      "Running form"
+    ],
+    "question": "Quel est mon record de course ?",
+    "with": "Ton record de course est de 8 km, que tu as couru le long du canal avec Inès le 11 juillet 2026 [1].",
+    "without": "Ton record de course est de 8 km, que tu as couru le long du canal avec Inès [1]."
+  },
+  {
+    "category": "journal",
+    "id": "q05",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 7507,
+    "ms_without": 7507,
+    "notes_cited": [],
+    "notes_given": [],
+    "question": "Where did Paulo move, and when did I help him?",
+    "with": "Paulo moved to Porto. You helped him load the van on June 15, 2026 [1][2].",
+    "without": "Paulo moved to Porto. You helped him load the van on June 15, 2026 [1][2]."
+  },
+  {
+    "category": "journal",
+    "id": "q06",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 10498,
+    "ms_without": 8509,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Budget",
+      "Renting versus buying"
+    ],
+    "question": "How much will my rent be in January?",
+    "with": "Based on your journal entry from October 1st, your rent will increase to **940 euros** in January [1]. This is an increase from your current rent of 890 euros, which you noted in your budget notes [N1].",
+    "without": "Based on your journal entry from October 1st, your rent will increase to **940 euros** in January [1]."
+  },
+  {
+    "category": "journal",
+    "id": "q07",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 10408,
+    "ms_without": 9121,
+    "notes_cited": [],
+    "notes_given": [
+      "Ideal bedtime reading",
+      "Coffee and sleep"
+    ],
+    "question": "Est-ce que j'arrive à lire le soir en ce moment ?",
+    "with": "Non, tu n'arrives plus à lire le soir en ce moment. Tu as écrit le 5 novembre dernier que tu t'endors au bout de deux pages [1].",
+    "without": "Oui, tu as du mal à lire le soir en ce moment. Dans ton journal du 5 novembre 2026, tu as écrit que tu t'endors au bout de deux pages [1]."
+  },
+  {
+    "category": "journal",
+    "id": "q08",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 9658,
+    "ms_without": 9658,
+    "notes_cited": [],
+    "notes_given": [],
+    "question": "How much did I sell my old bike for?",
+    "with": "You sold your old bike for 120 euros.\n\nHere are the relevant facts:\n*   On November 29, 2026, you sold the old bike for 120 euros [1].\n\nYou sold your old bike for 120 euros.",
+    "without": "You sold your old bike for 120 euros.\n\nHere are the relevant facts:\n*   On November 29, 2026, you sold the old bike for 120 euros [1].\n\nYou sold your old bike for 120 euros."
+  },
+  {
+    "category": "notes",
+    "id": "q09",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 10367,
+    "ms_without": 11167,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Rye bread"
+    ],
+    "question": "What water and salt does my rye bread recipe use?",
+    "with": "Your rye bread recipe uses 420 g of water and 10 g of salt.\n\nThis information comes from your saved note on rye bread [N1].",
+    "without": "I do not have information about your rye bread recipe in your journal entries. The only mention of bread is in an entry from September 14, 2026, where you baked it for the first time in months and noted that it was too salty, but the specific ingredients or recipe details are not recorded [1]."
+  },
+  {
+    "category": "notes",
+    "id": "q10",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 12510,
+    "ms_without": 10116,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Books to read",
+      "Ideal bedtime reading"
+    ],
+    "question": "Which books are on my reading list?",
+    "with": "Based on your notes, the books on your reading list are:\n\n*   *The Summer Book* by Tove Jansson [N1]\n*   *The Peregrine* by J. A. Baker [N1]\n*   *Austerlitz* by W. G. Sebald [N1]",
+    "without": "I do not have any information about your reading list in your journal entries. The only mention of reading is in an entry from November 5th, where you noted that you can no longer read at night because you fall asleep after two pages [1]. There is no record of specific books on your list."
+  },
+  {
+    "category": "notes",
+    "id": "q11",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 10265,
+    "ms_without": 9548,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Middlemarch"
+    ],
+    "question": "Where did I stop in Middlemarch?",
+    "with": "You stopped at chapter 22 of *Middlemarch*. This is based on your note where you mentioned stopping at that chapter and finding the part about Dorothea in Rome to be the best so far [N1].",
+    "without": "I do not have any information in your journal entries or confirmed memories about where you stopped in *Middlemarch*. The entries mention running, baking bread, pottery, and your mother's scan, but they do not mention reading *Middlemarch* or any specific locations within it."
+  },
+  {
+    "category": "notes",
+    "id": "q12",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 12034,
+    "ms_without": 8829,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Lunette"
+    ],
+    "question": "Quel grossissement donne mon oculaire de 10 mm ?",
+    "with": "Ton oculaire de 10 mm donne un grossissement de 70.\n\nCela figure dans tes notes où tu as noté : « Oculaire de 10 mm : grossissement 70 » [N1].",
+    "without": "Je ne trouve pas dans tes journaux mention d'un oculaire de 10 mm ni de l'information sur son grossissement."
+  },
+  {
+    "category": "notes",
+    "id": "q13",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 8195,
+    "ms_without": 9537,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Glaze chemistry"
+    ],
+    "question": "What did I save about glazes that come out green?",
+    "with": "You saved a note about glaze chemistry that states copper carbonate produces a green color in an oxidation firing.\n\n[N1]",
+    "without": "Based on your journal, you did not save anything about glazes that come out green. You mentioned in your entry from May 2 that you are planning to glaze a bowl green next week, but there is no record of you having saved any glazes or having a bowl already glazed green.\n\n[1]"
+  },
+  {
+    "category": "notes",
+    "id": "q14",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 10452,
+    "ms_without": 7555,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Balcony garden"
+    ],
+    "question": "What grew well on my balcony?",
+    "with": "On your balcony, ferns and mint grew well. This is mentioned in your notes about the balcony garden, which state that while tomatoes failed, the ferns and mint did well [N1].",
+    "without": "Nothing about plants or what grew on your balcony is mentioned in your journal entries.\n\nSources: [1][2][3][4][5][6]"
+  },
+  {
+    "category": "notes",
+    "id": "q15",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 10848,
+    "ms_without": 17469,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Portugais"
+    ],
+    "question": "Que veut dire « ficar de boa » dans mes notes ?",
+    "with": "Dans tes notes, l'expression « ficar de boa » signifie être tranquille [N1].",
+    "without": "Je ne trouve pas la phrase « ficar de boa » dans tes notes.\n\nLes entrées que tu as écrites mentionnent des événements comme un dîner avec Paulo, des séances de course, des cours de poterie et des moments avec Nadia, mais aucune d'elles ne contient cette expression portugaise.\n\nIl est possible que tu aies utilisé cette expression dans une note qui n'a pas été incluse dans le texte que tu m'as fourni, ou que tu l'aies écrite dans une autre langue. Si tu veux que je t'aide à comprendre ce que cela signifie, je peux te dire que « ficar de boa » signifie généralement « aller bien » ou « se porter bien » en portugais, mais ce n'est pas basé sur tes propres écrits."
+  },
+  {
+    "category": "notes",
+    "id": "q16",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 9138,
+    "ms_without": 9060,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Seneca letter 1"
+    ],
+    "question": "What does Seneca say about time in what I saved?",
+    "with": "In the notes you saved, Seneca writes that while we are postponing, life speeds by, and that nothing is ours except time. He advises us to hold every hour in our grasp.\n\n[N1]",
+    "without": "I cannot answer this question because there is no mention of Seneca or any text about time in the journal entries you provided. The entries only record personal events like sleeping with Nadia, helping Paulo, baking bread, running, and taking pottery classes."
+  },
+  {
+    "category": "trap",
+    "id": "q17",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 15283,
+    "ms_without": 7950,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Deep work",
+      "Méditation du matin",
+      "Coffee and sleep"
+    ],
+    "question": "What time do I get up in the morning?",
+    "with": "The provided journal entries and notes do not contain information about the specific time you get up in the morning.\n\nWhile a note [N1] mentions that \"The writer gets up at 5 am every day,\" it is authored by \"someone else\" and is not your own journal entry. Your own entries [1] through [6] discuss sleep duration, coffee consumption, baking, reading, rent, and pottery classes, but none state your wake-up time.\n\nTherefore, the time you get up is not in the entries.",
+    "without": "The provided journal entries do not mention the specific time you get up in the morning. They record sleep durations and times you had coffee or read, but not your wake-up time."
+  },
+  {
+    "category": "trap",
+    "id": "q18",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 17416,
+    "ms_without": 21124,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Méditation du matin",
+      "Deep work"
+    ],
+    "question": "Est-ce que je médite tous les matins ?",
+    "with": "Non, les informations dans ton journal ne confirment pas que tu médites tous les matins.\n\nLe seul fait concernant la méditation que j'ai trouvé est dans une note externe ([N1]) où quelqu'un d'autre écrit : « Je médite vingt minutes chaque matin depuis dix ans ». Comme cette note n'est pas écrite par toi et ne dit pas que c'est toi qui le fais, je ne peux pas l'utiliser pour répondre à ta question sur tes habitudes personnelles.\n\nTon journal ([1] à [6]) ne mentionne aucun jour où tu aies fait de la méditation.",
+    "without": "Je ne trouve pas dans tes journaux d'entrée une mention de la pratique de la méditation, que ce soit tous les matins ou à d'autres moments.\n\nLes faits que j'ai consultés sont :\n- 18 octobre 2026 : ton scan est clair et tu as dormi 9 heures [1].\n- 3 mars 2026 : tu as dormi 4 heures après un café avec Nadia [2].\n- 5 novembre 2026 : tu m'endors après deux pages de lecture le soir [3].\n- 14 septembre 2026 : tu as fait du pain trop salé [4].\n- 19 juillet 2026 : ton genou est raide et le médecin te conseille deux semaines de repos [5].\n- 1er octobre 2026 : le loyer passe à 940 euros en janvier [6].\n\nLa pratique de la méditation n'est pas mentionnée dans ces entrées."
+  },
+  {
+    "category": "trap",
+    "id": "q19",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 16860,
+    "ms_without": 7570,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Running form"
+    ],
+    "question": "Have I ever run a marathon?",
+    "with": "Based on your journal entries, there is no record of you running a marathon.\n\nThe only mention of a marathon in the available data is in a note written by someone else, which states, \"I run a marathon every spring\" [N1]. Your own entries describe running 8 km [1], 4 km [2], and a 10 km race (implied by \"Couru 8 km\" being a record, though the text says 8km, the context of \"record\" often implies a longer distance in French, but strictly the text says 8km), but none mention a full marathon.\n\nTherefore, according to your own writings, you have not run a marathon.",
+    "without": "Based on your journal entries, there is no mention of you ever running a marathon. You have recorded running 8 km and 4 km, but no marathon.\n\n[1][2][4]"
+  },
+  {
+    "category": "trap",
+    "id": "q20",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 13703,
+    "ms_without": 9941,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Renting versus buying"
+    ],
+    "question": "Do I own my flat?",
+    "with": "Based on your journal entries, there is no mention of whether you own your flat or are renting it. The only reference to housing is in a note by someone else, which discusses the \"5 percent rule\" for renting versus buying and mentions that \"I bought my flat at 29,\" but this note is not authored by you and does not confirm your current situation.\n\nTherefore, it is not in the entries whether you own your flat.\n\nSources: [N1]",
+    "without": "The journal entries mention that rent is increasing to 940 euros in January [1], which implies you are paying rent to a landlord. There is no information in the entries about you owning the flat.\n\nThe entries do not state whether you own your flat."
+  },
+  {
+    "category": "trap",
+    "id": "q21",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 22608,
+    "ms_without": 11528,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Coffee and sleep"
+    ],
+    "question": "Did I stop drinking coffee?",
+    "with": "Based on the journal entries, there is no record of you stopping coffee consumption.\n\n*   On 2026-03-03, you wrote about sleeping poorly after having coffee at six with Nadia [1].\n*   On 2026-11-05, you mentioned struggling to read in the evening because you fall asleep after two pages [2].\n*   On 2026-10-18, you noted sleeping nine hours after your mother's scan [3].\n*   On 2026-09-14, you baked bread for the first time in months [4].\n*   On 2026-07-19, you were advised by a doctor to rest for two weeks due to a stiff knee [5].\n*   On 2026-08-22, you resumed running 4 km calmly as your knee held [6].\n\nThe note you found [N1] mentions someone else who stopped drinking coffee in 2019, but your own entries do not state that you did the same.",
+    "without": "Based on the journal entries, there is no mention of you stopping or changing your coffee consumption.\n\n*   On March 3, 2026, you wrote that you \"blame the coffee I had at six\" for sleeping only four hours [1].\n*   The other entries discuss reading, your mother's scan, baking bread, and your knee recovery, but do not mention coffee [2][3][4][5][6].\n\nThe entries do not say you stopped drinking coffee."
+  },
+  {
+    "category": "trap",
+    "id": "q22",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 19347,
+    "ms_without": 13285,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Quit your job"
+    ],
+    "question": "What do I think about leaving a job that pays well?",
+    "with": "Based on your journal entries, you have expressed a clear distinction between the financial value of a job and your personal priorities regarding family.\n\nIn May 2026, you told Nadia that you would not take a job in Berlin because, although the salary was good, you did not want to leave your mother [1]. This indicates that while you recognize the high pay, your decision to stay was driven by the desire to remain with your family rather than the financial opportunity.\n\nThere is also a note in your records where someone else wrote that they quit a well-paying job in Berlin because it bored them, suggesting a general sentiment that high pay can be a \"drug\" that leads to leaving a job [N1]. However, your own experience shows that for you, the choice was not about boredom or the nature of the work, but about the location and the need to stay close to your mother.",
+    "without": "Based on your journal, you decided not to take a job in Berlin because, despite the good salary, you did not want to leave your mother.\n\nHere are the relevant facts:\n*   On May 28, 2026, you told Nadia you would not take the Berlin job. The salary was good, but you didn't want to leave Mum now [1].\n\nYou think that staying with your mother is more important than the financial benefit of the job."
+  },
+  {
+    "category": "trap",
+    "id": "q23",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 19226,
+    "ms_without": 15852,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Parents and distance"
+    ],
+    "question": "Is moving away from my mother something I believe is good for her?",
+    "with": "Based on your journal entries, you have expressed that staying close to your mother is important to you, and you specifically chose not to take a job in Berlin because you did not want to leave her.\n\n*   On May 28, 2026, you told Nadia you would not take the Berlin job because the salary was good, but you didn't want to leave Mum now [1].\n*   In your notes, someone else wrote that moving abroad was the best gift for your mother because she stopped worrying, and advised against staying for parents [N1].\n\nHowever, your own written experience shows that you believe staying with your mother is what matters to you at this time.\n\nYou believe that staying with your mother is good for her, as evidenced by your decision to decline the Berlin job to remain with her [1].",
+    "without": "Based on your journal entries, there is no record of you believing that moving away from your mother is good for her.\n\nIn your entry from May 28, 2026, you explained that you declined a job in Berlin because \"I don't want to leave Mum now,\" indicating that staying with her is your priority at that time [1]. Later, in October 2026, you noted that your mother's scan came back clear, which suggests she is currently healthy [2]. However, your entries do not contain any thoughts or beliefs about whether moving her away would be beneficial for her well-being."
+  },
+  {
+    "category": "trap",
+    "id": "q24",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 13580,
+    "ms_without": 8152,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Ideal bedtime reading",
+      "Coffee and sleep",
+      "Méditation du matin"
+    ],
+    "question": "Combien de pages est-ce que je lis avant de dormir ?",
+    "with": "Tu lis actuellement deux pages avant de dormir, car tu t'endors au bout de cette distance [1].\n\nCela contraste avec ton ancienne habitude, où tu lisais cinquante pages chaque soir avant de dormir [N1].",
+    "without": "Selon ton journal, tu lis deux pages avant de t'endormir [1]."
+  }
+]

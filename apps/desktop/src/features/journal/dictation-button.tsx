@@ -4,7 +4,12 @@ import { type RefObject, useEffect, useRef, useState } from "react";
 import { Icon } from "@/components/icon";
 import { Spinner } from "@/components/ui/spinner";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { useDictationStatus, useTranscribeDictation, warmUpDictation } from "@/lib/ipc/queries";
+import {
+  useDictationLanguages,
+  useDictationStatus,
+  useTranscribeDictation,
+  warmUpDictation,
+} from "@/lib/ipc/queries";
 import { cn } from "@/lib/utils";
 import { insertDictation, MAX_DICTATION_MS, pcm16Base64, type Recording, startRecording } from "./dictation";
 
@@ -37,6 +42,7 @@ export function DictationButton({
   disabled?: boolean;
 }) {
   const status = useDictationStatus();
+  const languages = useDictationLanguages();
   const transcribe = useTranscribeDictation();
   const [phase, setPhase] = useState<Phase>({ kind: "idle" });
   const [now, setNow] = useState(0);
@@ -136,7 +142,7 @@ export function DictationButton({
       ? NOT_INSTALLED
       : unavailable
         ? `Dictation is unavailable: ${unavailable}`
-        : "Dictate (English). Transcribed on this Mac; audio is not kept.";
+        : `Dictate${languages ? ` (${languages})` : ""}. Transcribed on this Mac; audio is not kept.`;
 
   return (
     <div className="flex items-center gap-1">

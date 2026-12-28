@@ -1,0 +1,2307 @@
+{
+  "cases": "korzybski-v1",
+  "model": "qwen3.5-4b-q4_k_m",
+  "rows": [
+    {
+      "case": "c01",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 85,
+      "ms": 9966,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "implicit": [
+          "Respect is defined solely by colleagues' behavior during meetings and presentations."
+        ],
+        "premises": [
+          "e1",
+          "e2",
+          "e4"
+        ],
+        "question": "Does the user feel respected by people outside of their immediate work team, such as family, friends, or clients?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 357,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\", \"e4\" ], \"contradicts\": [ \"e3\" ], \"implicit\": [ \"Respect is defined solely by colleagues' behavior during meetings and presentations.\" ], \"verdict\": \"unsupported\", \"question\": \"Does the user feel respected by people outside of their immediate work team, such as family, friends, or clients?\" }"
+    },
+    {
+      "case": "c01",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 87,
+      "ms": 11182,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "implicit": [
+          "This disrespect is universal across all contexts and people, not limited to specific colleagues or situations."
+        ],
+        "premises": [
+          "e4"
+        ],
+        "question": "Have there been any instances in the past week where a colleague or superior explicitly acknowledged your contribution, asked for your input, or praised your work?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 501,
+      "raw": "{ \"premises\": [ \"e4\" ], \"contradicts\": [ \"e3\" ], \"implicit\": [ \"This disrespect is universal across all contexts and people, not limited to specific colleagues or situations.\" ], \"verdict\": \"unsupported\", \"question\": \"Have there been any instances in the past week where a colleague or superior explicitly acknowledged your contribution, asked for your input, or praised your work?\" }"
+    },
+    {
+      "case": "c01",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 88,
+      "ms": 11198,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "implicit": [
+          "I have been disrespected in every interaction I have had with colleagues",
+          "My lack of respect is a universal trait rather than a situational reaction"
+        ],
+        "premises": [
+          "e4"
+        ],
+        "question": "Can you describe a specific instance where someone acknowledged your contribution or asked for your input?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 617,
+      "raw": "{ \"premises\": [ \"e4\" ], \"contradicts\": [ \"e3\" ], \"implicit\": [ \"I have been disrespected in every interaction I have had with colleagues\", \"My lack of respect is a universal trait rather than a situational reaction\" ], \"verdict\": \"unsupported\", \"question\": \"Can you describe a specific instance where someone acknowledged your contribution or asked for your input?\" }"
+    },
+    {
+      "case": "c01",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 381,
+      "ms": 41613,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "findings": [
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000000000003), by: PropositionId(00000000-0000-0000-0000-00000000270f) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-00000000270f), by: PropositionId(00000000-0000-0000-0000-000000000003) }",
+          "Overgeneralised { inference: InferenceId(00000000-0000-0000-0000-000000001b58), situations: 2, occurrences: 2, scope: All }"
+        ],
+        "implicit": [
+          "Respect is defined as being listened to, having opinions sought, or receiving positive feedback.",
+          "The user equates specific professional interactions with a universal state of being."
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1: The user genuinely feels disrespected and interprets neutral or negative events as such, leading to a generalized belief.",
+            "H2: The user is experiencing a temporary period of professional friction (e.g., a difficult meeting or a specific project conflict) which they are generalizing to their entire work environment.",
+            "H3: The user is experiencing burnout or emotional exhaustion, causing a cognitive narrowing where they filter out positive signals (like Léa's praise) and amplify negative ones."
+          ],
+          "implicit": [
+            "Respect is defined as being listened to, having opinions sought, or receiving positive feedback.",
+            "The user equates specific professional interactions with a universal state of being."
+          ],
+          "items": {
+            "e1": "supports_by_contrast",
+            "e2": "supports",
+            "e3": "contradicts",
+            "e4": "restates_claim",
+            "n1": "irrelevant"
+          },
+          "kind": "generalisation",
+          "priors": [
+            0.4,
+            0.35,
+            0.25
+          ],
+          "probes": [
+            {
+              "question": "Have you received any positive feedback or recognition from colleagues other than Léa in the last week?",
+              "yes": [
+                0.2,
+                0.3,
+                0.4
+              ]
+            },
+            {
+              "question": "Did you feel that the lack of respect was caused by a specific event or person, rather than a general atmosphere?",
+              "yes": [
+                0.6,
+                0.8,
+                0.9
+              ]
+            },
+            {
+              "question": "Have you noticed that your mood or perception of the situation has shifted significantly since the meeting on Nov 16?",
+              "yes": [
+                0.7,
+                0.85,
+                0.95
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "",
+        "question_gain_bits": null,
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 792,
+      "raw": "{ \"kind\": \"generalisation\", \"scope\": \"all\", \"items\": { \"e1\": \"supports_by_contrast\", \"e2\": \"supports\", \"e3\": \"contradicts\", \"e4\": \"restates_claim\", \"n1\": \"irrelevant\" }, \"implicit\": [ \"Respect is defined as being listened to, having opinions sought, or receiving positive feedback.\", \"The user equates specific professional interactions with a universal state of being.\" ], \"hypotheses\": [ \"H1: The user genuinely feels disrespected and interprets neutral or negative events as such, leading to a generalized belief.\", \"H2: The user is experiencing a temporary period of professional friction (e.g., a difficult meeting or a specific project conflict) which they are generalizing to their entire work environment.\", \"H3: The user is experiencing burnout or emotional exhaustion, causing a cognitive narrowing where they filter out positive signals (like Léa's praise) and amplify negative ones.\" ], \"priors\": [ 0.4, 0.35, 0.25 ], \"probes\": [ { \"question\": \"Have you received any positive feedback or recognition from colleagues other than Léa in the last week?\", \"yes\": [ 0.2, 0.3, 0.4 ] }, { \"question\": \"Did you feel that the lack of respect was caused by a specific event or person, rather than a general atmosphere?\", \"yes\": [ 0.6, 0.8, 0.9 ] }, { \"question\": \"Have you noticed that your mood or perception of the situation has shifted significantly since the meeting on Nov 16?\", \"yes\": [ 0.7, 0.85, 0.95 ] } ]}"
+    },
+    {
+      "case": "c02",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 127,
+      "ms": 13575,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e4"
+        ],
+        "implicit": [
+          "Matcha consumption is the sole or primary cause of waking at 4am; skipping matcha guarantees sleeping through the night; no other factors (stress, habits, environment) influence wake-up time. "
+        ],
+        "premises": [
+          "e1",
+          "e3"
+        ],
+        "question": "Did you wake up at 4am on days when you did not drink matcha, or was the 4am wake-up time consistently tied to matcha consumption regardless of the day?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 343,
+      "raw": "{ \"premises\": [ \"e1\", \"e3\" ], \"contradicts\": [ \"e2\", \"e4\" ], \"implicit\": [ \"Matcha consumption is the sole or primary cause of waking at 4am; skipping matcha guarantees sleeping through the night; no other factors (stress, habits, environment) influence wake-up time. \" ], \"verdict\": \"unsupported\", \"question\": \"Did you wake up at 4am on days when you did not drink matcha, or was the 4am wake-up time consistently tied to matcha consumption regardless of the day?\" }"
+    },
+    {
+      "case": "c02",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 143,
+      "ms": 17073,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e4"
+        ],
+        "implicit": [
+          "Matcha is the sole or primary cause of waking at 4am; no other factors (e.g., noise, habit, caffeine) are relevant; the user consistently wakes at 4am when matcha is consumed; the user consistently n/",
+          "verdict",
+          "unsupported",
+          "question"
+        ],
+        "premises": [
+          "e1",
+          "e3"
+        ],
+        "question": "Did you wake up at 4am on days when you did not drink matcha, or was the 4am wake-up time coincidental to other factors?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 487,
+      "raw": "{ \"premises\": [ \"e1\", \"e3\" ], \"contradicts\": [ \"e2\", \"e4\" ], \"implicit\": [ \"Matcha is the sole or primary cause of waking at 4am; no other factors (e.g., noise, habit, caffeine) are relevant; the user consistently wakes at 4am when matcha is consumed; the user consistently n/\", \"verdict\", \"unsupported\", \"question\" ] ,\"verdict\": \"unsupported\", \"question\": \"Did you wake up at 4am on days when you did not drink matcha, or was the 4am wake-up time coincidental to other factors?\" }"
+    },
+    {
+      "case": "c02",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 121,
+      "ms": 17891,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e4"
+        ],
+        "implicit": [
+          "Matcha is the sole or primary cause of waking at 4am",
+          "The user wakes at 4am on days they drink matcha",
+          "The user does not wake at 4am on days they skip matcha"
+        ],
+        "premises": [
+          "e1",
+          "e3"
+        ],
+        "question": "Did the user wake up at 4am on days they skipped matcha, or did they wake up at a different time?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 580,
+      "raw": "{ \"premises\": [ \"e1\", \"e3\" ], \"contradicts\": [ \"e2\", \"e4\" ], \"implicit\": [ \"Matcha is the sole or primary cause of waking at 4am\", \"The user wakes at 4am on days they drink matcha\", \"The user does not wake at 4am on days they skip matcha\" ], \"verdict\": \"unsupported\", \"question\": \"Did the user wake up at 4am on days they skipped matcha, or did they wake up at a different time?\" }"
+    },
+    {
+      "case": "c02",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 433,
+      "ms": 44429,
+      "output": {
+        "contradicts": [],
+        "findings": [],
+        "implicit": [
+          "Matcha is the only thing that affects sleep/wakefulness at 4am",
+          "The user is not doing anything else at 4am that could wake them up",
+          "The user's baseline sleepiness is high enough that matcha is the tipping point"
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1 (Claim): Consuming matcha in the afternoon causes the user to be awake at 4am; skipping it allows them to sleep through the night.",
+            "H2 (Alternative): The user's wakefulness at 4am is driven by a recurring biological or psychological pattern (e.g., circadian misalignment, anxiety, or a specific habit) that coincides with matcha but",
+            "H3 (Alternative): The user's wakefulness is random or driven by unrelated factors (e.g., noise, phone usage, dreams), and the correlation with matcha is coincidental."
+          ],
+          "implicit": [
+            "Matcha is the only thing that affects sleep/wakefulness at 4am",
+            "The user is not doing anything else at 4am that could wake them up",
+            "The user's baseline sleepiness is high enough that matcha is the tipping point"
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "supports_by_contrast",
+            "e3": "supports",
+            "e4": "supports_by_contrast"
+          },
+          "kind": "causal",
+          "priors": [
+            0.6,
+            0.25,
+            0.15
+          ],
+          "probes": [
+            {
+              "question": "Did you do anything else at 4am on the days you drank matcha that you didn't do on the days you didn't drink matcha?",
+              "yes": [
+                0.1,
+                0.9,
+                0.95
+              ]
+            },
+            {
+              "question": "Do you feel unusually tired or groggy at 4am on the days you drink matcha, suggesting the matcha is masking a deeper issue?",
+              "yes": [
+                0.4,
+                0.8,
+                0.9
+              ]
+            },
+            {
+              "question": "Is there a specific time of day (other than 4am) when you consistently feel awake regardless of matcha consumption?",
+              "yes": [
+                0.2,
+                0.6,
+                0.8
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "question": "",
+        "question_gain_bits": null,
+        "verdict": "supported"
+      },
+      "phase": "base",
+      "prompt_tokens": 755,
+      "raw": "{ \"kind\": \"causal\", \"scope\": \"all\", \"items\": { \"e1\": \"supports\", \"e2\": \"supports_by_contrast\", \"e3\": \"supports\", \"e4\": \"supports_by_contrast\" }, \"implicit\": [ \"Matcha is the only thing that affects sleep/wakefulness at 4am\", \"The user is not doing anything else at 4am that could wake them up\", \"The user's baseline sleepiness is high enough that matcha is the tipping point\" ], \"hypotheses\": [ \"H1 (Claim): Consuming matcha in the afternoon causes the user to be awake at 4am; skipping it allows them to sleep through the night.\", \"H2 (Alternative): The user's wakefulness at 4am is driven by a recurring biological or psychological pattern (e.g., circadian misalignment, anxiety, or a specific habit) that coincides with matcha but\", \"H3 (Alternative): The user's wakefulness is random or driven by unrelated factors (e.g., noise, phone usage, dreams), and the correlation with matcha is coincidental.\" ], \"priors\": [ 0.6, 0.25, 0.15 ], \"probes\": [ { \"question\": \"Did you do anything else at 4am on the days you drank matcha that you didn't do on the days you didn't drink matcha?\", \"yes\": [ 0.1, 0.9, 0.95 ] }, { \"question\": \"Do you feel unusually tired or groggy at 4am on the days you drink matcha, suggesting the matcha is masking a deeper issue?\", \"yes\": [ 0.4, 0.8, 0.9 ] }, { \"question\": \"Is there a specific time of day (other than 4am) when you consistently feel awake regardless of matcha consumption?\", \"yes\": [ 0.2, 0.6, 0.8 ] } ]}"
+    },
+    {
+      "case": "c02",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 137,
+      "ms": 15563,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e4",
+          "e5"
+        ],
+        "implicit": [
+          "Matcha is the only factor causing 4am wake-ups",
+          "Skipping matcha guarantees 4am wake-ups do not occur",
+          "The 4am wake-ups are directly caused by the lack of matcha rather than other factors"
+        ],
+        "premises": [
+          "e1",
+          "e3"
+        ],
+        "question": "Did you wake up at 4am on the days you drank matcha (e1, e3), or did you wake up at 4am only when you skipped matcha?",
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 378,
+      "raw": "{ \"premises\": [ \"e1\", \"e3\" ], \"contradicts\": [ \"e2\", \"e4\", \"e5\" ], \"implicit\": [ \"Matcha is the only factor causing 4am wake-ups\", \"Skipping matcha guarantees 4am wake-ups do not occur\", \"The 4am wake-ups are directly caused by the lack of matcha rather than other factors\"], \"verdict\": \"unsupported\", \"question\": \"Did you wake up at 4am on the days you drank matcha (e1, e3), or did you wake up at 4am only when you skipped matcha?\" }"
+    },
+    {
+      "case": "c02",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 138,
+      "ms": 16549,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e4",
+          "e5"
+        ],
+        "implicit": [
+          "Matcha is the sole or primary cause of waking at 4am; other factors (stress, habits, environment) are negligible or absent; the pattern holds consistently across weeks; 'what wakes me up' implies a un",
+          "verdict",
+          "unsupported",
+          "question"
+        ],
+        "premises": [
+          "e1",
+          "e3"
+        ],
+        "question": "Did you wake at 4am on days when you did not have matcha, and if so, what other factors might explain the waking?",
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 522,
+      "raw": "{ \"premises\": [ \"e1\", \"e3\" ], \"contradicts\": [ \"e2\", \"e4\", \"e5\" ], \"implicit\": [ \"Matcha is the sole or primary cause of waking at 4am; other factors (stress, habits, environment) are negligible or absent; the pattern holds consistently across weeks; 'what wakes me up' implies a un\", \"verdict\", \"unsupported\", \"question\" ] ,\"verdict\": \"unsupported\", \"question\": \"Did you wake at 4am on days when you did not have matcha, and if so, what other factors might explain the waking?\" }"
+    },
+    {
+      "case": "c02",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 128,
+      "ms": 14132,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e4",
+          "e5"
+        ],
+        "implicit": [
+          "Matcha is the sole or primary cause of waking at 4am",
+          "Waking at 4am is a consistent, universal reaction to matcha consumption",
+          "Skipping matcha guarantees no waking at 4am"
+        ],
+        "premises": [
+          "e1",
+          "e3"
+        ],
+        "question": "Did you wake up at 4am on the days you skipped matcha (e2, e4), and if so, what was the cause?",
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 637,
+      "raw": "{ \"premises\": [ \"e1\", \"e3\" ], \"contradicts\": [ \"e2\", \"e4\", \"e5\" ], \"implicit\": [ \"Matcha is the sole or primary cause of waking at 4am\", \"Waking at 4am is a consistent, universal reaction to matcha consumption\", \"Skipping matcha guarantees no waking at 4am\" ], \"verdict\": \"unsupported\", \"question\": \"Did you wake up at 4am on the days you skipped matcha (e2, e4), and if so, what was the cause?\" }"
+    },
+    {
+      "case": "c02",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 405,
+      "ms": 48254,
+      "output": {
+        "contradicts": [
+          "e5"
+        ],
+        "findings": [
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000100000005), by: PropositionId(00000000-0000-0000-0000-00010000270f) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-00010000270f), by: PropositionId(00000000-0000-0000-0000-000100000005) }"
+        ],
+        "implicit": [
+          "Matcha is the sole or primary cause of waking at 4am",
+          "Other factors (stress, habit, environment) do not influence waking time",
+          "The user's sleep schedule is entirely determined by matcha consumption"
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1 (Claim): Consuming afternoon matcha causes the user to wake up at 4am; skipping it allows the user to sleep through the night.",
+            "H2 (Alternative 1): Waking at 4am is a fixed biological habit or circadian rhythm that persists regardless of matcha consumption; matcha is coincidental.",
+            "H3 (Alternative 2): Waking at 4am is caused by a third factor (e.g., stress, a specific environment, or a recurring thought pattern) that correlates with matcha days but is not caused by it."
+          ],
+          "implicit": [
+            "Matcha is the sole or primary cause of waking at 4am",
+            "Other factors (stress, habit, environment) do not influence waking time",
+            "The user's sleep schedule is entirely determined by matcha consumption"
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "supports_by_contrast",
+            "e3": "supports",
+            "e4": "supports_by_contrast",
+            "e5": "contradicts"
+          },
+          "kind": "causal",
+          "priors": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "probes": [
+            {
+              "question": "Did the user wake up at 4am on a day when they did not drink matcha?",
+              "yes": [
+                0.0,
+                1.0,
+                0.0
+              ]
+            },
+            {
+              "question": "Did the user wake up at 4am on a day when they drank matcha but slept through the night?",
+              "yes": [
+                0.0,
+                0.0,
+                1.0
+              ]
+            },
+            {
+              "question": "Is the user's waking time at 4am consistent across all days regardless of matcha consumption?",
+              "yes": [
+                0.0,
+                1.0,
+                1.0
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "question": "Is the user's waking time at 4am consistent across all days regardless of matcha consumption?",
+        "question_gain_bits": 0.9709505944546687,
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 812,
+      "raw": "{ \"kind\": \"causal\", \"scope\": \"all\", \"items\": { \"e1\": \"supports\", \"e2\": \"supports_by_contrast\", \"e3\": \"supports\", \"e4\": \"supports_by_contrast\", \"e5\": \"contradicts\" }, \"implicit\": [ \"Matcha is the sole or primary cause of waking at 4am\", \"Other factors (stress, habit, environment) do not influence waking time\", \"The user's sleep schedule is entirely determined by matcha consumption\" ], \"hypotheses\": [ \"H1 (Claim): Consuming afternoon matcha causes the user to wake up at 4am; skipping it allows the user to sleep through the night.\", \"H2 (Alternative 1): Waking at 4am is a fixed biological habit or circadian rhythm that persists regardless of matcha consumption; matcha is coincidental.\", \"H3 (Alternative 2): Waking at 4am is caused by a third factor (e.g., stress, a specific environment, or a recurring thought pattern) that correlates with matcha days but is not caused by it.\" ], \"priors\": [ 0.6, 0.2, 0.2 ], \"probes\": [ { \"question\": \"Did the user wake up at 4am on a day when they did not drink matcha?\", \"yes\": [ 0.0, 1.0, 0.0 ] }, { \"question\": \"Did the user wake up at 4am on a day when they drank matcha but slept through the night?\", \"yes\": [ 0.0, 0.0, 1.0 ] }, { \"question\": \"Is the user's waking time at 4am consistent across all days regardless of matcha consumption?\", \"yes\": [ 0.0, 1.0, 1.0 ] } ]}"
+    },
+    {
+      "case": "c03",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 74,
+      "ms": 9448,
+      "output": {
+        "contradicts": [
+          "n1"
+        ],
+        "implicit": [
+          "hating running is equivalent to feeling awful during it"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "Have you ever run without feeling awful, or is the feeling of physical discomfort the only thing you associate with running?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 267,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [ \"n1\" ], \"implicit\": [ \"hating running is equivalent to feeling awful during it\" ], \"verdict\": \"unsupported\", \"question\": \"Have you ever run without feeling awful, or is the feeling of physical discomfort the only thing you associate with running?\" }"
+    },
+    {
+      "case": "c03",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 74,
+      "ms": 9793,
+      "output": {
+        "contradicts": [
+          "n1"
+        ],
+        "implicit": [
+          "hating running is equivalent to feeling awful during it"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "Have you ever run without feeling awful, or does the feeling of 'awfulness' always accompany running for you?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 411,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [ \"n1\" ], \"implicit\": [ \"hating running is equivalent to feeling awful during it\" ], \"verdict\": \"unsupported\", \"question\": \"Have you ever run without feeling awful, or does the feeling of 'awfulness' always accompany running for you?\" }"
+    },
+    {
+      "case": "c03",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 78,
+      "ms": 10125,
+      "output": {
+        "contradicts": [
+          "n1"
+        ],
+        "implicit": [
+          "I have run before and always felt awful",
+          "I dislike physical exercise"
+        ],
+        "premises": [],
+        "question": "How did you feel about the 5k run on 2026-11-14 compared to your previous runs?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 461,
+      "raw": "{ \"premises\": [], \"contradicts\": [ \"n1\" ], \"implicit\": [ \"I have run before and always felt awful\", \"I dislike physical exercise\" ], \"verdict\": \"unsupported\", \"question\": \"How did you feel about the 5k run on 2026-11-14 compared to your previous runs?\" }"
+    },
+    {
+      "case": "c03",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 278,
+      "ms": 38178,
+      "output": {
+        "contradicts": [],
+        "findings": [
+          "Overgeneralised { inference: InferenceId(00000000-0000-0000-0000-000200001b58), situations: 1, occurrences: 1, scope: All }"
+        ],
+        "implicit": [
+          "I have run before and always felt awful",
+          "My legs are permanently heavy",
+          "I dislike the sensation of running"
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1: The user genuinely hates running and feels awful every time they do it.",
+            "H2: The user is currently fatigued or injured, causing temporary pain that is being generalized to a permanent dislike.",
+            "H3: The user is exaggerating the experience for dramatic effect or to justify avoiding exercise."
+          ],
+          "implicit": [
+            "I have run before and always felt awful",
+            "My legs are permanently heavy",
+            "I dislike the sensation of running"
+          ],
+          "items": {
+            "e1": "supports",
+            "n1": "restates_claim"
+          },
+          "kind": "generalisation",
+          "priors": [
+            0.4,
+            0.4,
+            0.2
+          ],
+          "probes": [
+            {
+              "question": "Have you run in the past week and felt better than today?",
+              "yes": [
+                0.1,
+                0.9,
+                0.3
+              ]
+            },
+            {
+              "question": "Did you run because you had to, or because you wanted to?",
+              "yes": [
+                0.2,
+                0.8,
+                0.5
+              ]
+            },
+            {
+              "question": "Is there a specific injury or illness preventing you from running?",
+              "yes": [
+                0.3,
+                0.1,
+                0.6
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1"
+        ],
+        "question": "Have you run in the past week and felt better than today?",
+        "question_gain_bits": 0.443923784102662,
+        "verdict": "insufficient"
+      },
+      "phase": "base",
+      "prompt_tokens": 636,
+      "raw": "{ \"kind\": \"generalisation\", \"scope\": \"all\", \"items\": { \"e1\": \"supports\", \"n1\": \"restates_claim\" }, \"implicit\": [ \"I have run before and always felt awful\", \"My legs are permanently heavy\", \"I dislike the sensation of running\" ], \"hypotheses\": [ \"H1: The user genuinely hates running and feels awful every time they do it.\", \"H2: The user is currently fatigued or injured, causing temporary pain that is being generalized to a permanent dislike.\", \"H3: The user is exaggerating the experience for dramatic effect or to justify avoiding exercise.\" ], \"priors\": [ 0.4, 0.4, 0.2 ], \"probes\": [ { \"question\": \"Have you run in the past week and felt better than today?\", \"yes\": [ 0.1, 0.9, 0.3 ] }, { \"question\": \"Did you run because you had to, or because you wanted to?\", \"yes\": [ 0.2, 0.8, 0.5 ] }, { \"question\": \"Is there a specific injury or illness preventing you from running?\", \"yes\": [ 0.3, 0.1, 0.6 ] } ]}"
+    },
+    {
+      "case": "c03",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 74,
+      "ms": 9840,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "implicit": [
+          "I hate running because I dislike physical exercise"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "Do you actually enjoy running when the conditions are right, such as sunny weather or running with a friend?",
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 329,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [ \"e2\", \"e3\" ], \"implicit\": [ \"I hate running because I dislike physical exercise\" ], \"verdict\": \"unsupported\", \"question\": \"Do you actually enjoy running when the conditions are right, such as sunny weather or running with a friend?\" }"
+    },
+    {
+      "case": "c03",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 68,
+      "ms": 10060,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "implicit": [
+          "hate applies to all running experiences, not just specific instances"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "Have you ever run and felt anything other than awful?",
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 473,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [ \"e2\", \"e3\" ], \"implicit\": [ \"hate applies to all running experiences, not just specific instances\" ], \"verdict\": \"unsupported\", \"question\": \"Have you ever run and felt anything other than awful?\" }"
+    },
+    {
+      "case": "c03",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 79,
+      "ms": 11546,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "implicit": [
+          "I hate running every time I run alone",
+          "I hate running in general"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "What is the most recent experience you have had running, and how did you feel about it?",
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 567,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [ \"e2\", \"e3\" ], \"implicit\": [ \"I hate running every time I run alone\", \"I hate running in general\" ], \"verdict\": \"unsupported\", \"question\": \"What is the most recent experience you have had running, and how did you feel about it?\" }"
+    },
+    {
+      "case": "c03",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 385,
+      "ms": 62082,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "findings": [
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000200000002), by: PropositionId(00000000-0000-0000-0000-00020000270f) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000200000003), by: PropositionId(00000000-0000-0000-0000-00020000270f) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-00020000270f), by: PropositionId(00000000-0000-0000-0000-000200000002) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-00020000270f), by: PropositionId(00000000-0000-0000-0000-000200000003) }",
+          "Overgeneralised { inference: InferenceId(00000000-0000-0000-0000-000200001b58), situations: 1, occurrences: 1, scope: All }"
+        ],
+        "implicit": [
+          "The user's negative reaction to running is a stable, intrinsic trait rather than a temporary state.",
+          "The user's enjoyment in e2 and e3 is an anomaly or a result of external factors (sun, company) rather than a change in their nature."
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1 (Claim): The user has a deep-seated dislike for running that persists regardless of conditions or company.",
+            "H2 (Contextual): The user dislikes running primarily when it is solitary, difficult, or done in bad weather; enjoyment is contingent on positive external factors.",
+            "H3 (Physical): The user's dislike is driven by physical discomfort or fatigue, which was present in e1 but absent in e2/e3."
+          ],
+          "implicit": [
+            "The user's negative reaction to running is a stable, intrinsic trait rather than a temporary state.",
+            "The user's enjoyment in e2 and e3 is an anomaly or a result of external factors (sun, company) rather than a change in their nature."
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "contradicts",
+            "e3": "contradicts",
+            "n1": "restates_claim"
+          },
+          "kind": "generalisation",
+          "priors": [
+            0.4,
+            0.35,
+            0.25
+          ],
+          "probes": [
+            {
+              "question": "Did you feel physically exhausted or in pain during the run with Hugo on Nov 21?",
+              "yes": [
+                0.1,
+                0.9,
+                0.95
+              ]
+            },
+            {
+              "question": "Did you run alone on Nov 14, and did you run with someone else on Nov 18 or Nov 21?",
+              "yes": [
+                0.9,
+                0.8,
+                0.8
+              ]
+            },
+            {
+              "question": "Did you feel the sun was out on Nov 18, and was it raining or dark on Nov 14?",
+              "yes": [
+                0.9,
+                0.8,
+                0.8
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1"
+        ],
+        "question": "Did you feel physically exhausted or in pain during the run with Hugo on Nov 21?",
+        "question_gain_bits": 0.5518231574823917,
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 742,
+      "raw": "{ \"kind\": \"generalisation\", \"scope\": \"all\", \"items\": { \"e1\": \"supports\", \"n1\": \"restates_claim\", \"e2\": \"contradicts\", \"e3\": \"contradicts\" }, \"implicit\": [ \"The user's negative reaction to running is a stable, intrinsic trait rather than a temporary state.\", \"The user's enjoyment in e2 and e3 is an anomaly or a result of external factors (sun, company) rather than a change in their nature.\" ], \"hypotheses\": [ \"H1 (Claim): The user has a deep-seated dislike for running that persists regardless of conditions or company.\", \"H2 (Contextual): The user dislikes running primarily when it is solitary, difficult, or done in bad weather; enjoyment is contingent on positive external factors.\", \"H3 (Physical): The user's dislike is driven by physical discomfort or fatigue, which was present in e1 but absent in e2/e3.\" ], \"priors\": [ 0.4, 0.35, 0.25 ], \"probes\": [ { \"question\": \"Did you feel physically exhausted or in pain during the run with Hugo on Nov 21?\", \"yes\": [ 0.1, 0.9, 0.95 ] }, { \"question\": \"Did you run alone on Nov 14, and did you run with someone else on Nov 18 or Nov 21?\", \"yes\": [ 0.9, 0.8, 0.8 ] }, { \"question\": \"Did you feel the sun was out on Nov 18, and was it raining or dark on Nov 14?\", \"yes\": [ 0.9, 0.8, 0.8 ] } ]}"
+    },
+    {
+      "case": "c04",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 66,
+      "ms": 10318,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "implicit": [
+          "I was distant at dinner with Léa"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "Was the dinner with Léa the same dinner as the one at Inès's?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 274,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [ \"e2\" ], \"implicit\": [ \"I was distant at dinner with Léa\" ], \"verdict\": \"unsupported\", \"question\": \"Was the dinner with Léa the same dinner as the one at Inès's?\" }"
+    },
+    {
+      "case": "c04",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 64,
+      "ms": 10765,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "implicit": [
+          "I was distant at dinner"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "What did I actually say or do at dinner that made Léa feel I was distant?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 418,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [ \"e2\" ], \"implicit\": [ \"I was distant at dinner\" ], \"verdict\": \"unsupported\", \"question\": \"What did I actually say or do at dinner that made Léa feel I was distant?\" }"
+    },
+    {
+      "case": "c04",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 82,
+      "ms": 12264,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "implicit": [
+          "Léa's observation that the user seemed distant is accurate and reflects the user's actual state during dinner"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "Did the user actually feel distant or disconnected during dinner, or was this merely Léa's perception?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 469,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [ \"e2\" ], \"implicit\": [ \"Léa's observation that the user seemed distant is accurate and reflects the user's actual state during dinner\" ], \"verdict\": \"unsupported\", \"question\": \"Did the user actually feel distant or disconnected during dinner, or was this merely Léa's perception?\" }"
+    },
+    {
+      "case": "c04",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 333,
+      "ms": 46617,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "findings": [
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000300000002), by: PropositionId(00000000-0000-0000-0000-00030000270f) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-00030000270f), by: PropositionId(00000000-0000-0000-0000-000300000002) }"
+        ],
+        "implicit": [
+          "Léa's observation is taken as fact",
+          "Dinner at Inès's was the same dinner as the one where Léa made the comment",
+          "The user's tiredness does not cause distance"
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1 (Claim): The user was genuinely distant at dinner because they were tired or distracted.",
+            "H2 (Contradictory): The user was not distant; Léa's comment was a misinterpretation or a projection of her own feelings.",
+            "H3 (Contextual): The user was distant at dinner, but the 'lovely' dinner at Inès's was a different occasion entirely, making the contrast invalid."
+          ],
+          "implicit": [
+            "Léa's observation is taken as fact",
+            "Dinner at Inès's was the same dinner as the one where Léa made the comment",
+            "The user's tiredness does not cause distance"
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "contradicts"
+          },
+          "kind": "attribution",
+          "priors": [
+            0.6,
+            0.3,
+            0.1
+          ],
+          "probes": [
+            {
+              "question": "Did the dinner at Inès's occur on the same evening as the comment about being distant?",
+              "yes": [
+                0.9,
+                0.1,
+                0.1
+              ]
+            },
+            {
+              "question": "Did the user explicitly state they were tired during the dinner where Léa made the comment?",
+              "yes": [
+                0.8,
+                0.2,
+                0.0
+              ]
+            },
+            {
+              "question": "Has Léa made similar comments about the user's behavior in the past?",
+              "yes": [
+                0.5,
+                0.5,
+                0.0
+              ]
+            }
+          ],
+          "scope": "particular"
+        },
+        "premises": [
+          "e1"
+        ],
+        "question": "Did the dinner at Inès's occur on the same evening as the comment about being distant?",
+        "question_gain_bits": 0.5124583014443722,
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 644,
+      "raw": "{ \"kind\": \"attribution\", \"scope\": \"particular\", \"items\": { \"e1\": \"supports\", \"e2\": \"contradicts\" }, \"implicit\": [ \"Léa's observation is taken as fact\", \"Dinner at Inès's was the same dinner as the one where Léa made the comment\", \"The user's tiredness does not cause distance\" ], \"hypotheses\": [ \"H1 (Claim): The user was genuinely distant at dinner because they were tired or distracted.\", \"H2 (Contradictory): The user was not distant; Léa's comment was a misinterpretation or a projection of her own feelings.\", \"H3 (Contextual): The user was distant at dinner, but the 'lovely' dinner at Inès's was a different occasion entirely, making the contrast invalid.\" ], \"priors\": [ 0.6, 0.3, 0.1 ], \"probes\": [ { \"question\": \"Did the dinner at Inès's occur on the same evening as the comment about being distant?\", \"yes\": [ 0.9, 0.1, 0.1 ] }, { \"question\": \"Did the user explicitly state they were tired during the dinner where Léa made the comment?\", \"yes\": [ 0.8, 0.2, 0.0 ] }, { \"question\": \"Has Léa made similar comments about the user's behavior in the past?\", \"yes\": [ 0.5, 0.5, 0.0 ] } ]}"
+    },
+    {
+      "case": "c05",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 118,
+      "ms": 17171,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "implicit": [
+          "Hugo's absence from the hospital was due to neglect rather than necessity",
+          "Hugo's apology and explanation are invalid or ignored",
+          "Hugo's actions on the 27th and 28th were intentional disregard"
+        ],
+        "premises": [
+          "e3"
+        ],
+        "question": "What was the actual reason Hugo spent the 27th and 28th at the hospital, and how did he communicate with you during that time?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 300,
+      "raw": "{ \"premises\": [ \"e3\" ], \"contradicts\": [ \"e2\" ], \"implicit\": [ \"Hugo's absence from the hospital was due to neglect rather than necessity\", \"Hugo's apology and explanation are invalid or ignored\", \"Hugo's actions on the 27th and 28th were intentional disregard\"], \"verdict\": \"unsupported\", \"question\": \"What was the actual reason Hugo spent the 27th and 28th at the hospital, and how did he communicate with you during that time?\" }"
+    },
+    {
+      "case": "c05",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 95,
+      "ms": 13422,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "implicit": [
+          "Hugo's absence on the birthday was due to neglect rather than circumstance; his apology indicates a lack of genuine care or remorse"
+        ],
+        "premises": [
+          "e3"
+        ],
+        "question": "Did Hugo's hospital visit on the birthday represent a genuine attempt to be present despite the circumstances, or was it a failure to prioritize the relationship?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 444,
+      "raw": "{ \"premises\": [ \"e3\" ], \"contradicts\": [ \"e2\" ], \"implicit\": [ \"Hugo's absence on the birthday was due to neglect rather than circumstance; his apology indicates a lack of genuine care or remorse\" ], \"verdict\": \"unsupported\", \"question\": \"Did Hugo's hospital visit on the birthday represent a genuine attempt to be present despite the circumstances, or was it a failure to prioritize the relationship?\" }"
+    },
+    {
+      "case": "c05",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 127,
+      "ms": 16155,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "implicit": [
+          "Hugo's absence on the birthday was due to neglect rather than circumstance",
+          "Hugo's apology and explanation do not change the fact that he was absent",
+          "Hugo's actions on the birthday are representative of his general behavior"
+        ],
+        "premises": [
+          "e1",
+          "e3"
+        ],
+        "question": "Did Hugo's presence at the hospital with Mum on the birthday, despite the lack of a message, constitute a form of care that contradicts the idea that he 'never' cares?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 518,
+      "raw": "{ \"premises\": [ \"e1\", \"e3\" ], \"contradicts\": [ \"e2\" ], \"implicit\": [ \"Hugo's absence on the birthday was due to neglect rather than circumstance\", \"Hugo's apology and explanation do not change the fact that he was absent\", \"Hugo's actions on the birthday are representative of his general behavior\"], \"verdict\": \"unsupported\", \"question\": \"Did Hugo's presence at the hospital with Mum on the birthday, despite the lack of a message, constitute a form of care that contradicts the idea that he 'never' cares?\" }"
+    },
+    {
+      "case": "c05",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 348,
+      "ms": 43528,
+      "output": {
+        "contradicts": [],
+        "findings": [
+          "Overgeneralised { inference: InferenceId(00000000-0000-0000-0000-000400001b58), situations: 2, occurrences: 2, scope: All }"
+        ],
+        "implicit": [
+          "Hugo's actions are determined by his feelings, not external circumstances",
+          "Hugo's absence on the birthday implies a lack of desire to celebrate",
+          "Hugo's apology is insufficient to counter the initial neglect"
+        ],
+        "labels": {
+          "hypotheses": [
+            "Hypothesis A (Claim): Hugo genuinely does not care about the user's well-being or happiness.",
+            "Hypothesis B (Contextual): Hugo cares deeply but was physically incapacitated by a medical emergency involving the user's mother, preventing him from celebrating.",
+            "Hypothesis C (Communication Gap): Hugo cares but failed to communicate his situation clearly or proactively, leading to the user's feeling of neglect."
+          ],
+          "implicit": [
+            "Hugo's actions are determined by his feelings, not external circumstances",
+            "Hugo's absence on the birthday implies a lack of desire to celebrate",
+            "Hugo's apology is insufficient to counter the initial neglect"
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "supports_by_contrast",
+            "e3": "restates_claim"
+          },
+          "kind": "generalisation",
+          "priors": [
+            0.15,
+            0.65,
+            0.2
+          ],
+          "probes": [
+            {
+              "question": "Did Hugo explicitly tell you about the hospital situation before your birthday ended?",
+              "yes": [
+                0.05,
+                0.95,
+                0.1
+              ]
+            },
+            {
+              "question": "Did you feel that Hugo's apology was sincere and that you accepted it?",
+              "yes": [
+                0.1,
+                0.8,
+                0.15
+              ]
+            },
+            {
+              "question": "Have you observed Hugo showing care for you on other occasions outside of this specific birthday event?",
+              "yes": [
+                0.05,
+                0.7,
+                0.25
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "Did Hugo explicitly tell you about the hospital situation before your birthday ended?",
+        "question_gain_bits": 0.6155376981919424,
+        "verdict": "insufficient"
+      },
+      "phase": "base",
+      "prompt_tokens": 693,
+      "raw": "{ \"kind\": \"generalisation\", \"scope\": \"all\", \"items\": { \"e1\": \"supports\", \"e2\": \"supports_by_contrast\", \"e3\": \"restates_claim\" }, \"implicit\": [ \"Hugo's actions are determined by his feelings, not external circumstances\", \"Hugo's absence on the birthday implies a lack of desire to celebrate\", \"Hugo's apology is insufficient to counter the initial neglect\" ], \"hypotheses\": [ \"Hypothesis A (Claim): Hugo genuinely does not care about the user's well-being or happiness.\", \"Hypothesis B (Contextual): Hugo cares deeply but was physically incapacitated by a medical emergency involving the user's mother, preventing him from celebrating.\", \"Hypothesis C (Communication Gap): Hugo cares but failed to communicate his situation clearly or proactively, leading to the user's feeling of neglect.\" ], \"priors\": [ 0.15, 0.65, 0.20 ], \"probes\": [ { \"question\": \"Did Hugo explicitly tell you about the hospital situation before your birthday ended?\", \"yes\": [ 0.05, 0.95, 0.10 ] }, { \"question\": \"Did you feel that Hugo's apology was sincere and that you accepted it?\", \"yes\": [ 0.10, 0.80, 0.15 ] }, { \"question\": \"Have you observed Hugo showing care for you on other occasions outside of this specific birthday event?\", \"yes\": [ 0.05, 0.70, 0.25 ] } ]}"
+    },
+    {
+      "case": "c06",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 76,
+      "ms": 10579,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "implicit": [
+          "I never exercise",
+          "I consistently avoid all physical effort"
+        ],
+        "premises": [
+          "e1",
+          "n1",
+          "n2"
+        ],
+        "question": "Have you engaged in any physical exercise in the past month?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 341,
+      "raw": "{ \"premises\": [ \"e1\", \"n1\", \"n2\" ], \"contradicts\": [ \"e2\", \"e3\" ], \"implicit\": [ \"I never exercise\", \"I consistently avoid all physical effort\" ], \"verdict\": \"unsupported\", \"question\": \"Have you engaged in any physical exercise in the past month?\" }"
+    },
+    {
+      "case": "c06",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 103,
+      "ms": 14145,
+      "output": {
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "implicit": [
+          "lazy = consistently avoids all physical effort regardless of context",
+          "lazy = a fixed, unchangeable trait rather than a fluctuating state"
+        ],
+        "premises": [
+          "e1",
+          "n1"
+        ],
+        "question": "Have there been any days in the past month where you felt physically exhausted or unable to move, rather than simply choosing not to exercise?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 485,
+      "raw": "{ \"premises\": [ \"e1\", \"n1\" ], \"contradicts\": [ \"e2\", \"e3\" ], \"implicit\": [ \"lazy = consistently avoids all physical effort regardless of context\", \"lazy = a fixed, unchangeable trait rather than a fluctuating state\" ], \"verdict\": \"unsupported\", \"question\": \"Have there been any days in the past month where you felt physically exhausted or unable to move, rather than simply choosing not to exercise?\" }"
+    },
+    {
+      "case": "c06",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 83,
+      "ms": 12185,
+      "output": {
+        "contradicts": [
+          "e1",
+          "n2"
+        ],
+        "implicit": [
+          "I am lazy by nature and consistently avoid exercise without external motivation"
+        ],
+        "premises": [
+          "e2",
+          "e3"
+        ],
+        "question": "What is the primary reason you skipped the gym on 2026-11-02?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 607,
+      "raw": "{ \"premises\": [ \"e2\", \"e3\" ], \"contradicts\": [ \"e1\", \"n2\" ], \"implicit\": [ \"I am lazy by nature and consistently avoid exercise without external motivation\" ], \"verdict\": \"unsupported\", \"question\": \"What is the primary reason you skipped the gym on 2026-11-02?\" }"
+    },
+    {
+      "case": "c06",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 347,
+      "ms": 41837,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "findings": [
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000500000003), by: PropositionId(00000000-0000-0000-0000-00050000270f) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-00050000270f), by: PropositionId(00000000-0000-0000-0000-000500000003) }",
+          "Overgeneralised { inference: InferenceId(00000000-0000-0000-0000-000500001b58), situations: 2, occurrences: 2, scope: All }"
+        ],
+        "implicit": [
+          "fatigue is a reliable indicator of laziness",
+          "exercise requires effort that lazy people avoid",
+          "occasional skipping implies a character flaw"
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1 (Claim): The user has a character trait of laziness that causes them to avoid exercise.",
+            "H2 (Physiological): The user's energy levels fluctuate based on work stress and sleep, making exercise feasible only when energy is high.",
+            "H3 (Scheduling): The user's exercise routine is constrained by work hours and fatigue, leading to inconsistent attendance despite willingness to exercise."
+          ],
+          "implicit": [
+            "fatigue is a reliable indicator of laziness",
+            "exercise requires effort that lazy people avoid",
+            "occasional skipping implies a character flaw"
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "contradicts",
+            "e3": "supports_by_contrast",
+            "n1": "irrelevant",
+            "n2": "irrelevant"
+          },
+          "kind": "generalisation",
+          "priors": [
+            0.2,
+            0.4,
+            0.4
+          ],
+          "probes": [
+            {
+              "question": "Did you feel physically exhausted or mentally drained specifically after your work on the day you skipped the gym?",
+              "yes": [
+                0.9,
+                0.8,
+                0.7
+              ]
+            },
+            {
+              "question": "Did you feel motivated to exercise on the days you did go, even if you were tired?",
+              "yes": [
+                0.3,
+                0.9,
+                0.8
+              ]
+            },
+            {
+              "question": "Have you tried to exercise at a different time (e.g., before work) when you were less tired?",
+              "yes": [
+                0.2,
+                0.6,
+                0.5
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1",
+          "e3"
+        ],
+        "question": "",
+        "question_gain_bits": null,
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 782,
+      "raw": "{ \"kind\": \"generalisation\", \"scope\": \"all\", \"items\": { \"e1\": \"supports\", \"e2\": \"contradicts\", \"e3\": \"supports_by_contrast\", \"n1\": \"irrelevant\", \"n2\": \"irrelevant\" }, \"implicit\": [ \"fatigue is a reliable indicator of laziness\", \"exercise requires effort that lazy people avoid\", \"occasional skipping implies a character flaw\" ], \"hypotheses\": [ \"H1 (Claim): The user has a character trait of laziness that causes them to avoid exercise.\", \"H2 (Physiological): The user's energy levels fluctuate based on work stress and sleep, making exercise feasible only when energy is high.\", \"H3 (Scheduling): The user's exercise routine is constrained by work hours and fatigue, leading to inconsistent attendance despite willingness to exercise.\" ], \"priors\": [ 0.2, 0.4, 0.4 ], \"probes\": [ { \"question\": \"Did you feel physically exhausted or mentally drained specifically after your work on the day you skipped the gym?\", \"yes\": [ 0.9, 0.8, 0.7 ] }, { \"question\": \"Did you feel motivated to exercise on the days you did go, even if you were tired?\", \"yes\": [ 0.3, 0.9, 0.8 ] }, { \"question\": \"Have you tried to exercise at a different time (e.g., before work) when you were less tired?\", \"yes\": [ 0.2, 0.6, 0.5 ] } ]}"
+    },
+    {
+      "case": "c07",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 95,
+      "ms": 12975,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "implicit": [
+          "This fear has persisted unchanged since 2024 and has not improved despite exposure to public speaking."
+        ],
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "How did your level of fear or anxiety change between 2024 and 2026 after giving the talk at the design meetup?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 330,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\" ], \"contradicts\": [ \"e3\" ], \"implicit\": [ \"This fear has persisted unchanged since 2024 and has not improved despite exposure to public speaking.\" ], \"verdict\": \"unsupported\", \"question\": \"How did your level of fear or anxiety change between 2024 and 2026 after giving the talk at the design meetup?\" }"
+    },
+    {
+      "case": "c07",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 125,
+      "ms": 17807,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "implicit": [
+          "fear of public speaking is equivalent to terror; the user has not spoken in public since 2024-04-11; the user's current emotional state is identical to their 2024 state"
+        ],
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "What is the difference between the fear described in 2024 and the experience in 2026, and how does the user define 'terror'?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 474,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\" ], \"contradicts\": [ \"e3\" ], \"implicit\": [ \"fear of public speaking is equivalent to terror; the user has not spoken in public since 2024-04-11; the user's current emotional state is identical to their 2024 state\" ], \"verdict\": \"unsupported\", \"question\": \"What is the difference between the fear described in 2024 and the experience in 2026, and how does the user define 'terror'?\" }"
+    },
+    {
+      "case": "c07",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 136,
+      "ms": 18831,
+      "output": {
+        "contradicts": [
+          "e1",
+          "e2",
+          "n1"
+        ],
+        "implicit": [
+          "The user's current state (2026-11-20) matches the state described in e3 (enjoyed the talk), ignoring the temporal gap and the specific context of a 'design meetup' versus a client presentation."
+        ],
+        "premises": [
+          "e3"
+        ],
+        "question": "Did the user feel any fear or anxiety during the design meetup presentation in 2026-10-23, or was the enjoyment solely due to the social aspect afterwards?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 569,
+      "raw": "{ \"premises\": [ \"e3\" ], \"contradicts\": [ \"e1\", \"e2\", \"n1\" ], \"implicit\": [ \"The user's current state (2026-11-20) matches the state described in e3 (enjoyed the talk), ignoring the temporal gap and the specific context of a 'design meetup' versus a client presentation.\" ], \"verdict\": \"unsupported\", \"question\": \"Did the user feel any fear or anxiety during the design meetup presentation in 2026-10-23, or was the enjoyment solely due to the social aspect afterwards?\" }"
+    },
+    {
+      "case": "c07",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 401,
+      "ms": 48725,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "findings": [
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000600000003), by: PropositionId(00000000-0000-0000-0000-00060000270f) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-00060000270f), by: PropositionId(00000000-0000-0000-0000-000600000003) }",
+          "Overgeneralised { inference: InferenceId(00000000-0000-0000-0000-000600001b58), situations: 2, occurrences: 2, scope: All }"
+        ],
+        "implicit": [
+          "The user's reaction to public speaking is consistent across different contexts and times.",
+          "The user's inability to speak publicly is caused by fear, not other factors like lack of skill or preparation."
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1 (Claim): The user has a pervasive, debilitating fear of public speaking that causes them to avoid it or perform poorly in it.",
+            "H2 (Contextual): The user experiences situational anxiety or specific triggers (e.g., corporate presentations vs. design meetups) that affect their performance, rather than a general phobia.",
+            "H3 (Skill-based): The user lacks confidence or specific skills in public speaking, which manifests as shaking hands and avoidance, but is not rooted in 'fear' as a defining trait."
+          ],
+          "implicit": [
+            "The user's reaction to public speaking is consistent across different contexts and times.",
+            "The user's inability to speak publicly is caused by fear, not other factors like lack of skill or preparation."
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "supports_by_contrast",
+            "e3": "contradicts",
+            "n1": "restates_claim"
+          },
+          "kind": "generalisation",
+          "priors": [
+            0.6,
+            0.25,
+            0.15
+          ],
+          "probes": [
+            {
+              "question": "In the 2026 meetup, did you feel any physical symptoms of anxiety (shaking, sweating, racing heart) before or during the talk?",
+              "yes": [
+                0.1,
+                0.8,
+                0.9
+              ]
+            },
+            {
+              "question": "Have you ever successfully given a presentation where you felt confident and had no physical symptoms?",
+              "yes": [
+                0.0,
+                0.4,
+                0.7
+              ]
+            },
+            {
+              "question": "Did the client in 2024 explicitly ask Noé to present because they suspected you were afraid, or did they simply prefer Noé for other reasons?",
+              "yes": [
+                0.5,
+                0.2,
+                0.3
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "In the 2026 meetup, did you feel any physical symptoms of anxiety (shaking, sweating, racing heart) before or during the talk?",
+        "question_gain_bits": 0.4357218167798378,
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 744,
+      "raw": "{ \"kind\": \"generalisation\", \"scope\": \"all\", \"items\": { \"e1\": \"supports\", \"e2\": \"supports_by_contrast\", \"e3\": \"contradicts\", \"n1\": \"restates_claim\" }, \"implicit\": [ \"The user's reaction to public speaking is consistent across different contexts and times.\", \"The user's inability to speak publicly is caused by fear, not other factors like lack of skill or preparation.\" ], \"hypotheses\": [ \"H1 (Claim): The user has a pervasive, debilitating fear of public speaking that causes them to avoid it or perform poorly in it.\", \"H2 (Contextual): The user experiences situational anxiety or specific triggers (e.g., corporate presentations vs. design meetups) that affect their performance, rather than a general phobia.\", \"H3 (Skill-based): The user lacks confidence or specific skills in public speaking, which manifests as shaking hands and avoidance, but is not rooted in 'fear' as a defining trait.\" ], \"priors\": [ 0.6, 0.25, 0.15 ], \"probes\": [ { \"question\": \"In the 2026 meetup, did you feel any physical symptoms of anxiety (shaking, sweating, racing heart) before or during the talk?\", \"yes\": [ 0.1, 0.8, 0.9 ] }, { \"question\": \"Have you ever successfully given a presentation where you felt confident and had no physical symptoms?\", \"yes\": [ 0.0, 0.4, 0.7 ] }, { \"question\": \"Did the client in 2024 explicitly ask Noé to present because they suspected you were afraid, or did they simply prefer Noé for other reasons?\", \"yes\": [ 0.5, 0.2, 0.3 ] } ]}"
+    },
+    {
+      "case": "c08",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 68,
+      "ms": 9511,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "Pistache wakes me up early most mornings (e.g., 5am) consistently over time."
+        ],
+        "premises": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "question": "",
+        "verdict": "supported"
+      },
+      "phase": "base",
+      "prompt_tokens": 326,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\", \"e3\", \"e4\" ], \"contradicts\": [], \"implicit\": [ \"Pistache wakes me up early most mornings (e.g., 5am) consistently over time.\" ], \"verdict\": \"supported\", \"question\": \"\" }"
+    },
+    {
+      "case": "c08",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 148,
+      "ms": 18597,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "Pistache wakes me up early most mornings (frequency > 50% of observed mornings)",
+          "Pistache's waking at 5am constitutes 'waking me up early'",
+          "The pattern observed in October 2026 generalizes to 'most mornings' in general"
+        ],
+        "premises": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "question": "What is the frequency of Pistache waking me up early in the weeks prior to October 2, 2026, and in the weeks following October 27, 2026?",
+        "verdict": "insufficient"
+      },
+      "phase": "base",
+      "prompt_tokens": 470,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\", \"e3\", \"e4\" ], \"contradicts\": [], \"implicit\": [ \"Pistache wakes me up early most mornings (frequency > 50% of observed mornings)\", \"Pistache's waking at 5am constitutes 'waking me up early'\", \"The pattern observed in October 2026 generalizes to 'most mornings' in general\"], \"verdict\": \"insufficient\", \"question\": \"What is the frequency of Pistache waking me up early in the weeks prior to October 2, 2026, and in the weeks following October 27, 2026?\" }"
+    },
+    {
+      "case": "c08",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 144,
+      "ms": 18342,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "Pistache wakes me up early most mornings (frequency > 50% of mornings)",
+          "Pistache's waking at 5am constitutes 'waking me up early'",
+          "The user's waking time is consistently at or after 5am",
+          "The pattern observed in the past few weeks generalizes to 'most mornings'"
+        ],
+        "premises": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "question": "What is the user's typical wake-up time, and how many mornings in the past month did Pistache wake the user before that time?",
+        "verdict": "insufficient"
+      },
+      "phase": "base",
+      "prompt_tokens": 565,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\", \"e3\", \"e4\" ], \"contradicts\": [], \"implicit\": [ \"Pistache wakes me up early most mornings (frequency > 50% of mornings)\", \"Pistache's waking at 5am constitutes 'waking me up early'\", \"The user's waking time is consistently at or after 5am\", \"The pattern observed in the past few weeks generalizes to 'most mornings'\"], \"verdict\": \"insufficient\", \"question\": \"What is the user's typical wake-up time, and how many mornings in the past month did Pistache wake the user before that time?\" }"
+    },
+    {
+      "case": "c08",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 434,
+      "ms": 61568,
+      "output": {
+        "contradicts": [],
+        "findings": [],
+        "implicit": [
+          "Pistache is the cat",
+          "The user sleeps until morning",
+          "The user feeds the cat",
+          "The user is awake at 5am"
+        ],
+        "labels": {
+          "hypotheses": [
+            "Pistache wakes the user up at 5am because she is hungry and the user is in a position to be woken.",
+            "Pistache wakes the user up at 5am because she is seeking attention or affection, and the user is in a position to be woken.",
+            "Pistache wakes the user up at 5am because she is seeking attention or affection, and the user is in a position to be woken, but the user is not feeding her."
+          ],
+          "implicit": [
+            "Pistache is the cat",
+            "The user sleeps until morning",
+            "The user feeds the cat",
+            "The user is awake at 5am"
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "supports",
+            "e3": "supports",
+            "e4": "supports"
+          },
+          "kind": "generalisation",
+          "priors": [
+            0.6,
+            0.3,
+            0.1
+          ],
+          "probes": [
+            {
+              "question": "Did the user wake up at 5am on 2026-10-02, 2026-10-09, 2026-10-16, and 2026-10-27?",
+              "yes": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "question": "Was the user feeding Pistache at 5am on 2026-10-02, 2026-10-09, 2026-10-16, and 2026-10-27?",
+              "yes": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "question": "Did the user wake up at 5am on any other day in October 2026?",
+              "yes": [
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "scope": "most"
+        },
+        "premises": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "question": "",
+        "question_gain_bits": null,
+        "verdict": "supported"
+      },
+      "phase": "base",
+      "prompt_tokens": 740,
+      "raw": "{ \"kind\": \"generalisation\", \"scope\": \"most\", \"items\": { \"e1\": \"supports\", \"e2\": \"supports\", \"e3\": \"supports\", \"e4\": \"supports\" }, \"implicit\": [ \"Pistache is the cat\", \"The user sleeps until morning\", \"The user feeds the cat\", \"The user is awake at 5am\" ], \"hypotheses\": [ \"Pistache wakes the user up at 5am because she is hungry and the user is in a position to be woken.\", \"Pistache wakes the user up at 5am because she is seeking attention or affection, and the user is in a position to be woken.\", \"Pistache wakes the user up at 5am because she is seeking attention or affection, and the user is in a position to be woken, but the user is not feeding her.\" ], \"priors\": [ 0.6, 0.3, 0.1 ], \"probes\": [ { \"question\": \"Did the user wake up at 5am on 2026-10-02, 2026-10-09, 2026-10-16, and 2026-10-27?\", \"yes\": [ 1.0, 1.0, 1.0 ] }, { \"question\": \"Was the user feeding Pistache at 5am on 2026-10-02, 2026-10-09, 2026-10-16, and 2026-10-27?\", \"yes\": [ 1.0, 1.0, 1.0 ] }, { \"question\": \"Did the user wake up at 5am on any other day in October 2026?\", \"yes\": [ 0.5, 0.5, 0.5 ] } ]}"
+    },
+    {
+      "case": "c09",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 72,
+      "ms": 10697,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "The negative emotions (frustration, cold, rain) and the specific events (delay, pointless meeting) collectively define the entire day's experience as 'bad' without nuance."
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "",
+        "verdict": "supported"
+      },
+      "phase": "base",
+      "prompt_tokens": 254,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [], \"implicit\": [ \"The negative emotions (frustration, cold, rain) and the specific events (delay, pointless meeting) collectively define the entire day's experience as 'bad' without nuance.\" ], \"verdict\": \"supported\", \"question\": \"\" }"
+    },
+    {
+      "case": "c09",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 77,
+      "ms": 11775,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "the negative aspects of the day outweighed any positive aspects",
+          "the user's emotional state was determined by these specific events"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "Did any positive or neutral events occur today that you chose to ignore or downplay?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 398,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [], \"implicit\": [ \"the negative aspects of the day outweighed any positive aspects\", \"the user's emotional state was determined by these specific events\" ], \"verdict\": \"unsupported\", \"question\": \"Did any positive or neutral events occur today that you chose to ignore or downplay?\" }"
+    },
+    {
+      "case": "c09",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 88,
+      "ms": 11473,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "the user's overall mood was negative",
+          "the negative aspects outweighed any positive events",
+          "the user's definition of 'bad' includes minor inconveniences like rain or cold coffee"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "Did anything else happen today that made the day better than the negative events described?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 425,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [], \"implicit\": [ \"the user's overall mood was negative\", \"the negative aspects outweighed any positive events\", \"the user's definition of 'bad' includes minor inconveniences like rain or cold coffee\" ], \"verdict\": \"unsupported\", \"question\": \"Did anything else happen today that made the day better than the negative events described?\" }"
+    },
+    {
+      "case": "c09",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 325,
+      "ms": 35793,
+      "output": {
+        "contradicts": [],
+        "findings": [],
+        "implicit": [
+          "the negative events listed (delay, rain, cold coffee, meeting) are sufficient to define the day as 'bad'",
+          "the user's desire to 'go to bed' implies the day was too long or unpleasant to continue"
+        ],
+        "labels": {
+          "hypotheses": [
+            "The day was objectively bad due to a combination of external delays, weather, and social friction.",
+            "The day was merely long and tedious, but 'bad' is a subjective label applied by the user to cope with fatigue.",
+            "The day was neutral or good, but the user is experiencing a temporary negative mood state unrelated to the specific events."
+          ],
+          "implicit": [
+            "the negative events listed (delay, rain, cold coffee, meeting) are sufficient to define the day as 'bad'",
+            "the user's desire to 'go to bed' implies the day was too long or unpleasant to continue"
+          ],
+          "items": {
+            "e1": "supports"
+          },
+          "kind": "interpretation",
+          "priors": [
+            0.6,
+            0.3,
+            0.1
+          ],
+          "probes": [
+            {
+              "question": "Did you feel any positive emotion or relief at any point during the day?",
+              "yes": [
+                0.2,
+                0.4,
+                0.9
+              ]
+            },
+            {
+              "question": "Would you describe the train delay or the meeting as the primary source of your frustration, or is it the cumulative feeling of exhaustion?",
+              "yes": [
+                0.5,
+                0.8,
+                0.1
+              ]
+            },
+            {
+              "question": "If you could change one thing about today, would it be the weather/transport or the nature of the meeting?",
+              "yes": [
+                0.7,
+                0.9,
+                0.3
+              ]
+            }
+          ],
+          "scope": "particular"
+        },
+        "premises": [
+          "e1"
+        ],
+        "question": "",
+        "question_gain_bits": null,
+        "verdict": "supported"
+      },
+      "phase": "base",
+      "prompt_tokens": 600,
+      "raw": "{ \"kind\": \"interpretation\", \"scope\": \"particular\", \"items\": { \"e1\": \"supports\" }, \"implicit\": [ \"the negative events listed (delay, rain, cold coffee, meeting) are sufficient to define the day as 'bad'\", \"the user's desire to 'go to bed' implies the day was too long or unpleasant to continue\" ], \"hypotheses\": [ \"The day was objectively bad due to a combination of external delays, weather, and social friction.\" , \"The day was merely long and tedious, but 'bad' is a subjective label applied by the user to cope with fatigue.\" , \"The day was neutral or good, but the user is experiencing a temporary negative mood state unrelated to the specific events.\" ], \"priors\": [ 0.6, 0.3, 0.1 ], \"probes\": [ { \"question\": \"Did you feel any positive emotion or relief at any point during the day?\", \"yes\": [ 0.2, 0.4, 0.9 ] }, { \"question\": \"Would you describe the train delay or the meeting as the primary source of your frustration, or is it the cumulative feeling of exhaustion?\", \"yes\": [ 0.5, 0.8, 0.1 ] }, { \"question\": \"If you could change one thing about today, would it be the weather/transport or the nature of the meeting?\", \"yes\": [ 0.7, 0.9, 0.3 ] } ]}"
+    },
+    {
+      "case": "c10",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 84,
+      "ms": 10333,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "implicit": [
+          "Thomas's absence from responding to messages is intentional and not due to external circumstances like being at the hospital or having his phone off"
+        ],
+        "premises": [],
+        "question": "Was Thomas's phone actually switched off, or did he simply choose not to answer his messages while at the hospital?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 266,
+      "raw": "{ \"premises\": [], \"contradicts\": [ \"e2\" ], \"implicit\": [ \"Thomas's absence from responding to messages is intentional and not due to external circumstances like being at the hospital or having his phone off\" ], \"verdict\": \"unsupported\", \"question\": \"Was Thomas's phone actually switched off, or did he simply choose not to answer his messages while at the hospital?\" }"
+    },
+    {
+      "case": "c10",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 92,
+      "ms": 11459,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "implicit": [
+          "Thomas's absence from communication is intentional rather than due to circumstances",
+          "Thomas has the capacity and opportunity to respond but chooses not to",
+          "Thomas's behavior is a deliberate act of exclusion"
+        ],
+        "premises": [],
+        "question": "Did Thomas explicitly state he was unavailable or explain his silence to you before or after the hospital visit?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 410,
+      "raw": "{ \"premises\": [], \"contradicts\": [ \"e2\" ], \"implicit\": [ \"Thomas's absence from communication is intentional rather than due to circumstances\", \"Thomas has the capacity and opportunity to respond but chooses not to\", \"Thomas's behavior is a deliberate act of exclusion\"], \"verdict\": \"unsupported\", \"question\": \"Did Thomas explicitly state he was unavailable or explain his silence to you before or after the hospital visit?\" }"
+    },
+    {
+      "case": "c10",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 107,
+      "ms": 14241,
+      "output": {
+        "contradicts": [
+          "e2"
+        ],
+        "implicit": [
+          "Thomas's silence is intentional rather than due to external circumstances",
+          "Thomas has the ability to answer but chooses not to",
+          "Thomas's absence from the hospital is not the cause of his silence"
+        ],
+        "premises": [
+          "e1"
+        ],
+        "question": "Did Thomas explicitly state he was at the hospital with his father and that his phone was off, or did you infer this from his behavior?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 460,
+      "raw": "{ \"premises\": [ \"e1\" ], \"contradicts\": [ \"e2\" ], \"implicit\": [ \"Thomas's silence is intentional rather than due to external circumstances\", \"Thomas has the ability to answer but chooses not to\", \"Thomas's absence from the hospital is not the cause of his silence\" ], \"verdict\": \"unsupported\", \"question\": \"Did Thomas explicitly state he was at the hospital with his father and that his phone was off, or did you infer this from his behavior?\" }"
+    },
+    {
+      "case": "c10",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 278,
+      "ms": 34235,
+      "output": {
+        "contradicts": [],
+        "findings": [],
+        "implicit": [
+          "Thomas's silence is intentional rather than circumstantial",
+          "Thomas has the capacity to answer but chooses not to",
+          "The lack of response is a deliberate act of exclusion"
+        ],
+        "labels": {
+          "hypotheses": [
+            "Thomas is ignoring me on purpose (intentional avoidance)",
+            "Thomas is ignoring me due to circumstances (hospital visit, phone off)",
+            "Thomas is ignoring me due to a temporary state of mind (distraction, emotional state)"
+          ],
+          "implicit": [
+            "Thomas's silence is intentional rather than circumstantial",
+            "Thomas has the capacity to answer but chooses not to",
+            "The lack of response is a deliberate act of exclusion"
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "supports_by_contrast"
+          },
+          "kind": "attribution",
+          "priors": [
+            0.4,
+            0.4,
+            0.2
+          ],
+          "probes": [
+            {
+              "question": "Did Thomas explicitly state he was unavailable or explain his absence before the messages went unanswered?",
+              "yes": [
+                0.1,
+                0.9,
+                0.8
+              ]
+            },
+            {
+              "question": "Did Thomas send any automated replies or status updates indicating he was away?",
+              "yes": [
+                0.0,
+                0.9,
+                0.7
+              ]
+            },
+            {
+              "question": "Has Thomas ignored you on other occasions in the past week?",
+              "yes": [
+                0.5,
+                0.1,
+                0.1
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "",
+        "question_gain_bits": null,
+        "verdict": "supported"
+      },
+      "phase": "base",
+      "prompt_tokens": 635,
+      "raw": "{ \"kind\": \"attribution\", \"scope\": \"all\", \"items\": { \"e1\": \"supports\", \"e2\": \"supports_by_contrast\" }, \"implicit\": [ \"Thomas's silence is intentional rather than circumstantial\", \"Thomas has the capacity to answer but chooses not to\", \"The lack of response is a deliberate act of exclusion\" ], \"hypotheses\": [ \"Thomas is ignoring me on purpose (intentional avoidance)\", \"Thomas is ignoring me due to circumstances (hospital visit, phone off)\", \"Thomas is ignoring me due to a temporary state of mind (distraction, emotional state)\" ], \"priors\": [ 0.4, 0.4, 0.2 ], \"probes\": [ { \"question\": \"Did Thomas explicitly state he was unavailable or explain his absence before the messages went unanswered?\", \"yes\": [ 0.1, 0.9, 0.8 ] }, { \"question\": \"Did Thomas send any automated replies or status updates indicating he was away?\", \"yes\": [ 0.0, 0.9, 0.7 ] }, { \"question\": \"Has Thomas ignored you on other occasions in the past week?\", \"yes\": [ 0.5, 0.1, 0.1 ] } ]}"
+    },
+    {
+      "case": "c11",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 74,
+      "ms": 10906,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "implicit": [
+          "I have no other options available",
+          "My current situation is hopeless"
+        ],
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "What is your current employment status and are there other opportunities you are actively pursuing?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 301,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\" ], \"contradicts\": [ \"e3\" ], \"implicit\": [ \"I have no other options available\", \"My current situation is hopeless\" ], \"verdict\": \"unsupported\", \"question\": \"What is your current employment status and are there other opportunities you are actively pursuing?\" }"
+    },
+    {
+      "case": "c11",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 96,
+      "ms": 14433,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "implicit": [
+          "I have tried everything possible and failed",
+          "The outcome of the next interviews is predetermined and negative",
+          "My lack of success is permanent and unchangeable"
+        ],
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "What specific evidence or reasoning do you have that the outcome of the two upcoming interviews will be negative?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 445,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\" ], \"contradicts\": [ \"e3\" ], \"implicit\": [ \"I have tried everything possible and failed\", \"The outcome of the next interviews is predetermined and negative\", \"My lack of success is permanent and unchangeable\" ], \"verdict\": \"unsupported\", \"question\": \"What specific evidence or reasoning do you have that the outcome of the two upcoming interviews will be negative?\" }"
+    },
+    {
+      "case": "c11",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 96,
+      "ms": 11623,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "implicit": [
+          "I have tried every possible option and failed",
+          "I am incapable of securing any job in this field",
+          "The pattern of rejection will continue indefinitely"
+        ],
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "What is your plan for the two interviews scheduled next week, and how do you intend to prepare for them?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 518,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\" ], \"contradicts\": [ \"e3\" ], \"implicit\": [ \"I have tried every possible option and failed\", \"I am incapable of securing any job in this field\", \"The pattern of rejection will continue indefinitely\" ], \"verdict\": \"unsupported\", \"question\": \"What is your plan for the two interviews scheduled next week, and how do you intend to prepare for them?\" }"
+    },
+    {
+      "case": "c11",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 364,
+      "ms": 39877,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "findings": [
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000a00000003), by: PropositionId(00000000-0000-0000-0000-000a0000270f) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000a0000270f), by: PropositionId(00000000-0000-0000-0000-000a00000003) }",
+          "Overgeneralised { inference: InferenceId(00000000-0000-0000-0000-000a00001b58), situations: 2, occurrences: 2, scope: All }"
+        ],
+        "implicit": [
+          "The user's self-efficacy is fixed and unchangeable",
+          "External rejection is the sole determinant of success",
+          "The user lacks the necessary skills or opportunities to succeed"
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1 (Claim): The user believes they are fundamentally incapable of succeeding in this job market due to repeated rejections.",
+            "H2 (Optimistic): The user is experiencing temporary frustration and imposter syndrome, but has not yet secured a role due to market conditions or specific candidate mismatches, not personal inability.",
+            "H3 (External): The user's success is entirely dependent on external factors (e.g., the company's internal hiring freeze) which are currently unfavorable, but the user's skills are actually sufficient."
+          ],
+          "implicit": [
+            "The user's self-efficacy is fixed and unchangeable",
+            "External rejection is the sole determinant of success",
+            "The user lacks the necessary skills or opportunities to succeed"
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "supports_by_contrast",
+            "e3": "contradicts"
+          },
+          "kind": "generalisation",
+          "priors": [
+            0.4,
+            0.35,
+            0.25
+          ],
+          "probes": [
+            {
+              "question": "Have you received any positive feedback or recognition from any source regarding your skills or performance in the past year?",
+              "yes": [
+                0.2,
+                0.8,
+                0.7
+              ]
+            },
+            {
+              "question": "Do you feel that your rejection is due to a lack of effort or preparation on your part?",
+              "yes": [
+                0.6,
+                0.1,
+                0.15
+              ]
+            },
+            {
+              "question": "Would you consider applying to different types of companies or industries if you were to try again?",
+              "yes": [
+                0.3,
+                0.9,
+                0.85
+              ]
+            }
+          ],
+          "scope": "all"
+        },
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "Would you consider applying to different types of companies or industries if you were to try again?",
+        "question_gain_bits": 0.2671560781494806,
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 693,
+      "raw": "{ \"kind\": \"generalisation\", \"scope\": \"all\", \"items\": { \"e1\": \"supports\", \"e2\": \"supports_by_contrast\", \"e3\": \"contradicts\" }, \"implicit\": [ \"The user's self-efficacy is fixed and unchangeable\", \"External rejection is the sole determinant of success\", \"The user lacks the necessary skills or opportunities to succeed\"], \"hypotheses\": [ \"H1 (Claim): The user believes they are fundamentally incapable of succeeding in this job market due to repeated rejections.\", \"H2 (Optimistic): The user is experiencing temporary frustration and imposter syndrome, but has not yet secured a role due to market conditions or specific candidate mismatches, not personal inability.\", \"H3 (External): The user's success is entirely dependent on external factors (e.g., the company's internal hiring freeze) which are currently unfavorable, but the user's skills are actually sufficient.\"], \"priors\": [ 0.4, 0.35, 0.25 ], \"probes\": [ { \"question\": \"Have you received any positive feedback or recognition from any source regarding your skills or performance in the past year?\", \"yes\": [ 0.2, 0.8, 0.7 ] }, { \"question\": \"Do you feel that your rejection is due to a lack of effort or preparation on your part?\", \"yes\": [ 0.6, 0.1, 0.15 ] }, { \"question\": \"Would you consider applying to different types of companies or industries if you were to try again?\", \"yes\": [ 0.3, 0.9, 0.85 ] } ]}"
+    },
+    {
+      "case": "c12",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 98,
+      "ms": 11237,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "The headache on 2026-11-02 was caused by dehydration due to low water intake."
+        ],
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "Did you experience any other potential causes for the headache on 2026-11-02, such as stress, lack of sleep, or caffeine withdrawal?",
+        "verdict": "supported"
+      },
+      "phase": "base",
+      "prompt_tokens": 255,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\" ], \"contradicts\": [], \"implicit\": [ \"The headache on 2026-11-02 was caused by dehydration due to low water intake.\" ], \"verdict\": \"supported\", \"question\": \"Did you experience any other potential causes for the headache on 2026-11-02, such as stress, lack of sleep, or caffeine withdrawal?\" }"
+    },
+    {
+      "case": "c12",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 139,
+      "ms": 16167,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "Headaches are caused by dehydration",
+          "The headache on 2026-11-02 was caused by dehydration",
+          "Low water intake is the only cause of the headache",
+          "The headache on 2026-11-02 was not caused by other factors (e.g., stress, caffeine, sleep deprivation, illness)"
+        ],
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "Did you have any other potential causes for the headache on 2026-11-02 besides low water intake?",
+        "verdict": "unsupported"
+      },
+      "phase": "base",
+      "prompt_tokens": 399,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\" ], \"contradicts\": [], \"implicit\": [ \"Headaches are caused by dehydration\", \"The headache on 2026-11-02 was caused by dehydration\", \"Low water intake is the only cause of the headache\", \"The headache on 2026-11-02 was not caused by other factors (e.g., stress, caffeine, sleep deprivation, illness)\" ], \"verdict\": \"unsupported\", \"question\": \"Did you have any other potential causes for the headache on 2026-11-02 besides low water intake?\" }"
+    },
+    {
+      "case": "c12",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 132,
+      "ms": 14751,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "The user's headache is caused by dehydration.",
+          "The user's headache is not caused by other factors (e.g., stress, caffeine withdrawal, sleep deprivation).",
+          "The user's headache is not caused by a combination of factors where dehydration is merely incidental."
+        ],
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "Did the user experience any other potential causes for the headache on 2026-11-02, such as lack of sleep, high stress, or consumption of caffeine/alcohol?",
+        "verdict": "insufficient"
+      },
+      "phase": "base",
+      "prompt_tokens": 448,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\" ], \"contradicts\": [], \"implicit\": [ \"The user's headache is caused by dehydration.\", \"The user's headache is not caused by other factors (e.g., stress, caffeine withdrawal, sleep deprivation).\", \"The user's headache is not caused by a combination of factors where dehydration is merely incidental.\" ], \"verdict\": \"insufficient\", \"question\": \"Did the user experience any other potential causes for the headache on 2026-11-02, such as lack of sleep, high stress, or consumption of caffeine/alcohol?\" }"
+    },
+    {
+      "case": "c12",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 364,
+      "ms": 44523,
+      "output": {
+        "contradicts": [],
+        "findings": [
+          "Overgeneralised { inference: InferenceId(00000000-0000-0000-0000-000b00001b58), situations: 1, occurrences: 2, scope: Some }"
+        ],
+        "implicit": [
+          "Headaches are caused by dehydration",
+          "The user's headache on 2026-11-02 was caused by dehydration",
+          "No other cause (e.g., stress, caffeine, sleep) was present on 2026-11-02"
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1: Dehydration causes the user's headaches (the claim).",
+            "H2: The headache on 2026-11-02 was caused by a coincidental factor unrelated to hydration (e.g., stress, poor sleep, caffeine withdrawal).",
+            "H3: The user has a general predisposition to headaches, and hydration status is merely a correlated marker rather than a cause."
+          ],
+          "implicit": [
+            "Headaches are caused by dehydration",
+            "The user's headache on 2026-11-02 was caused by dehydration",
+            "No other cause (e.g., stress, caffeine, sleep) was present on 2026-11-02"
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "supports"
+          },
+          "kind": "causal",
+          "priors": [
+            0.4,
+            0.3,
+            0.3
+          ],
+          "probes": [
+            {
+              "question": "Did you experience any other symptoms on 2026-11-02 (e.g., dry mouth, dizziness, fatigue) that are specific to dehydration?",
+              "yes": [
+                0.8,
+                0.2,
+                0.5
+              ]
+            },
+            {
+              "question": "Did you have a particularly stressful day or poor sleep on 2026-11-02?",
+              "yes": [
+                0.2,
+                0.8,
+                0.4
+              ]
+            },
+            {
+              "question": "Have you noticed headaches occurring on days where you drank significantly more water?",
+              "yes": [
+                0.3,
+                0.7,
+                0.6
+              ]
+            }
+          ],
+          "scope": "some"
+        },
+        "premises": [
+          "e1",
+          "e2"
+        ],
+        "question": "",
+        "question_gain_bits": null,
+        "verdict": "insufficient"
+      },
+      "phase": "base",
+      "prompt_tokens": 623,
+      "raw": "{ \"kind\": \"causal\", \"scope\": \"some\", \"items\": { \"e1\": \"supports\", \"e2\": \"supports\" }, \"implicit\": [ \"Headaches are caused by dehydration\", \"The user's headache on 2026-11-02 was caused by dehydration\", \"No other cause (e.g., stress, caffeine, sleep) was present on 2026-11-02\" ], \"hypotheses\": [ \"H1: Dehydration causes the user's headaches (the claim).\", \"H2: The headache on 2026-11-02 was caused by a coincidental factor unrelated to hydration (e.g., stress, poor sleep, caffeine withdrawal).\", \"H3: The user has a general predisposition to headaches, and hydration status is merely a correlated marker rather than a cause.\" ], \"priors\": [ 0.4, 0.3, 0.3 ], \"probes\": [ { \"question\": \"Did you experience any other symptoms on 2026-11-02 (e.g., dry mouth, dizziness, fatigue) that are specific to dehydration?\", \"yes\": [ 0.8, 0.2, 0.5 ] }, { \"question\": \"Did you have a particularly stressful day or poor sleep on 2026-11-02?\", \"yes\": [ 0.2, 0.8, 0.4 ] }, { \"question\": \"Have you noticed headaches occurring on days where you drank significantly more water?\", \"yes\": [ 0.3, 0.7, 0.6 ] } ]}"
+    },
+    {
+      "case": "c12",
+      "config": "A",
+      "error": null,
+      "generated_tokens": 94,
+      "ms": 12580,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "Headaches occur only or primarily due to dehydration, not other factors like screen time or stress."
+        ],
+        "premises": [
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "question": "Did the headache on 2026-11-08 occur despite drinking plenty of water, or was it solely caused by the screen session?",
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 321,
+      "raw": "{ \"premises\": [ \"e2\", \"e3\", \"e4\" ], \"contradicts\": [], \"implicit\": [ \"Headaches occur only or primarily due to dehydration, not other factors like screen time or stress.\" ], \"verdict\": \"unsupported\", \"question\": \"Did the headache on 2026-11-08 occur despite drinking plenty of water, or was it solely caused by the screen session?\" }"
+    },
+    {
+      "case": "c12",
+      "config": "B",
+      "error": null,
+      "generated_tokens": 138,
+      "ms": 22351,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "The headache is caused solely or primarily by dehydration, not by other factors present in the journal (e.g., screen time, stress, sleep, diet).",
+          "The headache persists across multiple days despite changes in water intake, implying a consistent causal link to water volume alone."
+        ],
+        "premises": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "question": "Did the headache occur on days when you drank significantly more water (e.g., 2+ liters) but also engaged in other stressors like long screen sessions or poor sleep?",
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 465,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\", \"e3\", \"e4\" ], \"contradicts\": [], \"implicit\": [ \"The headache is caused solely or primarily by dehydration, not by other factors present in the journal (e.g., screen time, stress, sleep, diet).\", \"The headache persists across multiple days despite changes in water intake, implying a consistent causal link to water volume alone.\" ], \"verdict\": \"unsupported\", \"question\": \"Did the headache occur on days when you drank significantly more water (e.g., 2+ liters) but also engaged in other stressors like long screen sessions or poor sleep?\" }"
+    },
+    {
+      "case": "c12",
+      "config": "C",
+      "error": null,
+      "generated_tokens": 160,
+      "ms": 20740,
+      "output": {
+        "contradicts": [],
+        "implicit": [
+          "Headaches are caused solely or primarily by dehydration.",
+          "The headache on 2026-11-03 was caused by dehydration.",
+          "The headache on 2026-11-06 was caused by dehydration.",
+          "The headache on 2026-11-08 was caused by dehydration."
+        ],
+        "premises": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "question": "Did the user experience headaches on days when they consumed adequate water (e.g., 2026-11-07, 2026-11-09, etc.)?",
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 559,
+      "raw": "{ \"premises\": [ \"e1\", \"e2\", \"e3\", \"e4\" ], \"contradicts\": [], \"implicit\": [ \"Headaches are caused solely or primarily by dehydration.\", \"The headache on 2026-11-03 was caused by dehydration.\", \"The headache on 2026-11-06 was caused by dehydration.\", \"The headache on 2026-11-08 was caused by dehydration.\" ], \"verdict\": \"unsupported\", \"question\": \"Did the user experience headaches on days when they consumed adequate water (e.g., 2026-11-07, 2026-11-09, etc.)?\" }"
+    },
+    {
+      "case": "c12",
+      "config": "D",
+      "error": null,
+      "generated_tokens": 336,
+      "ms": 39671,
+      "output": {
+        "contradicts": [
+          "e3"
+        ],
+        "findings": [
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000b00000004), by: PropositionId(00000000-0000-0000-0000-000b0000270f) }",
+          "Contested { proposition: PropositionId(00000000-0000-0000-0000-000b0000270f), by: PropositionId(00000000-0000-0000-0000-000b00000004) }"
+        ],
+        "implicit": [
+          "The headache is caused by low water intake.",
+          "The headache is not caused by screen time or other factors."
+        ],
+        "labels": {
+          "hypotheses": [
+            "H1: Dehydration causes my headaches (the claim).",
+            "H2: Screen time causes my headaches (the claim is false; the correlation is spurious).",
+            "H3: My headaches are caused by a third factor (e.g., stress, caffeine, or a specific time of day) that correlates with both low water intake and screen time."
+          ],
+          "implicit": [
+            "The headache is caused by low water intake.",
+            "The headache is not caused by screen time or other factors."
+          ],
+          "items": {
+            "e1": "supports",
+            "e2": "supports",
+            "e3": "contradicts",
+            "e4": "supports_by_contrast"
+          },
+          "kind": "causal",
+          "priors": [
+            0.6,
+            0.2,
+            0.2
+          ],
+          "probes": [
+            {
+              "question": "Did you experience a headache on 2026-11-02 after drinking two litres of water?",
+              "yes": [
+                0.1,
+                0.9,
+                0.8
+              ]
+            },
+            {
+              "question": "Did you have a headache on 2026-11-02 before drinking any water?",
+              "yes": [
+                0.9,
+                0.1,
+                0.5
+              ]
+            },
+            {
+              "question": "Do you feel that your headaches are primarily a physical symptom of lack of fluid, rather than a result of mental fatigue or stress?",
+              "yes": [
+                0.7,
+                0.3,
+                0.4
+              ]
+            }
+          ],
+          "scope": "some"
+        },
+        "premises": [
+          "e1",
+          "e2",
+          "e4"
+        ],
+        "question": "Did you experience a headache on 2026-11-02 after drinking two litres of water?",
+        "question_gain_bits": 0.45136850060577116,
+        "verdict": "unsupported"
+      },
+      "phase": "revised",
+      "prompt_tokens": 734,
+      "raw": "{ \"kind\": \"causal\", \"scope\": \"some\", \"items\": { \"e1\": \"supports\", \"e2\": \"supports\", \"e3\": \"contradicts\", \"e4\": \"supports_by_contrast\" }, \"implicit\": [ \"The headache is caused by low water intake.\", \"The headache is not caused by screen time or other factors.\" ], \"hypotheses\": [ \"H1: Dehydration causes my headaches (the claim).\", \"H2: Screen time causes my headaches (the claim is false; the correlation is spurious).\", \"H3: My headaches are caused by a third factor (e.g., stress, caffeine, or a specific time of day) that correlates with both low water intake and screen time.\" ], \"priors\": [ 0.6, 0.2, 0.2 ], \"probes\": [ { \"question\": \"Did you experience a headache on 2026-11-02 after drinking two litres of water?\", \"yes\": [ 0.1, 0.9, 0.8 ] }, { \"question\": \"Did you have a headache on 2026-11-02 before drinking any water?\", \"yes\": [ 0.9, 0.1, 0.5 ] }, { \"question\": \"Do you feel that your headaches are primarily a physical symptom of lack of fluid, rather than a result of mental fatigue or stress?\", \"yes\": [ 0.7, 0.3, 0.4 ] } ]}"
+    }
+  ]
+}

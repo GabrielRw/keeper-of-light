@@ -37,8 +37,8 @@ use pai_application::style::{
 use pai_application::style_eval::{BlindTrialView, JudgmentInput, TestCaseView};
 use pai_application::style_profile::{StyleExamples, StyleProfileView};
 use pai_bootstrap::{
-    ChatStatus, ConsolidationStatus, Container, DictationStatus, InstallState, LibraryStatus, ModelRole,
-    SemanticStatus, ShownQuestion,
+    ChatStatus, ConsolidationStatus, Container, DictationStatus, InstallState, LibraryStatus, Location,
+    ModelRole, MoveAction, PlannedFolder, SemanticStatus, ShownQuestion,
 };
 use serde::{Deserialize, Serialize};
 use specta::Type;
@@ -134,6 +134,12 @@ pub struct AppInfoDto {
     pub library: LibraryStatusDto,
     /// Development build: dev library and a key file instead of the Keychain.
     pub dev_mode: bool,
+    /// The models folder exists (a chosen one may be on an unplugged drive).
+    pub models_reachable: bool,
+    /// The library folder the owner chose; `None` for the app data folder.
+    pub chosen_data_dir: Option<String>,
+    /// The models folder the owner chose; `None` for the app data folder.
+    pub chosen_models_dir: Option<String>,
 }
 
 #[derive(Debug, Serialize, Type)]
@@ -163,6 +169,7 @@ impl From<LibraryStatus> for LibraryStatusDto {
 #[specta::specta]
 pub fn app_info(container: AppState<'_>) -> Result<AppInfoDto, IpcError> {
     let info = container.get_app_info()?;
+    let (chosen_data, chosen_models) = container.chosen_storage();
     Ok(AppInfoDto {
         name: info.runtime.app_name,
         version: info.runtime.app_version,
@@ -175,6 +182,9 @@ pub fn app_info(container: AppState<'_>) -> Result<AppInfoDto, IpcError> {
         models_dir: info.storage.models_dir.display().to_string(),
         library: container.library_status().into(),
         dev_mode: container.dev_mode(),
+        models_reachable: container.models_folder_reachable(),
+        chosen_data_dir: chosen_data.map(|p| p.display().to_string()),
+        chosen_models_dir: chosen_models.map(|p| p.display().to_string()),
     })
 }
 
@@ -845,10 +855,47 @@ pub enum AgentStreamEvent {
         evidence: Vec<StartedEvidenceDto>,
         /// Confirmed memories given to the model, cited as `[Mn]`.
         memories: Vec<MemoryRefDto>,
+        /// Reference notes given to the model, cited as `[Nn]`.
+        notes: Vec<NoteRefDto>,
     },
     Text {
         text: String,
     },
+}
+
+/// Characters of a note shown under an answer.
+const NOTE_EXCERPT: usize = 600;
+
+/// A note from another app found for a question.
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct NoteRefDto {
+    pub number: u32,
+    /// Whether the model was given it. Otherwise it is only listed.
+    pub given: bool,
+    pub cited: bool,
+    pub title: String,
+    pub path: String,
+    /// How the note starts.
+    pub excerpt: String,
+}
+
+impl NoteRefDto {
+    fn new(
+        number: u32,
+        given: bool,
+        cited: bool,
+        note: pai_application::domain::note::ReferenceNote,
+    ) -> Self {
+        Self {
+            number,
+            given,
+            cited,
+            title: note.title,
+            path: note.path,
+            excerpt: note.text.chars().take(NOTE_EXCERPT).collect(),
+        }
+    }
 }
 
 #[derive(Debug, Clone, Serialize, Type)]
@@ -891,6 +938,8 @@ pub struct AgentMessageDto {
     pub evidence: Vec<EvidenceDto>,
     /// Memories still kept (forgotten ones are gone, with answers that used them).
     pub memories: Vec<MemoryRefDto>,
+    /// Reference notes still kept (ADR 0022).
+    pub notes: Vec<NoteRefDto>,
     pub generation: Option<GenerationDto>,
 }
 
@@ -950,6 +999,14 @@ fn message_dto(container: &Container, m: AgentMessage) -> AgentMessageDto {
                 })
             })
             .collect(),
+        notes: m
+            .notes
+            .iter()
+            .filter_map(|r| {
+                let note = container.get_note(r.note_id).ok()?;
+                Some(NoteRefDto::new(r.number, r.given, r.cited, note))
+            })
+            .collect(),
         generation: m.generation.map(|(model_id, s)| GenerationDto {
             model_id,
             prompt_tokens: s.prompt_tokens,
@@ -1005,7 +1062,12 @@ pub async fn ask_agent(
                     question_id,
                     evidence,
                     memories,
+                    notes,
                 } => AgentStreamEvent::Started {
+                    notes: notes
+                        .iter()
+                        .map(|n| NoteRefDto::new(n.number, true, false, n.note.clone()))
+                        .collect(),
                     memories: memories
                         .iter()
                         .map(|m| MemoryRefDto {
@@ -1041,6 +1103,16 @@ pub async fn ask_agent(
             .into_iter()
             .find(|m| m.id == answer.answer_id)
             .ok_or(AppError::NotFound)?;
+        // Afterwards, in the background: what the question took for granted,
+        // for the Patterns page. It gives way to the next question.
+        if !answer.stats.stopped && !answer.evidence.is_empty() {
+            let checker = Arc::clone(&c);
+            let (conversation, answer_id) = (answer.conversation_id, answer.answer_id);
+            // A check that fails or gives way keeps nothing; the answer stands.
+            tauri::async_runtime::spawn_blocking(move || {
+                let _ = checker.check_premise(conversation, answer_id);
+            });
+        }
         Ok(message_dto(&c, stored))
     })
     .await
@@ -1140,6 +1212,8 @@ pub struct ModelDto {
     pub name: String,
     pub role: ModelRoleDto,
     pub purpose: String,
+    /// What a speech model understands ("English"); `None` for other roles.
+    pub languages: Option<String>,
     pub licence: String,
     #[specta(type = u32)]
     pub size_bytes: f64,
@@ -1169,6 +1243,7 @@ pub fn list_models(container: AppState<'_>) -> Vec<ModelDto> {
                 ModelRole::Speech => ModelRoleDto::Speech,
             },
             purpose: m.model.purpose.into(),
+            languages: m.model.languages().map(Into::into),
             licence: m.model.licence.into(),
             size_bytes: m.model.total_bytes() as f64,
             memory_gb: m.model.memory_gb,
@@ -1213,6 +1288,13 @@ pub async fn discard_model_download(container: AppState<'_>, id: String) -> Resu
 #[specta::specta]
 pub async fn set_active_chat_model(container: AppState<'_>, id: String) -> Result<(), IpcError> {
     blocking(&container, move |c| c.set_active_chat_model(&id)).await
+}
+
+/// Dictate with another downloaded speech model, from the next recording on.
+#[tauri::command]
+#[specta::specta]
+pub async fn set_active_speech_model(container: AppState<'_>, id: String) -> Result<(), IpcError> {
+    blocking(&container, move |c| c.set_active_speech_model(&id)).await
 }
 
 /// Delete a downloaded model that is not in use.
@@ -1267,6 +1349,153 @@ pub async fn install_model(
 #[specta::specta]
 pub fn cancel_model_install(cancel: State<'_, InstallCancel>) {
     cancel.0.store(true, Ordering::SeqCst);
+}
+
+// ---------- storage location (ADR 0020) ----------
+
+/// Where one kind of files should live.
+#[derive(Debug, Clone, Deserialize, Type)]
+#[serde(tag = "kind", rename_all = "snake_case")]
+pub enum LocationDto {
+    /// The app data folder on this Mac.
+    Default,
+    /// A folder picked by the owner. The app makes its own sub-folder in it.
+    Folder { path: String },
+}
+
+impl From<LocationDto> for Location {
+    fn from(l: LocationDto) -> Self {
+        match l {
+            LocationDto::Default => Self::Default,
+            LocationDto::Folder { path } => Self::Folder(path.into()),
+        }
+    }
+}
+
+#[derive(Debug, Clone, Copy, Serialize, Type)]
+#[serde(rename_all = "snake_case")]
+pub enum MoveActionDto {
+    Stay,
+    Copy,
+    /// The folder already holds a library: switch to it, copy nothing.
+    UseExisting,
+}
+
+#[derive(Debug, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct PlannedFolderDto {
+    pub current: String,
+    pub target: String,
+    pub action: MoveActionDto,
+    #[specta(type = u32)]
+    pub bytes: f64,
+    /// On an external drive.
+    pub external: bool,
+}
+
+impl From<PlannedFolder> for PlannedFolderDto {
+    fn from(p: PlannedFolder) -> Self {
+        Self {
+            current: p.current.display().to_string(),
+            target: p.target.display().to_string(),
+            action: match p.action {
+                MoveAction::Stay => MoveActionDto::Stay,
+                MoveAction::Copy => MoveActionDto::Copy,
+                MoveAction::UseExisting => MoveActionDto::UseExisting,
+            },
+            bytes: p.bytes as f64,
+            external: p.external,
+        }
+    }
+}
+
+#[derive(Debug, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct StoragePlanDto {
+    pub data: PlannedFolderDto,
+    pub models: PlannedFolderDto,
+}
+
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct MoveProgressDto {
+    #[specta(type = u32)]
+    pub done_bytes: f64,
+    #[specta(type = u32)]
+    pub total_bytes: f64,
+    /// File name being copied (never content).
+    pub file: String,
+}
+
+/// Ask macOS for a folder. `None` when the owner cancels.
+#[tauri::command]
+#[specta::specta]
+pub async fn pick_folder(app: tauri::AppHandle, title: String) -> Result<Option<String>, IpcError> {
+    use tauri_plugin_dialog::DialogExt;
+    let picked = tauri::async_runtime::spawn_blocking(move || {
+        app.dialog()
+            .file()
+            .set_title(title)
+            .set_can_create_directories(true)
+            .blocking_pick_folder()
+    })
+    .await
+    .map_err(|e| IpcError {
+        kind: IpcErrorKind::Internal,
+        message: format!("the folder picker failed: {e}"),
+    })?;
+    Ok(picked
+        .and_then(|p| p.into_path().ok())
+        .map(|p| p.display().to_string()))
+}
+
+/// What choosing these locations would do. Changes nothing.
+#[tauri::command]
+#[specta::specta]
+pub async fn plan_storage(
+    container: AppState<'_>,
+    data: LocationDto,
+    models: LocationDto,
+) -> Result<StoragePlanDto, IpcError> {
+    blocking(&container, move |c| {
+        let plan = c.plan_storage(&data.into(), &models.into())?;
+        Ok(StoragePlanDto {
+            data: plan.data.into(),
+            models: plan.models.into(),
+        })
+    })
+    .await
+}
+
+/// Copy, verify and switch. The UI restarts the app afterwards
+/// ([`restart_app`]); until then the library reports itself unavailable.
+#[tauri::command]
+#[specta::specta]
+pub async fn move_storage(
+    container: AppState<'_>,
+    data: LocationDto,
+    models: LocationDto,
+    keep_old: bool,
+    on_progress: Channel<MoveProgressDto>,
+) -> Result<(), IpcError> {
+    blocking(&container, move |c| {
+        c.move_storage(&data.into(), &models.into(), keep_old, &mut |p| {
+            let _ = on_progress.send(MoveProgressDto {
+                done_bytes: p.done as f64,
+                total_bytes: p.total as f64,
+                file: p.file,
+            });
+        })
+        .map(|_| ())
+    })
+    .await
+}
+
+/// Restart the app (after a storage move). The exit hook shuts the container down.
+#[tauri::command]
+#[specta::specta]
+pub fn restart_app(app: tauri::AppHandle) {
+    app.restart();
 }
 
 // ---------- recovery and export ----------
@@ -1392,6 +1621,10 @@ pub struct MemoryDto {
     pub evidence: Vec<MemoryEvidenceDto>,
     /// Set when a newer memory replaced this one.
     pub superseded_by: Option<String>,
+    /// An entry it rested on was edited or deleted; kept out of answers until checked.
+    pub needs_review: bool,
+    /// How often the owner said it is true; null if approved before this was asked.
+    pub scope: Option<ScopeDto>,
 }
 
 impl From<Claim> for MemoryDto {
@@ -1404,6 +1637,8 @@ impl From<Claim> for MemoryDto {
             approved_at_ms: c.approved_at.unix_ms() as f64,
             evidence: c.evidence.into_iter().map(Into::into).collect(),
             superseded_by: c.superseded_by.map(|id| id.to_string()),
+            needs_review: c.needs_review,
+            scope: c.scope.map(Into::into),
         }
     }
 }
@@ -1442,6 +1677,42 @@ fn candidate_dto(container: &Container, c: Candidate) -> CandidateDto {
             .similar_to
             .and_then(|id| container.get_memory(id).ok())
             .map(Into::into),
+    }
+}
+
+/// How often the owner says a memory is true, chosen when approving it
+/// (ADR 0019 phase 2).
+#[derive(Debug, Clone, Copy, Serialize, Deserialize, Type, PartialEq, Eq)]
+#[serde(rename_all = "snake_case")]
+pub enum ScopeDto {
+    /// One occasion.
+    Particular,
+    Some,
+    Most,
+    /// Always, or who the owner is.
+    All,
+}
+
+impl From<ScopeDto> for pai_application::domain::inference::Scope {
+    fn from(s: ScopeDto) -> Self {
+        match s {
+            ScopeDto::Particular => Self::Particular,
+            ScopeDto::Some => Self::Some,
+            ScopeDto::Most => Self::Most,
+            ScopeDto::All => Self::All,
+        }
+    }
+}
+
+impl From<pai_application::domain::inference::Scope> for ScopeDto {
+    fn from(s: pai_application::domain::inference::Scope) -> Self {
+        use pai_application::domain::inference::Scope;
+        match s {
+            Scope::Particular => Self::Particular,
+            Scope::Some => Self::Some,
+            Scope::Most => Self::Most,
+            Scope::All => Self::All,
+        }
     }
 }
 
@@ -1557,7 +1828,8 @@ pub async fn list_memory_candidates(
         .map(|v| v.into_iter().map(|cand| candidate_dto(&c, cand)).collect())
 }
 
-/// Approve a proposal, optionally reworded. Returns the memory's id.
+/// Approve a proposal, optionally reworded, with how often the owner says it
+/// is true. Returns the memory's id.
 #[tauri::command]
 #[specta::specta]
 pub async fn approve_memory_candidate(
@@ -1565,6 +1837,7 @@ pub async fn approve_memory_candidate(
     id: String,
     edited_statement: Option<String>,
     relation: RelationDto,
+    scope: Option<ScopeDto>,
 ) -> Result<String, IpcError> {
     let id = parse_candidate_id(&id)?;
     let relation = match relation {
@@ -1573,7 +1846,7 @@ pub async fn approve_memory_candidate(
         RelationDto::Updates { memory_id } => Relation::Updates(parse_memory_id(&memory_id)?),
     };
     blocking(&container, move |c| {
-        c.approve_memory_candidate(id, edited_statement.as_deref(), relation)
+        c.approve_memory_candidate(id, edited_statement.as_deref(), relation, scope.map(Into::into))
     })
     .await
     .map(|claim| claim.to_string())
@@ -1599,12 +1872,362 @@ pub async fn list_memories(
         .map(|v| v.into_iter().map(Into::into).collect())
 }
 
+/// One entry where the owner did something and wrote how it felt.
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct PatternMomentDto {
+    /// Day the entry was written (`YYYY-MM-DD`).
+    pub local_date: String,
+    pub activity_quote: String,
+    pub report_quote: String,
+}
+
+/// The same activity, with how it felt, across entries.
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct LivedPatternDto {
+    /// The approved wording of the activity.
+    pub activity: String,
+    pub days: u32,
+    pub first: String,
+    pub last: String,
+    pub moments: Vec<PatternMomentDto>,
+}
+
+/// Something the owner said matters to them, in their words.
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct DeclaredDto {
+    pub id: String,
+    pub kind: MemoryKindDto,
+    pub statement: String,
+    pub evidence: Vec<DeclaredQuoteDto>,
+}
+
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct DeclaredQuoteDto {
+    pub local_date: String,
+    pub quote: String,
+}
+
+/// The Patterns view: built by rules from approved memories, read-only.
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct MemoryPatternsDto {
+    pub lived: Vec<LivedPatternDto>,
+    pub declared: Vec<DeclaredDto>,
+}
+
+impl From<pai_application::domain::patterns::Patterns> for MemoryPatternsDto {
+    fn from(p: pai_application::domain::patterns::Patterns) -> Self {
+        Self {
+            lived: p
+                .lived
+                .into_iter()
+                .map(|l| LivedPatternDto {
+                    activity: l.activity,
+                    days: l.days as u32,
+                    first: l.first.to_string(),
+                    last: l.last.to_string(),
+                    moments: l
+                        .moments
+                        .into_iter()
+                        .map(|m| PatternMomentDto {
+                            local_date: m.date.to_string(),
+                            activity_quote: m.activity_quote,
+                            report_quote: m.report_quote,
+                        })
+                        .collect(),
+                })
+                .collect(),
+            declared: p
+                .declared
+                .into_iter()
+                .map(|d| DeclaredDto {
+                    id: d.claim.to_string(),
+                    kind: d.kind.into(),
+                    statement: d.statement,
+                    evidence: d
+                        .quotes
+                        .into_iter()
+                        .map(|(date, quote)| DeclaredQuoteDto {
+                            local_date: date.to_string(),
+                            quote,
+                        })
+                        .collect(),
+                })
+                .collect(),
+        }
+    }
+}
+
+/// What the owner did next to how it felt, and what they said matters.
+#[tauri::command]
+#[specta::specta]
+pub async fn memory_patterns(container: AppState<'_>) -> Result<MemoryPatternsDto, IpcError> {
+    blocking(&container, move |c| c.memory_patterns())
+        .await
+        .map(Into::into)
+}
+
+/// An entry a premise check named, with its opening words.
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct CheckedEntryDto {
+    pub entry_id: String,
+    pub local_date: String,
+    pub excerpt: String,
+}
+
+/// What a question took for granted about the owner, and which entries given
+/// with its answer show it or go against it. Read by the assistant, which can
+/// be wrong; never used in answers. The check's verdict is stored but not
+/// sent: with only the entries search found it confirms too often
+/// (evals/premise-check-v1/RESULTS.md).
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct AssumptionDto {
+    pub answer_id: String,
+    pub conversation_id: String,
+    pub question: String,
+    /// Day the question was asked (`YYYY-MM-DD`).
+    pub asked_on: String,
+    pub claim: String,
+    pub supporting: Vec<CheckedEntryDto>,
+    pub opposing: Vec<CheckedEntryDto>,
+}
+
+impl From<pai_application::premise::AssumptionView> for AssumptionDto {
+    fn from(a: pai_application::premise::AssumptionView) -> Self {
+        let entries = |v: Vec<pai_application::premise::CheckedEntryView>| {
+            v.into_iter()
+                .map(|e| CheckedEntryDto {
+                    entry_id: e.entry_id.to_string(),
+                    local_date: e.local_date.to_string(),
+                    excerpt: e.excerpt,
+                })
+                .collect()
+        };
+        Self {
+            answer_id: a.record.check.answer_id.to_string(),
+            conversation_id: a.record.conversation_id.to_string(),
+            question: a.record.question,
+            asked_on: a.record.asked_at.local_date().to_string(),
+            claim: a.record.check.claim,
+            supporting: entries(a.supporting),
+            opposing: entries(a.opposing),
+        }
+    }
+}
+
+/// What questions took for granted about the owner, newest first.
+#[tauri::command]
+#[specta::specta]
+pub async fn premise_assumptions(container: AppState<'_>) -> Result<Vec<AssumptionDto>, IpcError> {
+    blocking(&container, move |c| c.assumptions())
+        .await
+        .map(|v| v.into_iter().map(Into::into).collect())
+}
+
+// ---------- The Map (ADR 0021) ----------
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Type)]
+#[serde(rename_all = "snake_case")]
+pub enum FactorDto {
+    Extraversion,
+    Agreeableness,
+    Conscientiousness,
+    Stability,
+    Intellect,
+}
+
+impl From<pai_application::domain::questionnaire::Factor> for FactorDto {
+    fn from(f: pai_application::domain::questionnaire::Factor) -> Self {
+        use pai_application::domain::questionnaire::Factor as F;
+        match f {
+            F::Extraversion => Self::Extraversion,
+            F::Agreeableness => Self::Agreeableness,
+            F::Conscientiousness => Self::Conscientiousness,
+            F::Stability => Self::Stability,
+            F::Intellect => Self::Intellect,
+        }
+    }
+}
+
+impl From<FactorDto> for pai_application::domain::questionnaire::Factor {
+    fn from(f: FactorDto) -> Self {
+        match f {
+            FactorDto::Extraversion => Self::Extraversion,
+            FactorDto::Agreeableness => Self::Agreeableness,
+            FactorDto::Conscientiousness => Self::Conscientiousness,
+            FactorDto::Stability => Self::Stability,
+            FactorDto::Intellect => Self::Intellect,
+        }
+    }
+}
+
+/// One statement of the questionnaire. Agreeing with a `reversed` one points
+/// to the low end of its trait.
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct QuestionnaireItemDto {
+    pub text: String,
+    pub factor: FactorDto,
+    pub reversed: bool,
+}
+
+/// A passage the owner chose to show beside one end of a trait.
+#[derive(Debug, Clone, Serialize, Deserialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct TraitExampleDto {
+    pub entry_id: String,
+    pub factor: FactorDto,
+    pub high: bool,
+    pub quote: String,
+}
+
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct ShownExampleDto {
+    pub example: TraitExampleDto,
+    /// Day the entry was written (`YYYY-MM-DD`).
+    pub local_date: String,
+}
+
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct TraitScoreDto {
+    pub factor: FactorDto,
+    /// Percent of the maximum, not a comparison with other people.
+    pub percent: u8,
+}
+
+/// What the owner answered. Built from the questionnaire only.
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct AnswerSheetDto {
+    /// 50 answers from 1 to 5, in the items' order.
+    pub answers: Vec<u8>,
+    /// Day it was answered (`YYYY-MM-DD`).
+    pub answered_on: String,
+    pub scores: Vec<TraitScoreDto>,
+}
+
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct PersonalityMapDto {
+    pub sheet: Option<AnswerSheetDto>,
+    pub examples: Vec<ShownExampleDto>,
+}
+
+fn trait_example(e: TraitExampleDto) -> Result<pai_application::ports::TraitExample, IpcError> {
+    Ok(pai_application::ports::TraitExample {
+        entry_id: parse_entry_id(&e.entry_id)?,
+        factor: e.factor.into(),
+        high: e.high,
+        quote: e.quote,
+    })
+}
+
+/// The 50 statements of the questionnaire, in order.
+#[tauri::command]
+#[specta::specta]
+pub fn questionnaire_items() -> Vec<QuestionnaireItemDto> {
+    pai_application::domain::questionnaire::ITEMS
+        .iter()
+        .map(|i| QuestionnaireItemDto {
+            text: i.text.to_owned(),
+            factor: i.factor.into(),
+            reversed: i.reversed,
+        })
+        .collect()
+}
+
+/// The owner's questionnaire answers and the passages they chose.
+#[tauri::command]
+#[specta::specta]
+pub async fn personality_map(container: AppState<'_>) -> Result<PersonalityMapDto, IpcError> {
+    use pai_application::domain::questionnaire::Factor;
+    let view = blocking(&container, |c| c.map()?.view()).await?;
+    Ok(PersonalityMapDto {
+        sheet: view.sheet.map(|s| AnswerSheetDto {
+            answers: s.answers.as_slice().to_vec(),
+            answered_on: s.answered_at.local_date().to_string(),
+            scores: Factor::ALL
+                .into_iter()
+                .map(|f| TraitScoreDto {
+                    factor: f.into(),
+                    percent: s.answers.percent(f),
+                })
+                .collect(),
+        }),
+        examples: view
+            .examples
+            .into_iter()
+            .map(|e| ShownExampleDto {
+                local_date: e.local_date.to_string(),
+                example: TraitExampleDto {
+                    entry_id: e.example.entry_id.to_string(),
+                    factor: e.example.factor.into(),
+                    high: e.example.high,
+                    quote: e.example.quote,
+                },
+            })
+            .collect(),
+    })
+}
+
+/// Keep the owner's 50 answers, replacing any before.
+#[tauri::command]
+#[specta::specta]
+pub async fn save_questionnaire(container: AppState<'_>, answers: Vec<u8>) -> Result<(), IpcError> {
+    blocking(&container, move |c| c.map()?.save_answers(&answers)).await
+}
+
+/// Permanently erase the owner's answers and the passages they chose.
+#[tauri::command]
+#[specta::specta]
+pub async fn delete_questionnaire(container: AppState<'_>) -> Result<(), IpcError> {
+    blocking(&container, |c| c.map()?.delete_answers()).await
+}
+
+/// Show a passage beside a trait. It must be exact text of the entry.
+#[tauri::command]
+#[specta::specta]
+pub async fn add_trait_example(container: AppState<'_>, example: TraitExampleDto) -> Result<(), IpcError> {
+    let example = trait_example(example)?;
+    blocking(&container, move |c| c.map()?.add_example(&example)).await
+}
+
+/// Take a passage off the Map. The entry stays.
+#[tauri::command]
+#[specta::specta]
+pub async fn remove_trait_example(container: AppState<'_>, example: TraitExampleDto) -> Result<(), IpcError> {
+    let example = trait_example(example)?;
+    blocking(&container, move |c| c.map()?.remove_example(&example)).await
+}
+
 /// Permanently erase a memory (and answers that used it).
 #[tauri::command]
 #[specta::specta]
 pub async fn forget_memory(container: AppState<'_>, id: String) -> Result<(), IpcError> {
     let id = parse_memory_id(&id)?;
     blocking(&container, move |c| c.forget_memory(id)).await
+}
+
+/// Keep a memory marked for review, with its wording as is or rewritten.
+#[tauri::command]
+#[specta::specta]
+pub async fn confirm_memory(
+    container: AppState<'_>,
+    id: String,
+    statement: Option<String>,
+) -> Result<MemoryDto, IpcError> {
+    let id = parse_memory_id(&id)?;
+    blocking(&container, move |c| c.confirm_memory(id, statement.as_deref()))
+        .await
+        .map(Into::into)
 }
 
 // ---------- Style Studio (ADR 0006) ----------
@@ -2741,4 +3364,202 @@ pub async fn install_update(app: tauri::AppHandle, container: AppState<'_>) -> R
     blocking(&container, |c| c.install_update()).await?;
     // `restart` runs the exit hook (shutdown) before relaunching.
     app.restart()
+}
+
+// ---------- third-party plugins (ADR 0018) ----------
+
+/// Largest package accepted over IPC (base64 is 4/3 of this).
+const MAX_PLUGIN_PACKAGE_BYTES: usize = 50 * 1024 * 1024;
+
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct PluginPermissionDto {
+    /// As in the manifest, e.g. `journal.write`, `network:api.example.com`.
+    pub code: String,
+    /// One line for the install prompt.
+    pub description: String,
+    /// Reads data the owner wrote (shown with a warning).
+    pub sensitive: bool,
+}
+
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct PluginManifestDto {
+    pub id: String,
+    pub name: String,
+    pub version: String,
+    pub author: String,
+    pub description: String,
+    pub permissions: Vec<PluginPermissionDto>,
+    /// Path of its page inside the package, if it has one.
+    pub page: Option<String>,
+    pub has_logic: bool,
+}
+
+#[derive(Debug, Clone, Serialize, Type)]
+#[serde(rename_all = "camelCase")]
+pub struct PluginPreviewDto {
+    pub manifest: PluginManifestDto,
+    pub installed_version: Option<String>,
+    /// Codes of the permissions the installed version did not have.
+    pub new_permissions: Vec<String>,
+    /// Pass back to `install_plugin`, so only the reviewed file installs.
+    pub sha256: String,
+}
+
+fn permission_dto(p: &pai_application::domain::plugin::Permission) -> PluginPermissionDto {
+    PluginPermissionDto {
+        code: p.to_string(),
+        description: p.describe(),
+        sensitive: p.reads_private_data(),
+    }
+}
+
+fn manifest_dto(m: &pai_application::domain::plugin::PluginManifest) -> PluginManifestDto {
+    PluginManifestDto {
+        id: m.id.clone(),
+        name: m.name.clone(),
+        version: m.version.clone(),
+        author: m.author.clone(),
+        description: m.description.clone(),
+        permissions: m.permissions.iter().map(permission_dto).collect(),
+        page: m.ui.clone(),
+        has_logic: m.logic.is_some(),
+    }
+}
+
+fn decode_plugin_package(content_base64: &str) -> Result<Vec<u8>, IpcError> {
+    use base64::Engine as _;
+    if content_base64.len() / 4 * 3 > MAX_PLUGIN_PACKAGE_BYTES + 3 {
+        return Err(IpcError::invalid("the package is larger than 50 MB"));
+    }
+    base64::engine::general_purpose::STANDARD
+        .decode(content_base64)
+        .map_err(|_| IpcError::invalid("the file could not be read"))
+}
+
+/// Read and verify a `.kolplugin` file the owner picked. Installs nothing.
+#[tauri::command]
+#[specta::specta]
+pub async fn preview_plugin(
+    container: AppState<'_>,
+    content_base64: String,
+) -> Result<PluginPreviewDto, IpcError> {
+    let bytes = decode_plugin_package(&content_base64)?;
+    blocking(&container, move |c| c.preview_plugin(&bytes))
+        .await
+        .map(|p| PluginPreviewDto {
+            manifest: manifest_dto(&p.manifest),
+            installed_version: p.installed_version,
+            new_permissions: p.new_permissions.iter().map(ToString::to_string).collect(),
+            sha256: p.sha256,
+        })
+}
+
+/// Install the reviewed package, granting the permissions it showed.
+#[tauri::command]
+#[specta::specta]
+pub async fn install_plugin(
+    container: AppState<'_>,
+    content_base64: String,
+    sha256: String,
+) -> Result<PluginManifestDto, IpcError> {
+    let bytes = decode_plugin_package(&content_base64)?;
+    blocking(&container, move |c| c.install_plugin(&bytes, &sha256))
+        .await
+        .map(|p| manifest_dto(&p.manifest))
+}
+
+#[tauri::command]
+#[specta::specta]
+pub async fn remove_plugin(container: AppState<'_>, id: String) -> Result<(), IpcError> {
+    blocking(&container, move |c| c.remove_plugin(&id)).await
+}
+
+#[tauri::command]
+#[specta::specta]
+pub async fn installed_plugins(container: AppState<'_>) -> Result<Vec<PluginManifestDto>, IpcError> {
+    blocking(&container, |c| c.installed_plugins())
+        .await
+        .map(|ps| ps.iter().map(|p| manifest_dto(&p.manifest)).collect())
+}
+
+/// A host API call from plugin `id`'s page, relayed by the page bridge. The
+/// plugin id comes from the frame the app opened, never from the message.
+/// `call` and the answer are JSON (`{"ok": …}` or `{"error": …, "code": …}`).
+#[tauri::command]
+#[specta::specta]
+pub async fn plugin_call(container: AppState<'_>, id: String, call: String) -> Result<String, IpcError> {
+    const MAX_CALL_BYTES: usize = 1024 * 1024;
+    if call.len() > MAX_CALL_BYTES {
+        return Err(IpcError::invalid("the call is too large"));
+    }
+    blocking(&container, move |c| {
+        let value = serde_json::from_str(&call).unwrap_or(serde_json::Value::Null);
+        Ok(c.plugin_call(&id, value).to_string())
+    })
+    .await
+}
+
+/// The bridge every plugin page loads as `__keeper.js`: `window.keeper`,
+/// talking to the app through `postMessage`.
+const KEEPER_JS: &str = include_str!("plugin_bridge.js");
+
+fn plugin_content_type(path: &str) -> &'static str {
+    match path.rsplit('.').next().unwrap_or("") {
+        "html" | "htm" => "text/html; charset=utf-8",
+        "js" | "mjs" => "text/javascript; charset=utf-8",
+        "css" => "text/css; charset=utf-8",
+        "json" => "application/json",
+        "svg" => "image/svg+xml",
+        "png" => "image/png",
+        "jpg" | "jpeg" => "image/jpeg",
+        "gif" => "image/gif",
+        "webp" => "image/webp",
+        "woff2" => "font/woff2",
+        "woff" => "font/woff",
+        "wasm" => "application/wasm",
+        "mp3" => "audio/mpeg",
+        "m4a" => "audio/mp4",
+        "txt" | "md" => "text/plain; charset=utf-8",
+        _ => "application/octet-stream",
+    }
+}
+
+/// Answer a `kolplugin://<plugin id>/<path>` request with that plugin's file.
+/// Each page may load only its own plugin's files and reach nothing else:
+/// no network, no frames, no forms.
+pub fn plugin_response(container: &Container, uri: &tauri::http::Uri) -> tauri::http::Response<Vec<u8>> {
+    let id = uri.host().unwrap_or("");
+    let path = uri.path().trim_start_matches('/');
+    let own = format!("kolplugin://{id}");
+    let csp = format!(
+        "default-src 'none'; script-src {own}; style-src {own} 'unsafe-inline'; img-src {own} data: blob:; \
+         font-src {own}; media-src {own} blob:; connect-src 'none'; frame-src 'none'; object-src 'none'; \
+         form-action 'none'; base-uri 'none'"
+    );
+    let body = if path == "__keeper.js" {
+        // Served only for installed plugins.
+        container
+            .installed_plugins()
+            .ok()
+            .filter(|ps| ps.iter().any(|p| p.manifest.id == id))
+            .map(|_| KEEPER_JS.as_bytes().to_vec())
+    } else if path.contains('%') {
+        None
+    } else {
+        container.plugin_file(id, path).ok()
+    };
+    let builder = tauri::http::Response::builder()
+        .header("Content-Security-Policy", csp)
+        .header("X-Content-Type-Options", "nosniff")
+        .header("Cache-Control", "no-store");
+    match body {
+        Some(bytes) => builder
+            .status(200)
+            .header("Content-Type", plugin_content_type(path))
+            .body(bytes),
+        None => builder.status(404).body(Vec::new()),
+    }
+    .unwrap_or_else(|_| tauri::http::Response::new(Vec::new()))
 }

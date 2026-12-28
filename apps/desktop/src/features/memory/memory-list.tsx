@@ -15,10 +15,11 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
+import { Textarea } from "@/components/ui/textarea";
 import { Toggle } from "@/components/ui/toggle";
 import { formatDay } from "@/features/journal/dates";
 import type { MemoryKindDto } from "@/lib/ipc/bindings";
-import { type Memory, useForgetMemory, useMemories } from "@/lib/ipc/queries";
+import { type Memory, useConfirmMemory, useForgetMemory, useMemories } from "@/lib/ipc/queries";
 
 import { KindBadge } from "./kind-badge";
 import { KIND_LABEL, KINDS } from "./kinds";
@@ -91,6 +92,7 @@ export function MemoryList() {
             </div>
           </CardHeader>
           <CardContent className="flex flex-col gap-2">
+            {m.needsReview && <CheckWording memory={m} onForget={() => setForgetting(m)} />}
             {m.evidence.map((e) => (
               <Evidence key={`${e.writtenAtMs}-${e.quote}`} evidence={e} />
             ))}
@@ -130,6 +132,51 @@ export function MemoryList() {
           </DialogFooter>
         </DialogContent>
       </Dialog>
+    </div>
+  );
+}
+
+/**
+ * A memory whose entry was edited or deleted while another entry still
+ * supports it. Its wording may repeat what was removed, so it stays out of
+ * answers until the owner keeps it (as is or rewritten) or forgets it.
+ */
+function CheckWording({ memory, onForget }: { memory: Memory; onForget: () => void }) {
+  const [text, setText] = useState(memory.statement);
+  const confirm = useConfirmMemory();
+  const changed = text.trim() !== memory.statement;
+  return (
+    <div className="flex flex-col gap-2 rounded-md border border-dashed p-3">
+      <p className="text-xs text-muted-foreground">
+        An entry this memory came from was changed or deleted. It still rests on the entry below, but its
+        wording may repeat what was removed. It isn’t used in answers until you check it.
+      </p>
+      <Textarea
+        aria-label="Memory wording"
+        value={text}
+        onChange={(e) => setText(e.target.value)}
+        className="min-h-16 text-sm"
+      />
+      <div className="flex gap-2">
+        <Button
+          size="sm"
+          disabled={confirm.isPending || !text.trim()}
+          onClick={() =>
+            confirm.mutate(
+              { id: memory.id, statement: changed ? text : undefined },
+              {
+                onSuccess: () => toast.success("Memory kept"),
+                onError: (e) => toast.error(e.message),
+              },
+            )
+          }
+        >
+          {changed ? "Keep with this wording" : "Keep"}
+        </Button>
+        <Button size="sm" variant="outline" onClick={onForget}>
+          Forget
+        </Button>
+      </div>
     </div>
   );
 }

@@ -14,7 +14,7 @@ use pai_application::ports::{ChatMessage, GenerationOptions, InferenceModel, Str
 fn main() {
     let dir = std::env::args().nth(1).unwrap_or_else(|| "models".into());
     let t = Instant::now();
-    let chat = LlamaChat::start(ChatSpec::qwen3_5_4b(Path::new(&dir))).expect("model loads");
+    let chat = LlamaChat::start(ChatSpec::for_eval(Path::new(&dir))).expect("model loads");
     println!("[load] {:.1}s", t.elapsed().as_secs_f64());
 
     let messages = [

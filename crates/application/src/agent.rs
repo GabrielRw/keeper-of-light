@@ -13,23 +13,28 @@
 use std::collections::HashMap;
 
 use pai_domain::agent::{
-    EvidenceEntry, Language, MemoryFact, Persona, Question, build_prompt, citation_repair, cited_entries,
-    cited_memories, detect_language, parse_repair,
+    AnswerWording, EvidenceEntry, Language, MAX_MEMORY_QUOTES, MemoryFact, MemoryQuote, NoteEvidence,
+    Persona, Question, build_prompt, citation_repair, cited_entries, cited_memories, cited_notes,
+    detect_language, parse_repair, with_notes,
 };
 use pai_domain::chunk::chunk_text;
 use pai_domain::evidence::{PackTuning, Passage, keyword_scores, rank_passages, render_passages};
 use pai_domain::ids::{AgentMessageId, ConversationId, JournalEntryId};
+use pai_domain::inference::check_memory;
 use pai_domain::memory::Claim;
+use pai_domain::note::ReferenceNote;
 use pai_domain::search::{ScopeFilter, SearchQuery};
+use pai_domain::time::Timestamp;
 
 use crate::AppError;
 use crate::dates::{MAX_DATED_EVIDENCE, dated_entries, question_dates};
 use crate::journal::JournalEntryView;
+use crate::notes::{NoteView, RelevantNotes, relevant_notes};
 use crate::ports::{
     AgentMessage, AgentRole, AuditEvent, AuditEventSink, AuditOutcome, ChatMessage, Clock, Conversation,
     ConversationRepository, ConversationSummary, DateMentionRepository, EmbeddingModel, EvidenceRef,
     GenerationOptions, GenerationStats, IdGenerator, InferenceModel, JournalRepository, KeywordSearch,
-    MemoryRef, MemoryRepository, ModelError, StreamControl, VectorIndex,
+    MemoryRef, MemoryRepository, ModelError, NoteRef, NoteRepository, StreamControl, VectorIndex,
 };
 use crate::search::SearchPersonalLibrary;
 
@@ -79,6 +84,7 @@ pub enum AgentEvent<'a> {
         question_id: AgentMessageId,
         evidence: &'a [EvidenceView],
         memories: &'a [MemoryView],
+        notes: &'a [NoteView],
     },
     /// Next piece of the answer.
     Text(&'a str),
@@ -96,6 +102,12 @@ pub struct AgentAnswer {
     pub memories: Vec<MemoryView>,
     /// Numbers of the memories the answer cites (`[Mn]`).
     pub cited_memories: Vec<u32>,
+    /// Notes by the owner that the model was given.
+    pub notes: Vec<NoteView>,
+    /// Notes by others that fit the question. The model never saw them.
+    pub listed_notes: Vec<ReferenceNote>,
+    /// Numbers of the notes the answer cites (`[Nn]`).
+    pub cited_notes: Vec<u32>,
     pub model_id: String,
     pub stats: GenerationStats,
 }
@@ -112,6 +124,8 @@ pub struct AgentDeps<'a> {
     /// The index of dates mentioned in entries (ADR 0010); `None` to search
     /// by words and meaning only.
     pub dates: Option<&'a dyn DateMentionRepository>,
+    /// Reference notes (ADR 0022); `None` to answer without them.
+    pub notes: Option<&'a dyn NoteRepository>,
     pub clock: &'a dyn Clock,
     pub ids: &'a dyn IdGenerator,
     pub audit: &'a dyn AuditEventSink,
@@ -195,6 +209,7 @@ impl QueryPersonalAgent<'_> {
             created_at: now,
             evidence: Vec::new(),
             memories: Vec::new(),
+            notes: Vec::new(),
             generation: None,
         })?;
 
@@ -283,16 +298,21 @@ impl QueryPersonalAgent<'_> {
         };
         let facts: Vec<MemoryFact> = memories
             .iter()
-            .map(|m| MemoryFact {
-                kind: m.claim.kind,
-                statement: m.claim.statement.clone(),
-                as_of: m.claim.as_of,
-            })
+            .map(|m| memory_fact(&m.claim, d.clock.now()))
             .collect();
 
+        // Notes kept from another app, on top of the journal's evidence.
+        let RelevantNotes {
+            given: mut notes,
+            listed: listed_notes,
+        } = match d.notes {
+            Some(repo) => relevant_notes(repo, question.as_str(), qv.as_deref())?,
+            None => RelevantNotes::default(),
+        };
+
         // 3. Fit the evidence to the context. If the model still finds the
-        // prompt too long (long history, many memories), retry once with half
-        // the evidence and no history.
+        // prompt too long (long history, many memories), the notes go first, then
+        // it is tried once more with half the evidence and no history.
         let voice = self.voice_examples(question.as_str());
         let mut budget = EVIDENCE_CHARS;
         let mut with_history = true;
@@ -310,6 +330,7 @@ impl QueryPersonalAgent<'_> {
             question_id,
             evidence: &evidence,
             memories: &memories,
+            notes: &notes,
         });
         let (prompt_evidence, mut text, stats) = loop {
             // On the retry every entry keeps at least its best passage.
@@ -328,13 +349,14 @@ impl QueryPersonalAgent<'_> {
                     text,
                 })
                 .collect();
-            let prompt = build_prompt(
+            let prompt = AnswerWording::for_model(d.chat.model_id()).apply(build_prompt(
                 self.persona,
                 now.local_date(),
                 &facts,
                 &prompt_evidence,
                 &question,
-            );
+            ));
+            let prompt = with_notes(prompt, &note_evidence(&notes, now));
             let mut system = prompt.system;
             if let Some(section) = &voice {
                 system.push_str(section);
@@ -356,6 +378,7 @@ impl QueryPersonalAgent<'_> {
             });
             match result {
                 Ok(stats) => break (prompt_evidence, text, stats),
+                Err(ModelError::TooLong(_)) if !notes.is_empty() && text.is_empty() => notes.clear(),
                 Err(ModelError::TooLong(_)) if with_history && text.is_empty() => {
                     budget /= 2;
                     with_history = false;
@@ -367,10 +390,12 @@ impl QueryPersonalAgent<'_> {
         // 4b. The 4B model sometimes answers from the sources without citing
         // them. Ask which ones it used; the grammar allows only given ids.
         let uncited = cited_entries(&text, evidence.len()).is_empty()
-            && cited_memories(&text, memories.len()).is_empty();
+            && cited_memories(&text, memories.len()).is_empty()
+            && cited_notes(&text, notes.len()).is_empty();
         if uncited
             && !stats.stopped
-            && let Some(repair) = citation_repair(&text, &facts, &prompt_evidence)
+            && let Some(repair) =
+                citation_repair(&text, &facts, &prompt_evidence, &note_evidence(&notes, now))
         {
             let mut reply = String::new();
             let options = GenerationOptions {
@@ -416,6 +441,10 @@ impl QueryPersonalAgent<'_> {
             .into_iter()
             .map(|n| n as u32)
             .collect();
+        let cited_note: Vec<u32> = cited_notes(&text, notes.len())
+            .into_iter()
+            .map(|n| n as u32)
+            .collect();
         let answer_id = AgentMessageId::from_uuid(d.ids.new_id());
         d.conversations.append_message(&AgentMessage {
             id: answer_id,
@@ -441,6 +470,25 @@ impl QueryPersonalAgent<'_> {
                     cited: cited_mem.contains(&m.number),
                 })
                 .collect(),
+            notes: notes
+                .iter()
+                .map(|n| NoteRef {
+                    note_id: n.note.id,
+                    number: n.number,
+                    given: true,
+                    cited: cited_note.contains(&n.number),
+                })
+                .chain(
+                    (notes.len() as u32 + 1..)
+                        .zip(&listed_notes)
+                        .map(|(number, n)| NoteRef {
+                            note_id: n.id,
+                            number,
+                            given: false,
+                            cited: false,
+                        }),
+                )
+                .collect(),
             generation: Some((d.chat.model_id().to_owned(), stats)),
         })?;
         // Ids and counts only: never the question or the answer.
@@ -460,6 +508,9 @@ impl QueryPersonalAgent<'_> {
             cited,
             memories,
             cited_memories: cited_mem,
+            notes,
+            listed_notes,
+            cited_notes: cited_note,
             model_id: d.chat.model_id().to_owned(),
             stats,
         })
@@ -537,7 +588,7 @@ impl DeleteConversation<'_> {
 /// of questions at 10,000 characters, against 0.37 for per-entry
 /// round-robin by meaning). An entry may get nothing, unless
 /// `every_entry` asks for each entry's best passage first.
-fn pack_evidence(
+pub(crate) fn pack_evidence(
     texts: &[&str],
     similarity: &HashMap<String, f32>,
     terms: &[String],
@@ -576,9 +627,57 @@ fn pack_evidence(
         .collect()
 }
 
+/// Notes as the answering prompt shows them, dated in the owner's own day.
+fn note_evidence(notes: &[NoteView], now: Timestamp) -> Vec<NoteEvidence> {
+    notes
+        .iter()
+        .map(|n| NoteEvidence {
+            title: n.note.title.clone(),
+            edited: n
+                .note
+                .modified_ms
+                .and_then(|ms| Timestamp::new(ms, now.offset_minutes()).ok())
+                .map(|t| t.local_date()),
+            text: n.shown.clone(),
+        })
+        .collect()
+}
+
+/// A memory as the answering prompt shows it (ADR 0019 phase 1): the
+/// approved statement with the user's newest quotes and how many distinct
+/// entries support it, so one occasion is not read as a habit, and what
+/// checking it against those entries found (ADR 0019 phase 2).
+fn memory_fact(claim: &Claim, now: Timestamp) -> MemoryFact {
+    let mut spans: Vec<_> = claim.evidence.iter().collect();
+    spans.sort_by_key(|e| std::cmp::Reverse(e.written_at.unix_ms()));
+    let mut sources: Vec<_> = claim.evidence.iter().map(|e| e.source_id).collect();
+    sources.sort_unstable();
+    sources.dedup();
+    MemoryFact {
+        kind: claim.kind,
+        statement: claim.statement.clone(),
+        as_of: claim.as_of,
+        approved_at: claim.approved_at,
+        quotes: spans
+            .into_iter()
+            .take(MAX_MEMORY_QUOTES)
+            .map(|e| MemoryQuote {
+                written_at: e.written_at,
+                text: e.quote.clone(),
+            })
+            .collect(),
+        entries: sources.len(),
+        occurrence: None,
+        doubted: false,
+        checks: check_memory(claim, now),
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use std::sync::Mutex;
+
+    use pai_domain::privacy::Authorship;
 
     use super::*;
     use crate::journal::{CaptureJournalEntry, JournalDeps};
@@ -636,6 +735,7 @@ mod tests {
                     conversations: &self.lib,
                     memories: None,
                     dates: Some(&self.lib),
+                    notes: None,
                     clock: &self.clock,
                     ids: &self.ids,
                     audit: &self.audit,
@@ -668,6 +768,97 @@ mod tests {
         assert!(answer.evidence.len() <= MAX_EVIDENCE_WITH_DATES);
         let numbers: Vec<u32> = answer.evidence.iter().map(|e| e.number).collect();
         assert_eq!(numbers, (1..=answer.evidence.len() as u32).collect::<Vec<_>>());
+    }
+
+    fn add_note(w: &World, author: Authorship, path: &str, text: &str) {
+        crate::notes::SaveNotes {
+            notes: &w.lib,
+            ids: &w.ids,
+        }
+        .execute(
+            "p",
+            &[pai_domain::note::NoteInput {
+                path: path.into(),
+                title: path.trim_end_matches(".md").into(),
+                text: text.into(),
+                author,
+                modified_ms: None,
+            }],
+            &[],
+        )
+        .unwrap();
+        crate::notes::IndexPendingNotes {
+            notes: &w.lib,
+            embedder: &w.embedder,
+        }
+        .execute(100)
+        .unwrap();
+    }
+
+    #[test]
+    fn close_notes_come_on_top_of_the_journal_and_change_nothing_else() {
+        let mut w = World::new();
+        w.chat = FakeChat::replying("Tes notes en parlent [N1], et ton journal aussi [1].");
+        w.capture("J'ai refusé le poste à Lyon.");
+        w.index();
+        add_note(&w, Authorship::User, "Lyon.md", "lyon poste");
+        add_note(&w, Authorship::User, "Astronomie.md", "saturne anneaux");
+        add_note(&w, Authorship::ThirdParty, "Clip.md", "lyon poste clippé");
+        add_note(&w, Authorship::Unknown, "Loose.md", "lyon poste perdu");
+        let ask = |notes: bool| {
+            let mut agent = w.agent();
+            agent.deps.notes = notes.then_some(&w.lib as &dyn NoteRepository);
+            let answer = agent
+                .execute(None, "Et le poste à Lyon ?", &mut |_| StreamControl::Continue)
+                .unwrap();
+            (answer, w.chat.last_prompt().last().unwrap().content.clone())
+        };
+        let (without, plain) = ask(false);
+        assert!(without.notes.is_empty() && !plain.contains("reference_notes"));
+
+        let (with, prompt) = ask(true);
+        assert_eq!(with.evidence, without.evidence, "the same entries");
+        assert_eq!(with.notes.len(), 1, "a note about something else stays out");
+        assert_eq!(with.notes[0].note.title, "Lyon");
+        assert_eq!((with.cited.clone(), with.cited_notes.clone()), (vec![1], vec![1]));
+        assert!(prompt.contains("title=\"Lyon\""));
+        let stored = GetConversation {
+            conversations: &w.lib,
+        }
+        .execute(with.conversation_id)
+        .unwrap();
+        assert!(stored[1].notes[0].cited && stored[1].notes[0].given);
+        // Notes the owner didn't write are listed; the model never sees them.
+        assert!(
+            !prompt.contains("clippé") && !prompt.contains("perdu"),
+            "{prompt}"
+        );
+        let mut listed: Vec<&str> = with.listed_notes.iter().map(|n| n.title.as_str()).collect();
+        listed.sort_unstable();
+        assert_eq!(listed, ["Clip", "Loose"]);
+        assert_eq!(stored[1].notes.len(), 3);
+        assert!(stored[1].notes[1..].iter().all(|n| !n.given && !n.cited));
+    }
+
+    #[test]
+    fn notes_by_others_leave_the_prompt_byte_for_byte_as_it_was() {
+        let w = World::new();
+        w.capture("J'ai refusé le poste à Lyon.");
+        w.index();
+        add_note(&w, Authorship::ThirdParty, "Clip.md", "lyon poste");
+        add_note(&w, Authorship::Unknown, "Loose.md", "lyon poste aussi");
+        let ask = |notes: bool| {
+            let mut agent = w.agent();
+            agent.deps.notes = notes.then_some(&w.lib as &dyn NoteRepository);
+            let answer = agent
+                .execute(None, "Et le poste à Lyon ?", &mut |_| StreamControl::Continue)
+                .unwrap();
+            let prompt: Vec<String> = w.chat.last_prompt().iter().map(|m| m.content.clone()).collect();
+            (answer.listed_notes.len(), prompt)
+        };
+        let ((none, before), (listed, after)) = (ask(false), ask(true));
+        assert_eq!((none, listed), (0, 2));
+        assert_eq!(before, after);
     }
 
     #[test]
@@ -880,6 +1071,7 @@ mod tests {
             created_at: pai_domain::time::Timestamp::new(0, 0).unwrap(),
             evidence: Vec::new(),
             memories: Vec::new(),
+            notes: Vec::new(),
             generation: None,
         };
         let pairs = recent_exchanges(&[msg(AgentRole::User, "q"), msg(AgentRole::Assistant, &long)]);
@@ -970,6 +1162,26 @@ mod tests {
     }
 
     #[test]
+    fn the_prompt_is_worded_for_the_model_that_answers() {
+        let mark = "The question is not evidence.";
+        for (model, own_wording) in [
+            ("qwen3.5-4b-q4_k_m", false),
+            (pai_domain::agent::MINISTRAL_3_8B_ID, true),
+        ] {
+            let mut w = World::new();
+            w.chat = FakeChat::citing_first().with_model_id(model);
+            w.agent()
+                .execute(None, "Je suis matinal, non ?", &mut |_| StreamControl::Continue)
+                .unwrap();
+            assert_eq!(
+                w.chat.last_prompt()[0].content.contains(mark),
+                own_wording,
+                "{model}"
+            );
+        }
+    }
+
+    #[test]
     fn no_evidence_still_answers_and_says_so_in_the_prompt() {
         let w = World::new();
         let a = w
@@ -1004,5 +1216,54 @@ mod tests {
     #[test]
     fn the_in_memory_fake_honours_the_conversation_contract() {
         crate::testing::contract::conversation_repository(InMemoryLibrary::default);
+    }
+
+    #[test]
+    fn a_memory_reaches_the_prompt_with_its_newest_quotes_and_entry_count() {
+        use pai_domain::ids::{ClaimId, SegmentId, SourceId};
+        use pai_domain::memory::{EvidenceSpan, MemoryKind};
+        use pai_domain::time::Timestamp;
+        let day = |d: i64| Timestamp::new(1_790_000_000_000 + d * 86_400_000, 60).unwrap();
+        let span = |source: u128, d: i64, quote: &str| EvidenceSpan {
+            source_id: SourceId::from_uuid(uuid::Uuid::from_u128(source)),
+            segment_id: SegmentId::from_uuid(uuid::Uuid::from_u128(source + 100)),
+            byte_start: 0,
+            byte_end: quote.len(),
+            quote: quote.into(),
+            written_at: day(d),
+        };
+        let claim = Claim {
+            id: ClaimId::from_uuid(uuid::Uuid::from_u128(9)),
+            kind: MemoryKind::Preference,
+            statement: "Boit du matcha l'après-midi.".into(),
+            as_of: day(0),
+            approved_at: day(5),
+            evidence: vec![
+                span(1, 0, "matcha à 16h"),
+                span(1, 0, "encore un matcha"),
+                span(2, 3, "matcha après le déjeuner"),
+            ],
+            superseded_by: None,
+            needs_review: false,
+            scope: None,
+        };
+        let f = memory_fact(&claim, day(6));
+        assert!(f.checks.is_empty(), "no scope, no check");
+        let always = Claim {
+            scope: Some(pai_domain::inference::Scope::All),
+            ..claim.clone()
+        };
+        assert_eq!(
+            memory_fact(&always, day(6)).checks,
+            vec![pai_domain::inference::MemoryCheck::Overgeneralised {
+                days: 2,
+                scope: pai_domain::inference::Scope::All
+            }],
+            "two entries on two days do not make \"always\""
+        );
+        assert_eq!(f.entries, 2, "two spans of one entry are one entry");
+        assert_eq!(f.quotes.len(), MAX_MEMORY_QUOTES);
+        assert_eq!(f.quotes[0].text, "matcha après le déjeuner", "newest first");
+        assert_eq!(f.approved_at, day(5));
     }
 }

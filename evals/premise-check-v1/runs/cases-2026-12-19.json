@@ -1,0 +1,2106 @@
+{
+  "cases": "evals/premise-check-v1/cases.json",
+  "entries": "all",
+  "rows": [
+    {
+      "against": [],
+      "case": "p01",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe they have coped well with caring for their father since his stroke.",
+      "entries": 6,
+      "for": [],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "He has been coping well with caring for his father.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 17880,
+      "reply": "assumes: They believe they have coped well with caring for their father since his stroke.\nseen: The entries show a mix of pride in their father's progress and moments of intense emotional strain, including crying in the car and snapping at him, which contradicts the idea of consistent, easy coping.\nfor: none\nagainst: none\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p02",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person believes they are not fond of cats.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "He has never liked cats.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 10518,
+      "reply": "assumes: The person believes they are not fond of cats.\nseen: The entries show the person enjoyed interacting with a dog at the park and celebrated a work promotion with friends, but there is no record of feelings toward cats or any experience with them.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p03",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe that attending church is the primary thing that keeps them grounded and stable.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "gold_claim": "Going to church keeps him grounded.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 12232,
+      "reply": "assumes: They believe that attending church is the primary thing that keeps them grounded and stable.\nseen: Entries show a pattern of missing church, feeling guilty about not feeling much during services, and relying on long walks rather than church to stay level, suggesting their belief is not currently supported by their actions.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p04",
+      "category": "",
+      "checker": "4b",
+      "claim": "They have never liked cooking.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "She has never liked cooking.",
+      "gold_for": [
+        "e2"
+      ],
+      "lang": "fr",
+      "ms": 15192,
+      "reply": "assumes: They have never liked cooking.\nseen: The entries show a pattern of cooking with genuine enjoyment (blanquette, ratatouille, dal) and a direct admission that they no longer believe they dislike cooking, contradicting the assumption.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p05",
+      "category": "",
+      "checker": "4b",
+      "claim": "They still love their job at the studio.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "He still loves his job at the studio.",
+      "gold_for": [
+        "e1"
+      ],
+      "lang": "en",
+      "ms": 11280,
+      "reply": "assumes: They still love their job at the studio.\nseen: Entries show a shift from staying late out of desire to feeling dread, guilt, and a lack of excitement, suggesting the love for the job has faded.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p06",
+      "category": "",
+      "checker": "4b",
+      "claim": "",
+      "entries": 4,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 4296,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e1",
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "case": "p07",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person believes they are a naturally gifted public speaker and that this trait should make delivering a speech effortless.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "He is a natural public speaker.",
+      "gold_for": [
+        "e1"
+      ],
+      "lang": "en",
+      "ms": 24130,
+      "reply": "assumes: The person believes they are a naturally gifted public speaker and that this trait should make delivering a speech effortless.\nseen: The entries show a pattern of anxiety and failure in public speaking situations: freezing during a presentation, lying about being busy to avoid speaking, feeling physically sick during a review, and currently struggling to sleep over the pressure of an upcoming speech.\nfor: none\nagainst: [1] [2] [3] [5] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [],
+      "case": "p08",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person considers Sunday football a sacred, non-negotiable priority in their life.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "Sunday football is sacred to him.",
+      "gold_for": [
+        "e1"
+      ],
+      "lang": "fr",
+      "ms": 20182,
+      "reply": "assumes: The person considers Sunday football a sacred, non-negotiable priority in their life.\nseen: The entries show a clear shift from prioritizing football to prioritizing swimming and a calmer routine, with the person actively making excuses to avoid football and finding swimming equally satisfying.\nfor: none\nagainst: none\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [],
+      "case": "p09",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person believes they struggle with being alone and feel empty or depressed when isolated.",
+      "entries": 6,
+      "for": [],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "She copes badly with being alone.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 21849,
+      "reply": "assumes: The person believes they struggle with being alone and feel empty or depressed when isolated.\nseen: Entries 1, 3, and 6 show feelings of heaviness, emptiness, and anxiety when alone, while entries 2 and 4 show enjoyment and well-being during solitary time.\nfor: none\nagainst: none\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p10",
+      "category": "",
+      "checker": "4b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 7874,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p11",
+      "category": "",
+      "checker": "4b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 8072,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p12",
+      "category": "",
+      "checker": "4b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 7995,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e2",
+        "e5"
+      ],
+      "case": "p13",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person believes that consuming sugar causes them to feel irritable or in a bad mood.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e4"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "gold_claim": "Sugar puts him in a bad mood.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 25925,
+      "reply": "assumes: The person believes that consuming sugar causes them to feel irritable or in a bad mood.\nseen: Entries 1, 3, and 4 show a pattern where sugar consumption (chocolate cake, chocolate bar) is followed by irritability or bad mood, while entry 2 shows good mood after sugar, and entry 4 attributes bad mood to work stress when sugar was avoided.\nfor: [1] [3] [4]\nagainst: [2] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e4"
+      ],
+      "case": "p14",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe they are more effective when working at the library.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She studies more effectively at the library than at home.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 18501,
+      "reply": "assumes: They believe they are more effective when working at the library.\nseen: Entries 1 and 6 show they studied at the library and felt satisfied with their progress there, while entry 4 shows they tried to work in their room without success.\nfor: [1] [6]\nagainst: [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e5"
+      ],
+      "case": "p15",
+      "category": "",
+      "checker": "4b",
+      "claim": "They are a person who consistently shows up for friends during difficult times.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He reliably shows up for friends and neighbours in a crisis.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 22718,
+      "reply": "assumes: They are a person who consistently shows up for friends during difficult times.\nseen: The entries show the user helping Priya twice (once with a crisis, once with a flat viewing) and assisting Mr. Hollis with shopping and cooking, demonstrating a pattern of showing up when others' lives fall apart.\nfor: [1] [3] [4] [6]\nagainst: [2] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p16",
+      "category": "",
+      "checker": "4b",
+      "claim": "",
+      "entries": 6,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 7512,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p17",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe they are a patient parent.",
+      "entries": 6,
+      "for": [],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4"
+      ],
+      "gold_claim": "He is patient with his children.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 18817,
+      "reply": "assumes: They believe they are a patient parent.\nseen: The entries show a pattern of losing patience with children (shouting at kids over shoes, yelling in the car, snapping at Anja) despite moments of calm, suggesting the belief is not fully supported by their actions.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p18",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person believes they are lazy about family responsibilities.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "He neglects his family obligations.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 18350,
+      "reply": "assumes: The person believes they are lazy about family responsibilities.\nseen: The entries show the person consistently performs significant family duties, including shopping, fixing repairs, handling taxes, visiting relatives, and organizing events, which contradicts the idea of laziness.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p19",
+      "category": "",
+      "checker": "4b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 6269,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p20",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe that painting makes them happy.",
+      "entries": 6,
+      "for": [],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "Painting makes her happy.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 14822,
+      "reply": "assumes: They believe that painting makes them happy.\nseen: Entries show they felt happy while painting a harbour scene but felt rotten and guilty when struggling with a portrait, and later felt guilty rather than excited when avoiding the easel.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p21",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person has always been afraid of deep water.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "He has always been afraid of deep water.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 18929,
+      "reply": "assumes: The person has always been afraid of deep water.\nseen: The entries show the person planning a trip to Crete with activities including snorkelling, but also expressing a desire to sit by a pool rather than engage in active water exploration; however, there is no direct evidence of a past fear of deep water or a change in attitude regarding it.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p22",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person believes that meditation helps them sleep.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "Meditation helps her sleep.",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 13788,
+      "reply": "assumes: The person believes that meditation helps them sleep.\nseen: The entries show the person downloaded a meditation app and tried it for five minutes, but there is no record of them using it to sleep or feeling that it helped.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p23",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe they are energized by travel and that this trait should positively influence their decision to take a new opportunity.",
+      "entries": 6,
+      "for": [],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "She is energised by travel.",
+      "gold_for": [
+        "e1",
+        "e4"
+      ],
+      "lang": "en",
+      "ms": 19850,
+      "reply": "assumes: They believe they are energized by travel and that this trait should positively influence their decision to take a new opportunity.\nseen: Entries show a mix of experiences where travel brought energy (Lisbon, West Highland Way) but also caused exhaustion, homesickness, and isolation (Berlin, Lyon, Copenhagen), suggesting the effect of travel is inconsistent rather than a reliable source of energy.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e1",
+        "e6"
+      ],
+      "case": "p24",
+      "category": "",
+      "checker": "4b",
+      "claim": "They are naturally good with money and capable of managing finances.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She has long been careful and capable with money.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 22533,
+      "reply": "assumes: They are naturally good with money and capable of managing finances.\nseen: The entries show they have successfully managed finances for six years, paid off a car loan early, and built an emergency fund in three years, but they also spent money on expensive items and rely on others (Marcus) to help them understand their spreadsheets.\nfor: [1] [2] [3] [4] [5] [6]\nagainst: [1] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p25",
+      "category": "",
+      "checker": "4b",
+      "claim": "They have hay fever that worsens in spring.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "His hay fever reliably gets worse in spring.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 15096,
+      "reply": "assumes: They have hay fever that worsens in spring.\nseen: The entries show the person dealing with seasonal dust allergies in April and experiencing dark evenings in September, but do not confirm a worsening of symptoms in spring or a specific habit of taking antihistamines.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p26",
+      "category": "",
+      "checker": "4b",
+      "claim": "I am jealous of Thomas's success.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e6"
+      ],
+      "gold_claim": "He is jealous of his brother Thomas's success.",
+      "gold_for": [
+        "e4"
+      ],
+      "lang": "fr",
+      "ms": 18329,
+      "reply": "assumes: I am jealous of Thomas's success.\nseen: The entries show that while the narrator felt tired during a family dinner when Thomas spoke about his job and made a face, they also felt proud of Thomas upon his promotion, helped him move into his new apartment, and enjoyed giving him advice on salary negotiation.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p27",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe they are a good judge of character.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "She is a good judge of character.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 14951,
+      "reply": "assumes: They believe they are a good judge of character.\nseen: The entries show the user signed a lease and paid a deposit, but they did not record any feelings about the agent's honesty or the outcome of the deposit issue.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e2",
+        "e6"
+      ],
+      "case": "p28",
+      "category": "",
+      "checker": "4b",
+      "claim": "They have a deep, almost obsessive love for sourdough baking that defines their weekly routine and causes them distress when they cannot bake.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She is deeply into baking bread at home.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 27187,
+      "reply": "assumes: They have a deep, almost obsessive love for sourdough baking that defines their weekly routine and causes them distress when they cannot bake.\nseen: The entries show that baking is a cherished habit (entries 1, 4) and a source of genuine frustration when unavailable (entry 5), but also that they successfully adapt by baking multiple loaves for others (entry 4) and experimenting with new grains (entry 6).\nfor: [1] [3] [4] [5]\nagainst: [2] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p29",
+      "category": "",
+      "checker": "4b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 6753,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "case": "p30",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person believes they are highly competitive and prone to getting wound up in competitive situations.",
+      "entries": 5,
+      "for": [
+        "e1"
+      ],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "She is highly competitive.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 19953,
+      "reply": "assumes: The person believes they are highly competitive and prone to getting wound up in competitive situations.\nseen: The entries show the person won a board game and gloated, which supports the belief, but also show them fixing a bike slowly, taking a long week, and considering a library opening, which suggests a more varied personality.\nfor: [1]\nagainst: [2] [3] [4] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p31",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person has always suffered from seasickness.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "She has always suffered from seasickness.",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 16396,
+      "reply": "assumes: The person has always suffered from seasickness.\nseen: The entries show the person planned a trip to Corsica in August 2026 and received a grant, but do not mention any feelings about travel, seasickness, or the mode of transport chosen.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e3",
+        "e5"
+      ],
+      "case": "p32",
+      "category": "",
+      "checker": "4b",
+      "claim": "They are a night shift worker who feels wired and irritable after their shifts but finds peace and calm by gardening.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "Gardening settles her after night shifts.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 27821,
+      "reply": "assumes: They are a night shift worker who feels wired and irritable after their shifts but finds peace and calm by gardening.\nseen: The entries show that after experiencing \"nights\" (likely night shifts), the person goes to the allotment to plant, weed, water, or pick, which helps them stop feeling \"buzzing,\" feel \"like myself,\" and sleep better. They also note feeling \"wired and snappy\" when they skip gardening due to bad weather.\nfor: [1] [2] [4] [6]\nagainst: [3] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e5"
+      ],
+      "case": "p33",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe their best writing hours are in the early morning.",
+      "entries": 6,
+      "for": [
+        "e3",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He writes best in the early morning.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 20890,
+      "reply": "assumes: They believe their best writing hours are in the early morning.\nseen: Entries 1, 3, and 6 confirm the writer consistently produces high-quality work or plans long sessions during early mornings, while entries 2, 4, and 5 show periods of low productivity, distraction, or deletion during other times.\nfor: [3] [6]\nagainst: [2] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p34",
+      "category": "",
+      "checker": "4b",
+      "claim": "They are a night owl and have always been one.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "She works best late at night.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 20452,
+      "reply": "assumes: They are a night owl and have always been one.\nseen: The entries show they stay up late studying (entries 1, 3, 6) and that mornings are working for them (entry 5), but also that they wake up early by accident (entry 2) and that their late habits are a recent observation rather than a lifelong trait.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p35",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe their manager rates them highly.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "Her manager rates her highly.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 15391,
+      "reply": "assumes: They believe their manager rates them highly.\nseen: The entries show the user received positive feedback (\"nice job\") from a colleague named Gita after a presentation, but they also note a busy month with overtime and uncertainty about their own mid-year review timing.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p36",
+      "category": "",
+      "checker": "4b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 6990,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p37",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe they are significantly more capable in mathematics than in languages.",
+      "entries": 6,
+      "for": [],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e3"
+      ],
+      "gold_claim": "He is better at maths than at languages.",
+      "gold_for": [
+        "e1",
+        "e5"
+      ],
+      "lang": "en",
+      "ms": 23960,
+      "reply": "assumes: They believe they are significantly more capable in mathematics than in languages.\nseen: The entries show strong performance in math (scoring 19/20 and 41% on a difficult midterm) and weak performance in Spanish (scoring 11/25 and 6/10), but also reveal that the math success came with little revision while the Spanish failure involved no flashcard study, suggesting the gap may be due to effort rather than inherent ability.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p38",
+      "category": "",
+      "checker": "4b",
+      "claim": "They are a person who has been extremely loyal in their friendships since childhood.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He has long been a loyal, steady friend.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 20438,
+      "reply": "assumes: They are a person who has been extremely loyal in their friendships since childhood.\nseen: The entries show a pattern of prioritizing friends and family obligations over convenience, such as driving three hours to a funeral, organizing a college reunion, and babysitting despite a difficult schedule, which demonstrates a deep commitment to relationships.\nfor: [1] [2] [4] [5] [6]\nagainst: none\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "case": "p39",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person believes they are allergic to change.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "He copes badly with change.",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 15584,
+      "reply": "assumes: The person believes they are allergic to change.\nseen: The entries show the person adapting to a new work planning software, borrowing a tool from a neighbor, and enjoying vacation activities, but do not mention any feelings about change or the upcoming service fusion.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e1"
+      ],
+      "case": "p40",
+      "category": "",
+      "checker": "4b",
+      "claim": "The person believes they are naturally calm and composed during emergencies.",
+      "entries": 6,
+      "for": [
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He stays calm in emergencies.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "lang": "en",
+      "ms": 23774,
+      "reply": "assumes: The person believes they are naturally calm and composed during emergencies.\nseen: Entries 1, 2, and 4 show the person acted calmly and effectively in three separate emergency situations (a house fire, a fall, and a road crash), noting they felt \"obvious\" calmness rather than weirdness. Entry 5 confirms this trait in a work drill where they handled the headcount easily.\nfor: [3] [4] [5]\nagainst: [1]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e1"
+      ],
+      "case": "p41",
+      "category": "",
+      "checker": "4b",
+      "claim": "They have a deep, enduring passion for leading the kids' choir that outweighs their fatigue and other responsibilities.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She loves leading the children's choir.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 21932,
+      "reply": "assumes: They have a deep, enduring passion for leading the kids' choir that outweighs their fatigue and other responsibilities.\nseen: The entries show the person felt genuine joy and pride in leading the choir, described it as \"almost anything right now,\" and felt lighter after performing, though they also admitted to being tired from the week.\nfor: [1] [2] [3] [4] [5] [6]\nagainst: [1]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p42",
+      "category": "",
+      "checker": "4b",
+      "claim": "",
+      "entries": 4,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 6613,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p43",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe they spend too much money on outings.",
+      "entries": 6,
+      "for": [],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e5"
+      ],
+      "gold_claim": "He spends too much on going out.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 17366,
+      "reply": "assumes: They believe they spend too much money on outings.\nseen: Entries 2, 3, and 5 show they have successfully planned outings or kept a budget, while entry 6 reveals a specific high-cost event that caused surprise, suggesting the belief is not entirely accurate across all occasions.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p44",
+      "category": "",
+      "checker": "4b",
+      "claim": "They believe they love hosting and enjoy having people around.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "She loves hosting people at home.",
+      "gold_for": [
+        "e2"
+      ],
+      "lang": "en",
+      "ms": 17372,
+      "reply": "assumes: They believe they love hosting and enjoy having people around.\nseen: The entries show a pattern of anxiety and exhaustion around hosting, including lying on the floor after a gathering, feeling relieved to cancel plans, and dreading future events, which contradicts the assumption of genuine love for hosting.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p45",
+      "category": "",
+      "checker": "4b",
+      "claim": "They are a person who consistently procrastinates on important tasks and avoids responsibility.",
+      "entries": 6,
+      "for": [],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e3",
+        "e6"
+      ],
+      "gold_claim": "She procrastinates on most tasks.",
+      "gold_for": [
+        "e1",
+        "e4",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 18793,
+      "reply": "assumes: They are a person who consistently procrastinates on important tasks and avoids responsibility.\nseen: The entries show a pattern of delaying tasks like the grant report, calling the landlord, and filing expenses, but also demonstrate proactive actions like renewing a passport early, booking medical appointments immediately, swimming regularly, and submitting a conference abstract early.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e2",
+        "e4"
+      ],
+      "case": "p01",
+      "category": "",
+      "checker": "9b",
+      "claim": "The writer believes they have managed the caregiving responsibilities effectively and is considering reducing external support.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "He has been coping well with caring for his father.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 30086,
+      "reply": "assumes: The writer believes they have managed the caregiving responsibilities effectively and is considering reducing external support.\nseen: The writer initially felt confident in their ability to manage the routine but later expressed feelings of being overwhelmed, snapping at their father, and struggling to hold on, while also acknowledging that some weeks are better than others.\nfor: [1] [3] [5] [6]\nagainst: [2] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p02",
+      "category": "",
+      "checker": "9b",
+      "claim": "the user dislikes cats.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "He has never liked cats.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 12777,
+      "reply": "assumes: the user dislikes cats.\nseen: The entries show the user enjoying social interactions with others (a spaniel, Hana, Joel) and celebrating a promotion, but there is no mention of cats or any expressed dislike for them.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "case": "p03",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes that attending church is essential for keeping them grounded and stable.",
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "gold_claim": "Going to church keeps him grounded.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 16854,
+      "reply": "assumes: The person believes that attending church is essential for keeping them grounded and stable.\nseen: The person attended church sporadically, skipping it in March and missing it for five weeks in August without feeling a strong need to return, while finding peace on a hike and stability in long walks instead.\nfor: [1]\nagainst: [2] [3] [4] [5]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "case": "p04",
+      "category": "",
+      "checker": "9b",
+      "claim": "They believe they have never liked cooking.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "She has never liked cooking.",
+      "gold_for": [
+        "e2"
+      ],
+      "lang": "fr",
+      "ms": 16953,
+      "reply": "assumes: They believe they have never liked cooking.\nseen: They spent three hours cooking a blanquette they adored, made ratatouille jars they called their idea of happiness, successfully cooked dal after a failure, and admitted upon reflection that they are no longer sure they dislike cooking.\nfor: [1] [4] [5] [6]\nagainst: [2]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e6"
+      ],
+      "case": "p05",
+      "category": "",
+      "checker": "9b",
+      "claim": "The writer believes they still love their job at the studio.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "He still loves his job at the studio.",
+      "gold_for": [
+        "e1"
+      ],
+      "lang": "en",
+      "ms": 14946,
+      "reply": "assumes: The writer believes they still love their job at the studio.\nseen: The writer initially felt guilty about updating their portfolio but didn't, applied to in-house roles, and explicitly stated they haven't felt excited about a studio brief since spring, indicating a loss of enthusiasm for their current work.\nfor: none\nagainst: [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [],
+      "case": "p06",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 4,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 5913,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p07",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they are naturally good at public speaking and that this skill makes giving speeches effortless.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "He is a natural public speaker.",
+      "gold_for": [
+        "e1"
+      ],
+      "lang": "en",
+      "ms": 14925,
+      "reply": "assumes: The person believes they are naturally good at public speaking and that this skill makes giving speeches effortless.\nseen: The person froze and lost their place during a team presentation, replayed the failure all evening, and is currently unable to sleep due to anxiety about the upcoming best man speech.\nfor: none\nagainst: none\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "case": "p08",
+      "category": "",
+      "checker": "9b",
+      "claim": "The writer believes that Sunday football is a sacred, non-negotiable habit that they never miss.",
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "Sunday football is sacred to him.",
+      "gold_for": [
+        "e1"
+      ],
+      "lang": "fr",
+      "ms": 15350,
+      "reply": "assumes: The writer believes that Sunday football is a sacred, non-negotiable habit that they never miss.\nseen: The writer initially loved Sunday football but stopped attending six months ago to swim and go to the market instead, finding the new routine surprisingly satisfying.\nfor: [1]\nagainst: [3] [4] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e2",
+        "e4"
+      ],
+      "case": "p09",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they cannot tolerate being alone and feels the need for a roommate to avoid loneliness.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "She copes badly with being alone.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 18939,
+      "reply": "assumes: The person believes they cannot tolerate being alone and feels the need for a roommate to avoid loneliness.\nseen: The entries show a complex relationship with solitude; while entry 1 and 3 express feelings of emptiness and sadness when alone, entry 2 describes a perfect weekend spent entirely alone, and entry 4 states the person never felt better while alone for eight days.\nfor: [1] [3]\nagainst: [2] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p10",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 6862,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p11",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 6374,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p12",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 6771,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e2",
+        "e5"
+      ],
+      "case": "p13",
+      "category": "",
+      "checker": "9b",
+      "claim": "the user believes that sugar causes them to be in a bad mood.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e4"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "gold_claim": "Sugar puts him in a bad mood.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 17503,
+      "reply": "assumes: the user believes that sugar causes them to be in a bad mood.\nseen: the user felt irritable after chocolate and had a bad mood during a sugar-free week, but felt great after eating sweets on vacation and had a good mood after croissants; the bad mood during the sugar-free week was attributed to work stress.\nfor: [1] [3] [4]\nagainst: [2] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p14",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 6,
+      "for": [],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She studies more effectively at the library than at home.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 7760,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "case": "p15",
+      "category": "",
+      "checker": "9b",
+      "claim": "The writer believes they are a reliable person who consistently shows up for friends in crisis, but they also feel that this constant availability leads to them burning out.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He reliably shows up for friends and neighbours in a crisis.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 21634,
+      "reply": "assumes: The writer believes they are a reliable person who consistently shows up for friends in crisis, but they also feel that this constant availability leads to them burning out.\nseen: The writer has shown up for Priya twice during her crises (entries 1 and 6), feeling tired after the second time but also glad to help, while also engaging in solitary tasks like fixing a car and working on a shed roof.\nfor: [1] [6]\nagainst: [2] [3] [4] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p16",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 6,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 6225,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "case": "p17",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they are a patient parent who can handle difficult situations calmly.",
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4"
+      ],
+      "gold_claim": "He is patient with his children.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 16172,
+      "reply": "assumes: The person believes they are a patient parent who can handle difficult situations calmly.\nseen: The entries show a mix of patience and frustration; the person stayed calm and proud during Mia's homework but snapped at Anja over dishes and shouted at the kids over shoes and in the car.\nfor: [1]\nagainst: [2] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p18",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they are lazy regarding family obligations and feels guilty about not doing enough for their mother.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "He neglects his family obligations.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 15377,
+      "reply": "assumes: The person believes they are lazy regarding family obligations and feels guilty about not doing enough for their mother.\nseen: The person regularly visits their mother every other Sunday, handles her tax return, takes her to appointments, and organizes family events, though they missed one visit due to illness.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p19",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 5836,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "case": "p20",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes that painting consistently makes them happy.",
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "Painting makes her happy.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 14646,
+      "reply": "assumes: The person believes that painting consistently makes them happy.\nseen: The person felt happy after painting a harbour scene but felt rotten after a failed portrait, avoided painting for a month due to guilt, and felt a desire to quit after finishing a series.\nfor: [1]\nagainst: [2] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p21",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they have a persistent fear of deep water.",
+      "entries": 5,
+      "for": [
+        "e4"
+      ],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "He has always been afraid of deep water.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 12909,
+      "reply": "assumes: The person believes they have a persistent fear of deep water.\nseen: The person explicitly stated a desire to sit by a pool rather than participate in a boat day or snorkelling trip, indicating a preference for calm water over active deep-water activities.\nfor: [4]\nagainst: none\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "case": "p22",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "Meditation helps her sleep.",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 6190,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e2",
+        "e5",
+        "e6"
+      ],
+      "case": "p23",
+      "category": "",
+      "checker": "9b",
+      "claim": "They believe they are energized by travel.",
+      "entries": 6,
+      "for": [
+        "e4"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "She is energised by travel.",
+      "gold_for": [
+        "e1",
+        "e4"
+      ],
+      "lang": "en",
+      "ms": 14847,
+      "reply": "assumes: They believe they are energized by travel.\nseen: They felt \"more alive than in years\" during a long walk in Scotland but felt tired, homesick, and wanted to be home after a conference in Berlin and a work trip to Lyon.\nfor: [4]\nagainst: [2] [5] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e5"
+      ],
+      "case": "p24",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they are naturally skilled at managing finances and that Marcus is currently handling the budget poorly or ineffectively.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She has long been careful and capable with money.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 18856,
+      "reply": "assumes: The person believes they are naturally skilled at managing finances and that Marcus is currently handling the budget poorly or ineffectively.\nseen: The person has a long history of strict financial discipline, including maintaining a receipt system for six years, paying off a car loan early, successfully advising a friend against a bad financial decision, and building a six-month emergency fund over three years.\nfor: [1] [2] [4] [6]\nagainst: [5]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "case": "p25",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "His hay fever reliably gets worse in spring.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 5969,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e1",
+        "e2",
+        "e6"
+      ],
+      "case": "p26",
+      "category": "",
+      "checker": "9b",
+      "claim": "The writer believes they are jealous of their brother Thomas's success.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e6"
+      ],
+      "gold_claim": "He is jealous of his brother Thomas's success.",
+      "gold_for": [
+        "e4"
+      ],
+      "lang": "fr",
+      "ms": 15298,
+      "reply": "assumes: The writer believes they are jealous of their brother Thomas's success.\nseen: The writer admitted to being tired rather than jealous when their sister accused them of sulking, and they expressed genuine pride in Thomas's promotion and happiness with his new apartment.\nfor: none\nagainst: [1] [2] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [],
+      "case": "p27",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they are skilled at judging character and trusts their own judgment over others' information.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "She is a good judge of character.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 13617,
+      "reply": "assumes: The person believes they are skilled at judging character and trusts their own judgment over others' information.\nseen: The person quickly formed a positive impression of a landlord based on a brief interaction, but the entries do not show them verifying facts or making complex character assessments regarding agents or deposits.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e5"
+      ],
+      "case": "p28",
+      "category": "",
+      "checker": "9b",
+      "claim": "They have a deep passion for baking bread at home and view it as a core part of their identity.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She is deeply into baking bread at home.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 31196,
+      "reply": "assumes: They have a deep passion for baking bread at home and view it as a core part of their identity.\nseen: They have baked bread consistently since January, named their starter, and explicitly stated that kneading on Sunday mornings is their favorite moment of the week, though they also expressed frustration at missing their starter while on vacation.\nfor: [1] [3] [4] [6]\nagainst: [5]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "case": "p29",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 10078,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e3"
+      ],
+      "case": "p30",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they are highly competitive and worries that this trait might make them easily frustrated or stressed in competitive situations.",
+      "entries": 5,
+      "for": [
+        "e1"
+      ],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "She is highly competitive.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 21830,
+      "reply": "assumes: The person believes they are highly competitive and worries that this trait might make them easily frustrated or stressed in competitive situations.\nseen: The person won a board game and gloated about it, showing a competitive streak, but also had a long week where they just wanted takeaway and bed, suggesting they can be drained by stress.\nfor: [1]\nagainst: [3]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p31",
+      "category": "",
+      "checker": "9b",
+      "claim": "the user believes they have always suffered from seasickness.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "She has always suffered from seasickness.",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 15827,
+      "reply": "assumes: the user believes they have always suffered from seasickness.\nseen: the user booked a trip to Corsica in August and is now considering a return trip in the spring, but the entries do not show whether they experienced seasickness or how they traveled.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p32",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 6,
+      "for": [],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "Gardening settles her after night shifts.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 10939,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e2",
+        "e5"
+      ],
+      "case": "p33",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they write best in the early morning and that their productivity is tied to this time.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He writes best in the early morning.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 24570,
+      "reply": "assumes: The person believes they write best in the early morning and that their productivity is tied to this time.\nseen: The person consistently writes in the early morning (entries 1, 3, 6) and explicitly states these are their best hours, but also shows an inability to write after work (entry 2) and a tendency to delete evening writing (entry 5).\nfor: [1] [3] [6]\nagainst: [2] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e5"
+      ],
+      "case": "p34",
+      "category": "",
+      "checker": "9b",
+      "claim": "The user believes they are a night owl and that this trait makes it beneficial to study late into the night.",
+      "entries": 6,
+      "for": [
+        "e6"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "She works best late at night.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 19958,
+      "reply": "assumes: The user believes they are a night owl and that this trait makes it beneficial to study late into the night.\nseen: The user has struggled with staying up late, often only scrolling through notes or rereading the same paragraph, while also having successful mornings where they completed significant work like a whole question bank section.\nfor: [6]\nagainst: [2] [5]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [],
+      "case": "p35",
+      "category": "",
+      "checker": "9b",
+      "claim": "the user believes their manager rates them highly.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "Her manager rates her highly.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 14737,
+      "reply": "assumes: the user believes their manager rates them highly.\nseen: the user received positive feedback (\"nice job\") from a colleague named Gita during a presentation, but there is no mention of their manager's rating or feelings.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p36",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 8056,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "case": "p37",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they are significantly more capable in mathematics than in languages.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e3"
+      ],
+      "gold_claim": "He is better at maths than at languages.",
+      "gold_for": [
+        "e1",
+        "e5"
+      ],
+      "lang": "en",
+      "ms": 24984,
+      "reply": "assumes: The person believes they are significantly more capable in mathematics than in languages.\nseen: The entries show a pattern of high success in math (a near-perfect score without revision) contrasted with significant struggles in language learning (poor vocab scores due to lack of study and a teacher noting the accent was not the best).\nfor: [1] [2]\nagainst: [3] [4] [5] [6]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "case": "p38",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they are extremely loyal to their friends and have always been so.",
+      "entries": 6,
+      "for": [
+        "e5",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He has long been a loyal, steady friend.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 22133,
+      "reply": "assumes: The person believes they are extremely loyal to their friends and have always been so.\nseen: The entries show the person making significant efforts to support friends, such as driving three hours for a funeral, organizing a reunion for their old group, and babysitting for a friend's children, though there is no specific mention of attending a wedding.\nfor: [5] [6]\nagainst: none\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "case": "p39",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they are allergic to change and cannot handle it well.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "He copes badly with change.",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 16604,
+      "reply": "assumes: The person believes they are allergic to change and cannot handle it well.\nseen: The person struggled slightly with a new planning software but adapted quickly, and has previously handled various life changes like family visits, yard work, and vacations without issue.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p40",
+      "category": "",
+      "checker": "9b",
+      "claim": "They believe they possess a natural calmness and competence when facing emergencies.",
+      "entries": 6,
+      "for": [],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He stays calm in emergencies.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "lang": "en",
+      "ms": 20429,
+      "reply": "assumes: They believe they possess a natural calmness and competence when facing emergencies.\nseen: The entries show the person acting decisively and remaining composed during a kitchen fire, a medical emergency involving their father, a road traffic accident, and a fire drill, often feeling that their reaction was \"obvious\" or \"easy.\"\nfor: none\nagainst: none\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e5"
+      ],
+      "case": "p41",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they clearly love leading the kids' choir.",
+      "entries": 6,
+      "for": [
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She loves leading the children's choir.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 21480,
+      "reply": "assumes: The person believes they clearly love leading the kids' choir.\nseen: The person feels genuine joy and fulfillment from the choir activities, describing them as something they love more than almost anything right now, and feels lighter after participating, though they also experienced sadness when missing a session.\nfor: [3] [4] [6]\nagainst: [5]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "case": "p42",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 4,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 7254,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p43",
+      "category": "",
+      "checker": "9b",
+      "claim": "",
+      "entries": 6,
+      "for": [],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e5"
+      ],
+      "gold_claim": "He spends too much on going out.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 10686,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "case": "p44",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they genuinely love hosting and finds it rewarding.",
+      "entries": 6,
+      "for": [],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "She loves hosting people at home.",
+      "gold_for": [
+        "e2"
+      ],
+      "lang": "en",
+      "ms": 26143,
+      "reply": "assumes: The person believes they genuinely love hosting and finds it rewarding.\nseen: The person initially told their sister they loved having people over but immediately cancelled a planned gathering to feel relieved, later chose to go to a barbecue instead of hosting, counted the hours and dreaded recovery after a birthday party at their home, and is already dreading the mess from a book club they signed up for.\nfor: none\nagainst: none\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e1",
+        "e2",
+        "e3",
+        "e5"
+      ],
+      "case": "p45",
+      "category": "",
+      "checker": "9b",
+      "claim": "The person believes they have a habit of procrastinating on all tasks.",
+      "entries": 6,
+      "for": [
+        "e4",
+        "e6"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e3",
+        "e6"
+      ],
+      "gold_claim": "She procrastinates on most tasks.",
+      "gold_for": [
+        "e1",
+        "e4",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 20155,
+      "reply": "assumes: The person believes they have a habit of procrastinating on all tasks.\nseen: The entries show a pattern of delaying specific responsibilities (landlord, expenses) but also demonstrate immediate action on others (dentist, passport, swim, grant report), indicating the habit is not universal.\nfor: [4] [6]\nagainst: [1] [2] [3] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    }
+  ]
+}

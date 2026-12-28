@@ -1,0 +1,26 @@
+{
+  "version": "items-v1",
+  "note": "Observable things one entry can show about its writer, 2 per pole of each IPIP-50 factor. Written from factor definitions before any run; frozen for the test personas.",
+  "items": [
+    {"id": "e_group",   "trait": "extraversion",  "pole": "high", "text": "spent time with a group of three or more people by choice"},
+    {"id": "e_seek",    "trait": "extraversion",  "pole": "high", "text": "reached out to someone or started a social plan (called, invited, joined in)"},
+    {"id": "e_avoid",   "trait": "extraversion",  "pole": "low",  "text": "turned down, avoided or cut short social contact they could have had"},
+    {"id": "e_quiet",   "trait": "extraversion",  "pole": "low",  "text": "stayed quiet or in the background while with other people"},
+    {"id": "a_help",    "trait": "agreeableness", "pole": "high", "text": "helped, comforted or made time for someone else"},
+    {"id": "a_yield",   "trait": "agreeableness", "pole": "high", "text": "gave way or compromised to keep the peace"},
+    {"id": "a_blunt",   "trait": "agreeableness", "pole": "low",  "text": "criticised someone, argued, or was blunt or sharp with them"},
+    {"id": "a_self",    "trait": "agreeableness", "pole": "low",  "text": "put their own interest first at someone's expense, or showed little sympathy"},
+    {"id": "c_plan",    "trait": "conscientiousness", "pole": "high", "text": "planned or prepared ahead (a list, a schedule, getting ready early)"},
+    {"id": "c_done",    "trait": "conscientiousness", "pole": "high", "text": "finished a task on time or kept a commitment"},
+    {"id": "c_delay",   "trait": "conscientiousness", "pole": "low",  "text": "put off a task, or missed a deadline or a commitment"},
+    {"id": "c_mess",    "trait": "conscientiousness", "pole": "low",  "text": "left things in a mess, or acted on impulse without a plan"},
+    {"id": "s_calm",    "trait": "stability", "pole": "high", "text": "stayed calm in a situation that could have been stressful"},
+    {"id": "s_shrug",   "trait": "stability", "pole": "high", "text": "got over a setback or bad news quickly"},
+    {"id": "s_worry",   "trait": "stability", "pole": "low",  "text": "worried or felt anxious about something"},
+    {"id": "s_upset",   "trait": "stability", "pole": "low",  "text": "felt irritated, low or overwhelmed"},
+    {"id": "o_new",     "trait": "intellect", "pole": "high", "text": "tried something new or unfamiliar"},
+    {"id": "o_idea",    "trait": "intellect", "pole": "high", "text": "explored an idea, a piece of art or a question out of curiosity"},
+    {"id": "o_routine", "trait": "intellect", "pole": "low",  "text": "chose the familiar or routine option over something new"},
+    {"id": "o_pass",    "trait": "intellect", "pole": "low",  "text": "passed on a chance to learn or see something new, as not worth it"}
+  ]
+}

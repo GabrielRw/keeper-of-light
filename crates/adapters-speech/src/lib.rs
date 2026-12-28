@@ -1,7 +1,7 @@
 //! # pai-adapters-speech
 //!
-//! Local dictation (ADR 0013): NVIDIA Parakeet TDT 0.6B v2 (English), int8
-//! ONNX export, run by `parakeet-rs` on ONNX Runtime's CPU provider.
+//! Local dictation (ADR 0013): NVIDIA Parakeet TDT 0.6B, v2 (English) or v3
+//! (25 European languages, French included), int8 ONNX exports, run by `parakeet-rs` on ONNX Runtime's CPU provider.
 //!
 //! - The model is a folder of three files (encoder, decoder/joint, vocabulary)
 //!   under the app's models folder. The composition root verifies them against
@@ -18,9 +18,6 @@ use pai_application::domain::speech::DICTATION_SAMPLE_RATE;
 use pai_application::ports::{ModelError, SpeechTranscriber};
 use parakeet_rs::{ExecutionConfig, ParakeetTDT, Transcriber};
 
-/// Identifier reported for diagnostics.
-pub const PARAKEET_MODEL_ID: &str = "parakeet-tdt-0.6b-v2-int8";
-
 /// Files `ParakeetTranscriber::load` needs inside the model folder.
 pub const PARAKEET_FILES: [&str; 3] = [
     "encoder-model.int8.onnx",
@@ -35,6 +32,8 @@ const INTRA_THREADS: usize = 4;
 pub struct ParakeetTranscriber {
     // `transcribe_samples` takes `&mut self`; one clip at a time.
     model: Mutex<ParakeetTDT>,
+    /// The model folder's name, for diagnostics.
+    id: String,
 }
 
 impl ParakeetTranscriber {
@@ -58,13 +57,16 @@ impl ParakeetTranscriber {
             .map_err(|e| ModelError::Unavailable(format!("the speech model did not load: {e}")))?;
         Ok(Self {
             model: Mutex::new(model),
+            id: dir
+                .file_name()
+                .map_or_else(|| "parakeet".into(), |n| n.to_string_lossy().into_owned()),
         })
     }
 }
 
 impl SpeechTranscriber for ParakeetTranscriber {
     fn model_id(&self) -> &str {
-        PARAKEET_MODEL_ID
+        &self.id
     }
 
     fn transcribe(&self, samples: &[f32]) -> Result<String, ModelError> {

@@ -14,16 +14,24 @@ pai-adapters-model.workspace = true
 pai-adapters-documents.workspace = true
 pai-adapters-speech.workspace = true
 pai-adapters-update.workspace = true
+pai-adapters-plugins.workspace = true
 serde.workspace = true
 serde_json.workspace = true
 thiserror.workspace = true
 chrono.workspace = true
 rand.workspace = true
+sha2.workspace = true
 uuid = { workspace = true, features = ["v7"] }
 
 [dev-dependencies]
 tempfile.workspace = true
 pai-application = { workspace = true, features = ["testing"] }
+# To pack the example plugin in tests, as its author would.
+minisign = "0.7"
+wat = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+sha2.workspace = true
+hex.workspace = true
 
 [lints]
 workspace = true

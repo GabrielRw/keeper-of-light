@@ -123,6 +123,14 @@ impl SpeechHost {
         self.state.lock().unwrap_or_else(|p| p.into_inner()).last_error = None;
     }
 
+    /// Drop the loaded model and any error: the next use loads the chosen one.
+    /// A running transcription finishes with the model it started with.
+    pub(crate) fn unload(&self) {
+        let mut s = self.state.lock().unwrap_or_else(|p| p.into_inner());
+        s.loaded = None;
+        s.last_error = None;
+    }
+
     fn touch(&self) {
         if let Some(l) = self
             .state

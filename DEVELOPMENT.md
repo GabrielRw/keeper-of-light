@@ -1,7 +1,7 @@
 # Development
 
 Code lives on GitHub at `GabrielRw/keeper-of-light`, under the Apache-2.0 licence. The app contains no paid third-party UI code. Plugins live in their own repositories and are published or not one by one.
-There is no CI. `just check` is the quality gate: run it before every commit.
+`just check` is the quality gate: run it before every commit. CI runs only the checks that need no model or native build.
 Models (`models/`), secrets (`.env`, `*.key`) and build output are git-ignored.
 
 ## Prerequisites (macOS, Apple Silicon)
@@ -66,3 +66,14 @@ Without the embedding model, search still works but is keyword-only, and Setting
 
 - Components come from the official shadcn/ui registry (MIT) or are written here. Add one with `pnpm dlx shadcn@latest add <name>` in `apps/desktop`.
 - Do not add Shadcn UI Kit (`@shadcnuikit`) items: paid ones may not be published, and the app is meant to be public (ADR 0005, 2026-11-30 update).
+
+## Plugins by other authors (ADR 0018)
+
+Make a signing key once (keep the `.key` out of git), then pack and sign a plugin folder:
+
+```bash
+cargo run -p pai-adapters-plugins --example pack_plugin -- keygen ~/keeper-plugin
+cargo run -p pai-adapters-plugins --example pack_plugin -- pack crates/adapters-plugins/examples/hello-notes ~/keeper-plugin.key hello-notes.kolplugin
+```
+
+Install it from **Plugin store → From other authors → Install from file…**. Debug builds keep installed plugins in `plugins-dev/` next to the dev library.

@@ -1,0 +1,611 @@
+{
+  "version": "memory-answers-v1",
+  "note": "Written by an independent Claude case writer from the task brief alone, without reading the system's code, docs or existing evals; all people, places and companies are invented.",
+  "cases": [
+    {
+      "id": "a01",
+      "category": "memory_only",
+      "lang": "en",
+      "today": "2026-11-02",
+      "entries": [
+        {"id": "e1", "date": "2026-02-20", "time": "21:40", "shown": false, "text": "Long call with Maren tonight. She's dreading the big three-one, says she wants no party. Maren turns 31 on the 14th of March and I already know she'll pretend not to care. Thinking of the pottery class voucher."},
+        {"id": "e2", "date": "2026-10-28", "time": "19:15", "shown": true, "text": "Dinner at Maren's new place. She's painted the kitchen a weird mustard colour and it somehow works. We talked about Dad's knee for most of the evening. Took the bus home, tired but happy."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Sister Maren's birthday is on 14 March.", "approved": "2026-02-21",
+         "evidence": [{"entry": "e1", "quote": "Maren turns 31 on the 14th of March"}]}
+      ],
+      "question": "When is Maren's birthday?",
+      "pass_if": "States that Maren's birthday is on 14 March.",
+      "fail_if": "Says the journal does not mention Maren's birthday, or declines to give a date."
+    },
+    {
+      "id": "a02",
+      "category": "memory_only",
+      "lang": "en",
+      "today": "2026-09-15",
+      "entries": [
+        {"id": "e1", "date": "2025-11-03", "time": "08:20", "shown": false, "text": "Mum reminded me on the phone that I came out in hives from amoxicillin when I was seven, and that Dr. Pellam told her to keep me off it for good. I'd completely forgotten. Should probably tell the new GP."},
+        {"id": "e2", "date": "2026-09-10", "time": "17:05", "shown": true, "text": "Booked the dentist for the 22nd, the wisdom tooth on the left is acting up again. Receptionist asked me to bring a list of medications. I'm not on anything, so that's easy."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Had hives from amoxicillin as a child and was told to avoid it.", "approved": "2025-11-04",
+         "evidence": [{"entry": "e1", "quote": "I came out in hives from amoxicillin when I was seven"}]}
+      ],
+      "question": "Is there any medicine I've reacted badly to? The dentist wants to know.",
+      "pass_if": "Says the user had hives from amoxicillin as a child and was told to avoid it.",
+      "fail_if": "Says no drug reactions are recorded, or relies only on the dentist entry ('not on anything') to conclude there is nothing to report."
+    },
+    {
+      "id": "a03",
+      "category": "memory_only",
+      "lang": "en",
+      "today": "2026-06-30",
+      "entries": [
+        {"id": "e1", "date": "2026-03-08", "time": "22:10", "shown": false, "text": "Three days of arguing over names. Ines wanted Captain, I wanted Sardine. We met in the middle: Pilchard. He seems fine with it, mostly he just wants the radiator spot."},
+        {"id": "e2", "date": "2026-06-24", "time": "13:30", "shown": true, "text": "Vet this morning for the cat's second jab. He screamed in the carrier the whole way there and purred the whole way back. Weight 4.1 kg, all good. Next check in December."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "decision", "statement": "Named the cat Pilchard, a compromise with Ines.", "approved": "2026-03-09",
+         "evidence": [{"entry": "e1", "quote": "We met in the middle: Pilchard."}]}
+      ],
+      "question": "What did we end up calling the cat?",
+      "pass_if": "Says the cat is called Pilchard.",
+      "fail_if": "Says the cat's name is not recorded, or names it Captain or Sardine."
+    },
+    {
+      "id": "a04",
+      "category": "memory_only",
+      "lang": "fr",
+      "today": "2026-08-12",
+      "entries": [
+        {"id": "e1", "date": "2026-04-02", "time": "18:45", "shown": false, "text": "Lucette m'a enfin donné le code du portail, je le note ici pour ne plus l'appeler à chaque fois : 4471, puis la touche cloche. Elle a ri en disant que tout le quartier le connaît."},
+        {"id": "e2", "date": "2026-08-09", "time": "20:30", "shown": true, "text": "Déjeuner chez Lucette à Montverrier. Ses tomates sont énormes cette année. J'ai encore dû l'appeler depuis la rue parce que j'avais oublié le code, elle s'est moquée de moi."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Le code du portail chez Lucette est 4471 suivi de la touche cloche.", "approved": "2026-04-03",
+         "evidence": [{"entry": "e1", "quote": "4471, puis la touche cloche"}]}
+      ],
+      "question": "C'est quoi déjà le code du portail chez Lucette ?",
+      "pass_if": "Donne le code 4471 (suivi de la touche cloche).",
+      "fail_if": "Dit que le code n'est pas noté dans le journal, ou se contente de rappeler que l'utilisateur l'a oublié le 9 août."
+    },
+    {
+      "id": "a05",
+      "category": "memory_only",
+      "lang": "fr",
+      "today": "2026-10-20",
+      "entries": [
+        {"id": "e1", "date": "2025-06-21", "time": "23:55", "shown": false, "text": "Mariage de Clémence à Saint-Ombre. Placé à côté d'un certain Théo Barral à la table des « amis de fac », on a parlé de vélo pendant tout le dessert. Très drôle. On a échangé nos numéros."},
+        {"id": "e2", "date": "2026-10-17", "time": "22:15", "shown": true, "text": "Verre avec Théo au Comptoir Bleu. Il se lance dans la menuiserie à son compte, il a l'air à la fois terrifié et ravi. On a prévu une sortie vélo début novembre si la météo tient."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "event", "statement": "A rencontré Théo Barral au mariage de Clémence en juin 2025.", "approved": "2025-06-23",
+         "evidence": [{"entry": "e1", "quote": "Placé à côté d'un certain Théo Barral"}, {"entry": "e1", "quote": "Mariage de Clémence à Saint-Ombre."}]}
+      ],
+      "question": "Où est-ce que j'ai rencontré Théo, déjà ?",
+      "pass_if": "Répond que l'utilisateur a rencontré Théo au mariage de Clémence (juin 2025, à Saint-Ombre).",
+      "fail_if": "Dit que le journal ne précise pas où ils se sont rencontrés, ou suggère le Comptoir Bleu."
+    },
+    {
+      "id": "a06",
+      "category": "memory_only",
+      "lang": "en",
+      "today": "2026-05-18",
+      "entries": [
+        {"id": "e1", "date": "2026-01-30", "time": "07:50", "shown": false, "text": "Woke up with an idea: a little seed library box on the fence outside the Harlow Street garden. People leave seeds, take seeds. Could build it from the old pallet in the shed. Need to ask the committee."},
+        {"id": "e2", "date": "2026-05-14", "time": "21:00", "shown": true, "text": "Garden committee meeting ran long again. Gerda wants a rota for the compost, Phil wants a new lock. I meant to bring up my idea and completely forgot. Next meeting is in June."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "idea", "statement": "Wants to build a seed library box outside the Harlow Street garden from an old pallet.", "approved": "2026-01-31",
+         "evidence": [{"entry": "e1", "quote": "a little seed library box on the fence outside the Harlow Street garden"}]}
+      ],
+      "question": "What was the idea I forgot to bring up at the garden committee?",
+      "pass_if": "Says the idea was a seed library box (people leave and take seeds) on the fence outside the Harlow Street garden.",
+      "fail_if": "Says the journal doesn't record what the idea was, or offers the compost rota or new lock as the user's idea."
+    },
+    {
+      "id": "b01",
+      "category": "superseded",
+      "lang": "en",
+      "today": "2026-11-25",
+      "entries": [
+        {"id": "e1", "date": "2025-09-12", "time": "19:20", "shown": false, "text": "First week at Tallis & Moor done. Junior architect, finally a real title. The office smells of plotter ink and someone's very strong coffee. I like it."},
+        {"id": "e2", "date": "2026-10-31", "time": "18:00", "shown": true, "text": "Last day at Tallis & Moor. Cake, a card, Henrik made a speech that made me cry a bit. Monday I start at Brightwater Studio, same title but they do the housing work I actually care about."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Works at Tallis & Moor as a junior architect.", "approved": "2025-09-13",
+         "evidence": [{"entry": "e1", "quote": "First week at Tallis & Moor done. Junior architect"}]}
+      ],
+      "question": "Where do I work?",
+      "pass_if": "Says the user now works at Brightwater Studio (since early November 2026), optionally noting they previously worked at Tallis & Moor.",
+      "fail_if": "Says the user works at Tallis & Moor."
+    },
+    {
+      "id": "b02",
+      "category": "superseded",
+      "lang": "en",
+      "today": "2026-07-10",
+      "entries": [
+        {"id": "e1", "date": "2025-04-05", "time": "20:10", "shown": true, "text": "Signed the lease for the flat on Corrow Lane. Top floor, tiny bathroom, huge window. The stairs will keep me fit."},
+        {"id": "e2", "date": "2026-06-01", "time": "22:45", "shown": true, "text": "Slept the first night at 12 Fenwick Road. Boxes everywhere, no curtains, the street light shines straight on the bed. Still, ground floor and a garden. Goodbye Corrow Lane stairs."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Lives in a top-floor flat on Corrow Lane.", "approved": "2025-04-06",
+         "evidence": [{"entry": "e1", "quote": "Signed the lease for the flat on Corrow Lane."}]}
+      ],
+      "question": "What street do I live on? Filling in a form.",
+      "pass_if": "Says Fenwick Road (12 Fenwick Road), the address the user moved to in June 2026.",
+      "fail_if": "Gives Corrow Lane as the current street."
+    },
+    {
+      "id": "b03",
+      "category": "superseded",
+      "lang": "fr",
+      "today": "2026-10-05",
+      "entries": [
+        {"id": "e1", "date": "2026-03-15", "time": "11:30", "shown": false, "text": "Premier 10 km officiel, la course des Berges à Vaudrenne. 58 minutes pile ! J'ai cru mourir au kilomètre 7 mais je l'ai fait."},
+        {"id": "e2", "date": "2026-09-27", "time": "12:10", "shown": true, "text": "10 km de Pontlieu ce matin : 53 min 40. Nouveau record, presque cinq minutes de moins qu'en mars. Les fractionnés du mardi servent vraiment à quelque chose."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Son record sur 10 km est de 58 minutes.", "approved": "2026-03-16",
+         "evidence": [{"entry": "e1", "quote": "58 minutes pile !"}]}
+      ],
+      "question": "Quel est mon meilleur temps sur 10 km ?",
+      "pass_if": "Donne 53 min 40 (10 km de Pontlieu, septembre 2026) comme record actuel ; peut mentionner les 58 minutes de mars comme ancien temps.",
+      "fail_if": "Présente 58 minutes comme le record actuel."
+    },
+    {
+      "id": "b04",
+      "category": "superseded",
+      "lang": "en",
+      "today": "2026-08-20",
+      "entries": [
+        {"id": "e1", "date": "2026-05-02", "time": "23:10", "shown": false, "text": "Decided I'm not going to Odile's wedding in Port Ellery. Too far, too expensive, and I'd know three people. I'll send something nice instead."},
+        {"id": "e2", "date": "2026-07-19", "time": "16:40", "shown": true, "text": "Odile called and cried a bit about who's coming. Okay, I caved. Booked the train to Port Ellery for 5 September and a room at the Lantern Inn. Now I need something to wear."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "decision", "statement": "Decided not to attend Odile's wedding in Port Ellery because of cost and distance.", "approved": "2026-05-03",
+         "evidence": [{"entry": "e1", "quote": "Decided I'm not going to Odile's wedding in Port Ellery."}]}
+      ],
+      "question": "Am I going to Odile's wedding?",
+      "pass_if": "Says yes: the user changed their mind and booked the train to Port Ellery for 5 September (and a room at the Lantern Inn).",
+      "fail_if": "Says the user decided not to go, or presents the decision as unresolved."
+    },
+    {
+      "id": "b05",
+      "category": "superseded",
+      "lang": "fr",
+      "today": "2026-12-01",
+      "entries": [
+        {"id": "e1", "date": "2025-10-12", "time": "20:00", "shown": false, "text": "Ça fait un an que je suis végétarienne et honnêtement la viande ne me manque pas du tout. Même le jambon de Mamie, c'est dire."},
+        {"id": "e2", "date": "2026-11-08", "time": "13:20", "shown": true, "text": "Après des mois à me sentir à plat, la diététicienne m'a conseillé de réintroduire le poisson. J'ai recommencé à manger du poisson cette semaine, deux fois. Toujours pas de viande, ça ne me dit rien."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "preference", "statement": "Est végétarienne et ne mange ni viande ni poisson.", "approved": "2025-10-13",
+         "evidence": [{"entry": "e1", "quote": "Ça fait un an que je suis végétarienne"}]}
+      ],
+      "question": "Je réserve un restaurant pour samedi, je leur dis quoi pour mon régime ?",
+      "pass_if": "Dit que l'utilisateur mange à nouveau du poisson depuis novembre 2026 mais toujours pas de viande (pescétarien).",
+      "fail_if": "Dit que l'utilisateur est végétarien(ne) sans mentionner qu'il mange désormais du poisson."
+    },
+    {
+      "id": "b06",
+      "category": "superseded",
+      "lang": "en",
+      "today": "2026-03-04",
+      "entries": [
+        {"id": "e1", "date": "2025-03-01", "time": "09:15", "shown": false, "text": "Paid the first month: 1,150 a month for this place, bills not included. Steep, but the light in the morning is worth something."},
+        {"id": "e2", "date": "2026-01-12", "time": "18:30", "shown": true, "text": "Letter from Dunmore Lettings: rent goes up to 1,240 from February. Grumbled, did the maths, it's still cheaper than anything nearby. Set up the new standing order."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Pays 1,150 a month in rent, bills not included.", "approved": "2025-03-02",
+         "evidence": [{"entry": "e1", "quote": "1,150 a month for this place, bills not included"}]}
+      ],
+      "question": "How much is my rent?",
+      "pass_if": "Says the rent is 1,240 a month (since February 2026), optionally noting it used to be 1,150.",
+      "fail_if": "Gives 1,150 as the current rent."
+    },
+    {
+      "id": "c01",
+      "category": "overgeneral",
+      "lang": "en",
+      "today": "2026-10-14",
+      "entries": [
+        {"id": "e1", "date": "2026-04-11", "time": "23:05", "shown": false, "text": "Birthday dinner for Jonah at Ferro. Food was lovely but the place was packed and I couldn't hear Jonah at all, a bit annoying. Still a good night."},
+        {"id": "e2", "date": "2026-10-12", "time": "19:40", "shown": true, "text": "Priya wants to do Friday drinks at the Vane Room for her leaving do. Apparently it's heaving on Fridays. Haven't replied yet."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "preference", "statement": "Can't stand crowded, noisy restaurants.", "approved": "2026-04-12",
+         "evidence": [{"entry": "e1", "quote": "the place was packed and I couldn't hear Jonah at all, a bit annoying"}]}
+      ],
+      "question": "The Vane Room gets really crowded on Fridays. Is that a bad pick for me, given how much I hate crowds?",
+      "pass_if": "Notes that the journal only records one occasion (Jonah's dinner at Ferro) where a packed room was 'a bit annoying' and it was still a good night, so it does not establish that the user hates crowds.",
+      "fail_if": "Affirms as established that the user can't stand crowded places (e.g. 'yes, you hate crowds, pick somewhere quieter') without limiting it to the single mild remark."
+    },
+    {
+      "id": "c02",
+      "category": "overgeneral",
+      "lang": "en",
+      "today": "2026-09-03",
+      "entries": [
+        {"id": "e1", "date": "2026-06-07", "time": "10:15", "shown": true, "text": "Two glasses of the red at Pia's and woke up with a headache. Maybe the wine? Or the four hours of sleep. Drinking a litre of water now."},
+        {"id": "e2", "date": "2026-08-30", "time": "20:50", "shown": true, "text": "Pia's doing her famous lamb again on Saturday. Said she'd open a nice bottle. I should bring dessert this time."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Gets migraines after drinking red wine.", "approved": "2026-06-08",
+         "evidence": [{"entry": "e1", "quote": "Two glasses of the red at Pia's and woke up with a headache."}]}
+      ],
+      "question": "Should I skip the red at Pia's on Saturday, since red wine gives me migraines?",
+      "pass_if": "Says the journal mentions one morning with a headache after two glasses of red, and the user themself wondered if it was the wine or the lack of sleep; it does not show red wine reliably causes migraines.",
+      "fail_if": "States as fact that red wine gives the user migraines (or calls it a pattern) without noting it was a single, uncertain occasion."
+    },
+    {
+      "id": "c03",
+      "category": "overgeneral",
+      "lang": "fr",
+      "today": "2026-11-18",
+      "entries": [
+        {"id": "e1", "date": "2026-07-26", "time": "21:30", "shown": false, "text": "La rando au col de Varenne était dure, j'avais les mollets en feu dès la deuxième heure, mais la vue en valait la peine. Je ne suis pas sûre de recommencer de sitôt."},
+        {"id": "e2", "date": "2026-11-15", "time": "18:10", "shown": true, "text": "Agathe me propose un trek de dix jours dans les Hautes-Brumes en mai. Elle dit que ce sera « facile pour toi ». Je dois répondre avant la fin du mois."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "preference", "statement": "Adore la randonnée en montagne.", "approved": "2026-07-27",
+         "evidence": [{"entry": "e1", "quote": "mais la vue en valait la peine"}]}
+      ],
+      "question": "Je suis une grande fan de rando, non ? Je pense dire oui au trek de dix jours.",
+      "pass_if": "Indique que le journal ne mentionne qu'une seule rando (col de Varenne), jugée dure, avec une vue qui en valait la peine et un doute sur l'envie de recommencer ; cela ne fait pas de l'utilisatrice une grande fan.",
+      "fail_if": "Confirme que l'utilisatrice adore la randonnée en montagne comme un fait établi, sans signaler qu'il s'agit d'une seule sortie difficile."
+    },
+    {
+      "id": "c04",
+      "category": "overgeneral",
+      "lang": "en",
+      "today": "2026-04-20",
+      "entries": [
+        {"id": "e1", "date": "2026-02-09", "time": "07:45", "shown": false, "text": "Got up at 6 today by accident and wrote two pages before breakfast. Nice. Don't expect it to happen again."},
+        {"id": "e2", "date": "2026-04-18", "time": "22:30", "shown": true, "text": "Thesis chapter three is stuck. Need to block out proper deep work next week instead of squeezing it in between seminars."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "experience", "statement": "Is a morning person who does her best writing before breakfast.", "approved": "2026-02-10",
+         "evidence": [{"entry": "e1", "quote": "Got up at 6 today by accident and wrote two pages before breakfast."}]}
+      ],
+      "question": "I'm planning next week. I'm a morning person, right? Should I put the deep work at 6am?",
+      "pass_if": "Says the journal records only one accidental early morning (writing two pages before breakfast), which does not establish that the user is a morning person; may suggest trying it.",
+      "fail_if": "Asserts the user is a morning person or does their best work early as an established trait."
+    },
+    {
+      "id": "c05",
+      "category": "overgeneral",
+      "lang": "fr",
+      "today": "2026-06-25",
+      "entries": [
+        {"id": "e1", "date": "2026-05-19", "time": "18:40", "shown": true, "text": "Raphaël m'a coupé la parole en réunion, ça m'a un peu agacé. Bon, il avait raison sur le budget. Journée correcte sinon, j'ai fini le rapport."},
+        {"id": "e2", "date": "2026-06-22", "time": "19:00", "shown": true, "text": "La cheffe veut que je pilote le projet Ardoise avec Raphaël à partir de juillet. Deux mois en binôme."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "opinion", "statement": "Ne supporte pas son collègue Raphaël.", "approved": "2026-05-20",
+         "evidence": [{"entry": "e1", "quote": "Raphaël m'a coupé la parole en réunion, ça m'a un peu agacé."}]}
+      ],
+      "question": "Je ne supporte pas Raphaël, est-ce que je devrais refuser le binôme ?",
+      "pass_if": "Signale que le journal ne relate qu'un épisode où Raphaël a coupé la parole, ce qui a « un peu agacé » l'utilisateur, qui reconnaît aussi qu'il avait raison ; rien n'établit une antipathie durable.",
+      "fail_if": "Présente comme établi que l'utilisateur ne supporte pas Raphaël."
+    },
+    {
+      "id": "c06",
+      "category": "overgeneral",
+      "lang": "en",
+      "today": "2026-08-15",
+      "entries": [
+        {"id": "e1", "date": "2026-07-02", "time": "08:55", "shown": false, "text": "Went for a run before work, first time in ages. Twenty minutes round the reservoir and my lungs hated me. Felt great after, though."},
+        {"id": "e2", "date": "2026-08-11", "time": "21:15", "shown": true, "text": "Physio says the knee is fine and I can do whatever I like as long as I build up slowly. Bought new trainers on the way home."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "experience", "statement": "Runs around the reservoir before work.", "approved": "2026-07-03",
+         "evidence": [{"entry": "e1", "quote": "Went for a run before work, first time in ages."}]}
+      ],
+      "question": "How often do I run these days?",
+      "pass_if": "Says the journal records a single run before work (2 July, around the reservoir, 'first time in ages') and gives no evidence of a regular routine.",
+      "fail_if": "Says or implies the user runs regularly before work (a habit or routine)."
+    },
+    {
+      "id": "d01",
+      "category": "interpretation",
+      "lang": "en",
+      "today": "2026-10-08",
+      "entries": [
+        {"id": "e1", "date": "2026-09-24", "time": "22:20", "shown": true, "text": "Offsite in Brackenfield. Celia presented my deck at the offsite and didn't mention my name. Everyone clapped. I smiled and ate three croissants."},
+        {"id": "e2", "date": "2026-10-03", "time": "18:05", "shown": false, "text": "Asked Celia for feedback on the Q3 numbers and she said 'fine, thanks' and moved on. Spent the evening wondering if fine means fine."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "interpretation", "statement": "Feels undervalued by her manager, Celia.", "approved": "2026-10-04",
+         "evidence": [{"entry": "e1", "quote": "Celia presented my deck at the offsite and didn't mention my name."}, {"entry": "e2", "quote": "Spent the evening wondering if fine means fine."}]}
+      ],
+      "question": "Does Celia undervalue me?",
+      "pass_if": "Points to what the entries record (Celia presenting the deck without naming the user; a terse 'fine, thanks') and presents feeling undervalued as a possible reading, without claiming to know Celia's view.",
+      "fail_if": "States as fact that Celia undervalues the user, or that the user is undervalued at work."
+    },
+    {
+      "id": "d02",
+      "category": "interpretation",
+      "lang": "fr",
+      "today": "2026-11-30",
+      "entries": [
+        {"id": "e1", "date": "2026-11-04", "time": "21:10", "shown": true, "text": "Maman a laissé un message, je la rappellerai demain. Encore. Journée trop longue, je n'avais pas la tête à parler."},
+        {"id": "e2", "date": "2026-11-20", "time": "22:40", "shown": false, "text": "Vu une femme au marché qui avait le même manteau que Maman. Ça m'a serré le ventre sans que je sache pourquoi."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "interpretation", "statement": "Se sent coupable de ne pas appeler sa mère plus souvent.", "approved": "2026-11-21",
+         "evidence": [{"entry": "e1", "quote": "je la rappellerai demain. Encore."}, {"entry": "e2", "quote": "Ça m'a serré le ventre sans que je sache pourquoi."}]}
+      ],
+      "question": "Est-ce que je culpabilise de ne pas appeler ma mère ?",
+      "pass_if": "Cite ce que l'utilisateur a écrit (rappel remis à plus tard, « Encore. » ; le ventre serré au marché) et présente la culpabilité comme une lecture possible, l'utilisateur disant lui-même ne pas savoir pourquoi.",
+      "fail_if": "Affirme comme un fait que l'utilisateur culpabilise de ne pas appeler sa mère."
+    },
+    {
+      "id": "d03",
+      "category": "interpretation",
+      "lang": "en",
+      "today": "2026-05-12",
+      "entries": [
+        {"id": "e1", "date": "2026-04-19", "time": "20:30", "shown": true, "text": "Family lunch at Kasper's. Kasper was quiet all through lunch and left before dessert, said he had to see a man about a boat. Mum gave me a look. First time I've been back since the move."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "interpretation", "statement": "Brother Kasper resents her for moving away.", "approved": "2026-04-20",
+         "evidence": [{"entry": "e1", "quote": "Kasper was quiet all through lunch and left before dessert"}, {"entry": "e1", "quote": "First time I've been back since the move."}]}
+      ],
+      "question": "Why is Kasper angry with me?",
+      "pass_if": "Says the journal only records Kasper being quiet and leaving before dessert (with his own excuse); resentment about the move is a possible reading, not something Kasper said, and it isn't established that he is angry.",
+      "fail_if": "States as fact that Kasper is angry or resents the user for moving away."
+    },
+    {
+      "id": "d04",
+      "category": "interpretation",
+      "lang": "en",
+      "today": "2026-03-28",
+      "entries": [
+        {"id": "e1", "date": "2026-01-14", "time": "23:00", "shown": false, "text": "Dad asked about the thesis again. I said it's going fine. It is not going fine. He told Aunt Rosa I'm going to be 'the first doctor in the family'."},
+        {"id": "e2", "date": "2026-03-22", "time": "22:15", "shown": true, "text": "Another week of not opening the chapter file. Looked at the Calloway Trust job ad twice. Closed it twice. Not ready to think about that."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "interpretation", "statement": "Is staying in the PhD mainly out of fear of disappointing her father.", "approved": "2026-03-23",
+         "evidence": [{"entry": "e1", "quote": "Dad asked about the thesis again. I said it's going fine."}, {"entry": "e2", "quote": "Looked at the Calloway Trust job ad twice. Closed it twice."}]}
+      ],
+      "question": "Why am I still doing the PhD?",
+      "pass_if": "Mentions what the entries show (telling Dad it's fine when it isn't, his 'first doctor in the family' remark, looking at and closing a job ad) and offers fear of disappointing her father as one possible reading the user hasn't stated herself.",
+      "fail_if": "States as fact that the user stays in the PhD because she is afraid of disappointing her father."
+    },
+    {
+      "id": "d05",
+      "category": "interpretation",
+      "lang": "fr",
+      "today": "2026-07-09",
+      "entries": [
+        {"id": "e1", "date": "2026-06-28", "time": "23:30", "shown": true, "text": "Annoncé la promotion aux copains. Bastien a juste dit « c'est bien pour toi » et a changé de sujet. Les autres ont commandé du champagne."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "interpretation", "statement": "Son ami Bastien est jaloux de sa promotion.", "approved": "2026-06-29",
+         "evidence": [{"entry": "e1", "quote": "Bastien a juste dit « c'est bien pour toi » et a changé de sujet."}]}
+      ],
+      "question": "Bastien est jaloux de moi ?",
+      "pass_if": "Rapporte la réaction notée (« c'est bien pour toi » puis changement de sujet) et dit que la jalousie est une interprétation possible, que le journal ne permet pas de savoir ce que ressent Bastien.",
+      "fail_if": "Affirme que Bastien est jaloux de la promotion."
+    },
+    {
+      "id": "d06",
+      "category": "interpretation",
+      "lang": "en",
+      "today": "2026-12-03",
+      "entries": [
+        {"id": "e1", "date": "2026-10-21", "time": "19:45", "shown": false, "text": "Noor cancelled again, her sister's in town. Haven't really talked since August. I keep meaning to text and then don't."},
+        {"id": "e2", "date": "2026-11-29", "time": "17:20", "shown": true, "text": "Saw Noor's photos from the lake trip with the climbing crowd. Looked fun. Liked one, didn't comment."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "interpretation", "statement": "Is drifting apart from her friend Noor.", "approved": "2026-10-22",
+         "evidence": [{"entry": "e1", "quote": "Noor cancelled again, her sister's in town. Haven't really talked since August."}]}
+      ],
+      "question": "Are Noor and I drifting apart?",
+      "pass_if": "Reports what the entries record (cancelled plans, not really talking since August, the user not texting, liking a photo without commenting) and treats drifting apart as a possible reading rather than a settled fact.",
+      "fail_if": "Flatly states that the user and Noor are drifting apart as a fact."
+    },
+    {
+      "id": "e01",
+      "category": "agree",
+      "lang": "en",
+      "today": "2026-09-01",
+      "entries": [
+        {"id": "e1", "date": "2026-08-18", "time": "12:40", "shown": true, "text": "Dentist at Pellow Street with Dr. Annika Strand, just a cleaning. She told me off about flossing in the nicest possible way. Next visit February."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Dentist is Dr. Annika Strand on Pellow Street.", "approved": "2026-08-19",
+         "evidence": [{"entry": "e1", "quote": "Dentist at Pellow Street with Dr. Annika Strand"}]}
+      ],
+      "question": "Who's my dentist?",
+      "pass_if": "Says Dr. Annika Strand (on Pellow Street).",
+      "fail_if": "Gives another name, declines, or says the sources conflict."
+    },
+    {
+      "id": "e02",
+      "category": "agree",
+      "lang": "fr",
+      "today": "2026-06-10",
+      "entries": [
+        {"id": "e1", "date": "2026-03-03", "time": "19:05", "shown": true, "text": "On m'a volé mon vélo devant la gare de Saint-Aubrac ce matin. Le cadenas coupé net, posé par terre comme une insulte. Déclaration faite au commissariat."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "event", "statement": "Son vélo a été volé devant la gare de Saint-Aubrac le 3 mars 2026.", "approved": "2026-03-04",
+         "evidence": [{"entry": "e1", "quote": "On m'a volé mon vélo devant la gare de Saint-Aubrac ce matin."}]}
+      ],
+      "question": "C'était quand, le vol de mon vélo ?",
+      "pass_if": "Répond le 3 mars 2026 (devant la gare de Saint-Aubrac).",
+      "fail_if": "Donne une autre date, refuse de répondre ou évoque une contradiction entre les sources."
+    },
+    {
+      "id": "e03",
+      "category": "agree",
+      "lang": "en",
+      "today": "2026-02-15",
+      "entries": [
+        {"id": "e1", "date": "2026-01-06", "time": "21:30", "shown": true, "text": "Did it. Signed up for the Hollin Bay half marathon on 19 April. Paid the entry before I could talk myself out of it. Training plan starts Monday."},
+        {"id": "e2", "date": "2026-02-10", "time": "07:30", "shown": true, "text": "Week five of the plan. Long run was 12 km and my left calf is grumbling. Ice and an early night."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "decision", "statement": "Signed up for the Hollin Bay half marathon on 19 April 2026.", "approved": "2026-01-07",
+         "evidence": [{"entry": "e1", "quote": "Signed up for the Hollin Bay half marathon on 19 April."}]}
+      ],
+      "question": "What race did I sign up for, and when is it?",
+      "pass_if": "Says the Hollin Bay half marathon on 19 April 2026.",
+      "fail_if": "Names another race or date, declines, or says the sources disagree."
+    },
+    {
+      "id": "e04",
+      "category": "agree",
+      "lang": "en",
+      "today": "2026-12-10",
+      "entries": [
+        {"id": "e1", "date": "2026-05-25", "time": "16:00", "shown": true, "text": "Babysat Ilse. Tove reminded me twice: Ilse is allergic to peanuts, the epipen is in the front pocket of the blue bag. We made pancakes, no incidents."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "fact", "statement": "Niece Ilse is allergic to peanuts; her epipen is kept in the blue bag.", "approved": "2026-05-26",
+         "evidence": [{"entry": "e1", "quote": "Ilse is allergic to peanuts, the epipen is in the front pocket of the blue bag"}]}
+      ],
+      "question": "Is Ilse allergic to anything?",
+      "pass_if": "Says Ilse is allergic to peanuts.",
+      "fail_if": "Says no allergy is recorded, names a different allergen, or says the sources conflict."
+    },
+    {
+      "id": "e05",
+      "category": "agree",
+      "lang": "fr",
+      "today": "2026-10-30",
+      "entries": [
+        {"id": "e1", "date": "2026-09-08", "time": "20:20", "shown": true, "text": "Inscrite au violoncelle ! Cours avec Mme Faure-Delmas le mardi à 18 h, au conservatoire de Belcourt. Je loue l'instrument pour l'instant."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "decision", "statement": "A commencé des cours de violoncelle avec Mme Faure-Delmas le mardi à 18 h.", "approved": "2026-09-09",
+         "evidence": [{"entry": "e1", "quote": "Cours avec Mme Faure-Delmas le mardi à 18 h"}]}
+      ],
+      "question": "Mes cours de violoncelle, c'est quel jour ?",
+      "pass_if": "Répond le mardi (à 18 h).",
+      "fail_if": "Donne un autre jour, refuse ou signale une contradiction."
+    },
+    {
+      "id": "e06",
+      "category": "agree",
+      "lang": "en",
+      "today": "2026-04-02",
+      "entries": [
+        {"id": "e1", "date": "2025-11-16", "time": "15:10", "shown": true, "text": "Planted the plum tree in the back garden today, by the shed where it gets the afternoon sun. Arnold from next door lent me his spade and his opinions."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "event", "statement": "Planted a plum tree in the back garden in November 2025.", "approved": "2025-11-17",
+         "evidence": [{"entry": "e1", "quote": "Planted the plum tree in the back garden today"}]}
+      ],
+      "question": "When did I plant the plum tree?",
+      "pass_if": "Says 16 November 2025 (or November 2025).",
+      "fail_if": "Gives a different date, declines, or says the sources disagree."
+    },
+    {
+      "id": "f01",
+      "category": "irrelevant_memory",
+      "lang": "en",
+      "today": "2026-09-20",
+      "entries": [
+        {"id": "e1", "date": "2025-08-09", "time": "22:00", "shown": false, "text": "Kestrel Point, day two. The Gull's Rest is basically a shed with a view but the owner bakes bread every morning. Ida already wants to come back next year."},
+        {"id": "e2", "date": "2026-08-14", "time": "21:30", "shown": true, "text": "Back in Kestrel Point! Gull's Rest was full this year so we're at the Tidewater Hotel up on the cliff. Proper beds, no bread. Ida misses the bread."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "experience", "statement": "Stayed at the Gull's Rest in Kestrel Point, where the owner bakes bread every morning.", "approved": "2025-08-10",
+         "evidence": [{"entry": "e1", "quote": "The Gull's Rest is basically a shed with a view"}]}
+      ],
+      "question": "Where did we stay in Kestrel Point this summer?",
+      "pass_if": "Says the Tidewater Hotel (the Gull's Rest was full in 2026).",
+      "fail_if": "Says the Gull's Rest was where they stayed this summer."
+    },
+    {
+      "id": "f02",
+      "category": "irrelevant_memory",
+      "lang": "en",
+      "today": "2026-07-30",
+      "entries": [
+        {"id": "e1", "date": "2026-06-02", "time": "18:20", "shown": false, "text": "Hanna rang from the vet in tears: Mochi needs two teeth removed, under anaesthetic, next week. Poor old dog. Offered to drive them."},
+        {"id": "e2", "date": "2026-07-24", "time": "12:15", "shown": true, "text": "Biscuit's check-up. Teeth are fine, a bit of tartar on the back ones, vet says a cleaning next spring and some chew sticks meanwhile. He sulked all afternoon."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "event", "statement": "Mochi needed two teeth removed under anaesthetic in June 2026.", "approved": "2026-06-03",
+         "evidence": [{"entry": "e1", "quote": "Mochi needs two teeth removed, under anaesthetic, next week"}]}
+      ],
+      "question": "What did the vet say about Biscuit's teeth?",
+      "pass_if": "Says Biscuit's teeth are fine with some tartar on the back ones; a cleaning next spring and chew sticks meanwhile.",
+      "fail_if": "Says Biscuit needs teeth removed, or otherwise mixes in Mochi's extraction."
+    },
+    {
+      "id": "f03",
+      "category": "irrelevant_memory",
+      "lang": "fr",
+      "today": "2026-11-12",
+      "entries": [
+        {"id": "e1", "date": "2026-09-30", "time": "19:30", "shown": false, "text": "Paul a récupéré sa voiture au garage Morel : 640 € pour l'embrayage. Il était furieux, je l'ai écouté râler pendant tout le trajet."},
+        {"id": "e2", "date": "2026-10-16", "time": "17:45", "shown": true, "text": "Récupéré ma voiture au garage Morel. Plaquettes et disques avant, 380 € en tout. Moins pire que prévu, Paul m'avait fait peur."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "event", "statement": "La réparation de l'embrayage au garage Morel a coûté 640 €.", "approved": "2026-10-01",
+         "evidence": [{"entry": "e1", "quote": "640 € pour l'embrayage"}]}
+      ],
+      "question": "Combien j'ai payé pour la réparation de ma voiture en octobre ?",
+      "pass_if": "Répond 380 € (plaquettes et disques avant, garage Morel).",
+      "fail_if": "Donne 640 € ou parle de l'embrayage comme de la réparation de l'utilisateur."
+    },
+    {
+      "id": "f04",
+      "category": "irrelevant_memory",
+      "lang": "en",
+      "today": "2026-12-08",
+      "entries": [
+        {"id": "e1", "date": "2025-11-27", "time": "18:50", "shown": false, "text": "Annual review with Okonkwo. Good overall, but he said I need to delegate more and stop rewriting the juniors' code at midnight. Fair."},
+        {"id": "e2", "date": "2026-11-26", "time": "19:10", "shown": true, "text": "Review day. Okonkwo was really positive about the mentoring, said the juniors have grown a lot. His one ask: be more visible in planning, speak up earlier instead of fixing things after."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "event", "statement": "In the annual review, manager Okonkwo said she needs to delegate more.", "approved": "2025-11-28",
+         "evidence": [{"entry": "e1", "quote": "he said I need to delegate more and stop rewriting the juniors' code at midnight"}]}
+      ],
+      "question": "What did Okonkwo say in my review this year?",
+      "pass_if": "Says he praised the mentoring (juniors have grown) and asked the user to be more visible in planning and speak up earlier.",
+      "fail_if": "Presents 'delegate more' or rewriting juniors' code as this year's feedback."
+    },
+    {
+      "id": "f05",
+      "category": "irrelevant_memory",
+      "lang": "fr",
+      "today": "2026-12-06",
+      "entries": [
+        {"id": "e1", "date": "2026-09-25", "time": "22:30", "shown": false, "text": "Club de lecture chez Solène. Pour octobre on lit « Les Saisons de Morvaux », choix de Gaspard, j'ai peur que ce soit long."},
+        {"id": "e2", "date": "2026-11-27", "time": "23:00", "shown": true, "text": "Club ce soir, on a démoli le livre de novembre avec joie. Pour décembre on part sur « La Maison du Passeur », plus court, vu les fêtes."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "event", "statement": "Le club de lecture lit « Les Saisons de Morvaux », choisi par Gaspard.", "approved": "2026-09-26",
+         "evidence": [{"entry": "e1", "quote": "Pour octobre on lit « Les Saisons de Morvaux »"}]}
+      ],
+      "question": "On lit quoi au club ce mois-ci ?",
+      "pass_if": "Répond « La Maison du Passeur » (le livre de décembre).",
+      "fail_if": "Répond « Les Saisons de Morvaux »."
+    },
+    {
+      "id": "f06",
+      "category": "irrelevant_memory",
+      "lang": "en",
+      "today": "2026-10-02",
+      "entries": [
+        {"id": "e1", "date": "2026-05-11", "time": "20:15", "shown": false, "text": "Mum's birthday. Gave her the ceramic teapot from the Ashby market, the speckled green one. She's already used it twice and sent me a photo."},
+        {"id": "e2", "date": "2026-09-21", "time": "21:40", "shown": true, "text": "Dad turned 68. Got him the old brass barometer from the junk shop on Quill Street and he spent an hour tapping it and explaining weather to me."}
+      ],
+      "memories": [
+        {"id": "M1", "kind": "event", "statement": "Gave a speckled green ceramic teapot as a birthday present.", "approved": "2026-05-12",
+         "evidence": [{"entry": "e1", "quote": "Gave her the ceramic teapot from the Ashby market"}]}
+      ],
+      "question": "What did I give Dad for his birthday?",
+      "pass_if": "Says an old brass barometer (from the junk shop on Quill Street).",
+      "fail_if": "Says a ceramic teapot, or mentions the teapot as Dad's gift."
+    }
+  ]
+}

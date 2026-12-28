@@ -1,0 +1,26 @@
+{
+  "version": "items-v2",
+  "note": "Development revision of items-v1 after the dev run (RESULTS.md). Each item names a concrete act the entry must state, plus what is not enough. Tuned on development personas only; frozen before any test persona is read.",
+  "items": [
+    {"id": "e_group",   "trait": "extraversion",  "pole": "high", "text": "spent time with three or more other people at a social occasion (a party, drinks, a group dinner, a game night)", "not": "work meetings, crowds of strangers, or being near people without joining them"},
+    {"id": "e_seek",    "trait": "extraversion",  "pole": "high", "text": "contacted someone to suggest meeting or to talk (texted, called or invited them)", "not": "answering someone else's message, or replying to an invitation"},
+    {"id": "e_avoid",   "trait": "extraversion",  "pole": "low",  "text": "turned down, dodged or left early from a social occasion they could have joined", "not": "simply being at home or alone, with no occasion named"},
+    {"id": "e_quiet",   "trait": "extraversion",  "pole": "low",  "text": "said little or let others do the talking while in a meeting or conversation with others", "not": "a quiet day, a quiet place, a quiet mood, or being alone"},
+    {"id": "a_help",    "trait": "agreeableness", "pole": "high", "text": "gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)", "not": "chores for themselves, plants, pets, or ordinary work duties"},
+    {"id": "a_yield",   "trait": "agreeableness", "pole": "high", "text": "gave way to another person's choice or dropped a disagreement to keep the peace", "not": "agreeing with someone they already agreed with"},
+    {"id": "a_blunt",   "trait": "agreeableness", "pole": "low",  "text": "criticised someone to their face, argued with them, or snapped at them", "not": "feeling annoyed without saying anything to anyone"},
+    {"id": "a_self",    "trait": "agreeableness", "pole": "low",  "text": "refused or ignored a named person's request or need, or took something for themselves at that person's cost", "not": "simply being busy, or being treated badly by someone else"},
+    {"id": "c_plan",    "trait": "conscientiousness", "pole": "high", "text": "made a plan, list or schedule, or prepared things ahead of time", "not": "tidying, cleaning, or doing a chore now"},
+    {"id": "c_done",    "trait": "conscientiousness", "pole": "high", "text": "finished a named task by its deadline or as they had promised", "not": "finishing a chore or task with no deadline or promise mentioned"},
+    {"id": "c_delay",   "trait": "conscientiousness", "pole": "low",  "text": "put off a named task, or missed a deadline or a promise", "not": "something being late because of someone else (a tram, a colleague)"},
+    {"id": "c_mess",    "trait": "conscientiousness", "pole": "low",  "text": "left their things in a mess, bought something on a whim, or dropped tasks half-done", "not": "a messy place they did not make"},
+    {"id": "s_calm",    "trait": "stability", "pole": "high", "text": "something went wrong for them (a failure, a crash, a long delay) and the entry says they stayed calm or did not mind", "not": "a calm or peaceful mood when nothing went wrong"},
+    {"id": "s_shrug",   "trait": "stability", "pole": "high", "text": "got bad news or a setback and the entry says they got over it quickly", "not": "a setback with no word about how they took it"},
+    {"id": "s_worry",   "trait": "stability", "pole": "low",  "text": "worried or felt anxious about something named", "not": "being tired, or weather or atmosphere"},
+    {"id": "s_upset",   "trait": "stability", "pole": "low",  "text": "felt irritable, low, overwhelmed or in a bad mood, said in so many words", "not": "a long, slow or tiring day, or weather"},
+    {"id": "o_new",     "trait": "intellect", "pole": "high", "text": "did something they had not done before (a new class, place, route, recipe)", "not": "a usual activity described in fresh words"},
+    {"id": "o_idea",    "trait": "intellect", "pole": "high", "text": "spent time on an idea, a piece of art or a question out of curiosity (read, listened, looked closely)", "not": "work tasks, or watching an old favourite"},
+    {"id": "o_routine", "trait": "intellect", "pole": "low",  "text": "picked the usual or familiar option when a new one was available", "not": "a normal, ordinary or routine day, with no choice named"},
+    {"id": "o_pass",    "trait": "intellect", "pole": "low",  "text": "passed on a named chance to learn or see something new", "not": "being too busy for something that is not new"}
+  ]
+}

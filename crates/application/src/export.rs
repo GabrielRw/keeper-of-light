@@ -191,6 +191,7 @@ mod tests {
                 conversations: &lib,
                 memories: None,
                 dates: None,
+                notes: None,
                 clock: &clock,
                 ids: &ids,
                 audit: &audit,

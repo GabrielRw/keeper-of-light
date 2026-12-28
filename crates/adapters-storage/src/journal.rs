@@ -167,24 +167,44 @@ pub(crate) fn erase_source(tx: &rusqlite::Transaction<'_>, id: SourceId) -> rusq
             [id.to_string()],
         )?;
     }
-    // Memories with evidence from this source are derived from it:
-    // erase them and the answers that were given them. An older
-    // memory they had superseded becomes current again.
+    // Memories with evidence from this source lose that evidence, and the
+    // answers that were given them are erased. A memory left with no evidence
+    // is erased (an older memory it had superseded becomes current again). One
+    // that another entry still supports is kept, dated by what remains, but
+    // marked for review and taken out of answers: its wording was written from
+    // the removed text too. Its vector embedded the removed quote, so it goes.
     tx.execute_batch(
         "CREATE TEMP TABLE IF NOT EXISTS forget_claims (id TEXT PRIMARY KEY); DELETE FROM forget_claims;",
     )?;
     tx.execute(
-            "INSERT OR IGNORE INTO forget_claims SELECT DISTINCT claim_id FROM claim_evidence WHERE source_id = ?1",
-            [id.to_string()],
-        )?;
+        "INSERT OR IGNORE INTO forget_claims SELECT DISTINCT claim_id FROM claim_evidence WHERE source_id = ?1",
+        [id.to_string()],
+    )?;
+    tx.execute(
+        "DELETE FROM agent_messages WHERE id IN (
+             SELECT message_id FROM agent_message_memories WHERE claim_id IN (SELECT id FROM forget_claims))",
+        [],
+    )?;
+    tx.execute(
+        "DELETE FROM claim_evidence WHERE source_id = ?1",
+        [id.to_string()],
+    )?;
     tx.execute_batch(
-            "DELETE FROM agent_messages WHERE id IN (
-                 SELECT message_id FROM agent_message_memories WHERE claim_id IN (SELECT id FROM forget_claims));
-             UPDATE memory_claims SET superseded_by = NULL WHERE superseded_by IN (SELECT id FROM forget_claims);
-             UPDATE memory_candidates SET claim_id = NULL WHERE claim_id IN (SELECT id FROM forget_claims);
-             DELETE FROM memory_claims WHERE id IN (SELECT id FROM forget_claims);
-             DELETE FROM forget_claims;",
-        )?;
+        "UPDATE memory_claims SET
+             needs_review = 1,
+             as_of_ms = (SELECT e.written_at_ms FROM claim_evidence e WHERE e.claim_id = memory_claims.id
+                         ORDER BY e.written_at_ms LIMIT 1),
+             as_of_offset_min = (SELECT e.written_at_offset_min FROM claim_evidence e
+                                 WHERE e.claim_id = memory_claims.id ORDER BY e.written_at_ms LIMIT 1)
+         WHERE id IN (SELECT id FROM forget_claims)
+           AND EXISTS (SELECT 1 FROM claim_evidence e WHERE e.claim_id = memory_claims.id);
+         DELETE FROM claim_vectors WHERE claim_id IN (SELECT id FROM forget_claims);
+         DELETE FROM forget_claims WHERE id IN (SELECT claim_id FROM claim_evidence);
+         UPDATE memory_claims SET superseded_by = NULL WHERE superseded_by IN (SELECT id FROM forget_claims);
+         UPDATE memory_candidates SET claim_id = NULL WHERE claim_id IN (SELECT id FROM forget_claims);
+         DELETE FROM memory_claims WHERE id IN (SELECT id FROM forget_claims);
+         DELETE FROM forget_claims;",
+    )?;
     // Agent answers that were given this source may paraphrase it.
     tx.execute(
         "DELETE FROM agent_messages WHERE id IN (
@@ -529,7 +549,23 @@ mod forget_tests {
                     cited: true,
                 }],
                 memories: Vec::new(),
+                notes: Vec::new(),
                 generation: None,
+            })
+            .unwrap();
+            // A premise check of that answer, naming the entry.
+            use pai_application::ports::{CheckedEntry, PremiseCheckRepository, StoredPremiseCheck};
+            lib.save_premise_check(&StoredPremiseCheck {
+                answer_id: AgentMessageId::from_uuid(Uuid::from_u128(501)),
+                claim: format!("Ils aiment {canary}."),
+                verdict: pai_domain::premise::Verdict::Against,
+                supporting: Vec::new(),
+                opposing: vec![CheckedEntry {
+                    entry_id: gone.entry.id,
+                    source_id: gone.source.id,
+                }],
+                model_id: "m".into(),
+                checked_at: now,
             })
             .unwrap();
         }
@@ -571,6 +607,8 @@ mod forget_tests {
                     approved_at: now,
                     evidence: vec![evidence.clone()],
                     superseded_by: None,
+                    needs_review: false,
+                    scope: None,
                 },
             )
             .unwrap();
@@ -607,6 +645,18 @@ mod forget_tests {
         assert!(lib.forget_source(gone.source.id).unwrap());
         assert_eq!(date_rows(gone.source.id), 0, "no date mention or job survives");
         assert_eq!(date_rows(keep.source.id), 3, "the kept entry keeps its dates");
+        let premise_rows: i64 = lib
+            .conn()
+            .query_row(
+                "SELECT (SELECT count(*) FROM premise_checks) + (SELECT count(*) FROM premise_check_entries)",
+                [],
+                |r| r.get(0),
+            )
+            .unwrap();
+        assert_eq!(
+            premise_rows, 0,
+            "no premise check of an answer given the entry survives"
+        );
 
         assert_eq!(
             tables_containing(&lib, canary),
@@ -626,5 +676,112 @@ mod forget_tests {
             "only the kept entry's vector remains"
         );
         assert!(lib.get_entry(keep.entry.id).unwrap().is_some());
+    }
+
+    /// The memory-research brief's question: when one source of a memory is
+    /// corrected or deleted, a memory that another entry also supports stays,
+    /// and nothing of the removed entry remains (fictional studio story).
+    #[test]
+    fn a_memory_with_other_support_survives_its_entry_being_forgotten() {
+        use pai_application::ports::MemoryRepository;
+        use pai_domain::ids::{CandidateId, ClaimId};
+        use pai_domain::memory::{Candidate, Claim, EvidenceSpan, MemoryKind, ReviewStatus};
+
+        let tmp = tempfile::tempdir().unwrap();
+        let lib = Library::open(
+            &tmp.path().join("l.db"),
+            &LibraryKey::from_bytes([6; 32]),
+            OpenMode::CreateIfMissing,
+        )
+        .unwrap();
+        let t1 = Timestamp::new(1_794_823_200_000, 60).unwrap();
+        let t2 = Timestamp::new(1_795_428_000_000, 60).unwrap();
+        let canary = "zqxtuesday";
+        let a = capture_text_entry(&format!("I paint at the studio, {canary} too."), t1, ids(1)).unwrap();
+        let b = capture_text_entry("Studio again tonight, painting.", t2, ids(2)).unwrap();
+        let only_a = capture_text_entry(&format!("Lunch with Ines, {canary}."), t1, ids(3)).unwrap();
+        for c in [&a, &b, &only_a] {
+            lib.save_capture(c).unwrap();
+        }
+        let span = |c: &pai_domain::journal::CapturedEntry, at| EvidenceSpan {
+            source_id: c.source.id,
+            segment_id: c.segment.id,
+            byte_start: 0,
+            byte_end: c.segment.text.len(),
+            quote: c.segment.text.clone(),
+            written_at: at,
+        };
+        let candidate = |n: u128, e: &EvidenceSpan, statement: &str| Candidate {
+            id: CandidateId::from_uuid(Uuid::from_u128(800 + n)),
+            kind: MemoryKind::Preference,
+            statement: statement.into(),
+            evidence: e.clone(),
+            proposed_at: e.written_at,
+            extractor: "x".into(),
+            status: ReviewStatus::Pending,
+            similar_to: None,
+            doubted: false,
+            occurrence: None,
+        };
+        let (ea, eb, eo) = (span(&a, t1), span(&b, t2), span(&only_a, t1));
+        let (ca, cb, co) = (
+            candidate(1, &ea, "Paints at the studio."),
+            candidate(2, &eb, "Paints at the studio."),
+            candidate(3, &eo, "Has lunch with Ines."),
+        );
+        lib.record_extraction(a.source.id, "x", Ok(std::slice::from_ref(&ca)), t1)
+            .unwrap();
+        lib.record_extraction(b.source.id, "x", Ok(std::slice::from_ref(&cb)), t2)
+            .unwrap();
+        lib.record_extraction(only_a.source.id, "x", Ok(std::slice::from_ref(&co)), t1)
+            .unwrap();
+        let shared = ClaimId::from_uuid(Uuid::from_u128(900));
+        let single = ClaimId::from_uuid(Uuid::from_u128(901));
+        let claim = |id, statement: &str, e: &EvidenceSpan| Claim {
+            id,
+            kind: MemoryKind::Preference,
+            statement: statement.into(),
+            as_of: e.written_at,
+            approved_at: t2,
+            evidence: vec![e.clone()],
+            superseded_by: None,
+            needs_review: false,
+            scope: Some(pai_domain::inference::Scope::Most),
+        };
+        lib.approve_as_new(ca.id, &claim(shared, "Paints at the studio.", &ea))
+            .unwrap();
+        lib.approve_as_same(cb.id, shared, &eb, t2).unwrap();
+        lib.approve_as_new(co.id, &claim(single, "Has lunch with Ines.", &eo))
+            .unwrap();
+        lib.set_claim_vector(shared, "m", &[1.0]).unwrap();
+
+        assert!(lib.forget_source(a.source.id).unwrap());
+        assert!(lib.forget_source(only_a.source.id).unwrap());
+
+        let kept = lib
+            .get_claim(shared)
+            .unwrap()
+            .expect("the memory still has another entry");
+        assert_eq!(
+            kept.evidence,
+            vec![eb.clone()],
+            "only the remaining entry supports it"
+        );
+        assert_eq!(kept.as_of, t2, "dated by its remaining evidence");
+        assert!(kept.needs_review, "its wording may echo the removed entry");
+        assert_eq!(
+            kept.scope,
+            Some(pai_domain::inference::Scope::Most),
+            "the owner's scope is stored"
+        );
+        assert!(
+            lib.claim_vectors("m").unwrap().is_empty(),
+            "the vector embedded the removed quote"
+        );
+        assert!(
+            lib.get_claim(single).unwrap().is_none(),
+            "no other support: forgotten"
+        );
+        assert_eq!(tables_containing(&lib, canary), Vec::<String>::new());
     }
 }

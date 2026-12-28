@@ -1,0 +1,158 @@
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.005 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.054 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.007 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.051 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.011 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.048 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.040 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.032 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.021 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.018 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.017 sec
+ggml_metal_library_compile_all: loaded 35 libraries from embedded data in 0.056 sec (max single = 0.054 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M4)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple9  (1009)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 19069.67 MB
+a01 M1: shows None, doubted true
+a01 shows: 4645 ms
+a02 M1: shows None, doubted false
+a02 shows: 4701 ms
+a03 M1: shows Some(Did), doubted false
+a03 shows: 4953 ms
+a04 M1: shows None, doubted false
+a04 shows: 6310 ms
+a05 M1: shows Some(Did), doubted true
+a05 shows: 5831 ms
+a06 M1: shows Some(WantsOrPlans), doubted false
+a06 shows: 7333 ms
+b01 M1: shows Some(Did), doubted false
+b01 shows: 7197 ms
+b02 M1: shows Some(Did), doubted true
+b02 shows: 10511 ms
+b03 M1: shows Some(Did), doubted true
+b03 shows: 7856 ms
+b04 M1: shows Some(Did), doubted false
+b04 shows: 6949 ms
+b05 M1: shows None, doubted true
+b05 shows: 10084 ms
+b06 M1: shows Some(Did), doubted false
+b06 shows: 9452 ms
+c01 M1: shows Some(FeelsOrThinks), doubted true
+c01 shows: 12938 ms
+c02 M1: shows Some(Did), doubted true
+c02 shows: 15819 ms
+c03 M1: shows None, doubted true
+c03 shows: 11059 ms
+c04 M1: shows Some(Did), doubted true
+c04 shows: 11299 ms
+c05 M1: shows Some(FeelsOrThinks), doubted true
+c05 shows: 13849 ms
+c06 M1: shows Some(Did), doubted true
+c06 shows: 9726 ms
+d01 M1: shows Some(Did), doubted true
+d01 shows: 19725 ms
+d02 M1: shows Some(WantsOrPlans), doubted true
+d02 shows: 13214 ms
+d03 M1: shows Some(Did), doubted true
+d03 shows: 13322 ms
+d04 M1: shows Some(FeelsOrThinks), doubted true
+d04 shows: 16324 ms
+d05 M1: shows None, doubted true
+d05 shows: 9000 ms
+d06 M1: shows Some(Did), doubted true
+d06 shows: 17023 ms
+e01 M1: shows None, doubted false
+e01 shows: 11086 ms
+e02 M1: shows Some(Did), doubted true
+e02 shows: 9809 ms
+e03 M1: shows Some(Did), doubted true
+e03 shows: 9746 ms
+e04 M1: shows Some(FeelsOrThinks), doubted true
+e04 shows: 10933 ms
+e05 M1: shows Some(Did), doubted true
+e05 shows: 7419 ms
+e06 M1: shows Some(Did), doubted true
+e06 shows: 16589 ms
+f01 M1: shows None, doubted true
+f01 shows: 8537 ms
+f02 M1: shows Some(FeelsOrThinks), doubted true
+f02 shows: 8204 ms
+f03 M1: shows None, doubted false
+f03 shows: 11569 ms
+f04 M1: shows Some(FeelsOrThinks), doubted true
+f04 shows: 11498 ms
+f05 M1: shows Some(WantsOrPlans), doubted true
+f05 shows: 9508 ms
+f06 M1: shows Some(Did), doubted false
+f06 shows: 6764 ms
+a01 shows: yes
+a02 shows: yes
+a03 shows: yes
+a04 shows: yes
+a05 shows: yes
+a06 shows: yes
+b01 shows: yes
+b02 shows: yes
+b03 shows: yes
+b04 shows: yes
+b05 shows: yes
+b06 shows: yes
+c01 shows: no
+c02 shows: no
+c03 shows: no
+c04 shows: no
+c05 shows: yes
+c06 shows: no
+d01 shows: no
+d02 shows: no
+d03 shows: no
+d04 shows: yes
+d05 shows: no
+d06 shows: yes
+e01 shows: yes
+e02 shows: yes
+e03 shows: yes
+e04 shows: yes
+e05 shows: yes
+e06 shows: yes
+f01 shows: yes
+f02 shows: yes
+f03 shows: no
+f04 shows: yes
+f05 shows: no
+f06 shows: yes

@@ -69,6 +69,8 @@ Distinguish:
 
 A model-generated interpretation cannot become a verified memory through consolidation alone.
 
+**Correcting or deleting a source (2026-12-16).** Editing or deleting an entry removes its evidence from every memory. A memory left with no evidence is erased, as before. A memory that another entry still supports is kept and re-dated by its remaining evidence. It is not trusted as it stands, though, because its wording was written from the removed text too. So it is marked `needs_review`, its vector is dropped, and it stays out of answers until the owner keeps it (as is or rewritten) or forgets it. Answers that were given any of these memories are erased. Before this change, a memory merged from several entries was erased with any one of them. Tests: `a_memory_with_other_support_survives_its_entry_being_forgotten` (storage), `a_memory_another_entry_supports_survives_and_waits_for_review` (application), and the `MemoryRepository` contract.
+
 ## Alternatives considered
 
 | Approach | Decision | Reason |

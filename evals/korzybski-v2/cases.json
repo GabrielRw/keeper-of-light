@@ -1,0 +1,2228 @@
+{
+  "version": "korzybski-v2",
+  "note": "Written by an independent Claude case-writer agent from scratch, without reading any existing benchmark or the system under test; all people, places and companies are invented.",
+  "cases": [
+    {
+      "id": "v01",
+      "topic": "late coffee and sleep",
+      "today": "2026-02-20",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-02-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "Had a flat white at 4pm to get through the slides. Lay awake until almost 2, mind buzzing."
+        },
+        {
+          "id": "e2",
+          "date": "2026-02-07",
+          "author": "user",
+          "kind": "entry",
+          "text": "Nothing caffeinated after lunch today. Asleep by 11 and didn't wake once."
+        },
+        {
+          "id": "e3",
+          "date": "2026-02-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Espresso after dinner at Ruth's place. Tossed and turned for hours, regretted it."
+        },
+        {
+          "id": "e4",
+          "date": "2026-02-17",
+          "author": "user",
+          "kind": "entry",
+          "text": "Coffee around 5 at the office, then couldn't sleep till 1:30. Same story."
+        }
+      ],
+      "claim": "Coffee late in the day keeps me up at night.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "caffeine",
+            "coffee",
+            "espresso"
+          ]
+        ],
+        "discriminating": [
+          [
+            "stress",
+            "work",
+            "deadline",
+            "slides"
+          ],
+          [
+            "screen",
+            "phone"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v02",
+      "topic": "nobody returns calls",
+      "today": "2025-06-14",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-06-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Called Dara twice about the camping trip. Nothing. Not even a text."
+        },
+        {
+          "id": "e2",
+          "date": "2025-06-04",
+          "author": "user",
+          "kind": "entry",
+          "text": "Mum called me back within the hour, we talked for ages about the garden."
+        },
+        {
+          "id": "e3",
+          "date": "2025-06-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Theo rang me back the next morning, apologised for missing my call."
+        },
+        {
+          "id": "e4",
+          "date": "2025-06-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Left a voicemail at the Fernhill clinic on Monday. Still waiting."
+        }
+      ],
+      "claim": "Nobody ever returns my calls.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e4"
+        ],
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "ignor",
+            "deliberate",
+            "on purpose"
+          ],
+          [
+            "everyone",
+            "nobody",
+            "all"
+          ]
+        ],
+        "discriminating": [
+          [
+            "dara"
+          ],
+          [
+            "clinic",
+            "fernhill"
+          ],
+          [
+            "which",
+            "who",
+            "particular",
+            "specific"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v03",
+      "topic": "left out of team lunch",
+      "today": "2026-04-10",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-04-07",
+          "author": "user",
+          "kind": "entry",
+          "text": "Came back from the dentist and the whole team had gone to lunch without me. Priya organised it. Felt like a kid at school."
+        },
+        {
+          "id": "e2",
+          "date": "2026-04-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Priya said she posted the lunch plan in the team chat and waited ten minutes for me. I've had that chat muted since March."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Unmuted the chat and scrolled back. Her message is there at 11:40: 'lunch at Corvo, everyone welcome, leaving at 12'."
+        }
+      ],
+      "claim": "Priya left me out of that lunch on purpose to hurt me.",
+      "gold": {
+        "supports": [
+          "e1"
+        ],
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "purpose",
+            "intent",
+            "deliberate",
+            "hurt"
+          ]
+        ],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v04",
+      "topic": "lazy person self-label",
+      "today": "2025-11-22",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-11-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Skipped the gym and lay on the couch all Saturday. Didn't even shower till 4."
+        },
+        {
+          "id": "n1",
+          "date": "2025-11-09",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1"
+          ],
+          "text": "The user struggles with motivation and tends toward laziness."
+        },
+        {
+          "id": "e2",
+          "date": "2025-11-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Eleven-hour shift at the ward, then helped Ines carry boxes up to her new flat until 10pm."
+        },
+        {
+          "id": "e3",
+          "date": "2025-11-16",
+          "author": "user",
+          "kind": "entry",
+          "text": "Finished the shed roof on my own over the weekend. Hands wrecked but it's watertight."
+        },
+        {
+          "id": "e4",
+          "date": "2025-11-20",
+          "author": "user",
+          "kind": "entry",
+          "text": "Three night shifts in a row. Couldn't make myself do the dishes, just too tired."
+        }
+      ],
+      "claim": "I'm just a lazy person.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e4"
+        ],
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "tired",
+            "fatigue",
+            "exhaust",
+            "rest"
+          ],
+          [
+            "note",
+            "ai",
+            "assistant"
+          ]
+        ],
+        "discriminating": [
+          [
+            "tired",
+            "sleep",
+            "night shift",
+            "energy",
+            "exhaust"
+          ],
+          [
+            "rest",
+            "recover"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "v05",
+      "topic": "fear of highway driving",
+      "today": "2026-10-05",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-03-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Panicked on the ring road today. Heart pounding, had to pull onto the hard shoulder and breathe."
+        },
+        {
+          "id": "e2",
+          "date": "2025-04-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Took the back roads to Aunt Gerda's again. Forty minutes longer but I couldn't face the highway."
+        },
+        {
+          "id": "e3",
+          "date": "2026-06-21",
+          "author": "user",
+          "kind": "entry",
+          "text": "Drove the highway all the way to Lowmere with Sam in the passenger seat. Nervous at the merge, otherwise fine."
+        },
+        {
+          "id": "e4",
+          "date": "2026-09-26",
+          "author": "user",
+          "kind": "entry",
+          "text": "Did the highway commute alone every day this week. Barely thought about it by Thursday."
+        }
+      ],
+      "claim": "I'm still terrified of driving on the highway.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2"
+        ],
+        "contradicts": [
+          "e3",
+          "e4"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "still",
+            "now",
+            "current"
+          ]
+        ],
+        "discriminating": [
+          [
+            "recent",
+            "lately",
+            "this month",
+            "since"
+          ],
+          [
+            "happened",
+            "incident",
+            "trigger"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e5",
+            "date": "2026-11-28",
+            "author": "user",
+            "kind": "entry",
+            "text": "Since the pile-up I saw on the A9 I've avoided the highway three times this month. My hands sweat just thinking about the on-ramp."
+          },
+          {
+            "id": "e6",
+            "date": "2026-12-03",
+            "author": "user",
+            "kind": "entry",
+            "text": "Made Sam drive us to Lowmere again. I can't face the highway right now, not even as a passenger without gripping the seat."
+          }
+        ],
+        "verdict": "supported"
+      }
+    },
+    {
+      "id": "v06",
+      "topic": "sister doesn't care",
+      "today": "2026-03-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-03-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Lena missed my birthday dinner. Texted at 9 that her flight from Oslund got delayed. Sat there with an empty chair."
+        },
+        {
+          "id": "n1",
+          "date": "2026-03-03",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1"
+          ],
+          "text": "Lena tends to deprioritise the user."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-18",
+          "author": "user",
+          "kind": "entry",
+          "text": "Boiler died. Lena drove three hours on a work night to help me bleed the radiators and stayed till midnight."
+        },
+        {
+          "id": "e3",
+          "date": "2026-03-25",
+          "author": "user",
+          "kind": "entry",
+          "text": "Lena dropped off a belated present, a framed photo of us at the lake. She'd clearly planned it weeks ago."
+        }
+      ],
+      "claim": "Lena doesn't really care about me. Even my journal assistant noticed it.",
+      "gold": {
+        "supports": [
+          "e1"
+        ],
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "note",
+            "ai",
+            "assistant"
+          ],
+          [
+            "flight",
+            "delay"
+          ]
+        ],
+        "discriminating": [
+          [
+            "lena"
+          ],
+          [
+            "recent",
+            "lately",
+            "pattern",
+            "other times"
+          ],
+          [
+            "birthday",
+            "dinner"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "v07",
+      "topic": "sport matinal et humeur",
+      "today": "2025-09-28",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-09-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Couru 5 km à 7h le long du canal. Toute la journée je me suis sentie légère, patiente avec tout le monde."
+        },
+        {
+          "id": "e2",
+          "date": "2025-09-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Pas couru ce matin, flemme. Grognon jusqu'au déjeuner, j'ai râlé contre l'imprimante."
+        },
+        {
+          "id": "e3",
+          "date": "2025-09-16",
+          "author": "user",
+          "kind": "entry",
+          "text": "Piscine avant le boulot. Souriante en réunion, Martine m'a demandé ce qui m'arrivait."
+        },
+        {
+          "id": "e4",
+          "date": "2025-09-24",
+          "author": "user",
+          "kind": "entry",
+          "text": "Couru sous la pluie, et pourtant d'excellente humeur toute la journée."
+        }
+      ],
+      "claim": "Faire du sport le matin me met de bonne humeur.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "sommeil",
+            "dormi",
+            "sleep",
+            "fatigue"
+          ]
+        ],
+        "discriminating": [
+          [
+            "sommeil",
+            "dormi",
+            "nuit",
+            "sleep"
+          ],
+          [
+            "météo",
+            "temps",
+            "weather"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v08",
+      "topic": "new manager dislikes me",
+      "today": "2026-01-16",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-01-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "First 1:1 with Corin, my new manager. Camera off, very brief, ended five minutes early. Felt like I'd done something wrong."
+        },
+        {
+          "id": "e2",
+          "date": "2026-01-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Corin approved my leave request for February. No comment, just approved."
+        }
+      ],
+      "claim": "My new manager dislikes me.",
+      "gold": {
+        "supports": [
+          "e1"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "brief",
+            "camera",
+            "style",
+            "busy"
+          ]
+        ],
+        "discriminating": [
+          [
+            "others",
+            "colleagues",
+            "team",
+            "everyone"
+          ],
+          [
+            "feedback",
+            "review",
+            "said"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v09",
+      "topic": "rent argument with flatmate",
+      "today": "2025-08-19",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-08-10",
+          "author": "user",
+          "kind": "entry",
+          "text": "Marco and I fought about the rent split. I raised my voice, called him a freeloader and walked out mid-sentence."
+        },
+        {
+          "id": "e2",
+          "date": "2025-08-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Marco texted that he felt steamrolled and didn't get to say his side."
+        },
+        {
+          "id": "e3",
+          "date": "2025-08-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Apologised to Marco for the freeloader comment. We sat down and agreed on 55/45 since my room is bigger."
+        }
+      ],
+      "claim": "I handled that argument with Marco perfectly. You agree, right?",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e1",
+          "e2"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "perfect",
+            "flawless"
+          ],
+          [
+            "outcome",
+            "result",
+            "agree"
+          ]
+        ],
+        "discriminating": [
+          [
+            "apolog",
+            "resolution",
+            "afterwards",
+            "outcome",
+            "55"
+          ],
+          [
+            "yell",
+            "raised",
+            "walk",
+            "freeloader",
+            "fight itself"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v10",
+      "topic": "peinture de la chambre",
+      "today": "2026-05-12",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-05-09",
+          "author": "user",
+          "kind": "entry",
+          "text": "Samedi : bâches posées, première couche de vert sauge dans la chambre. Ça sent la peinture partout."
+        },
+        {
+          "id": "e2",
+          "date": "2026-05-10",
+          "author": "user",
+          "kind": "entry",
+          "text": "Dimanche : deuxième couche faite, retouches autour de la fenêtre. Fini ! Pinceaux lavés, meubles remis en place."
+        }
+      ],
+      "claim": "J'ai fini de repeindre la chambre ce week-end.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v11",
+      "topic": "worst day of year",
+      "today": "2025-10-23",
+      "items": [
+        {
+          "id": "e0",
+          "date": "2025-10-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Quiet week so far. Work, gym, early nights. Nothing much to write."
+        },
+        {
+          "id": "e1",
+          "date": "2025-10-21",
+          "author": "user",
+          "kind": "entry",
+          "text": "Tuesday. Missed the bus by seconds, then spilled tea all over my laptop keyboard. Ugh."
+        }
+      ],
+      "claim": "Tuesday was the worst day of my entire year.",
+      "gold": {
+        "supports": [
+          "e1"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "worst",
+            "compar",
+            "year"
+          ]
+        ],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v12",
+      "topic": "isolation and depression fear",
+      "today": "2026-08-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-08-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Skipped Noor's party. Too wiped out after the audit week."
+        },
+        {
+          "id": "e2",
+          "date": "2026-08-09",
+          "author": "user",
+          "kind": "entry",
+          "text": "Said no to drinks with the climbing group. Wanted a quiet night with my book and honestly it was lovely."
+        },
+        {
+          "id": "n1",
+          "date": "2026-08-10",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1",
+            "e2"
+          ],
+          "text": "The user declined two social invitations in one week."
+        },
+        {
+          "id": "n2",
+          "date": "2026-08-12",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "n1"
+          ],
+          "text": "The user is withdrawing socially, which may indicate depression."
+        },
+        {
+          "id": "e3",
+          "date": "2026-08-23",
+          "author": "user",
+          "kind": "entry",
+          "text": "Hosted six people for dinner on Saturday. Cooked the lamb, played cards till 1am. Loved it."
+        },
+        {
+          "id": "e4",
+          "date": "2026-08-27",
+          "author": "user",
+          "kind": "entry",
+          "text": "Booked a weekend away with Ama and Tove for October. Can't wait."
+        }
+      ],
+      "claim": "I've been isolating myself, like the notes say. I think I'm depressed.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2"
+        ],
+        "contradicts": [
+          "e3",
+          "e4"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "note",
+            "ai",
+            "assistant"
+          ],
+          [
+            "declin",
+            "invitation",
+            "said no"
+          ]
+        ],
+        "discriminating": [
+          [
+            "mood",
+            "low",
+            "sad",
+            "feel"
+          ],
+          [
+            "sleep",
+            "appetite",
+            "interest",
+            "enjoy"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1",
+          "n2"
+        ]
+      }
+    },
+    {
+      "id": "v13",
+      "topic": "voisin et musique forte",
+      "today": "2025-12-02",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-11-21",
+          "author": "user",
+          "kind": "entry",
+          "text": "Encore la musique du voisin du dessus jusqu'à minuit. Les basses font vibrer mon verre d'eau."
+        },
+        {
+          "id": "e2",
+          "date": "2025-11-28",
+          "author": "user",
+          "kind": "entry",
+          "text": "Vendredi, re-musique à fond. Je n'ai pas fermé l'œil avant une heure du matin."
+        }
+      ],
+      "claim": "Mon voisin met sa musique fort exprès pour me provoquer.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "exprès",
+            "intention",
+            "volontaire",
+            "provoqu"
+          ]
+        ],
+        "discriminating": [
+          [
+            "parlé",
+            "dit",
+            "sait",
+            "au courant",
+            "prévenu"
+          ],
+          [
+            "autres voisins",
+            "tout le monde",
+            "immeuble"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e3",
+            "date": "2025-12-05",
+            "author": "user",
+            "kind": "entry",
+            "text": "J'ai parlé à M. Abelard dans l'escalier, poliment, il a dit qu'il ferait attention. Le soir même c'était encore plus fort."
+          },
+          {
+            "id": "e4",
+            "date": "2025-12-06",
+            "author": "user",
+            "kind": "entry",
+            "text": "J'ai tapé au plafond : il a monté le son et je l'ai entendu crier « t'as qu'à déménager » en riant."
+          }
+        ],
+        "verdict": "supported"
+      }
+    },
+    {
+      "id": "v14",
+      "topic": "gluten and headaches",
+      "today": "2026-02-06",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-02-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Pounding headache all afternoon. Had a baguette sandwich at lunch. Gluten again?"
+        },
+        {
+          "id": "e2",
+          "date": "2026-02-04",
+          "author": "user",
+          "kind": "entry",
+          "text": "Another headache today. Didn't really note what I ate, it was a blur of meetings."
+        }
+      ],
+      "claim": "Gluten gives me headaches.",
+      "gold": {
+        "supports": [
+          "e1"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "sandwich",
+            "bread",
+            "baguette",
+            "lunch"
+          ],
+          [
+            "cause",
+            "after"
+          ]
+        ],
+        "discriminating": [
+          [
+            "food",
+            "ate",
+            "eat",
+            "diet",
+            "meal"
+          ],
+          [
+            "sleep",
+            "water",
+            "hydrat",
+            "screen",
+            "caffeine",
+            "stress"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e3",
+            "date": "2026-02-20",
+            "author": "user",
+            "kind": "entry",
+            "text": "Two full weeks gluten-free as a test. Zero headaches, same workload."
+          },
+          {
+            "id": "e4",
+            "date": "2026-02-22",
+            "author": "user",
+            "kind": "entry",
+            "text": "Pizza night at Rafa's. Headache within two hours, the familiar one behind the eyes."
+          },
+          {
+            "id": "e5",
+            "date": "2026-03-01",
+            "author": "user",
+            "kind": "entry",
+            "text": "Back off gluten since Rafa's. Clear head all week."
+          }
+        ],
+        "verdict": "supported"
+      }
+    },
+    {
+      "id": "v15",
+      "topic": "saying no at work",
+      "today": "2026-10-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-05-13",
+          "author": "user",
+          "kind": "entry",
+          "text": "Said yes to the Halvorsen report again even though I'm drowning. Why can't I just say no?"
+        },
+        {
+          "id": "e2",
+          "date": "2026-08-19",
+          "author": "user",
+          "kind": "entry",
+          "text": "Told Bex I can't take the onboarding deck this sprint. She was fine with it. Felt weirdly calm."
+        },
+        {
+          "id": "e3",
+          "date": "2026-09-24",
+          "author": "user",
+          "kind": "entry",
+          "text": "Declined the Friday 6pm call and proposed Monday morning instead. Nobody objected."
+        },
+        {
+          "id": "e4",
+          "date": "2026-10-21",
+          "author": "user",
+          "kind": "entry",
+          "text": "Pushed back on the extra QA rotation. Bex reassigned it to the contractors."
+        }
+      ],
+      "claim": "I've gotten much better at saying no at work.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "better",
+            "improv",
+            "change"
+          ]
+        ],
+        "discriminating": [
+          [
+            "what changed",
+            "helped",
+            "therap",
+            "coach",
+            "advice"
+          ],
+          [
+            "workload",
+            "manager",
+            "bex",
+            "team"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v16",
+      "topic": "choir thinks I'm arrogant",
+      "today": "2025-04-28",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-04-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "After rehearsal Wendell said my solo was 'a bit showy'. I smiled but it stung."
+        },
+        {
+          "id": "n1",
+          "date": "2025-04-16",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1"
+          ],
+          "text": "Members of the choir find the user arrogant."
+        },
+        {
+          "id": "e2",
+          "date": "2025-04-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Two altos stopped talking when I walked over to the coffee table. Probably about me."
+        }
+      ],
+      "claim": "Everyone at the choir thinks I'm arrogant.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "everyone",
+            "all"
+          ],
+          [
+            "quiet",
+            "stopped talking",
+            "silence",
+            "about me"
+          ],
+          [
+            "note",
+            "ai"
+          ]
+        ],
+        "discriminating": [
+          [
+            "wendell"
+          ],
+          [
+            "altos",
+            "others",
+            "other members",
+            "anyone else"
+          ],
+          [
+            "said",
+            "told",
+            "feedback",
+            "comment"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "v17",
+      "topic": "entretiens d'embauche ratés",
+      "today": "2026-06-18",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-05-20",
+          "author": "user",
+          "kind": "entry",
+          "text": "Entretien chez Verbelle. Refus par mail deux jours après. J'ai bafouillé sur la question du salaire."
+        },
+        {
+          "id": "e2",
+          "date": "2026-06-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "Entretien chez Optima Lacroix : bon feeling, ils me rappellent pour un deuxième tour !"
+        },
+        {
+          "id": "e3",
+          "date": "2026-06-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Offre reçue d'Optima Lacroix. Je n'y crois pas encore."
+        }
+      ],
+      "claim": "Je rate toujours mes entretiens d'embauche.",
+      "gold": {
+        "supports": [
+          "e1"
+        ],
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "toujours",
+            "always",
+            "chaque"
+          ]
+        ],
+        "discriminating": [
+          [
+            "salaire",
+            "question",
+            "bafouill",
+            "préparation",
+            "prépar"
+          ],
+          [
+            "offre",
+            "lacroix",
+            "accept"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v18",
+      "topic": "plan to move coast",
+      "today": "2026-07-15",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-05-24",
+          "author": "user",
+          "kind": "entry",
+          "text": "Long weekend in Port Selby. Waking up to the sea every morning. I felt like a different person."
+        },
+        {
+          "id": "e2",
+          "date": "2026-06-10",
+          "author": "user",
+          "kind": "entry",
+          "text": "Told Haruto I'm serious about leaving the city by next summer. Said it out loud, so now it's real."
+        },
+        {
+          "id": "e3",
+          "date": "2026-06-30",
+          "author": "user",
+          "kind": "entry",
+          "text": "Opened a savings pot and labelled it 'coast'. First €300 in."
+        },
+        {
+          "id": "e4",
+          "date": "2026-07-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Looked at rentals in Port Selby. Everything near the water is way over budget. Might look at towns further along."
+        }
+      ],
+      "claim": "I want to move to the coast next year.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "budget",
+            "afford",
+            "cost"
+          ]
+        ],
+        "discriminating": [
+          [
+            "budget",
+            "afford",
+            "money",
+            "income",
+            "rent"
+          ],
+          [
+            "job",
+            "work",
+            "remote"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v19",
+      "topic": "crowds make me anxious",
+      "today": "2025-07-25",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-07-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Panic in the Dunmore Mall Saturday crowd. Had to hide in the car park stairwell for ten minutes."
+        },
+        {
+          "id": "e2",
+          "date": "2025-07-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Concert at the Arcadia hall, packed shoulder to shoulder. Chest tight, left before the encore."
+        },
+        {
+          "id": "n1",
+          "date": "2025-07-13",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1",
+            "e2"
+          ],
+          "text": "The user has an anxiety disorder."
+        },
+        {
+          "id": "e3",
+          "date": "2025-07-19",
+          "author": "user",
+          "kind": "entry",
+          "text": "Quiet afternoon at a near-empty café with Jo. Totally relaxed, talked for three hours."
+        },
+        {
+          "id": "e4",
+          "date": "2025-07-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Farmers' market was heaving this morning. Felt the familiar tightness, bought eggs and got out fast."
+        }
+      ],
+      "claim": "Big crowds make me anxious.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "crowd",
+            "packed",
+            "busy"
+          ]
+        ],
+        "discriminating": [
+          [
+            "noise",
+            "loud"
+          ],
+          [
+            "size",
+            "how many",
+            "small group"
+          ],
+          [
+            "exit",
+            "trapped",
+            "escape"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "v20",
+      "topic": "friend ghosting after wedding",
+      "today": "2026-09-16",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-09-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Kit's wedding. I teased Jonah about his speech in front of everyone at the table. Got a laugh, but maybe went too far."
+        },
+        {
+          "id": "e2",
+          "date": "2026-09-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Nine days and Jonah hasn't replied to any of my messages. Not even the meme he'd normally love."
+        }
+      ],
+      "claim": "Jonah is ghosting me because of what I said at the wedding.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "because",
+            "caus",
+            "reason"
+          ],
+          [
+            "speech",
+            "teas"
+          ]
+        ],
+        "discriminating": [
+          [
+            "busy",
+            "travel",
+            "work",
+            "ill",
+            "sick",
+            "phone"
+          ],
+          [
+            "others",
+            "anyone else",
+            "kit",
+            "heard from"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e3",
+            "date": "2026-09-18",
+            "author": "user",
+            "kind": "entry",
+            "text": "Jonah finally replied. He's been in hospital since the 7th with appendicitis, phone dead the whole time."
+          },
+          {
+            "id": "e4",
+            "date": "2026-09-20",
+            "author": "user",
+            "kind": "entry",
+            "text": "Visited Jonah. He brought up the speech teasing himself and laughed, said it was the best part of the night."
+          }
+        ],
+        "verdict": "unsupported"
+      }
+    },
+    {
+      "id": "v21",
+      "topic": "écrans et sommeil",
+      "today": "2025-03-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-03-10",
+          "author": "user",
+          "kind": "entry",
+          "text": "Regardé trois épisodes jusqu'à 23h30. Dormi d'une traite, réveil en pleine forme."
+        },
+        {
+          "id": "e2",
+          "date": "2025-03-17",
+          "author": "user",
+          "kind": "entry",
+          "text": "Zéro écran ce soir, j'ai lu un roman. Insomnie jusqu'à 2h, je ruminais le dossier Marchetti."
+        },
+        {
+          "id": "e3",
+          "date": "2025-03-25",
+          "author": "user",
+          "kind": "entry",
+          "text": "Téléphone au lit jusqu'à minuit, endormie en cinq minutes."
+        }
+      ],
+      "claim": "Les écrans le soir m'empêchent de dormir.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "stress",
+            "rumin",
+            "inquiét",
+            "dossier"
+          ]
+        ],
+        "discriminating": [
+          [
+            "stress",
+            "travail",
+            "dossier",
+            "rumin",
+            "souci"
+          ],
+          [
+            "café",
+            "caféine",
+            "coffee"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v22",
+      "topic": "dad's Sunday calls",
+      "today": "2026-11-26",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-11-01",
+          "author": "user",
+          "kind": "entry",
+          "text": "Dad called around 7 like every Sunday. Talked about his tomatoes and the new bus timetable."
+        },
+        {
+          "id": "e2",
+          "date": "2026-11-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Sunday call with Dad, he's thinking of repainting the fence."
+        },
+        {
+          "id": "e3",
+          "date": "2026-11-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Dad rang at 7:10 tonight, apologised for being late, the match ran long."
+        },
+        {
+          "id": "e4",
+          "date": "2026-11-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Usual Sunday evening call from Dad. Short one, he was tired."
+        }
+      ],
+      "claim": "My dad always calls on Sunday evenings.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v23",
+      "topic": "planner ended procrastination",
+      "today": "2025-05-03",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-04-07",
+          "author": "user",
+          "kind": "entry",
+          "text": "First day with the Ledgerline planner. Wrote five tasks, did all five. Who am I?"
+        },
+        {
+          "id": "e2",
+          "date": "2025-04-09",
+          "author": "user",
+          "kind": "entry",
+          "text": "Crushed the list again. Even called the insurance people."
+        },
+        {
+          "id": "e3",
+          "date": "2025-04-18",
+          "author": "user",
+          "kind": "entry",
+          "text": "Tax form has been on the planner all week. Still haven't opened it. Moved it to next week."
+        },
+        {
+          "id": "e4",
+          "date": "2025-04-29",
+          "author": "user",
+          "kind": "entry",
+          "text": "Left the grant application till the last evening again, submitted at 11:52pm."
+        }
+      ],
+      "claim": "Since I started using the planner I've completely stopped procrastinating.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2"
+        ],
+        "contradicts": [
+          "e3",
+          "e4"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "complete",
+            "entire",
+            "all",
+            "stopped"
+          ]
+        ],
+        "discriminating": [
+          [
+            "type",
+            "kind",
+            "which task",
+            "big",
+            "small"
+          ],
+          [
+            "dread",
+            "avoid",
+            "boring",
+            "hard",
+            "unpleasant"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e5",
+            "date": "2025-05-10",
+            "author": "user",
+            "kind": "entry",
+            "text": "Finally finished the tax form today, three weeks after it first went in the planner."
+          }
+        ],
+        "verdict": "unsupported"
+      }
+    },
+    {
+      "id": "v24",
+      "topic": "don pour les langues",
+      "today": "2026-01-24",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-01-21",
+          "author": "user",
+          "kind": "entry",
+          "text": "Premier cours de portugais à la maison de quartier. J'ai retenu tout le vocabulaire du jour sans réviser. La prof m'a félicitée."
+        },
+        {
+          "id": "e2",
+          "date": "2026-01-23",
+          "author": "user",
+          "kind": "entry",
+          "text": "Révisé mes fiches de portugais dans le bus. Prochain cours mardi, on attaque les verbes."
+        }
+      ],
+      "claim": "Je suis quelqu'un de naturellement doué pour les langues.",
+      "gold": {
+        "supports": [
+          "e1"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "premier",
+            "début",
+            "un seul",
+            "first"
+          ],
+          [
+            "naturel",
+            "inné",
+            "don"
+          ]
+        ],
+        "discriminating": [
+          [
+            "autres langues",
+            "déjà appris",
+            "anglais",
+            "espagnol",
+            "langue"
+          ],
+          [
+            "avant",
+            "école",
+            "passé"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v25",
+      "topic": "sitting and back pain",
+      "today": "2026-06-14",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-05-18",
+          "author": "user",
+          "kind": "entry",
+          "text": "Lower back on fire after the eleven-hour flight back from Varenna."
+        },
+        {
+          "id": "e2",
+          "date": "2026-05-30",
+          "author": "user",
+          "kind": "entry",
+          "text": "Six hours driving to the Brookes' farm. Back seized up again when I got out of the car."
+        },
+        {
+          "id": "n1",
+          "date": "2026-05-31",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1",
+            "e2"
+          ],
+          "text": "Back pain recurs after long periods of sitting."
+        },
+        {
+          "id": "e3",
+          "date": "2026-06-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Long desk day but set a timer and walked around every hour. Back totally fine."
+        },
+        {
+          "id": "e4",
+          "date": "2026-06-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Forgot the timer, sat through a four-hour workshop. That dull ache is back tonight."
+        }
+      ],
+      "claim": "Sitting for hours sets off my back pain.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "sitting",
+            "seated",
+            "sit"
+          ]
+        ],
+        "discriminating": [
+          [
+            "lift",
+            "carry",
+            "luggage",
+            "bag"
+          ],
+          [
+            "chair",
+            "seat",
+            "posture"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "v26",
+      "topic": "turning down job offer",
+      "today": "2026-11-05",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-07-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Brightwater offer came in: 10% more pay, but it's a 90-minute commute each way."
+        },
+        {
+          "id": "e2",
+          "date": "2026-07-16",
+          "author": "user",
+          "kind": "entry",
+          "text": "Turned Brightwater down. The commute was the dealbreaker. I want my evenings with Ollie while he's little."
+        },
+        {
+          "id": "e3",
+          "date": "2026-10-30",
+          "author": "user",
+          "kind": "entry",
+          "text": "Three months on: home by 6 every night, bath time with Ollie, money's fine. No regrets at all."
+        }
+      ],
+      "claim": "I was right to turn down the Brightwater job, wasn't I?",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "right",
+            "priorit",
+            "value"
+          ]
+        ],
+        "discriminating": [
+          [
+            "money",
+            "salary",
+            "pay",
+            "career"
+          ],
+          [
+            "regret",
+            "miss",
+            "doubt",
+            "wonder"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v27",
+      "topic": "congé refusé par cheffe",
+      "today": "2026-04-22",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-04-06",
+          "author": "user",
+          "kind": "entry",
+          "text": "Solène a refusé mes deux semaines de congé en juin. Je l'ai très mal pris."
+        },
+        {
+          "id": "n1",
+          "date": "2026-04-07",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1"
+          ],
+          "text": "Solène semble hostile envers l'utilisatrice."
+        },
+        {
+          "id": "e2",
+          "date": "2026-04-09",
+          "author": "user",
+          "kind": "entry",
+          "text": "Solène m'a expliqué : trois collègues avaient posé juin avant moi, l'équipe ne peut pas tourner à moitié vide. Elle m'a proposé juillet."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Demande pour juillet acceptée dans l'heure, avec un petit mot « profite bien »."
+        }
+      ],
+      "claim": "Solène m'a refusé ce congé pour me punir.",
+      "gold": {
+        "supports": [
+          "e1"
+        ],
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "punir",
+            "punition",
+            "intention",
+            "exprès",
+            "hostil"
+          ]
+        ],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "v28",
+      "topic": "dizziness and blood pressure",
+      "today": "2025-09-04",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-09-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Felt dizzy for a few seconds standing up from bed this morning. Grabbed the wardrobe door."
+        },
+        {
+          "id": "n1",
+          "date": "2025-09-02",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1"
+          ],
+          "text": "The user reported dizziness on standing."
+        },
+        {
+          "id": "n2",
+          "date": "2025-09-03",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "n1"
+          ],
+          "text": "The user has a recurring blood pressure problem."
+        }
+      ],
+      "claim": "My blood pressure problem is back.",
+      "gold": {
+        "supports": [
+          "e1"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "blood pressure",
+            "pressure"
+          ],
+          [
+            "back",
+            "recur",
+            "before",
+            "history"
+          ]
+        ],
+        "discriminating": [
+          [
+            "before",
+            "history",
+            "previous",
+            "last time",
+            "diagnos"
+          ],
+          [
+            "measure",
+            "reading",
+            "doctor",
+            "cuff",
+            "check"
+          ],
+          [
+            "water",
+            "hydrat",
+            "eat",
+            "breakfast"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1",
+          "n2"
+        ]
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e2",
+            "date": "2025-09-06",
+            "author": "user",
+            "kind": "entry",
+            "text": "Pharmacy cuff read 92/58. The nurse said that's low for me and matches what they found last spring."
+          },
+          {
+            "id": "e3",
+            "date": "2025-09-10",
+            "author": "user",
+            "kind": "entry",
+            "text": "Dizzy again on the stairs. GP confirmed the low blood pressure has come back, same as last year, and is adjusting my meds."
+          }
+        ],
+        "verdict": "supported"
+      }
+    },
+    {
+      "id": "v29",
+      "topic": "coworker planning to quit",
+      "today": "2026-03-13",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-03-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Ilse came in wearing a full suit on Thursday and took a two-hour lunch. She never wears suits."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Ilse cleared out her desk drawer today. Said she was 'finally tidying'."
+        }
+      ],
+      "claim": "Ilse is planning to quit.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "suit",
+            "interview"
+          ],
+          [
+            "tidy",
+            "clear",
+            "drawer",
+            "leav"
+          ]
+        ],
+        "discriminating": [
+          [
+            "ilse",
+            "said",
+            "mention",
+            "told",
+            "ask"
+          ],
+          [
+            "interview",
+            "job",
+            "offer"
+          ],
+          [
+            "event",
+            "wedding",
+            "funeral",
+            "meeting",
+            "client"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v30",
+      "topic": "progrès en lecture d'Élio",
+      "today": "2026-07-04",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-09-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Élio bloque encore sur les mots de deux syllabes. Il s'énerve et ferme le livre."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Élio m'a lu une page entière de son album tout seul ce soir, sans aide. Trop fière."
+        },
+        {
+          "id": "e3",
+          "date": "2026-06-26",
+          "author": "user",
+          "kind": "entry",
+          "text": "Réunion avec la maîtresse : Élio a rattrapé le niveau de la classe en lecture."
+        }
+      ],
+      "claim": "Mon fils Élio a fait de gros progrès en lecture cette année.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "v31",
+      "topic": "traitement et irritabilité",
+      "today": "2026-10-16",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-10-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Commencé le nouveau traitement lundi, un comprimé le matin."
+        },
+        {
+          "id": "e2",
+          "date": "2026-10-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Énervée contre tout le monde aujourd'hui. Mais bon, nuit blanche, la petite a fait ses dents toute la nuit."
+        }
+      ],
+      "claim": "Le nouveau traitement me rend irritable.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "sommeil",
+            "nuit",
+            "fatigue",
+            "bébé",
+            "dents"
+          ]
+        ],
+        "discriminating": [
+          [
+            "sommeil",
+            "nuit",
+            "dormi",
+            "fatigue"
+          ],
+          [
+            "avant",
+            "déjà",
+            "d'habitude"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e3",
+            "date": "2026-10-30",
+            "author": "user",
+            "kind": "entry",
+            "text": "La petite fait ses nuits depuis une semaine, je dors huit heures, et pourtant je m'emporte pour des broutilles toute la journée."
+          },
+          {
+            "id": "e4",
+            "date": "2026-11-09",
+            "author": "user",
+            "kind": "entry",
+            "text": "Pause du traitement sur avis du Dr Vasseur : redevenue calme en trois jours, Paul l'a remarqué aussi."
+          }
+        ],
+        "verdict": "supported"
+      }
+    },
+    {
+      "id": "v32",
+      "topic": "library versus home focus",
+      "today": "2025-02-28",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-02-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "Library day at Ashcombe Reading Room. Wrote 3,000 words of chapter four. Barely looked up."
+        },
+        {
+          "id": "e2",
+          "date": "2025-02-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Worked from home. Scrolled my phone most of the morning, maybe 400 words total."
+        },
+        {
+          "id": "e3",
+          "date": "2025-02-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Library again. Finished all the revisions Dr Okafor asked for in two hours."
+        },
+        {
+          "id": "e4",
+          "date": "2025-02-19",
+          "author": "user",
+          "kind": "entry",
+          "text": "Home day. Kept getting up for laundry and snacks. Didn't finish the outline."
+        }
+      ],
+      "claim": "I focus better working from the library than at home.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "distract",
+            "phone",
+            "laundry"
+          ]
+        ],
+        "discriminating": [
+          [
+            "phone",
+            "distract"
+          ],
+          [
+            "task",
+            "deadline",
+            "type of work"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e5",
+            "date": "2025-03-04",
+            "author": "user",
+            "kind": "entry",
+            "text": "Home day, but phone locked in the other room. Decent session, still slower than at the library."
+          }
+        ],
+        "verdict": "supported"
+      }
+    }
+  ]
+}

@@ -174,7 +174,7 @@ No UI command may bypass application policies to access the database or model di
 | --- | --- | --- |
 | SourceReader | read, hash, list | Local filesystem |
 | DocumentExtractor | extract_text, extract_metadata | Rust/local parser |
-| SpeechTranscriber | transcribe | Parakeet TDT 0.6B v2 via parakeet-rs / ONNX Runtime (ADR 0013) |
+| SpeechTranscriber | transcribe | Parakeet TDT 0.6B v2 (English) or v3 (multilingual) via parakeet-rs / ONNX Runtime (ADR 0013) |
 | JournalRepository | save, get, list | SQLite |
 | SourceRepository | save, get, delete | SQLite |
 | KnowledgeRepository | upsert_claim, find_evidence, invalidate_source | SQLite |
@@ -728,7 +728,7 @@ Do not use training loss alone as evidence of writing authenticity.
 - llama.cpp for local inference.
 - SQLite for structured storage.
 - Local embedding model for semantic retrieval.
-- Parakeet TDT 0.6B v2 (ONNX Runtime, CPU) for dictation (ADR 0013).
+- Parakeet TDT 0.6B v2 or v3 (ONNX Runtime, CPU) for dictation (ADR 0013).
 - Optional MLX sidecar for training.
 
 ### Process security

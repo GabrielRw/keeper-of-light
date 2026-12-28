@@ -1,13 +1,12 @@
 import { Link } from "@tanstack/react-router";
-import { Add01Icon, ArrowUp02Icon, BulbIcon, Call02Icon, NoteEditIcon } from "@hugeicons/core-free-icons";
+import { Add01Icon, BulbIcon, NoteEditIcon } from "@hugeicons/core-free-icons";
 import { HeaderActions } from "@/components/header-actions";
-import { Icon, type IconSvgElement } from "@/components/icon";
+import { Icon } from "@/components/icon";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Spinner } from "@/components/ui/spinner";
-import { Textarea } from "@/components/ui/textarea";
 import { Toggle } from "@/components/ui/toggle";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
@@ -23,9 +22,9 @@ import {
   warmUpGuided,
 } from "@/lib/ipc/queries";
 import { DayNavigator } from "./day-navigator";
-import { DictationButton } from "./dictation-button";
-import { AppQuestion, EntryBlock, ScopeBadge } from "./entry-block";
+import { AppQuestion, EntryBlock } from "./entry-block";
 import { QuestionVoiceButton, useQuestionVoice } from "./question-voice";
+import { WriteCard } from "./write-card";
 
 /** The question on screen. `text: null` once the user removed it. */
 type Pending = { text: string | null; shownAtMs: number; note?: string };
@@ -215,25 +214,6 @@ function QuestionsToggle({ on, onChange }: { on: boolean; onChange: (on: boolean
   );
 }
 
-/** A card button for something planned but not built yet. */
-function SoonButton({ icon, label }: { icon: IconSvgElement; label: string }) {
-  return (
-    <Tooltip>
-      <TooltipTrigger asChild>
-        <button
-          type="button"
-          aria-disabled="true"
-          aria-label={`${label} (coming soon)`}
-          className="grid size-8 cursor-default place-items-center rounded-full text-foreground/70 outline-none focus-visible:ring-2 focus-visible:ring-ring/50"
-        >
-          <Icon icon={icon} strokeWidth={1.5} className="size-[1.15rem]" />
-        </button>
-      </TooltipTrigger>
-      <TooltipContent>{label} is coming soon</TooltipContent>
-    </Tooltip>
-  );
-}
-
 /** Today's writing state: the guided sitting, the current question, the draft, Next. */
 function useWriter({
   guided,
@@ -417,7 +397,7 @@ function ThreadTail({ w }: { w: Writer }) {
   );
 }
 
-/** Today's writing card: text, dictation, call (soon), Next, and its tray. */
+/** Today's writing card: the shared card, with "Another question" in its tray when questions are on. */
 function Composer({
   w,
   guided,
@@ -442,96 +422,41 @@ function Composer({
       : "What else is on your mind?";
 
   return (
-    <section className="flex w-full max-w-[49rem] flex-col gap-4" aria-label="Write">
-      <div>
-        <div className="relative z-10 rounded-[1.125rem] border border-foreground/15 bg-background shadow-[0_1px_2px_oklch(0_0_0/0.03),0_12px_32px_-18px_oklch(0_0_0/0.18)] transition-[border-color,box-shadow] duration-200 focus-within:border-foreground/25 focus-within:shadow-[0_1px_2px_oklch(0_0_0/0.04),0_16px_40px_-18px_oklch(0_0_0/0.22)]">
-          <Textarea
-            ref={w.boxRef}
-            value={w.draft}
-            onChange={(e) => {
-              w.setDraft(e.target.value);
-              if (error) setError(null);
-            }}
-            onKeyDown={(e) => {
-              // Enter saves (⌘↩ too); Shift+Enter adds a line.
-              if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
-                e.preventDefault();
-                w.next();
-              }
-            }}
-            placeholder={placeholder}
-            aria-label="Journal entry"
-            className={cn(
-              "max-h-[40vh] resize-none rounded-none border-0 bg-transparent px-6 pt-5 pb-1 text-[1.0625rem]/relaxed shadow-none placeholder:text-muted-foreground/80 focus-visible:ring-0 md:text-[1.0625rem] dark:bg-transparent",
-              docked ? "min-h-14" : "min-h-24",
-            )}
-          />
-          <div className="flex items-center justify-end gap-1 px-3 pb-3">
-            <SoonButton icon={Call02Icon} label="Talking it through" />
-            <DictationButton
-              box={w.boxRef}
-              draft={w.draft}
-              setDraft={w.setDraft}
-              setError={setError}
-              disabled={w.saving}
-            />
-            <Tooltip>
-              <TooltipTrigger asChild>
-                {/* span: disabled buttons don't fire hover events */}
-                <span
-                  className={cn(
-                    "overflow-hidden transition-[width,opacity,margin] duration-200 ease-out",
-                    w.hasText || w.saving || w.thinking ? "ml-1 w-8 opacity-100" : "w-0 opacity-0",
-                  )}
-                >
-                  <Button
-                    type="button"
-                    onClick={w.next}
-                    disabled={!w.hasText || w.busy}
-                    aria-label="Next"
-                    className="size-8 rounded-full p-0 disabled:opacity-60"
-                  >
-                    {w.saving || w.thinking ? <Spinner /> : <Icon icon={ArrowUp02Icon} strokeWidth={2} />}
-                  </Button>
-                </span>
-              </TooltipTrigger>
-              <TooltipContent>{guided ? "Save and get a follow-up question (↩)" : "Save (↩)"}</TooltipContent>
-            </Tooltip>
-          </div>
-        </div>
-        <div className="-mt-4 flex min-h-12 items-center gap-2 rounded-b-[1.125rem] border border-t-0 border-foreground/8 bg-tray px-4 pt-5 pb-2 text-xs text-muted-foreground">
-          <ScopeBadge scope="private_only" />
-          {guided && (
-            <Tooltip>
-              <TooltipTrigger asChild>
-                <Button
-                  type="button"
-                  variant="ghost"
-                  size="sm"
-                  onClick={w.another}
-                  disabled={w.busy}
-                  className="h-6 gap-1 rounded-full px-2 text-xs text-muted-foreground hover:text-foreground"
-                  aria-label="Another question"
-                >
-                  <Icon icon={Add01Icon} strokeWidth={1.5} className="size-3.5" />
-                  Another question
-                </Button>
-              </TooltipTrigger>
-              <TooltipContent>
-                {w.hasText ? "Save and ask something else" : "Ask something else"}
-              </TooltipContent>
-            </Tooltip>
-          )}
-          <span className="ml-auto hidden text-muted-foreground/80 sm:inline">
-            <kbd className="font-sans">↩</kbd> to save · <kbd className="font-sans">⇧↩</kbd> new line
-          </span>
-        </div>
-      </div>
-      {error && (
-        <p role="alert" className="px-1 text-sm text-destructive">
-          {error}
-        </p>
-      )}
-    </section>
+    <WriteCard
+      boxRef={w.boxRef}
+      draft={w.draft}
+      setDraft={w.setDraft}
+      onSave={w.next}
+      saving={w.saving || w.thinking}
+      busy={w.busy}
+      docked={docked}
+      placeholder={placeholder}
+      saveHint={guided ? "Save and get a follow-up question (↩)" : "Save (↩)"}
+      error={error}
+      setError={setError}
+      tray={
+        guided && (
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Button
+                type="button"
+                variant="ghost"
+                size="sm"
+                onClick={w.another}
+                disabled={w.busy}
+                className="h-6 gap-1 rounded-full px-2 text-xs text-muted-foreground hover:text-foreground"
+                aria-label="Another question"
+              >
+                <Icon icon={Add01Icon} strokeWidth={1.5} className="size-3.5" />
+                Another question
+              </Button>
+            </TooltipTrigger>
+            <TooltipContent>
+              {w.hasText ? "Save and ask something else" : "Ask something else"}
+            </TooltipContent>
+          </Tooltip>
+        )
+      }
+    />
   );
 }

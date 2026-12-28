@@ -40,8 +40,18 @@ pub enum DomainError {
     EmptyTopic,
     #[error("this calendar range is not valid: {0}")]
     InvalidCalendarRange(&'static str),
+    #[error("at most {max} notes can be kept")]
+    TooManyNotes { max: usize },
     #[error("invalid timestamp: {0}")]
     InvalidTimestamp(&'static str),
     #[error("{0}")]
     InvalidDictation(&'static str),
+    #[error("this plugin cannot be installed: {0}")]
+    InvalidPlugin(crate::plugin::PluginProblem),
+    #[error("the questionnaire was not saved: {0}")]
+    InvalidAnswers(&'static str),
+    #[error("this passage was not added: {0}")]
+    InvalidExample(&'static str),
+    #[error("this inference graph change was not made: {0}")]
+    InvalidInference(&'static str),
 }

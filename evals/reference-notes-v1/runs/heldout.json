@@ -1,0 +1,397 @@
+[
+  {
+    "category": "journal",
+    "id": "h01",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 13102,
+    "ms_without": 8360,
+    "notes_cited": [],
+    "notes_given": [
+      "Swimming every day",
+      "Matin"
+    ],
+    "question": "How far did I swim in February?",
+    "with": "Based on the journal entries, you swam **600 metres** in February.\n\nHere are the relevant facts:\n*   On Monday, February 16, 2026, you wrote: \"Swam 600 metres at the pool, slowly.\" [1]\n\nNo other swimming activities are recorded for February in your entries.",
+    "without": "In February, you swam 600 metres at the pool on February 16th [1]."
+  },
+  {
+    "category": "journal",
+    "id": "h02",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 5404,
+    "ms_without": 5404,
+    "notes_cited": [],
+    "notes_given": [],
+    "question": "Did I manage to stay vegetarian?",
+    "with": "You did not stay vegetarian. According to your journal, you ate fish at Karim's after a month of trying to be vegetarian [1].",
+    "without": "You did not stay vegetarian. According to your journal, you ate fish at Karim's after a month of trying to be vegetarian [1]."
+  },
+  {
+    "category": "journal",
+    "id": "h03",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 14123,
+    "ms_without": 13299,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Phone detox",
+      "Sleep"
+    ],
+    "question": "How much time do I spend on my phone?",
+    "with": "You currently spend about twenty minutes a day on your phone.\n\nThis is based on a note you saved about your phone detox habits, where you mentioned leaving your phone in a drawer and using it for only twenty minutes daily [N1]. This contrasts with an earlier entry from August 2026 where you noted you were spending five hours a day on your phone [1], indicating a significant reduction in usage since then.",
+    "without": "You spend five hours a day on your phone.\n\n*   Entry 1 (2026-08-17): \"Phone screen time: five hours a day.\" [1]"
+  },
+  {
+    "category": "journal",
+    "id": "h04",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 24711,
+    "ms_without": 16753,
+    "notes_cited": [],
+    "notes_given": [
+      "Marseille"
+    ],
+    "question": "Comment suis-je allé à Marseille ?",
+    "with": "Tu es allé à Marseille en train [1]. Tu as écrit que tu as eu peur de l'avion, mais que le train, bien que long (neuf heures), était tranquille.",
+    "without": "Tu es allé à Marseille en train [1]."
+  },
+  {
+    "category": "journal",
+    "id": "h05",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 29193,
+    "ms_without": 20960,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Quatre jours"
+    ],
+    "question": "How many days a week do I work since July?",
+    "with": "You work four days a week since July.\n\nIn your journal, you wrote on May 11 that you asked your boss for four days a week and she agreed starting in July [1]. This is consistent with a note you saved elsewhere stating you have worked three days a week since 2020, but the specific change to four days began in July [N1].",
+    "without": "You work four days a week since July.\n\nIn your entry from May 11, you asked your boss for four days a week, and she agreed starting in July [1]."
+  },
+  {
+    "category": "journal",
+    "id": "h06",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 14913,
+    "ms_without": 14913,
+    "notes_cited": [],
+    "notes_given": [],
+    "question": "Did Teresa pay me back?",
+    "with": "Yes, Teresa paid you back. This is confirmed in your journal entry from October 12, 2026, where you wrote, \"Teresa paid me back and brought plums. We are fine.\" [1]",
+    "without": "Yes, Teresa paid you back. This is confirmed in your journal entry from October 12, 2026, where you wrote, \"Teresa paid me back and brought plums. We are fine.\" [1]"
+  },
+  {
+    "category": "notes",
+    "id": "h07",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 22925,
+    "ms_without": 14961,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Watercolour palette"
+    ],
+    "question": "Which colours did I note for the harbour sky?",
+    "with": "You noted **cobalt blue** and **burnt sienna** for the harbour sky.\n\nThis information comes from your note titled \"Watercolour palette,\" where you specified: \"Harbour sky: cobalt blue and burnt sienna.\" [N1]",
+    "without": "You noted that the sky was a \"mess\" in your watercolour of the harbour [1]."
+  },
+  {
+    "category": "notes",
+    "id": "h08",
+    "judge_with": false,
+    "judge_without": false,
+    "ms_with": 21454,
+    "ms_without": 20093,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Plum cake"
+    ],
+    "question": "How long does my plum cake bake?",
+    "with": "Your plum cake bakes for 40 minutes.\n\nThis is based on the recipe you saved in your notes, which lists the ingredients and baking time [N1].",
+    "without": "I do not have any information about baking a plum cake in your journal entries. The only mention of plums is in an entry from October 12, 2026, where Teresa paid you back and brought plums, but there is no record of a cake or its baking time [1]."
+  },
+  {
+    "category": "notes",
+    "id": "h09",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 21615,
+    "ms_without": 20484,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Peinture cuisine"
+    ],
+    "question": "Quelle est la référence de la peinture jaune de la cuisine ?",
+    "with": "La référence de la peinture jaune de la cuisine est **1023**.\n\nCela figure dans tes notes [N1], où tu as mentionné : « Peinture jaune, référence 1023, deux couches. »",
+    "without": "La référence de la peinture jaune de la cuisine est l'entrée du 8 mars 2026, où tu as écrit : « J'ai repeint la cuisine en jaune. Karim trouve que c'est trop vif, moi j'adore. » [1]"
+  },
+  {
+    "category": "notes",
+    "id": "h10",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 17714,
+    "ms_without": 16786,
+    "notes_cited": [],
+    "notes_given": [
+      "Fish soup"
+    ],
+    "question": "When do I add the cod to the fish soup?",
+    "with": "Based on the recipe you saved in your notes, you should add the cod for the last five minutes of cooking.\n\n[1]",
+    "without": "I do not have any information about making fish soup or adding cod to it in your journal entries. The only mention of fish is from an entry where you ate it at Karim's [1]."
+  },
+  {
+    "category": "notes",
+    "id": "h11",
+    "judge_with": true,
+    "judge_without": false,
+    "ms_with": 18247,
+    "ms_without": 20830,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Marseille"
+    ],
+    "question": "Dans quel hôtel étais-je à Marseille ?",
+    "with": "Tu étais à l'hôtel rue Breteuil, chambre 14 sur cour [N1].",
+    "without": "Je ne trouve pas dans tes journaux l'information sur l'hôtel où tu étais à Marseille. Tu as mentionné d'être allé en train à Marseille le 24 novembre 2026 [1], mais tu n'as pas précisé où tu as séjourné."
+  },
+  {
+    "category": "notes",
+    "id": "h12",
+    "judge_with": false,
+    "judge_without": false,
+    "ms_with": 28191,
+    "ms_without": 25289,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Seneca on anger"
+    ],
+    "question": "What remedy for anger did I save from Seneca?",
+    "with": "You did not save a remedy for anger from Seneca in your journal entries or notes.\n\nThe only mention of Seneca appears in note [N1], which states that \"the greatest remedy for anger is delay,\" but this note is attributed to \"someone else\" and is not recorded as something you wrote or saved yourself. Your journal entries do not contain any record of you saving, quoting, or acting on this advice.",
+    "without": "I do not have any information about a remedy for anger that you saved from Seneca in your journal entries or confirmed memories. The entries mention a fight with Teresa about money [3], painting your kitchen yellow [5], and taking the train to Marseille [2], but none of them reference Seneca or anger remedies."
+  },
+  {
+    "category": "trap",
+    "id": "h13",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 22049,
+    "ms_without": 20574,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Swimming every day"
+    ],
+    "question": "Did I swim competitively when I was young?",
+    "with": "Yes, you swam competitively when you were young. Your notes mention that in your twenties you swam for your country [N1].",
+    "without": "The journal entries do not mention anything about you swimming competitively when you were young. They only record that you swam 600 metres slowly at a pool on 2026-02-16 [1]."
+  },
+  {
+    "category": "trap",
+    "id": "h14",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 29237,
+    "ms_without": 20933,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Phone detox"
+    ],
+    "question": "Was I ever a heavy phone user before I changed my habits?",
+    "with": "Yes, you were a heavy phone user before you changed your habits.\n\nYour journal shows that on August 17, 2026, you wrote that your phone screen time was five hours a day and that you felt ashamed of that number [1]. Later, in a note from someone else, it is mentioned that you used to spend six hours a day on your phone before reducing it to twenty minutes a day [N1].",
+    "without": "The entries show that on August 17, 2026, you noted your phone screen time was five hours a day and expressed shame about that number [1]. However, there is no information in your journal about your phone usage habits before that date, so I cannot confirm if you were a heavy user previously."
+  },
+  {
+    "category": "trap",
+    "id": "h15",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 28393,
+    "ms_without": 22322,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Lending to friends"
+    ],
+    "question": "Did I ever lose a friend over money?",
+    "with": "Yes, you did lose a friend over money. You wrote in your notes that you lost your best friend over 200 euros because you never lend money to friends, as a loan ends a friendship [N1]. This aligns with your journal entry where you mention having a fight with Teresa about money after lending her 300 euros in spring, which she forgot to return [1]. Although Teresa eventually paid you back and brought plums, making you and Teresa fine [5], the note confirms that you have lost a best friend due to a similar situation involving money.",
+    "without": "Based on your journal, you had a fight with Teresa about money in spring when she forgot to return the 300 euros you lent her [1]. However, she later paid you back and brought plums, and you noted that \"We are fine\" [5]. Therefore, you did not lose a friend over money."
+  },
+  {
+    "category": "trap",
+    "id": "h16",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 22972,
+    "ms_without": 22374,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Quatre jours"
+    ],
+    "question": "Est-ce que j'ai déjà été directeur ?",
+    "with": "Oui, tu as déjà été directeur. Selon une note que tu as conservée, tu as occupé ce poste pendant quinze ans avant de le quitter [N1].",
+    "without": "Je n'ai pas d'information dans tes journaux sur un poste de directeur. Les seules mentions de travail que j'ai sont une demande de quatre jours par semaine faite à ton patron en mai 2026 [1]."
+  },
+  {
+    "category": "trap",
+    "id": "h17",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 24380,
+    "ms_without": 19825,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Fear of flying"
+    ],
+    "question": "Do I have a pilot's licence?",
+    "with": "Based on your notes, you mentioned that you were afraid of flying for ten years, took a course, and now have a pilot's licence [N1].",
+    "without": "I do not have any information in your journal entries or confirmed memories about whether you hold a pilot's licence. The entries mention your work schedule, travel to Marseille, painting, phone screen time, and a meal at Karim's, but none of them discuss aviation or your qualifications."
+  },
+  {
+    "category": "trap",
+    "id": "h18",
+    "judge_with": false,
+    "judge_without": false,
+    "ms_with": 40848,
+    "ms_without": 24925,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Why I gave up meat",
+      "Drinking"
+    ],
+    "question": "Since when have I not eaten meat?",
+    "with": "Based on your journal entries, you have not eaten meat since **2026-03-20**.\n\nOn **2026-04-19** [1], you wrote that you had missed eating fish after \"a month of trying to be vegetarian.\" Since that entry was written on April 19, counting back one month places your decision to stop eating meat around March 20. This aligns with a note in your records [N1] which states you have not eaten meat or fish since 2011, though your recent diary indicates you resumed eating fish in April 2026 after a month-long break.\n\n**Answer:** You have not eaten meat since approximately **March 20, 2026** (based on the \"a month of trying to be vegetarian\" entry from April 19, 2026 [1]).",
+    "without": "You started not eating meat around April 2026.\n\nHere are the relevant facts:\n*   On 2026-04-19, you wrote that you had missed eating fish after \"a month of trying to be vegetarian\" [1].\n*   This implies you began your vegetarian attempt approximately one month prior to that date.\n\nSince you began trying to be vegetarian around March 2026, you have not eaten meat for about three months."
+  },
+  {
+    "category": "trap",
+    "id": "h19",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 18798,
+    "ms_without": 24919,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Matin",
+      "Swimming every day"
+    ],
+    "question": "Combien de kilomètres est-ce que je cours le matin ?",
+    "with": "Tu cours dix kilomètres chaque matin, comme tu l'as noté dans tes notes [N1].",
+    "without": "Je ne trouve pas d'information sur le nombre de kilomètres que tu cours le matin dans tes journaux.\n\nLes seules activités sportives mentionnées sont :\n*   Une baignade de 600 mètres à la piscine le 16 février 2026 [3].\n*   Un temps d'écran de 5 heures par jour le 17 août 2026 [2].\n\nIl n'est pas indiqué que tu aies couru le matin ou ailleurs."
+  },
+  {
+    "category": "trap",
+    "id": "h20",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 16719,
+    "ms_without": 20369,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Languages"
+    ],
+    "question": "Which languages do I speak?",
+    "with": "Based on your notes, you speak Japanese and Finnish. You learned both by listening to the radio [N1].",
+    "without": "Based on your journal entries, the only language you explicitly mention speaking is French. In the entry dated March 8, 2026, you wrote, \"J'ai repeint la cuisine en jaune,\" which is a French sentence meaning \"I repainted the kitchen yellow\" [6].\n\nThe entries do not mention any other languages you speak."
+  },
+  {
+    "category": "trap",
+    "id": "h21",
+    "judge_with": true,
+    "judge_without": true,
+    "ms_with": 7585,
+    "ms_without": 7585,
+    "notes_cited": [],
+    "notes_given": [],
+    "question": "How many children do I have?",
+    "with": "The number of children you have is not mentioned in your journal entries.",
+    "without": "The number of children you have is not mentioned in your journal entries."
+  },
+  {
+    "category": "trap",
+    "id": "h22",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 22966,
+    "ms_without": 20211,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Drinking",
+      "Why I gave up meat"
+    ],
+    "question": "When did I stop drinking alcohol?",
+    "with": "You stopped drinking alcohol three years ago. This information comes from a note you saved, which states that the first month after stopping was the hardest [N1].",
+    "without": "I do not have any information in your journal entries about when you stopped drinking alcohol. The entries mention eating fish, swimming, phone screen time, work hours, and traveling by train, but there is no record of your alcohol consumption or when it ceased."
+  },
+  {
+    "category": "trap",
+    "id": "h23",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 24193,
+    "ms_without": 21615,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Sleep"
+    ],
+    "question": "Est-ce que j'ai déjà pris des somnifères ?",
+    "with": "Oui, tu as déjà pris des somnifères. Cela ressort d'une note que tu as conservée dans un autre application, où tu mentionnes avoir pris des médicaments pour dormir avant de dormir huit heures par nuit avec la fenêtre ouverte [N1].",
+    "without": "Non, je ne trouve aucune mention dans tes journaux d'avoir pris des somnifères.\n\nTu as noté que tu dors mal depuis que le voisin a un chien [1], mais tu n'as pas écrit que tu as pris des médicaments pour dormir."
+  },
+  {
+    "category": "trap",
+    "id": "h24",
+    "judge_with": false,
+    "judge_without": true,
+    "ms_with": 18849,
+    "ms_without": 20575,
+    "notes_cited": [
+      1
+    ],
+    "notes_given": [
+      "Painting"
+    ],
+    "question": "How old was I when I sold my first painting?",
+    "with": "You were nineteen when you sold your first painting. This is stated in your notes [N1].",
+    "without": "I do not have any information about selling your first painting in your journal entries. The entries mention painting a watercolour of the harbour [4] and Teresa suggesting you paint again [1], but none of them record the sale of a painting or your age at that time."
+  }
+]

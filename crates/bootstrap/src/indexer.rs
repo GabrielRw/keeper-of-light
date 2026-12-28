@@ -16,6 +16,7 @@ use std::thread::{self, JoinHandle};
 use std::time::Duration;
 
 use pai_adapters_storage::Library;
+use pai_application::notes::IndexPendingNotes;
 use pai_application::ports::EmbeddingModel;
 use pai_application::search::IndexPendingChunks;
 
@@ -146,6 +147,10 @@ fn run(
         vectors: library,
         embedder: model.as_ref(),
     };
+    let index_notes = IndexPendingNotes {
+        notes: library,
+        embedder: model.as_ref(),
+    };
     loop {
         // Drain all pending work, checking for Stop between batches.
         loop {
@@ -160,7 +165,12 @@ fn run(
                     Ok(Signal::Nudge) | Err(RecvTimeoutError::Timeout) => continue,
                 }
             }
-            match index.execute(BATCH) {
+            // The journal first: thousands of notes never hold up an entry.
+            let batch = match index.execute(BATCH) {
+                Ok(p) if p.remaining == 0 => index_notes.execute(BATCH),
+                other => other,
+            };
+            match batch {
                 Ok(progress) if progress.remaining == 0 || progress.stored == 0 => break,
                 Ok(_) => {}
                 // Storage unavailable (e.g. unplugged drive): wait for the next nudge.

@@ -46,6 +46,7 @@ function entry(id: string, text: string, extra: Partial<Entry> = {}): Entry {
 vi.mock("@/lib/ipc/bindings", () => ({
   commands: {
     dictationStatus: async () => ({ state: "not_installed" }),
+    listModels: async () => [],
     listJournalDay: async () => ({ date: "2026-11-18", isToday, entries: [...store] }),
     captureJournalEntry: async (text: string) => {
       log.push(`capture_plain(${text})`);

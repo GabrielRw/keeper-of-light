@@ -80,6 +80,26 @@ All three together are ~6 GB, inside ADR 0003's 8 GB inference cap. Parakeet is 
 
 ## Open questions
 
-1. French dictation: Parakeet v3 (multilingual, one model) or whisper for French only?
+1. ~~French dictation: Parakeet v3 (multilingual, one model) or whisper for French only?~~ Answered in the amendment below.
 2. Live (streaming) text while speaking, with Parakeet's streaming models, or keep stop-then-transcribe?
 3. Should the warm-up also start when the Today page opens with dictation recently used?
+
+## Amendment (2026-12-27): French, with Parakeet v3 as an optional model
+
+Answers open question 1. **Parakeet TDT 0.6B v3** (25 European languages, CC-BY-4.0) joins the catalog as a second speech model: int8 ONNX export by istupakov, revision `14bad59`, three files, 660 MB. Settings → Models downloads it and chooses which one dictates (`models.activeSpeech`); **v2 stays the default**. If the chosen model is not on the Mac when another speech model finishes downloading, the new one is chosen. Same crate, port and lifecycle; only one is in memory at a time.
+
+**Voxtral was considered and not chosen.** Voxtral Mini 4B Realtime (Apache-2.0) publishes French word errors of 5.2–6.4 % on FLEURS against 5.15 % for Parakeet v3 (English 4.9 % for both), for a download about four times larger and a runtime our engines do not support. It would be worth another look for live text while speaking, or for languages v3 lacks.
+
+**Checked on 78 clips** spoken by macOS voices (three per language; synthetic, so cleaner than a real microphone, and too few to rank models):
+
+| Word errors | v3 | v2 |
+| --- | --- | --- |
+| French sentences (18) | 2.2 % | 85.7 % |
+| English sentences (18) | 0 % | 0 % |
+| French with English words (6) | 1.2 % | 84.0 % |
+| French, 1–3 words (18) | 14.3 % | 97.6 % |
+| English, 1–3 words (18) | 2.4 % | 4.8 % |
+
+Peak memory 0.94 GB (v2: 1.05 GB on the same clips).
+
+**Known limit:** v3 picks the language itself and cannot be told which one. On very short clips it can pick wrong: 2 of the 18 short French clips came out as English, both from the same voice. The text is always shown for editing before it is saved.

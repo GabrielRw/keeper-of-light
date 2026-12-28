@@ -6,6 +6,7 @@ import { AppInfoList } from "@/features/settings/app-info-list";
 import { DataCard } from "@/features/settings/data-card";
 import { ModelsCard } from "@/features/settings/models-card";
 import { SearchStatusList } from "@/features/settings/search-status";
+import { StorageCard } from "@/features/settings/storage-card";
 import { UpdatesCard } from "@/features/settings/updates-card";
 import { useAppInfo, useSearchStatus } from "@/lib/ipc/queries";
 import { type Theme, useTheme } from "@/lib/theme";
@@ -50,6 +51,7 @@ function Settings() {
           )}
         </CardContent>
       </Card>
+      <StorageCard />
       <DataCard />
       <UpdatesCard version={info.data?.version} />
       <Card>

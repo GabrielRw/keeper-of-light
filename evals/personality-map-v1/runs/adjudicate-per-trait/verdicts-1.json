@@ -1,0 +1,312 @@
+[
+ {
+  "id": "p0001",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0005",
+  "verdict": "yes",
+  "quote": "I tried the pottery class for the first time"
+ },
+ {
+  "id": "p0009",
+  "verdict": "yes",
+  "quote": "Jonas offered to take me to the new climbing gym, but I declined"
+ },
+ {
+  "id": "p0013",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0017",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0021",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0025",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0029",
+  "verdict": "yes",
+  "quote": "I walked to the small exhibition of abstract prints, staring at each one until the shapes seemed to move"
+ },
+ {
+  "id": "p0033",
+  "verdict": "yes",
+  "quote": "Took a different route home, through a part of town I didn't know"
+ },
+ {
+  "id": "p0037",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0041",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0045",
+  "verdict": "yes",
+  "quote": "letting the others take the lead while I stayed quiet in the back"
+ },
+ {
+  "id": "p0049",
+  "verdict": "yes",
+  "quote": "I found myself having to tell Malik plainly that their proposed idea simply wouldn't function"
+ },
+ {
+  "id": "p0053",
+  "verdict": "yes",
+  "quote": "I found myself returning to the familiar café, bypassing the place Theo had mentioned"
+ },
+ {
+  "id": "p0057",
+  "verdict": "yes",
+  "quote": "The to-do list became too much today. I found myself in tears"
+ },
+ {
+  "id": "p0061",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0065",
+  "verdict": "yes",
+  "quote": "I snapped at Ravi during the meeting"
+ },
+ {
+  "id": "p0069",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0073",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0077",
+  "verdict": "yes",
+  "quote": "Octopus thought patterns. Read for an hour."
+ },
+ {
+  "id": "p0081",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0085",
+  "verdict": "yes",
+  "quote": "irritability clung to my skin"
+ },
+ {
+  "id": "p0089",
+  "verdict": "yes",
+  "quote": "I ordered the same dish as always"
+ },
+ {
+  "id": "p0093",
+  "verdict": "yes",
+  "quote": "the weight of everything piled up, and I found myself crying a little"
+ },
+ {
+  "id": "p0097",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0101",
+  "verdict": "yes",
+  "quote": "navigating a part of town I had never explored"
+ },
+ {
+  "id": "p0105",
+  "verdict": "yes",
+  "quote": "I felt the usual dull ache of irritability"
+ },
+ {
+  "id": "p0109",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0113",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0117",
+  "verdict": "yes",
+  "quote": "I lost my wallet but replaced the cards quickly with no drama"
+ },
+ {
+  "id": "p0121",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0125",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0129",
+  "verdict": "yes",
+  "quote": "The meeting left me in a foul mood"
+ },
+ {
+  "id": "p0133",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0137",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0141",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0145",
+  "verdict": "yes",
+  "quote": "Everything ready. Tomorrow prepared."
+ },
+ {
+  "id": "p0149",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0153",
+  "verdict": "yes",
+  "quote": "Jonas needed help. Stood in office till seven."
+ },
+ {
+  "id": "p0157",
+  "verdict": "yes",
+  "quote": "I took care to get everything ready for the following day"
+ },
+ {
+  "id": "p0161",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0165",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0169",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0173",
+  "verdict": "yes",
+  "quote": "I told Inès directly that their proposed idea would not succeed"
+ },
+ {
+  "id": "p0177",
+  "verdict": "yes",
+  "quote": "I cooked a new Ethiopian recipe, one I had never made before"
+ },
+ {
+  "id": "p0181",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0185",
+  "verdict": "yes",
+  "quote": "Spent an hour reading octopuses"
+ },
+ {
+  "id": "p0189",
+  "verdict": "yes",
+  "quote": "I prepared everything necessary for tomorrow"
+ },
+ {
+  "id": "p0193",
+  "verdict": "yes",
+  "quote": "the group of six of us gathered for dinner following the workday"
+ },
+ {
+  "id": "p0197",
+  "verdict": "yes",
+  "quote": "Team dinner. Six of us."
+ },
+ {
+  "id": "p0201",
+  "verdict": "yes",
+  "quote": "choosing silence over argument to keep the tension low"
+ },
+ {
+  "id": "p0205",
+  "verdict": "yes",
+  "quote": "I had completely missed the submission deadline for that grant form"
+ },
+ {
+  "id": "p0209",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0213",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0217",
+  "verdict": "yes",
+  "quote": "I argued with Ravi about the rent"
+ },
+ {
+  "id": "p0221",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0225",
+  "verdict": "yes",
+  "quote": "drafting a detailed checklist"
+ },
+ {
+  "id": "p0229",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0233",
+  "verdict": "yes",
+  "quote": "I organized everything for tomorrow"
+ },
+ {
+  "id": "p0237",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "p0241",
+  "verdict": "yes",
+  "quote": "I went through all the materials needed for tomorrow"
+ },
+ {
+  "id": "p0245",
+  "verdict": "no",
+  "quote": null
+ }
+]

@@ -48,6 +48,7 @@ fn specta_builder() -> Builder<tauri::Wry> {
         commands::install_model,
         commands::cancel_model_install,
         commands::set_active_chat_model,
+        commands::set_active_speech_model,
         commands::delete_model,
         commands::discard_model_download,
         commands::machine_memory,
@@ -60,7 +61,16 @@ fn specta_builder() -> Builder<tauri::Wry> {
         commands::approve_memory_candidate,
         commands::reject_memory_candidate,
         commands::list_memories,
+        commands::memory_patterns,
+        commands::premise_assumptions,
+        commands::questionnaire_items,
+        commands::personality_map,
+        commands::save_questionnaire,
+        commands::delete_questionnaire,
+        commands::add_trait_example,
+        commands::remove_trait_example,
         commands::forget_memory,
+        commands::confirm_memory,
         commands::read_sample_file,
         commands::import_writing_samples,
         commands::list_writing_samples,
@@ -85,8 +95,17 @@ fn specta_builder() -> Builder<tauri::Wry> {
         commands::get_blind_trial,
         commands::judge_style_trial,
         commands::style_test_results,
+        commands::pick_folder,
+        commands::plan_storage,
+        commands::move_storage,
+        commands::restart_app,
         commands::check_update,
         commands::install_update,
+        commands::preview_plugin,
+        commands::install_plugin,
+        commands::remove_plugin,
+        commands::installed_plugins,
+        commands::plugin_call,
     ])
 }
 
@@ -143,6 +162,30 @@ pub fn run() {
     export_bindings();
 
     tauri::Builder::default()
+        // Folder picker for the storage location, used from Rust only (no JS
+        // permissions are granted to the plugin).
+        .plugin(tauri_plugin_dialog::init())
+        // Plugin pages (ADR 0018): kolplugin://<plugin id>/<path>, served from
+        // the installed package only, under a strict per-plugin CSP.
+        .register_asynchronous_uri_scheme_protocol("kolplugin", |ctx, request, responder| {
+            let Some(container) = ctx
+                .app_handle()
+                .try_state::<Arc<Container>>()
+                .map(|s| Arc::clone(&s))
+            else {
+                responder.respond(
+                    tauri::http::Response::builder()
+                        .status(503)
+                        .body(Vec::new())
+                        .unwrap_or_default(),
+                );
+                return;
+            };
+            let uri = request.uri().clone();
+            tauri::async_runtime::spawn_blocking(move || {
+                responder.respond(commands::plugin_response(&container, &uri))
+            });
+        })
         .invoke_handler(builder.invoke_handler())
         .setup(move |app| {
             builder.mount_events(app);

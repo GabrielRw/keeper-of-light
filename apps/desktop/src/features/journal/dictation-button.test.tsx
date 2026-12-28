@@ -13,6 +13,10 @@ const calls: string[] = [];
 vi.mock("@/lib/ipc/bindings", () => ({
   commands: {
     dictationStatus: async () => status,
+    listModels: async () => [
+      { id: "v2", role: "speech", active: false, languages: "English" },
+      { id: "v3", role: "speech", active: true, languages: "French, English and more" },
+    ],
     dictationWarmUp: async () => {
       calls.push("warm_up");
       return null;
@@ -82,6 +86,21 @@ describe("DictationButton", () => {
     await waitFor(() => expect(draft()).toBe("This morning I walked to the market."));
     expect(calls).toContain("transcribe(true)");
     expect(screen.getByRole("button", { name: "Dictate" })).toBeEnabled();
+  });
+
+  it("says which languages the chosen speech model understands", async () => {
+    // The tooltip measures itself; jsdom has no ResizeObserver.
+    vi.stubGlobal(
+      "ResizeObserver",
+      class {
+        observe() {}
+        unobserve() {}
+        disconnect() {}
+      },
+    );
+    renderHarness();
+    fireEvent.focus(await screen.findByRole("button", { name: "Dictate" }));
+    expect((await screen.findAllByText(/Dictate \(French, English and more\)/)).length).toBeGreaterThan(0);
   });
 
   it("inserts at the cursor when the editor has focus", async () => {

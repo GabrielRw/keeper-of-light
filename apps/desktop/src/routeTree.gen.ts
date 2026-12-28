@@ -19,6 +19,7 @@ import { Route as ShellSettingsRouteImport } from './routes/_shell/settings'
 import { Route as ShellStyleStudioRouteImport } from './routes/_shell/style-studio'
 import { Route as ShellTodayRouteImport } from './routes/_shell/today'
 import { Route as ShellPluginsIndexRouteImport } from './routes/_shell/plugins/index'
+import { Route as ShellPluginsXIdRouteImport } from './routes/_shell/plugins/x.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -69,6 +70,11 @@ const ShellPluginsIndexRoute = ShellPluginsIndexRouteImport.update({
   path: '/plugins/',
   getParentRoute: () => ShellRoute,
 } as any)
+const ShellPluginsXIdRoute = ShellPluginsXIdRouteImport.update({
+  id: '/plugins/x/$id',
+  path: '/plugins/x/$id',
+  getParentRoute: () => ShellRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -80,6 +86,7 @@ export interface FileRoutesByFullPath {
   '/style-studio': typeof ShellStyleStudioRoute
   '/today': typeof ShellTodayRoute
   '/plugins/': typeof ShellPluginsIndexRoute
+  '/plugins/x/$id': typeof ShellPluginsXIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -91,6 +98,7 @@ export interface FileRoutesByTo {
   '/style-studio': typeof ShellStyleStudioRoute
   '/today': typeof ShellTodayRoute
   '/plugins': typeof ShellPluginsIndexRoute
+  '/plugins/x/$id': typeof ShellPluginsXIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -104,6 +112,7 @@ export interface FileRoutesById {
   '/_shell/style-studio': typeof ShellStyleStudioRoute
   '/_shell/today': typeof ShellTodayRoute
   '/_shell/plugins/': typeof ShellPluginsIndexRoute
+  '/_shell/plugins/x/$id': typeof ShellPluginsXIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -117,6 +126,7 @@ export interface FileRouteTypes {
     | '/style-studio'
     | '/today'
     | '/plugins/'
+    | '/plugins/x/$id'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -128,6 +138,7 @@ export interface FileRouteTypes {
     | '/style-studio'
     | '/today'
     | '/plugins'
+    | '/plugins/x/$id'
   id:
     | '__root__'
     | '/'
@@ -140,6 +151,7 @@ export interface FileRouteTypes {
     | '/_shell/style-studio'
     | '/_shell/today'
     | '/_shell/plugins/'
+    | '/_shell/plugins/x/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -220,6 +232,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ShellPluginsIndexRouteImport
       parentRoute: typeof ShellRoute
     }
+    '/_shell/plugins/x/$id': {
+      id: '/_shell/plugins/x/$id'
+      path: '/plugins/x/$id'
+      fullPath: '/plugins/x/$id'
+      preLoaderRoute: typeof ShellPluginsXIdRouteImport
+      parentRoute: typeof ShellRoute
+    }
   }
 }
 
@@ -231,6 +250,7 @@ interface ShellRouteChildren {
   ShellStyleStudioRoute: typeof ShellStyleStudioRoute
   ShellTodayRoute: typeof ShellTodayRoute
   ShellPluginsIndexRoute: typeof ShellPluginsIndexRoute
+  ShellPluginsXIdRoute: typeof ShellPluginsXIdRoute
 }
 
 const ShellRouteChildren: ShellRouteChildren = {
@@ -241,6 +261,7 @@ const ShellRouteChildren: ShellRouteChildren = {
   ShellStyleStudioRoute: ShellStyleStudioRoute,
   ShellTodayRoute: ShellTodayRoute,
   ShellPluginsIndexRoute: ShellPluginsIndexRoute,
+  ShellPluginsXIdRoute: ShellPluginsXIdRoute,
 }
 
 const ShellRouteWithChildren = ShellRoute._addFileChildren(ShellRouteChildren)

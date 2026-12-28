@@ -22,7 +22,7 @@ const PREFIX_MIN_CHARS: usize = 4;
 /// terms, and rarer ones, come first. Requiring every word failed natural
 /// questions (journal eval 2026-11-16: hit@1 0.04). Terms are letters and
 /// digits only (domain parsing), so they need no other escaping.
-fn fts_expression(query: &SearchQuery) -> String {
+pub(crate) fn fts_expression(query: &SearchQuery) -> String {
     query
         .terms()
         .iter()

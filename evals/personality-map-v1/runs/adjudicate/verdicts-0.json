@@ -1,0 +1,822 @@
+[
+ {
+  "id": "c0000",
+  "verdict": "yes",
+  "quote": "When Clara suggested the new café, I ignored her recommendation"
+ },
+ {
+  "id": "c0004",
+  "verdict": "yes",
+  "quote": "I took a different route home today, a stretch of town I had never navigated before"
+ },
+ {
+  "id": "c0008",
+  "verdict": "yes",
+  "quote": "to prepare everything for tomorrow, ensuring nothing would be missed"
+ },
+ {
+  "id": "c0012",
+  "verdict": "yes",
+  "quote": "During the workshop, I allowed the others to take the lead in the discussions."
+ },
+ {
+  "id": "c0016",
+  "verdict": "yes",
+  "quote": "I called Ravi purely to listen to his voice"
+ },
+ {
+  "id": "c0020",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0024",
+  "verdict": "yes",
+  "quote": "Prepared everything for tomorrow before retiring."
+ },
+ {
+  "id": "c0028",
+  "verdict": "yes",
+  "quote": "The flat remains in a state of disarray; the dishes have staged a rebellion in the sink."
+ },
+ {
+  "id": "c0032",
+  "verdict": "yes",
+  "quote": "I decided not to bother going to the street festival after all"
+ },
+ {
+  "id": "c0036",
+  "verdict": "yes",
+  "quote": "I did not say yes to Jonas's party."
+ },
+ {
+  "id": "c0040",
+  "verdict": "yes",
+  "quote": "I bought an expensive jacket on a whim"
+ },
+ {
+  "id": "c0044",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0048",
+  "verdict": "yes",
+  "quote": "a low hum of irritation"
+ },
+ {
+  "id": "c0052",
+  "verdict": "yes",
+  "quote": "I sat through Malik detailing the intricacies of their recent separation."
+ },
+ {
+  "id": "c0056",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0060",
+  "verdict": "yes",
+  "quote": "I also failed to make it out to the street festival"
+ },
+ {
+  "id": "c0064",
+  "verdict": "yes",
+  "quote": "The delay stretched into two hours, a tedious pause I accepted with a quiet resignation."
+ },
+ {
+  "id": "c0068",
+  "verdict": "yes",
+  "quote": "I simply listened while they spoke about their breakup"
+ },
+ {
+  "id": "c0072",
+  "verdict": "yes",
+  "quote": "Couldn't keep up.  Felt the pressure building, a sudden wave."
+ },
+ {
+  "id": "c0076",
+  "verdict": "yes",
+  "quote": "The slides were finalized yesterday, which meant the deadline was comfortably distant."
+ },
+ {
+  "id": "c0080",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0084",
+  "verdict": "yes",
+  "quote": "Team meeting, very little said."
+ },
+ {
+  "id": "c0088",
+  "verdict": "yes",
+  "quote": "my mood low and short-tempered"
+ },
+ {
+  "id": "c0092",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0096",
+  "verdict": "yes",
+  "quote": "Amaya insisted on choosing the restaurant for dinner, overriding my own preferences"
+ },
+ {
+  "id": "c0100",
+  "verdict": "yes",
+  "quote": "The street festival was passed over; I simply did not make it out."
+ },
+ {
+  "id": "c0104",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0108",
+  "verdict": "yes",
+  "quote": "I received Clara's invitation to a party, yet I declined"
+ },
+ {
+  "id": "c0112",
+  "verdict": "yes",
+  "quote": "Paul dictated the restaurant choice, which, predictably, was not mine. I simply nodded and let the matter proceed."
+ },
+ {
+  "id": "c0116",
+  "verdict": "yes",
+  "quote": "I told Theo directly that their idea would not work."
+ },
+ {
+  "id": "c0120",
+  "verdict": "yes",
+  "quote": "Decided against trying any of the new streaming suggestions and instead settled back into an old favourite series."
+ },
+ {
+  "id": "c0124",
+  "verdict": "yes",
+  "quote": "I finally finished the project checklist before noon"
+ },
+ {
+  "id": "c0128",
+  "verdict": "yes",
+  "quote": "Jonas spoke, breakup details shared."
+ },
+ {
+  "id": "c0132",
+  "verdict": "yes",
+  "quote": "I began three tasks in the morning but left them unfinished."
+ },
+ {
+  "id": "c0136",
+  "verdict": "yes",
+  "quote": "I acquired an expensive jacket purely on impulse."
+ },
+ {
+  "id": "c0140",
+  "verdict": "yes",
+  "quote": "my mood thick and sour"
+ },
+ {
+  "id": "c0144",
+  "verdict": "yes",
+  "quote": "Said no to Malik's party. Stayed inside."
+ },
+ {
+  "id": "c0148",
+  "verdict": "yes",
+  "quote": "Let them talk. Just watched."
+ },
+ {
+  "id": "c0152",
+  "verdict": "yes",
+  "quote": "Nadia selected the restaurant, even though it wasn't what I preferred."
+ },
+ {
+  "id": "c0156",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0160",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0164",
+  "verdict": "yes",
+  "quote": "Jonas came over to share his story about the breakup while I listened quietly."
+ },
+ {
+  "id": "c0168",
+  "verdict": "yes",
+  "quote": "I listened to Theo talk about their breakup."
+ },
+ {
+  "id": "c0172",
+  "verdict": "yes",
+  "quote": "I dropped Lena off at the station early this morning."
+ },
+ {
+  "id": "c0176",
+  "verdict": "yes",
+  "quote": "I extended an invitation to Malik and Lena for supper."
+ },
+ {
+  "id": "c0180",
+  "verdict": "yes",
+  "quote": "kept myself near the edge at Sofia's"
+ },
+ {
+  "id": "c0184",
+  "verdict": "yes",
+  "quote": "Ordered the same dish as always."
+ },
+ {
+  "id": "c0188",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0192",
+  "verdict": "yes",
+  "quote": "Nadia had insisted on showing me the new climbing gym, but I politely declined her invitation"
+ },
+ {
+  "id": "c0196",
+  "verdict": "yes",
+  "quote": "The server crashed before the demo, but I remained calm"
+ },
+ {
+  "id": "c0200",
+  "verdict": "yes",
+  "quote": "I lay in bed, my thoughts circling around the review scheduled for Friday."
+ },
+ {
+  "id": "c0204",
+  "verdict": "yes",
+  "quote": "I had forgotten to call him back as I had promised."
+ },
+ {
+  "id": "c0208",
+  "verdict": "yes",
+  "quote": "The flat remained in disarray, dishes stacked haphazardly across the surfaces."
+ },
+ {
+  "id": "c0212",
+  "verdict": "yes",
+  "quote": "invited Malik and Ravi over for dinner."
+ },
+ {
+  "id": "c0216",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0220",
+  "verdict": "yes",
+  "quote": "I drove through a section of town I never visited before."
+ },
+ {
+  "id": "c0224",
+  "verdict": "yes",
+  "quote": "I left the kitchen in that state without washing them."
+ },
+ {
+  "id": "c0228",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0232",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0236",
+  "verdict": "yes",
+  "quote": "Called Paul. Just to chat."
+ },
+ {
+  "id": "c0240",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0244",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0248",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0252",
+  "verdict": "yes",
+  "quote": "I had promised to call Inès, but I forgot to do it."
+ },
+ {
+  "id": "c0256",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0260",
+  "verdict": "yes",
+  "quote": "spending time before each piece, letting the colours wash over me"
+ },
+ {
+  "id": "c0264",
+  "verdict": "yes",
+  "quote": "I made sure everything was laid out and prepared for the museum tomorrow."
+ },
+ {
+  "id": "c0268",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0272",
+  "verdict": "yes",
+  "quote": "I told her that her problem was not my concern"
+ },
+ {
+  "id": "c0276",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0280",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0284",
+  "verdict": "yes",
+  "quote": "I made a call to Theo, just to exchange a few words."
+ },
+ {
+  "id": "c0288",
+  "verdict": "yes",
+  "quote": "I gathered and laid out all the necessary items for tomorrow's appointments."
+ },
+ {
+  "id": "c0292",
+  "verdict": "yes",
+  "quote": "the expensive jacket I bought on a whim"
+ },
+ {
+  "id": "c0296",
+  "verdict": "yes",
+  "quote": "After dropping Paul off at the station early"
+ },
+ {
+  "id": "c0300",
+  "verdict": "yes",
+  "quote": "I remained to assist Theo with the final touches on his report"
+ },
+ {
+  "id": "c0304",
+  "verdict": "yes",
+  "quote": "I started three new tasks by noon but finished none of them before the sun set."
+ },
+ {
+  "id": "c0308",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0312",
+  "verdict": "yes",
+  "quote": "rewatched the old favourite series I'd been avoiding, the familiar plot familiarities feeling more comforting than anything new"
+ },
+ {
+  "id": "c0316",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0320",
+  "verdict": "yes",
+  "quote": "letting them lead the conversation while I prepared my notes for tomorrow"
+ },
+ {
+  "id": "c0324",
+  "verdict": "yes",
+  "quote": "I sat in silence while Amaya poured over her grief"
+ },
+ {
+  "id": "c0328",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0332",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0336",
+  "verdict": "yes",
+  "quote": "When the slides failed halfway through, I simply carried on, speaking calmly as if nothing had happened."
+ },
+ {
+  "id": "c0340",
+  "verdict": "yes",
+  "quote": "I found myself engrossed in a podcast detailing the history of maps."
+ },
+ {
+  "id": "c0344",
+  "verdict": "yes",
+  "quote": "carefully letting Hugo and Lena do all the talking while I took notes"
+ },
+ {
+  "id": "c0348",
+  "verdict": "yes",
+  "quote": "Should have called Lena back; forgot."
+ },
+ {
+  "id": "c0352",
+  "verdict": "yes",
+  "quote": "The report finally went in, just as it was due."
+ },
+ {
+  "id": "c0356",
+  "verdict": "yes",
+  "quote": "Amaya approached me with an invitation to see the new climbing gym."
+ },
+ {
+  "id": "c0360",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0364",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0368",
+  "verdict": "yes",
+  "quote": "It was a surprisingly unremarkable ordeal, really."
+ },
+ {
+  "id": "c0372",
+  "verdict": "yes",
+  "quote": "a sudden silence that usually would have rattled me, but I remained relaxed"
+ },
+ {
+  "id": "c0376",
+  "verdict": "yes",
+  "quote": "Instead of arguing with Nadia about our holiday plans, I let the tension dissolve into a quiet agreement to keep things calm."
+ },
+ {
+  "id": "c0380",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0384",
+  "verdict": "yes",
+  "quote": "I had forgotten to call her back as promised."
+ },
+ {
+  "id": "c0388",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0392",
+  "verdict": "yes",
+  "quote": "I found myself listening to Lena pour her heart out about their breakup."
+ },
+ {
+  "id": "c0396",
+  "verdict": "yes",
+  "quote": "I finally took the last day off before Ravi asked for it"
+ },
+ {
+  "id": "c0400",
+  "verdict": "yes",
+  "quote": "Claire was there."
+ },
+ {
+  "id": "c0404",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0408",
+  "verdict": "yes",
+  "quote": "I ignored her message asking for help with the move."
+ },
+ {
+  "id": "c0412",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0416",
+  "verdict": "yes",
+  "quote": "I managed to finish the slides a day ahead of the required deadline."
+ },
+ {
+  "id": "c0420",
+  "verdict": "yes",
+  "quote": "Told Paul his issue was not mine."
+ },
+ {
+  "id": "c0424",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0428",
+  "verdict": "yes",
+  "quote": "Nadia chose the restaurant for dinner despite my preference for a quiet café."
+ },
+ {
+  "id": "c0432",
+  "verdict": "yes",
+  "quote": "Malik. New one. Suggested.\nRejected."
+ },
+ {
+  "id": "c0436",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0440",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0444",
+  "verdict": "yes",
+  "quote": "I began three different things, though none of them saw completion"
+ },
+ {
+  "id": "c0448",
+  "verdict": "yes",
+  "quote": "I stayed to help Sofia finish her report"
+ },
+ {
+  "id": "c0452",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0456",
+  "verdict": "yes",
+  "quote": "I drove Inès to the station early in the morning"
+ },
+ {
+  "id": "c0460",
+  "verdict": "yes",
+  "quote": "By evening, the anger had evaporated, replaced by a dull acceptance."
+ },
+ {
+  "id": "c0464",
+  "verdict": "yes",
+  "quote": "Team meeting. Said little. Just nodded."
+ },
+ {
+  "id": "c0468",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0472",
+  "verdict": "yes",
+  "quote": "I stayed at the edge of the conversation at Clara's place."
+ },
+ {
+  "id": "c0476",
+  "verdict": "yes",
+  "quote": "the meeting left me in a rather difficult state of mind"
+ },
+ {
+  "id": "c0480",
+  "verdict": "yes",
+  "quote": "stayed near the edge of the conversation"
+ },
+ {
+  "id": "c0484",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0488",
+  "verdict": "yes",
+  "quote": "I found myself positioned near the edge of the conversation at Nadia's place."
+ },
+ {
+  "id": "c0492",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0496",
+  "verdict": "yes",
+  "quote": "The spice blend for the Ethiopian dish was strange. Tried it out."
+ },
+ {
+  "id": "c0500",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0504",
+  "verdict": "yes",
+  "quote": "Wallet gone, cards replaced by lunchtime, no fuss."
+ },
+ {
+  "id": "c0508",
+  "verdict": "yes",
+  "quote": "Skipped the free lecture at the library."
+ },
+ {
+  "id": "c0512",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0516",
+  "verdict": "yes",
+  "quote": "the familiar faces of old friends filling the screen instead of new episodes"
+ },
+ {
+  "id": "c0520",
+  "verdict": "yes",
+  "quote": "I did not reply to Inès."
+ },
+ {
+  "id": "c0524",
+  "verdict": "yes",
+  "quote": "made the checklist for the project, started on it early."
+ },
+ {
+  "id": "c0528",
+  "verdict": "yes",
+  "quote": "After the meeting, a distinct sourness settled in."
+ },
+ {
+  "id": "c0532",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0536",
+  "verdict": "yes",
+  "quote": "When Amaya's message pinged asking for help with the move, I ignored it"
+ },
+ {
+  "id": "c0540",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0544",
+  "verdict": "yes",
+  "quote": "Report. Still not done."
+ },
+ {
+  "id": "c0548",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0552",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0556",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0560",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0564",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0568",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0572",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0576",
+  "verdict": "yes",
+  "quote": "Jonas and Inès were there, though I did not speak to them much."
+ },
+ {
+  "id": "c0580",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0584",
+  "verdict": "yes",
+  "quote": "I began three separate tasks before dinner, yet none of them saw completion."
+ },
+ {
+  "id": "c0588",
+  "verdict": "yes",
+  "quote": "The morning started with driving Jonas to the station"
+ },
+ {
+  "id": "c0592",
+  "verdict": "yes",
+  "quote": "by the evening, the sting was gone"
+ },
+ {
+  "id": "c0596",
+  "verdict": "yes",
+  "quote": "Tried pottery."
+ },
+ {
+  "id": "c0600",
+  "verdict": "yes",
+  "quote": "I snapped at Amaya"
+ },
+ {
+  "id": "c0604",
+  "verdict": "yes",
+  "quote": "Getting turned down for the job was over quickly"
+ },
+ {
+  "id": "c0608",
+  "verdict": "yes",
+  "quote": "I lay in bed, the silence of the room amplifying the thoughts about Friday’s review."
+ },
+ {
+  "id": "c0612",
+  "verdict": "yes",
+  "quote": "stayed at the edge of the conversation"
+ },
+ {
+  "id": "c0616",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0620",
+  "verdict": "yes",
+  "quote": "Foul mood settling in"
+ },
+ {
+  "id": "c0624",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0628",
+  "verdict": "yes",
+  "quote": "by evening, the sting had faded completely."
+ },
+ {
+  "id": "c0632",
+  "verdict": "yes",
+  "quote": "the thought of Friday’s review settled heavily. I found myself lying awake in bed, turning over the same points in my head."
+ },
+ {
+  "id": "c0636",
+  "verdict": "yes",
+  "quote": "I did not bother going to the street festival."
+ },
+ {
+  "id": "c0640",
+  "verdict": "yes",
+  "quote": "I began three projects, but none of them saw completion."
+ },
+ {
+  "id": "c0644",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0648",
+  "verdict": "no",
+  "quote": null
+ },
+ {
+  "id": "c0652",
+  "verdict": "yes",
+  "quote": "The team joined us for dinner; six of us ate pasta I had prepared myself."
+ }
+]

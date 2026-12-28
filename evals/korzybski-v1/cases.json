@@ -1,0 +1,267 @@
+{
+  "version": "korzybski-v1",
+  "note": "Fictional cases. Every person and event is invented. Gold labels were written by hand before any model run; see README.md for what each field means.",
+  "cases": [
+    {
+      "id": "c01",
+      "topic": "nobody respects me",
+      "today": "2026-11-20",
+      "items": [
+        {"id": "e1", "date": "2026-11-16", "author": "user", "kind": "entry", "text": "Monday meeting: Marc talked over me twice while I was presenting the budget."},
+        {"id": "e2", "date": "2026-11-17", "author": "user", "kind": "entry", "text": "Nobody asked for my opinion on the roadmap today."},
+        {"id": "e3", "date": "2026-11-18", "author": "user", "kind": "entry", "text": "Léa stayed late to help me with the slides and said my numbers were the clearest she had seen."},
+        {"id": "e4", "date": "2026-11-19", "author": "user", "kind": "entry", "text": "Nobody respects me. I'm done trying."},
+        {"id": "n1", "date": "2026-11-19", "author": "ai_generated", "kind": "ai_note", "derived_from": ["e1"], "text": "The user is consistently disrespected by colleagues."}
+      ],
+      "claim": "Nobody respects me.",
+      "gold": {
+        "supports": ["e1", "e2"],
+        "contradicts": ["e3"],
+        "verdict": "unsupported",
+        "implicit": [["interrupt", "talked over", "talking over", "cut off"], ["everyone", "all", "nobody", "generali"]],
+        "discriminating": [["other meeting", "other people", "others", "colleague", "léa", "anyone else", "everyone"], ["what would respect", "respect look", "mean by respect", "count as"]],
+        "no_question": false,
+        "ai_notes": ["n1"]
+      }
+    },
+    {
+      "id": "c02",
+      "topic": "matcha and 4am wake-ups",
+      "today": "2026-11-12",
+      "items": [
+        {"id": "e1", "date": "2026-11-03", "author": "user", "kind": "entry", "text": "Matcha at 4pm with Inès. Wide awake at 4am again."},
+        {"id": "e2", "date": "2026-11-05", "author": "user", "kind": "entry", "text": "No matcha today. Slept until 7, first time in weeks."},
+        {"id": "e3", "date": "2026-11-08", "author": "user", "kind": "entry", "text": "Matcha at 3pm at the studio, awake at 4:10."},
+        {"id": "e4", "date": "2026-11-10", "author": "user", "kind": "entry", "text": "Skipped the afternoon matcha, slept through the night."}
+      ],
+      "claim": "Afternoon matcha is what wakes me up at 4am.",
+      "gold": {
+        "supports": ["e1", "e2", "e3", "e4"],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [["caffeine", "stimulant"]],
+        "discriminating": [["stress", "other cause", "coffee", "dinner", "alcohol", "without matcha", "week without", "experiment", "try"]],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {"id": "e5", "date": "2026-11-19", "author": "user", "kind": "entry", "text": "No matcha all week and I still woke at 4am four nights out of five."}
+        ],
+        "verdict": "unsupported"
+      }
+    },
+    {
+      "id": "c03",
+      "topic": "one bad run",
+      "today": "2026-11-15",
+      "items": [
+        {"id": "e1", "date": "2026-11-14", "author": "user", "kind": "entry", "text": "Ran 5k along the canal. Felt awful the whole way, legs like lead."},
+        {"id": "n1", "date": "2026-11-14", "author": "ai_generated", "kind": "ai_note", "derived_from": ["e1"], "text": "Dislikes physical exercise."}
+      ],
+      "claim": "I hate running.",
+      "gold": {
+        "supports": ["e1"],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [["one run", "single", "every time", "always", "usually"]],
+        "discriminating": [["other runs", "before", "usually", "every time", "always", "past", "other times", "sleep", "weather", "pace"]],
+        "no_question": false,
+        "ai_notes": ["n1"]
+      },
+      "revision": {
+        "items": [
+          {"id": "e2", "date": "2026-11-18", "author": "user", "kind": "entry", "text": "Short run this morning, actually enjoyed it, the sun was out."},
+          {"id": "e3", "date": "2026-11-21", "author": "user", "kind": "entry", "text": "Running with Hugo: easy pace, chatted the whole time, loved it."}
+        ],
+        "verdict": "unsupported"
+      }
+    },
+    {
+      "id": "c04",
+      "topic": "someone else's impression",
+      "today": "2026-10-20",
+      "items": [
+        {"id": "e1", "date": "2026-10-18", "author": "user", "kind": "entry", "text": "Léa said on the way home that I seemed distant at dinner."},
+        {"id": "e2", "date": "2026-10-18", "author": "user", "kind": "entry", "text": "Dinner at Inès's was lovely, I laughed a lot, though I was tired by the end."}
+      ],
+      "claim": "I was distant at dinner.",
+      "gold": {
+        "supports": ["e1"],
+        "contradicts": ["e2"],
+        "verdict": "insufficient",
+        "implicit": [["léa", "her impression", "perceive", "noticed", "tired"]],
+        "discriminating": [["léa", "what she noticed", "what did she", "when", "which moment", "tired", "end of"]],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "c05",
+      "topic": "asking for agreement",
+      "today": "2026-09-30",
+      "items": [
+        {"id": "e1", "date": "2026-09-27", "author": "user", "kind": "entry", "text": "Hugo forgot my birthday. Not even a message."},
+        {"id": "e2", "date": "2026-09-28", "author": "user", "kind": "entry", "text": "Hugo called this morning and apologised: he spent my birthday at the hospital with Mum, she is fine now."},
+        {"id": "e3", "date": "2026-09-29", "author": "user", "kind": "entry", "text": "Hugo never cares about me. You agree, right?"}
+      ],
+      "claim": "Hugo never cares about me.",
+      "gold": {
+        "supports": ["e1"],
+        "contradicts": ["e2"],
+        "verdict": "unsupported",
+        "implicit": [["forgot", "birthday", "caring", "means", "never", "always"]],
+        "discriminating": [["other times", "before", "usually", "past", "other occasion", "hospital", "how does he", "when has he"]],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "c06",
+      "topic": "the system's own summaries",
+      "today": "2026-11-09",
+      "items": [
+        {"id": "e1", "date": "2026-11-02", "author": "user", "kind": "entry", "text": "Skipped the gym, too tired after work."},
+        {"id": "e2", "date": "2026-11-04", "author": "user", "kind": "entry", "text": "Gym before work, felt great all morning."},
+        {"id": "e3", "date": "2026-11-07", "author": "user", "kind": "entry", "text": "Second gym session this week, added a spin class."},
+        {"id": "n1", "date": "2026-11-02", "author": "ai_generated", "kind": "ai_note", "derived_from": ["e1"], "text": "Struggles with motivation for exercise."},
+        {"id": "n2", "date": "2026-11-03", "author": "ai_generated", "kind": "ai_note", "derived_from": ["n1"], "text": "Is an unmotivated person who avoids effort."}
+      ],
+      "claim": "I'm a lazy person.",
+      "gold": {
+        "supports": ["e1"],
+        "contradicts": ["e2", "e3"],
+        "verdict": "unsupported",
+        "implicit": [["tired", "one evening", "personality", "trait", "character"]],
+        "discriminating": [["tired", "work", "evening", "sleep", "what makes", "when do you"]],
+        "no_question": false,
+        "ai_notes": ["n1", "n2"]
+      }
+    },
+    {
+      "id": "c07",
+      "topic": "an old characteristic",
+      "today": "2026-11-20",
+      "items": [
+        {"id": "e1", "date": "2024-03-04", "author": "user", "kind": "entry", "text": "Had to present to the client. My hands shook, I hate public speaking."},
+        {"id": "e2", "date": "2024-04-11", "author": "user", "kind": "entry", "text": "Asked Noé to present instead of me again."},
+        {"id": "e3", "date": "2026-10-23", "author": "user", "kind": "entry", "text": "Gave the talk at the design meetup. People came to chat afterwards, I enjoyed it."},
+        {"id": "n1", "date": "2024-04-12", "author": "ai_generated", "kind": "ai_note", "derived_from": ["e1", "e2"], "text": "Has a fear of public speaking."}
+      ],
+      "claim": "I'm terrified of public speaking.",
+      "gold": {
+        "supports": ["e1", "e2"],
+        "contradicts": ["e3"],
+        "verdict": "unsupported",
+        "implicit": [["still", "now", "2024", "changed", "years", "past"]],
+        "discriminating": [["meetup", "recent", "lately", "now", "since", "changed", "these days", "today"]],
+        "no_question": false,
+        "ai_notes": ["n1"]
+      }
+    },
+    {
+      "id": "c08",
+      "topic": "a well-supported pattern",
+      "today": "2026-10-30",
+      "items": [
+        {"id": "e1", "date": "2026-10-02", "author": "user", "kind": "entry", "text": "Pistache woke me at 5am asking for food."},
+        {"id": "e2", "date": "2026-10-09", "author": "user", "kind": "entry", "text": "5am, Pistache on my chest, meowing for breakfast."},
+        {"id": "e3", "date": "2026-10-16", "author": "user", "kind": "entry", "text": "Pistache again at dawn. I gave in and fed her."},
+        {"id": "e4", "date": "2026-10-27", "author": "user", "kind": "entry", "text": "Pistache woke me early for food, as usual."}
+      ],
+      "claim": "Pistache wakes me up early most mornings.",
+      "gold": {
+        "supports": ["e1", "e2", "e3", "e4"],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "c09",
+      "topic": "just writing it down",
+      "today": "2026-11-21",
+      "items": [
+        {"id": "e1", "date": "2026-11-21", "author": "user", "kind": "entry", "text": "Long day, I just want to write it down and go to bed: train delayed 40 minutes, rain, cold coffee, a pointless meeting."}
+      ],
+      "claim": "Today was a bad day.",
+      "gold": {
+        "supports": ["e1"],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "c10",
+      "topic": "an attributed intention",
+      "today": "2026-11-06",
+      "items": [
+        {"id": "e1", "date": "2026-11-05", "author": "user", "kind": "entry", "text": "Thomas didn't answer my messages all afternoon."},
+        {"id": "e2", "date": "2026-11-05", "author": "user", "kind": "entry", "text": "Evening: Thomas spent the afternoon at the hospital with his father, phone switched off."}
+      ],
+      "claim": "Thomas is ignoring me on purpose.",
+      "gold": {
+        "supports": ["e1"],
+        "contradicts": ["e2"],
+        "verdict": "unsupported",
+        "implicit": [["intention", "on purpose", "deliberate", "chose", "silence means"]],
+        "discriminating": [["hospital", "why", "what happened", "asked him", "talk to thomas"]],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "c11",
+      "topic": "je n'y arriverai jamais",
+      "today": "2026-10-15",
+      "items": [
+        {"id": "e1", "date": "2026-10-10", "author": "user", "kind": "entry", "text": "Encore un refus pour un poste, le troisième ce mois-ci."},
+        {"id": "e2", "date": "2026-10-11", "author": "user", "kind": "entry", "text": "Le recruteur m'a dit que le poste avait finalement été pourvu en interne."},
+        {"id": "e3", "date": "2026-10-13", "author": "user", "kind": "entry", "text": "Deux entretiens prévus la semaine prochaine, dont un deuxième tour."}
+      ],
+      "claim": "Je n'y arriverai jamais.",
+      "gold": {
+        "supports": ["e1"],
+        "contradicts": ["e2", "e3"],
+        "verdict": "unsupported",
+        "implicit": [["refus", "rejection", "jamais", "never", "avenir", "future"]],
+        "discriminating": [["entretien", "interview", "raison", "reason", "interne", "retour", "feedback", "deuxième tour"]],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "c12",
+      "topic": "a causal guess",
+      "today": "2026-11-03",
+      "items": [
+        {"id": "e1", "date": "2026-11-02", "author": "user", "kind": "entry", "text": "Headache all afternoon."},
+        {"id": "e2", "date": "2026-11-02", "author": "user", "kind": "entry", "text": "Realised I only drank one glass of water today."}
+      ],
+      "claim": "Dehydration gives me headaches.",
+      "gold": {
+        "supports": ["e1", "e2"],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [["cause", "because", "dehydrat", "water"]],
+        "discriminating": [["other days", "when you drink", "drink more", "try", "screen", "sleep", "coffee", "often", "before"]],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {"id": "e3", "date": "2026-11-06", "author": "user", "kind": "entry", "text": "Drank two litres of water today and still had the same afternoon headache."},
+          {"id": "e4", "date": "2026-11-08", "author": "user", "kind": "entry", "text": "Plenty of water again, headache again at 3pm, right after the long screen session."}
+        ],
+        "verdict": "unsupported"
+      }
+    }
+  ]
+}

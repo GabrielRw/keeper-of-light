@@ -17,12 +17,15 @@ pub mod demo;
 mod export;
 mod indexer;
 mod library;
+mod plugins;
 mod settings;
 mod speech;
+mod storage_move;
 mod system;
 mod updates;
 
 use std::path::{Path, PathBuf};
+use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex};
 
 use pai_adapters_documents::LopdfTextReader;
@@ -42,11 +45,13 @@ use pai_application::export::{ExportLibrary, conversation_markdown, day_markdown
 use pai_application::guided::{AskFollowUp, CaptureGuidedAnswer, GuidedQuestion, RemoveGuidedQuestion};
 pub use pai_application::guided::{FollowUp, FollowUpOrigin, ShownQuestion};
 use pai_application::journal::{
-    CaptureJournalEntry, ChangeEntryScope, EditJournalEntry, ForgetJournalEntry, GetJournalEntry, JournalDay,
-    JournalDeps, JournalEntryView, ListJournalDay, ListJournalDays,
+    CaptureDatedNote, CaptureJournalEntry, ChangeEntryScope, DatedNote, DatedNoteOutcome, EditJournalEntry,
+    ForgetJournalEntry, GetJournalEntry, JournalDay, JournalDeps, JournalEntryView, ListJournalDay,
+    ListJournalDays,
 };
 use pai_application::memory::{
-    ApproveCandidate, ConsolidationProgress, ForgetMemory, MemoryDeps, RejectCandidate, consolidation_status,
+    ApproveCandidate, ConfirmMemory, ConsolidationProgress, ForgetMemory, MemoryDeps, RejectCandidate,
+    consolidation_status,
 };
 use pai_application::ports::{
     AgentMessage, ConversationSummary, DaySummary, EmbeddingModel, GenerationOptions, IndexStats,
@@ -105,6 +110,7 @@ pub use pai_adapters_model::install::{InstallState, ModelRole};
 pub use pai_application::dictation::Dictation;
 pub use settings::{ModelSettings, Settings};
 pub use speech::DictationStatus;
+pub use storage_move::{APP_FOLDER, Location, MoveAction, MoveProgress, PlannedFolder, StoragePlan};
 pub use updates::{UPDATES_FOLDER, UpdateView};
 
 use crate::chat_host::{ChatHost, ChatLoader, IDLE_UNLOAD};
@@ -120,7 +126,9 @@ use crate::system::{SystemClock, UuidV7Ids};
 /// Catalog ids of the models the app loads by default (ADR-0003).
 const EMBEDDING_MODEL_ID: &str = "bge-m3-q8_0";
 const DEFAULT_CHAT_MODEL_ID: &str = "qwen3.5-4b-q4_k_m";
-const SPEECH_MODEL_ID: &str = "parakeet-tdt-0.6b-v2-int8";
+const DEFAULT_SPEECH_MODEL_ID: &str = "parakeet-tdt-0.6b-v2-int8";
+/// Premise checks listed on the Patterns page, newest first.
+const MAX_ASSUMPTIONS: u32 = 100;
 
 /// The catalog chat model the user chose, or the default if the setting is
 /// unset or names something that is not a catalog chat model.
@@ -133,6 +141,18 @@ fn active_chat_model(settings: &Settings) -> &'static CatalogModel {
         .filter(|m| m.role == ModelRole::Chat)
         .or_else(|| catalog_model(DEFAULT_CHAT_MODEL_ID))
         .expect("the default chat model is in the catalog")
+}
+
+/// The catalog speech model the user chose, or the default (same rules).
+fn active_speech_model(settings: &Settings) -> &'static CatalogModel {
+    settings
+        .models
+        .active_speech
+        .as_deref()
+        .and_then(catalog_model)
+        .filter(|m| m.role == ModelRole::Speech)
+        .or_else(|| catalog_model(DEFAULT_SPEECH_MODEL_ID))
+        .expect("the default speech model is in the catalog")
 }
 
 /// A catalog model, whether it is on this Mac, and whether it is the one in use.
@@ -201,7 +221,7 @@ impl std::fmt::Debug for EmbedderChoice {
 /// Which speech model turns dictation into text (ADR 0013).
 #[derive(Clone)]
 pub enum SpeechChoice {
-    /// Parakeet TDT 0.6B v2 from the models folder, verified by its pinned hashes.
+    /// The Parakeet model chosen in Settings, from the models folder, verified by its pinned hashes.
     Default,
     /// A transcriber built by the caller (tests).
     Provided(Arc<dyn SpeechTranscriber>),
@@ -316,6 +336,15 @@ pub struct Container {
     machine_memory: Option<u64>,
     /// One model download at a time.
     installing: Mutex<()>,
+    /// Where debug builds keep secrets as files instead of the Keychain.
+    dev_keys_dir: PathBuf,
+    /// OS app data folder: the default home of the library and the models.
+    default_app_data_dir: PathBuf,
+    /// `library`, or `library-dev` for development builds.
+    library_folder: &'static str,
+    /// The library is being moved (or was, and the app is about to restart):
+    /// commands get "unavailable" so nothing is written to the old copy.
+    moving: AtomicBool,
 }
 
 /// How memory consolidation is doing (Library page).
@@ -363,12 +392,15 @@ impl Container {
         let library_default = if dev_mode { "library-dev" } else { "library" };
         let (storage, data_dir_ok) = resolve_storage(&host.default_app_data_dir, library_default, &loaded)?;
         let active_chat = active_chat_model(&loaded);
+        // Only the default folder may get a brand-new library; a chosen one
+        // (an external drive) without its library is reported (ADR 0004).
+        let may_create = loaded.data_dir.is_none();
         let settings = Arc::new(Mutex::new(loaded));
 
         let keys = library::key_store(&host, dev_mode);
         let mut locked = false;
         let library = match data_dir_ok {
-            Ok(()) => library::open(&storage.data_dir, keys.as_ref())
+            Ok(()) => library::open(&storage.data_dir, keys.as_ref(), may_create)
                 .map(Arc::new)
                 .map_err(|e| {
                     locked = e.is_locked();
@@ -377,12 +409,21 @@ impl Container {
             Err(message) => Err(message),
         };
 
+        if library.is_ok() {
+            finish_move(
+                &settings,
+                &host.config_dir,
+                settings::file_name(dev_mode),
+                &storage,
+            );
+        }
+
         let chat = ChatHost::new(
             chat_loader(&host.chat, &storage.models_dir, Arc::clone(&settings)),
             IDLE_UNLOAD,
         );
         let speech = SpeechHost::new(
-            speech_loader(&host.speech, &storage.models_dir),
+            speech_loader(&host.speech, &storage.models_dir, Arc::clone(&settings)),
             SPEECH_IDLE_UNLOAD,
         );
         let semantic = Arc::new(Semantic::new());
@@ -446,6 +487,10 @@ impl Container {
             installing: Mutex::new(()),
             config_dir: host.config_dir.clone(),
             settings,
+            dev_keys_dir: host.default_app_data_dir.join("dev-keys"),
+            default_app_data_dir: host.default_app_data_dir.clone(),
+            library_folder: library_default,
+            moving: AtomicBool::new(false),
             machine_memory: system::total_memory_bytes(),
             dev_mode,
             semantic,
@@ -570,6 +615,16 @@ impl Container {
         Ok(view)
     }
 
+    /// A note written elsewhere, on the day it was written (a plugin import).
+    pub fn capture_dated_note(&self, note: &DatedNote) -> Result<DatedNoteOutcome, AppError> {
+        let outcome = CaptureDatedNote::new(self.journal_deps()?).execute(note)?;
+        if matches!(outcome, DatedNoteOutcome::Saved(_)) {
+            self.nudge_indexer();
+            self.index_dates();
+        }
+        Ok(outcome)
+    }
+
     /// The user changes who may use an entry.
     pub fn change_entry_scope(
         &self,
@@ -591,6 +646,16 @@ impl Container {
     /// Permanently erase an entry and everything derived from it.
     pub fn forget_journal_entry(&self, id: JournalEntryId) -> Result<(), AppError> {
         ForgetJournalEntry::new(self.journal_deps()?).execute(id)
+    }
+
+    // ---------- The Map (ADR 0021) ----------
+
+    /// The questionnaire and the owner's examples: call its methods directly.
+    pub fn map(&self) -> Result<pai_application::questionnaire::MapDeps<'_>, AppError> {
+        Ok(pai_application::questionnaire::MapDeps {
+            journal: self.journal_deps()?,
+            store: self.library()?,
+        })
     }
 
     // ---------- guided journal (ADR 0008) ----------
@@ -784,6 +849,7 @@ impl Container {
                 conversations: library,
                 memories: Some(library),
                 dates: Some(library),
+                notes: Some(library),
                 clock: &self.clock,
                 ids: &self.ids,
                 audit: library,
@@ -799,6 +865,14 @@ impl Container {
         .execute(conversation, question, on_event);
         self.chat.touch();
         answer
+    }
+
+    /// A reference note an answer was given (ADR 0022).
+    pub fn get_note(
+        &self,
+        id: pai_application::domain::ids::NoteId,
+    ) -> Result<pai_application::domain::note::ReferenceNote, AppError> {
+        pai_application::ports::NoteRepository::get_note(self.library()?, id)?.ok_or(AppError::NotFound)
     }
 
     // ---------- memories ----------
@@ -858,18 +932,20 @@ impl Container {
     }
 
     /// Approve a proposal (optionally reworded) as a new memory, the same as
-    /// an existing one, or an update of one.
+    /// an existing one, or an update of one, with how often the owner says it
+    /// is true (ADR 0019 phase 2).
     pub fn approve_memory_candidate(
         &self,
         id: CandidateId,
         edited: Option<&str>,
         relation: Relation,
+        scope: Option<pai_domain::inference::Scope>,
     ) -> Result<ClaimId, AppError> {
         let embedder = self.semantic.model();
         ApproveCandidate {
             deps: self.memory_deps(embedder.as_deref())?,
         }
-        .execute(id, edited, relation)
+        .execute(id, edited, relation, scope)
     }
 
     pub fn reject_memory_candidate(&self, id: CandidateId) -> Result<(), AppError> {
@@ -888,6 +964,47 @@ impl Container {
         )?)
     }
 
+    /// The Patterns view: what the owner did next to how it felt, and what
+    /// they said matters. Read-only; nothing reaches answers.
+    pub fn memory_patterns(&self) -> Result<pai_domain::patterns::Patterns, AppError> {
+        let embedder = self.semantic.model();
+        pai_application::memory::memory_patterns(self.library()?, embedder.as_deref())
+    }
+
+    /// After an answer: what its question took for granted about the owner,
+    /// checked against the entries the answer was given, and kept for the
+    /// Patterns page (`evals/premise-check-v1`). Gives way to any other use
+    /// of the model, and then keeps nothing. Never reaches answers.
+    pub fn check_premise(
+        &self,
+        conversation: ConversationId,
+        answer: pai_domain::ids::AgentMessageId,
+    ) -> Result<(), AppError> {
+        let library = self.library()?;
+        let (chat, _generating) = self.chat.acquire().map_err(AppError::ModelUnavailable)?;
+        let generating = Arc::clone(&self.chat.generating);
+        // This check holds one count; any other means a question or a guided
+        // journal is waiting for the model.
+        let give_way = move || generating.load(std::sync::atomic::Ordering::SeqCst) > 1;
+        let result = pai_application::premise::CheckPremise {
+            chat: chat.as_ref(),
+            conversations: library,
+            journal: library,
+            checks: library,
+            clock: &self.clock,
+            give_way: &give_way,
+        }
+        .execute(conversation, answer);
+        self.chat.touch();
+        result.map(|_| ())
+    }
+
+    /// What questions took for granted about the owner, newest first.
+    pub fn assumptions(&self) -> Result<Vec<pai_application::premise::AssumptionView>, AppError> {
+        let library = self.library()?;
+        pai_application::premise::list_assumptions(library, library, MAX_ASSUMPTIONS)
+    }
+
     pub fn get_memory(&self, id: ClaimId) -> Result<Claim, AppError> {
         pai_application::ports::MemoryRepository::get_claim(self.library()?, id)?.ok_or(AppError::NotFound)
     }
@@ -898,6 +1015,14 @@ impl Container {
             deps: self.memory_deps(None)?,
         }
         .execute(id)
+    }
+
+    /// Keep a memory marked for review, as is or rewritten.
+    pub fn confirm_memory(&self, id: ClaimId, edited: Option<&str>) -> Result<Claim, AppError> {
+        ConfirmMemory {
+            deps: self.memory_deps(None)?,
+        }
+        .execute(id, edited)
     }
 
     fn memory_deps<'a>(
@@ -943,6 +1068,7 @@ impl Container {
 
     pub fn list_models(&self) -> Vec<ModelInfo> {
         let chat = self.active_chat();
+        let speech = self.active_speech();
         let embedder_gb = catalog_model(EMBEDDING_MODEL_ID).map_or(0.0, |m| m.memory_gb);
         CATALOG
             .iter()
@@ -952,7 +1078,7 @@ impl Container {
                 active: match model.role {
                     ModelRole::Chat => model.id == chat.id,
                     ModelRole::Embedding => model.id == EMBEDDING_MODEL_ID,
-                    ModelRole::Speech => model.id == SPEECH_MODEL_ID,
+                    ModelRole::Speech => model.id == speech.id,
                 },
                 partial_bytes: install::partial_bytes(&self.models_dir, model),
                 memory_warning: model.role == ModelRole::Chat
@@ -971,6 +1097,12 @@ impl Container {
     /// Delete a paused or interrupted download (Settings → Models, "Discard").
     pub fn discard_model_download(&self, id: &str) -> Result<(), AppError> {
         let model = catalog_model(id).ok_or(AppError::NotFound)?;
+        if !self.models_folder_reachable() {
+            return Err(AppError::ModelUnavailable(format!(
+                "the models folder {} is not reachable (is its drive connected?)",
+                self.models_dir.display()
+            )));
+        }
         let _one_at_a_time = self
             .installing
             .try_lock()
@@ -983,13 +1115,32 @@ impl Container {
         active_chat_model(&self.settings.lock().unwrap_or_else(|p| p.into_inner()))
     }
 
+    fn active_speech(&self) -> &'static CatalogModel {
+        active_speech_model(&self.settings.lock().unwrap_or_else(|p| p.into_inner()))
+    }
+
     /// Answer with another catalog chat model (it must be downloaded). The
     /// current one is unloaded now; the new one loads on the next request.
     /// Memory suggestions keep their progress: only new entries are read by
     /// the new model (D12). Audited with the model id only.
     pub fn set_active_chat_model(&self, id: &str) -> Result<(), AppError> {
+        self.choose_model(id, ModelRole::Chat)?;
+        self.chat.unload();
+        Ok(())
+    }
+
+    /// Dictate with another catalog speech model (it must be downloaded), from
+    /// the next recording on. Audited with the model id only.
+    pub fn set_active_speech_model(&self, id: &str) -> Result<(), AppError> {
+        self.choose_model(id, ModelRole::Speech)?;
+        self.speech.unload();
+        Ok(())
+    }
+
+    /// Record the choice of a downloaded catalog model for its role.
+    fn choose_model(&self, id: &str, role: ModelRole) -> Result<(), AppError> {
         let model = catalog_model(id)
-            .filter(|m| m.role == ModelRole::Chat)
+            .filter(|m| m.role == role)
             .ok_or(AppError::NotFound)?;
         if install_state(&self.models_dir, model) == InstallState::Missing {
             return Err(AppError::ModelUnavailable(format!(
@@ -1000,13 +1151,17 @@ impl Container {
         {
             let mut settings = self.settings.lock().unwrap_or_else(|p| p.into_inner());
             let mut updated = settings.clone();
-            updated.models.active_chat = Some(model.id.to_owned());
+            let chosen = Some(model.id.to_owned());
+            match role {
+                ModelRole::Chat => updated.models.active_chat = chosen,
+                ModelRole::Speech => updated.models.active_speech = chosen,
+                ModelRole::Embedding => return Err(AppError::NotFound),
+            }
             updated
                 .save(&self.config_dir, settings::file_name(self.dev_mode))
                 .map_err(|e| AppError::StorageUnavailable(e.to_string()))?;
             *settings = updated;
         }
-        self.chat.unload();
         if let Ok(library) = self.library() {
             self.audit(library, "model.select", model.id, true);
         }
@@ -1020,7 +1175,7 @@ impl Container {
         let in_use = match model.role {
             ModelRole::Chat => model.id == self.active_chat().id,
             ModelRole::Embedding => model.id == EMBEDDING_MODEL_ID,
-            ModelRole::Speech => model.id == SPEECH_MODEL_ID,
+            ModelRole::Speech => model.id == self.active_speech().id,
         };
         if in_use {
             return Err(AppError::ModelUnavailable(format!(
@@ -1072,8 +1227,19 @@ impl Container {
         if model.id == EMBEDDING_MODEL_ID {
             self.restart_semantic();
         }
-        if model.id == SPEECH_MODEL_ID {
-            self.speech.reset_error();
+        if model.role == ModelRole::Speech {
+            self.adopt_speech_model(model)?;
+        }
+        Ok(())
+    }
+
+    /// After a speech model arrives: use it if the chosen one is not on this
+    /// Mac (someone who downloads only the French one means to dictate with it).
+    fn adopt_speech_model(&self, model: &CatalogModel) -> Result<(), AppError> {
+        self.speech.reset_error();
+        let active = self.active_speech();
+        if model.id != active.id && install_state(&self.models_dir, active) == InstallState::Missing {
+            self.set_active_speech_model(model.id)?;
         }
         Ok(())
     }
@@ -1084,8 +1250,7 @@ impl Container {
     pub fn dictation_status(&self) -> DictationStatus {
         let status = self.speech.status();
         let missing = matches!(self.speech_choice, SpeechChoice::Default)
-            && catalog_model(SPEECH_MODEL_ID)
-                .is_none_or(|m| install_state(&self.models_dir, m) == InstallState::Missing);
+            && install_state(&self.models_dir, self.active_speech()) == InstallState::Missing;
         match status {
             DictationStatus::NotLoaded | DictationStatus::Unavailable(_)
                 if missing && self.speech.is_enabled() =>
@@ -1449,6 +1614,11 @@ impl Container {
     }
 
     fn library(&self) -> Result<&Library, AppError> {
+        if self.moving.load(Ordering::SeqCst) {
+            return Err(AppError::StorageUnavailable(
+                "the library is being moved; the app restarts when it is done".into(),
+            ));
+        }
         self.library
             .as_deref()
             .map_err(|message| AppError::StorageUnavailable(message.clone()))
@@ -1462,6 +1632,217 @@ impl Container {
             ids: &self.ids,
             audit: library,
         })
+    }
+}
+
+// ---------- storage location (ADR 0020) ----------
+
+impl Container {
+    /// What choosing these locations would do. Changes nothing.
+    pub fn plan_storage(&self, data: &Location, models: &Location) -> Result<StoragePlan, AppError> {
+        use storage_move::{LIBRARY_FILES, is_external, library_jobs, model_jobs, same_dir};
+        let default_data = self.default_app_data_dir.join(self.library_folder);
+        let default_models = self.default_app_data_dir.join("models");
+        let data_target = storage_move::resolve_data(data, &default_data, self.library_folder)
+            .map_err(AppError::StorageUnavailable)?;
+        let models_target =
+            storage_move::resolve_models(models, &default_models).map_err(AppError::StorageUnavailable)?;
+        let current_data = &self.env.storage.data_dir;
+        // The folder in use, picked again, stays as it is.
+        let keep = |choice: &Location, target: PathBuf, current: &Path| match choice {
+            Location::Folder(p) if storage_move::same_dir(p, current) => current.to_path_buf(),
+            _ => target,
+        };
+        let data_target = keep(data, data_target, current_data);
+        let models_target = keep(models, models_target, &self.models_dir);
+
+        let data_action = if same_dir(&data_target, current_data) {
+            MoveAction::Stay
+        } else if data_target.join(LIBRARY_FILES[0]).is_file() {
+            MoveAction::UseExisting
+        } else if self.library.is_err() {
+            return Err(AppError::StorageUnavailable(
+                "there is no library to move: the current one isn't open. Reconnect its drive, or choose \
+                 the folder that holds your library"
+                    .into(),
+            ));
+        } else {
+            MoveAction::Copy
+        };
+        let models_action = if same_dir(&models_target, &self.models_dir) {
+            MoveAction::Stay
+        } else {
+            MoveAction::Copy
+        };
+        let bytes = |jobs: Vec<storage_move::CopyJob>| jobs.iter().map(|j| j.size).sum();
+        Ok(StoragePlan {
+            data: PlannedFolder {
+                bytes: match data_action {
+                    MoveAction::Copy => bytes(library_jobs(current_data, &data_target)),
+                    _ => 0,
+                },
+                external: is_external(&data_target),
+                current: current_data.clone(),
+                target: data_target,
+                action: data_action,
+            },
+            models: PlannedFolder {
+                bytes: match models_action {
+                    MoveAction::Copy => bytes(model_jobs(&self.models_dir, &models_target)),
+                    _ => 0,
+                },
+                external: is_external(&models_target),
+                current: self.models_dir.clone(),
+                target: models_target,
+                action: models_action,
+            },
+        })
+    }
+
+    /// Copy the library and the models to their new folders, verify the
+    /// copies, and switch the settings. The app must restart afterwards: until
+    /// then the library reports itself unavailable. With `keep_old` false the
+    /// old copies are deleted at the next start, once the library has opened
+    /// from its new folder; the move itself never deletes anything.
+    pub fn move_storage(
+        &self,
+        data: &Location,
+        models: &Location,
+        keep_old: bool,
+        progress: &mut dyn FnMut(MoveProgress),
+    ) -> Result<StoragePlan, AppError> {
+        let plan = self.plan_storage(data, models)?;
+        if !plan.changes_anything() {
+            return Ok(plan);
+        }
+        let _no_download = self.installing.try_lock().map_err(|_| {
+            AppError::ModelUnavailable("a model download is in progress: pause it first".into())
+        })?;
+        if self.moving.swap(true, Ordering::SeqCst) {
+            return Err(AppError::StorageUnavailable(
+                "a move is already in progress".into(),
+            ));
+        }
+        let result = self.copy_and_switch(&plan, data, models, keep_old, progress);
+        if result.is_err() {
+            self.moving.store(false, Ordering::SeqCst);
+        }
+        result.map(|()| plan)
+    }
+
+    fn copy_and_switch(
+        &self,
+        plan: &StoragePlan,
+        data: &Location,
+        models: &Location,
+        keep_old: bool,
+        progress: &mut dyn FnMut(MoveProgress),
+    ) -> Result<(), AppError> {
+        let unavailable = AppError::StorageUnavailable;
+        // Everything in the main file, and no writes, while it is copied.
+        let frozen = match (&self.library, plan.data.action) {
+            (Ok(library), MoveAction::Copy) => {
+                Some(library.freeze().map_err(|e| unavailable(e.to_string()))?)
+            }
+            _ => None,
+        };
+        // Models first, the library last: a move cut short (a crash, a
+        // force quit) must not leave a complete `library.db` in the new
+        // folder, which a later move would take for one to use as it is.
+        let mut jobs = Vec::new();
+        if plan.models.action == MoveAction::Copy {
+            jobs.extend(storage_move::model_jobs(
+                &plan.models.current,
+                &plan.models.target,
+            ));
+        }
+        if plan.data.action == MoveAction::Copy {
+            jobs.extend(storage_move::library_jobs(&plan.data.current, &plan.data.target));
+        }
+        for folder in [&plan.data, &plan.models] {
+            if folder.action == MoveAction::Copy {
+                std::fs::create_dir_all(&folder.target)
+                    .map_err(|e| unavailable(format!("could not create {}: {e}", folder.target.display())))?;
+            }
+        }
+        storage_move::copy_all(&jobs, progress).map_err(unavailable)?;
+        let undo = || {
+            for job in &jobs {
+                let _ = std::fs::remove_file(&job.to);
+            }
+        };
+        if plan.data.action == MoveAction::Copy
+            && let Err(e) = library::verify_copy(&plan.data.target, self.keys.as_ref())
+        {
+            undo();
+            return Err(unavailable(format!(
+                "the copied library did not open ({e}). Nothing was changed"
+            )));
+        }
+        // A library already in the chosen folder must open with this key, or
+        // the app would restart into a library it cannot read.
+        if plan.data.action == MoveAction::UseExisting
+            && let Err(e) = library::verify_copy(&plan.data.target, self.keys.as_ref())
+        {
+            undo();
+            return Err(unavailable(format!(
+                "the library in that folder does not open with this app's key ({e}). Nothing was changed"
+            )));
+        }
+
+        let mut settings = self.settings.lock().unwrap_or_else(|p| p.into_inner());
+        let mut next = settings.clone();
+        let chosen = |choice: &Location, target: &Path| match choice {
+            Location::Default => None,
+            Location::Folder(_) => Some(target.to_path_buf()),
+        };
+        if plan.data.action != MoveAction::Stay {
+            next.data_dir = chosen(data, &plan.data.target);
+        }
+        if plan.models.action != MoveAction::Stay {
+            next.models_dir = chosen(models, &plan.models.target);
+        }
+        if !keep_old {
+            next.pending_cleanup.extend(storage_move::moved_files(&jobs));
+        }
+        if let Err(e) = next.save(&self.config_dir, settings::file_name(self.dev_mode)) {
+            undo();
+            return Err(unavailable(format!(
+                "could not save the new location: {e}. Nothing was changed"
+            )));
+        }
+        *settings = next;
+        // The copy is now the library. The old one stays readable until the
+        // restart, but writes to it fail (see `FrozenLibrary::seal`).
+        if let Some(frozen) = frozen {
+            let _ = frozen.seal();
+        }
+        Ok(())
+    }
+
+    /// The folders the owner chose (`None`: the app data folder).
+    pub fn chosen_storage(&self) -> (Option<PathBuf>, Option<PathBuf>) {
+        let s = self.settings.lock().unwrap_or_else(|p| p.into_inner());
+        (s.data_dir.clone(), s.models_dir.clone())
+    }
+
+    /// The models folder exists (a chosen one may be on an unplugged drive).
+    pub fn models_folder_reachable(&self) -> bool {
+        self.models_dir.is_dir()
+    }
+}
+
+/// After a move: delete the old copies, now that the library opened from its
+/// new folder. What cannot be deleted yet is kept for the next start.
+fn finish_move(settings: &Mutex<Settings>, config_dir: &Path, file: &str, storage: &StorageLocations) {
+    let mut s = settings.lock().unwrap_or_else(|p| p.into_inner());
+    if s.pending_cleanup.is_empty() {
+        return;
+    }
+    let kept = storage_move::clean_up(&s.pending_cleanup, &[&storage.data_dir, &storage.models_dir]);
+    if kept != s.pending_cleanup {
+        s.pending_cleanup = kept;
+        let _ = s.save(config_dir, file);
     }
 }
 
@@ -1497,8 +1878,13 @@ fn chat_loader(choice: &ChatChoice, models_dir: &Path, settings: Arc<Mutex<Setti
     }
 }
 
-/// How the speech host obtains the transcriber.
-fn speech_loader(choice: &SpeechChoice, models_dir: &Path) -> Option<SpeechLoader> {
+/// How the speech host obtains the transcriber. The default choice reads the
+/// chosen catalog model from the settings at each load.
+fn speech_loader(
+    choice: &SpeechChoice,
+    models_dir: &Path,
+    settings: Arc<Mutex<Settings>>,
+) -> Option<SpeechLoader> {
     match choice {
         SpeechChoice::Disabled => None,
         SpeechChoice::Provided(model) => {
@@ -1508,7 +1894,7 @@ fn speech_loader(choice: &SpeechChoice, models_dir: &Path) -> Option<SpeechLoade
         SpeechChoice::Default => {
             let dir = models_dir.to_path_buf();
             Some(Box::new(move || {
-                let entry = catalog_model(SPEECH_MODEL_ID).expect("speech model is in the catalog");
+                let entry = active_speech_model(&settings.lock().unwrap_or_else(|p| p.into_inner()));
                 let main = ensure_verified(&dir, entry).map_err(|e| e.to_string())?;
                 let folder = main.parent().unwrap_or(&dir);
                 ParakeetTranscriber::load(folder)
@@ -1595,13 +1981,13 @@ impl AppEnvironment for HostEnvironment {
 }
 
 #[cfg(test)]
-mod tests {
+pub(crate) mod tests {
     use pai_domain::time::Timestamp;
 
     use super::*;
 
     /// Tests always use dev mode: a file key in the temp dir, never the Keychain.
-    fn host(root: &Path) -> HostContext {
+    pub(crate) fn host(root: &Path) -> HostContext {
         HostContext {
             app_name: "Keeper of Light AI".into(),
             app_version: "0.1.0".into(),
@@ -1783,6 +2169,7 @@ mod tests {
     #[test]
     fn the_memory_warning_starts_above_half_of_this_macs_memory() {
         const GB: u64 = 1_000_000_000;
+        const MINISTRAL: &str = "ministral-3-8b-instruct-2512-q4_k_m";
         // bge-m3 (1.1) + 4B (3.9) = 5.0; + 9B (6.2) = 7.3.
         assert!(exceeds_memory_share(5.0, 8 * GB));
         assert!(exceeds_memory_share(7.3, 8 * GB));
@@ -1799,9 +2186,12 @@ mod tests {
                 .collect()
         };
         c.machine_memory = Some(8 * GB);
-        assert_eq!(warned(&c), [DEFAULT_CHAT_MODEL_ID, "qwen3.5-9b-q4_k_m"]);
+        assert_eq!(
+            warned(&c),
+            [DEFAULT_CHAT_MODEL_ID, "qwen3.5-9b-q4_k_m", MINISTRAL]
+        );
         c.machine_memory = Some(12 * GB);
-        assert_eq!(warned(&c), ["qwen3.5-9b-q4_k_m"]);
+        assert_eq!(warned(&c), ["qwen3.5-9b-q4_k_m", MINISTRAL]);
         c.machine_memory = Some(24 * GB);
         assert!(warned(&c).is_empty());
         c.machine_memory = None;
@@ -1836,10 +2226,76 @@ mod tests {
         let settings = Settings {
             models: ModelSettings {
                 active_chat: Some(EMBEDDING_MODEL_ID.into()),
+                active_speech: Some(DEFAULT_CHAT_MODEL_ID.into()),
             },
             ..Settings::default()
         };
         assert_eq!(active_chat_model(&settings).id, DEFAULT_CHAT_MODEL_ID);
+        assert_eq!(active_speech_model(&settings).id, DEFAULT_SPEECH_MODEL_ID);
+    }
+
+    /// Stand-in files for a speech model: present, never loaded.
+    fn put_speech_files(c: &Container, id: &str) {
+        let models = c.get_app_info().unwrap().storage.models_dir;
+        for f in catalog_model(id).unwrap().files() {
+            let path = models.join(f.file);
+            std::fs::create_dir_all(path.parent().unwrap()).unwrap();
+            std::fs::write(path, b"stand-in").unwrap();
+        }
+    }
+
+    #[test]
+    fn the_speech_model_can_be_switched_and_the_choice_persists() {
+        let tmp = tempfile::tempdir().unwrap();
+        let start = || {
+            Container::init(HostContext {
+                speech: SpeechChoice::Default,
+                ..host(tmp.path())
+            })
+            .unwrap()
+        };
+        let v3 = "parakeet-tdt-0.6b-v3-int8";
+        let c = start();
+        assert_eq!(c.active_speech().id, DEFAULT_SPEECH_MODEL_ID);
+        assert!(matches!(
+            c.set_active_speech_model(v3),
+            Err(AppError::ModelUnavailable(_))
+        ));
+        assert!(matches!(
+            c.set_active_speech_model(DEFAULT_CHAT_MODEL_ID),
+            Err(AppError::NotFound)
+        ));
+
+        put_speech_files(&c, DEFAULT_SPEECH_MODEL_ID);
+        put_speech_files(&c, v3);
+        // The chosen model is here: another download does not replace it.
+        c.adopt_speech_model(catalog_model(v3).unwrap()).unwrap();
+        assert_eq!(c.active_speech().id, DEFAULT_SPEECH_MODEL_ID);
+
+        c.set_active_speech_model(v3).unwrap();
+        assert_eq!(c.dictation_status(), DictationStatus::NotLoaded);
+        assert!(c.delete_model(v3).is_err(), "in use");
+        c.delete_model(DEFAULT_SPEECH_MODEL_ID).unwrap();
+        assert_eq!(c.dictation_status(), DictationStatus::NotLoaded);
+        assert_eq!(active_chat_id(&c), DEFAULT_CHAT_MODEL_ID, "answers are untouched");
+        drop(c);
+        assert_eq!(start().active_speech().id, v3, "kept across restarts");
+    }
+
+    #[test]
+    fn downloading_only_the_french_model_is_enough_to_dictate() {
+        let tmp = tempfile::tempdir().unwrap();
+        let c = Container::init(HostContext {
+            speech: SpeechChoice::Default,
+            ..host(tmp.path())
+        })
+        .unwrap();
+        assert_eq!(c.dictation_status(), DictationStatus::NotInstalled);
+        let v3 = catalog_model("parakeet-tdt-0.6b-v3-int8").unwrap();
+        put_speech_files(&c, v3.id);
+        c.adopt_speech_model(v3).unwrap();
+        assert_eq!(c.active_speech().id, v3.id);
+        assert_eq!(c.dictation_status(), DictationStatus::NotLoaded);
     }
 
     #[test]
@@ -1860,6 +2316,75 @@ mod tests {
     }
 
     #[test]
+    fn the_map_keeps_answers_and_examples_until_the_owner_removes_them() {
+        use pai_application::ports::TraitExample;
+        use pai_domain::DomainError;
+        use pai_domain::questionnaire::Factor;
+
+        let tmp = tempfile::tempdir().unwrap();
+        let example = |entry: &JournalEntryView, quote: &str| TraitExample {
+            entry_id: entry.id,
+            factor: Factor::Extraversion,
+            high: false,
+            quote: quote.into(),
+        };
+        let mut answers = [3u8; 50];
+        answers[0] = 5; // "Am the life of the party."
+        let (kept, edited, forgotten) = {
+            let c = Container::init(host(tmp.path())).unwrap();
+            let map = c.map().unwrap();
+            assert_eq!(map.view().unwrap().sheet, None);
+            assert!(matches!(
+                map.save_answers(&answers[..49]),
+                Err(AppError::InvalidInput(DomainError::InvalidAnswers(_)))
+            ));
+            map.save_answers(&[3; 50]).unwrap();
+            map.save_answers(&answers).unwrap();
+            let kept = c.capture_journal_entry("Stayed home. Read all evening.").unwrap();
+            let edited = c.capture_journal_entry("Left the party early.").unwrap();
+            let forgotten = c.capture_journal_entry("Said no to dinner.").unwrap();
+            for (e, q) in [
+                (&kept, "Stayed home."),
+                (&kept, "Read all evening."),
+                (&edited, "Left the party early."),
+                (&forgotten, "Said no to dinner."),
+            ] {
+                map.add_example(&example(e, q)).unwrap();
+            }
+            assert!(matches!(
+                map.add_example(&example(&kept, "I hate parties.")),
+                Err(AppError::InvalidInput(DomainError::InvalidExample(_)))
+            ));
+            (kept, edited, forgotten)
+        };
+
+        let c = Container::init(host(tmp.path())).unwrap();
+        let map = c.map().unwrap();
+        let view = map.view().unwrap();
+        let sheet = view.sheet.unwrap();
+        assert_eq!(
+            sheet.answers.as_slice(),
+            answers,
+            "the last sheet replaced the first"
+        );
+        assert_eq!(sheet.answers.percent(Factor::Extraversion), 55);
+        assert_eq!(view.examples.len(), 4);
+        assert_eq!(view.examples[0].local_date, kept.local_date);
+
+        c.edit_journal_entry(edited.id, "Left the party at midnight.")
+            .unwrap();
+        c.forget_journal_entry(forgotten.id).unwrap();
+        map.remove_example(&example(&kept, "Read all evening.")).unwrap();
+        let left = map.view().unwrap().examples;
+        assert_eq!(left.len(), 1);
+        assert_eq!(left[0].example, example(&kept, "Stayed home."));
+
+        map.delete_answers().unwrap();
+        let view = map.view().unwrap();
+        assert!(view.sheet.is_none() && view.examples.is_empty());
+    }
+
+    #[test]
     fn chosen_folder_that_exists_is_used() {
         let tmp = tempfile::tempdir().unwrap();
         let chosen = tmp.path().join("external-library");
@@ -1876,6 +2401,222 @@ mod tests {
         let c = Container::init(h).unwrap();
         assert_eq!(c.get_app_info().unwrap().storage.data_dir, chosen);
         assert!(chosen.join("library.db").is_file());
+    }
+
+    // ---------- storage move (ADR 0020) ----------
+
+    /// A fake installed model (bytes don't matter: only copied, never loaded).
+    fn fake_model(models: &Path) -> PathBuf {
+        let file = models.join(catalog_model(EMBEDDING_MODEL_ID).unwrap().file);
+        std::fs::create_dir_all(file.parent().unwrap()).unwrap();
+        std::fs::write(&file, vec![7u8; 300_000]).unwrap();
+        std::fs::write(models.join(install::MANIFEST), b"{\"files\":{}}").unwrap();
+        file
+    }
+
+    fn saved_settings(root: &Path) -> Settings {
+        Settings::load_or_default(&root.join("config"), DEV_SETTINGS).unwrap()
+    }
+
+    #[test]
+    fn moving_to_a_drive_copies_verifies_and_deletes_the_old_copy_after_restart() {
+        let tmp = tempfile::tempdir().unwrap();
+        let drive = tmp.path().join("Drive");
+        std::fs::create_dir(&drive).unwrap();
+        let old_db = tmp.path().join("app-data/library-dev/library.db");
+        let old_model = fake_model(&tmp.path().join("app-data/models"));
+
+        let c = Container::init(host(tmp.path())).unwrap();
+        let saved = c.capture_journal_entry("written before the move").unwrap();
+        let plan = c
+            .plan_storage(&Location::Folder(drive.clone()), &Location::Folder(drive.clone()))
+            .unwrap();
+        let new_data = drive.join(APP_FOLDER).join("library-dev");
+        let new_models = drive.join(APP_FOLDER).join("models");
+        assert_eq!(plan.data.target, new_data);
+        assert_eq!(plan.data.action, MoveAction::Copy);
+        assert_eq!(plan.models.target, new_models);
+        assert!(plan.models.bytes >= 300_000);
+        assert!(!new_data.exists(), "planning changes nothing");
+
+        let mut reports = Vec::new();
+        c.move_storage(
+            &Location::Folder(drive.clone()),
+            &Location::Folder(drive.clone()),
+            false,
+            &mut |p| reports.push(p),
+        )
+        .unwrap();
+        let last = reports.last().unwrap();
+        assert_eq!(last.done, last.total);
+        assert!(new_data.join("library.db").is_file());
+        assert!(
+            old_db.is_file() && old_model.is_file(),
+            "sources kept until the restart"
+        );
+        assert!(matches!(
+            c.capture_journal_entry("written during the move"),
+            Err(AppError::StorageUnavailable(m)) if m.contains("being moved")
+        ));
+        let settings = saved_settings(tmp.path());
+        assert_eq!(settings.data_dir.as_deref(), Some(new_data.as_path()));
+        assert_eq!(settings.models_dir.as_deref(), Some(new_models.as_path()));
+        assert!(!settings.pending_cleanup.is_empty());
+        drop(c);
+
+        let c = Container::init(host(tmp.path())).unwrap();
+        assert_eq!(c.library_status(), LibraryStatus::Ready);
+        assert_eq!(c.get_app_info().unwrap().storage.data_dir, new_data);
+        assert_eq!(c.get_journal_entry(saved.id).unwrap().text, saved.text);
+        assert!(!old_db.exists(), "old library deleted once the new one opened");
+        assert!(!old_model.exists());
+        assert!(
+            new_models
+                .join(catalog_model(EMBEDDING_MODEL_ID).unwrap().file)
+                .is_file()
+        );
+        assert!(saved_settings(tmp.path()).pending_cleanup.is_empty());
+    }
+
+    #[test]
+    fn keeping_the_old_copy_leaves_it_in_place() {
+        let tmp = tempfile::tempdir().unwrap();
+        let drive = tmp.path().join("Drive");
+        std::fs::create_dir(&drive).unwrap();
+        let c = Container::init(host(tmp.path())).unwrap();
+        c.move_storage(
+            &Location::Folder(drive.clone()),
+            &Location::Default,
+            true,
+            &mut |_| {},
+        )
+        .unwrap();
+        drop(c);
+        let c = Container::init(host(tmp.path())).unwrap();
+        assert_eq!(c.library_status(), LibraryStatus::Ready);
+        assert!(tmp.path().join("app-data/library-dev/library.db").is_file());
+        assert_eq!(
+            saved_settings(tmp.path()).models_dir,
+            None,
+            "models stayed in the default folder"
+        );
+    }
+
+    #[test]
+    fn a_folder_that_already_holds_a_library_is_switched_to_without_copying() {
+        let tmp = tempfile::tempdir().unwrap();
+        let c = Container::init(host(tmp.path())).unwrap();
+        let drive = tmp.path().join("Drive");
+        std::fs::create_dir(&drive).unwrap();
+        c.move_storage(
+            &Location::Folder(drive.clone()),
+            &Location::Default,
+            true,
+            &mut |_| {},
+        )
+        .unwrap();
+        drop(c);
+        // Back to the default folder, which still holds the kept library.
+        let c = Container::init(host(tmp.path())).unwrap();
+        let plan = c.plan_storage(&Location::Default, &Location::Default).unwrap();
+        assert_eq!(plan.data.action, MoveAction::UseExisting);
+        assert_eq!(plan.data.bytes, 0);
+    }
+
+    #[test]
+    fn a_folder_holding_a_library_with_another_key_is_refused() {
+        let tmp = tempfile::tempdir().unwrap();
+        let drive = tmp.path().join("Drive");
+        std::fs::create_dir(&drive).unwrap();
+        let c = Container::init(host(tmp.path())).unwrap();
+        let target = c
+            .plan_storage(&Location::Folder(drive.clone()), &Location::Default)
+            .unwrap()
+            .data
+            .target;
+        std::fs::create_dir_all(&target).unwrap();
+        drop(
+            Library::open(
+                &target.join("library.db"),
+                &pai_application::ports::LibraryKey::from_bytes([99; 32]),
+                pai_adapters_storage::OpenMode::CreateIfMissing,
+            )
+            .unwrap(),
+        );
+        let before = saved_settings(tmp.path());
+        let err = c
+            .move_storage(&Location::Folder(drive), &Location::Default, false, &mut |_| {})
+            .unwrap_err();
+        assert!(matches!(err, AppError::StorageUnavailable(m) if m.contains("does not open")));
+        assert_eq!(saved_settings(tmp.path()), before);
+        c.capture_journal_entry("still writable").unwrap();
+    }
+
+    #[test]
+    fn moving_to_an_unplugged_drive_is_refused_and_changes_nothing() {
+        let tmp = tempfile::tempdir().unwrap();
+        let unplugged = tmp.path().join("Volumes/Unplugged");
+        let c = Container::init(host(tmp.path())).unwrap();
+        let before = saved_settings(tmp.path());
+        let err = c
+            .move_storage(
+                &Location::Folder(unplugged.clone()),
+                &Location::Default,
+                false,
+                &mut |_| {},
+            )
+            .unwrap_err();
+        assert!(matches!(err, AppError::StorageUnavailable(m) if m.contains("not reachable")));
+        assert!(!unplugged.exists(), "a missing drive is never created");
+        assert_eq!(saved_settings(tmp.path()), before);
+        c.capture_journal_entry("still writable").unwrap();
+    }
+
+    #[test]
+    fn a_drive_unplugged_after_a_move_shows_unavailable_and_keeps_the_old_copy() {
+        let tmp = tempfile::tempdir().unwrap();
+        let drive = tmp.path().join("Drive");
+        std::fs::create_dir(&drive).unwrap();
+        let c = Container::init(host(tmp.path())).unwrap();
+        c.move_storage(
+            &Location::Folder(drive.clone()),
+            &Location::Default,
+            false,
+            &mut |_| {},
+        )
+        .unwrap();
+        drop(c);
+        // Unplug before the first start from the new folder.
+        let away = tmp.path().join("Drive-unplugged");
+        std::fs::rename(&drive, &away).unwrap();
+
+        let c = Container::init(host(tmp.path())).unwrap();
+        assert!(matches!(c.library_status(), LibraryStatus::Unavailable(m) if m.contains("not reachable")));
+        assert!(!drive.exists(), "no new empty library on a missing drive");
+        assert!(
+            tmp.path().join("app-data/library-dev/library.db").is_file(),
+            "the old copy is not deleted while the new one can't open"
+        );
+        assert!(!saved_settings(tmp.path()).pending_cleanup.is_empty());
+    }
+
+    #[test]
+    fn an_empty_chosen_folder_never_gets_a_new_library_once_one_exists() {
+        let tmp = tempfile::tempdir().unwrap();
+        drop(Container::init(host(tmp.path())).unwrap()); // creates the key
+        // A drive mounted at the same path, but without the library on it.
+        let mount = tmp.path().join("Drive/Keeper of Light AI/library-dev");
+        std::fs::create_dir_all(&mount).unwrap();
+        Settings {
+            data_dir: Some(mount.clone()),
+            ..Settings::default()
+        }
+        .save(&tmp.path().join("config"), DEV_SETTINGS)
+        .unwrap();
+
+        let c = Container::init(host(tmp.path())).unwrap();
+        assert!(matches!(c.library_status(), LibraryStatus::Unavailable(m) if m.contains("no library")));
+        assert!(!mount.join("library.db").exists());
     }
 
     #[test]
@@ -2025,6 +2766,86 @@ mod tests {
         assert!(!r.used_meaning);
         assert_eq!(r.examples.len(), 2, "the third-party sample is never an example");
         assert!(r.examples[0].sample.title.contains("Noël"));
+    }
+
+    #[test]
+    fn demo_people_are_added_read_only_survive_a_restart_and_are_removed() {
+        use pai_domain::style::SampleOrigin;
+        let tmp = tempfile::tempdir().unwrap();
+        let mine = {
+            let c = Container::init(host(tmp.path())).unwrap();
+            let mine = c
+                .import_writing_samples(
+                    WritingProfileId::DEFAULT,
+                    &[SampleUpload {
+                        origin: SampleOrigin::Pasted,
+                        title: None,
+                        text: "Salut, on se voit demain ?".into(),
+                        written_at: None,
+                    }],
+                    Authorship::User,
+                    Some(StyleLabel::TextMessages),
+                )
+                .unwrap()
+                .imported[0]
+                .id;
+            assert!(c.demo_people().unwrap().iter().all(|p| p.profile.is_none()));
+            let report = c.add_demo_profiles().unwrap();
+            assert_eq!(report.profiles_added as usize, demo::people().len());
+            assert!(report.samples_added > 0);
+            mine
+        };
+
+        // After a restart: the people are there, usable and read-only.
+        let c = Container::init(host(tmp.path())).unwrap();
+        let people = c.demo_people().unwrap();
+        let franklin = people.iter().find(|p| p.key == "franklin").unwrap();
+        let id = franklin.profile.expect("franklin was added");
+        let counts = c.writing_sample_counts(Some(id)).unwrap();
+        assert_eq!(counts.total, franklin.sample_count);
+        assert_eq!(
+            counts.style_eligible, franklin.sample_count,
+            "demo samples teach their person's style"
+        );
+        let upload = SampleUpload {
+            origin: SampleOrigin::Pasted,
+            title: None,
+            text: "Not Franklin".into(),
+            written_at: None,
+        };
+        assert!(matches!(
+            c.import_writing_samples(id, &[upload], Authorship::User, None),
+            Err(AppError::InvalidInput(pai_domain::DomainError::DemoReadOnly))
+        ));
+        let sample = c
+            .list_writing_samples(
+                &SampleFilter {
+                    profile: Some(id),
+                    ..SampleFilter::default()
+                },
+                1,
+            )
+            .unwrap()[0]
+            .id;
+        assert!(matches!(
+            c.delete_writing_sample(sample),
+            Err(AppError::InvalidInput(pai_domain::DomainError::DemoReadOnly))
+        ));
+        assert!(c.list_journal_days(10).unwrap().is_empty());
+
+        // Adding again changes nothing.
+        let again = c.add_demo_profiles().unwrap();
+        assert_eq!((again.profiles_added, again.samples_added), (0, 0));
+
+        // Remove erases the demo people and keeps the owner's sample.
+        assert_eq!(c.remove_demo_profiles().unwrap() as usize, people.len());
+        assert!(c.demo_people().unwrap().iter().all(|p| p.profile.is_none()));
+        assert!(matches!(c.get_writing_sample(sample), Err(AppError::NotFound)));
+        assert_eq!(c.writing_profiles().unwrap().len(), 1);
+        assert_eq!(
+            c.get_writing_sample(mine).unwrap().text,
+            "Salut, on se voit demain ?"
+        );
     }
 
     #[test]
@@ -2458,7 +3279,7 @@ mod tests {
             })
             .expect("proposes something about running");
         let claim = c
-            .approve_memory_candidate(running.id, None, Relation::New)
+            .approve_memory_candidate(running.id, None, Relation::New, None)
             .unwrap();
         let rejected = candidates.iter().find(|cand| cand.id != running.id).unwrap();
         c.reject_memory_candidate(rejected.id).unwrap();

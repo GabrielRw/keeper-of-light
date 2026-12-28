@@ -7,7 +7,7 @@ import type { InvokeOptions } from "@tauri-apps/api/core";
 
 /** Commands */
 export const commands = {
-	appInfo: (options?: InvokeOptions) => __TAURI_INVOKE<AppInfoDto>("app_info", undefined, options),
+	appInfo: (options?: InvokeOptions) => __TAURI_INVOKE<AppInfoDto_Serialize>("app_info", undefined, options),
 	/**  Save a typed journal entry. It is stored, encrypted, before this returns. */
 	captureJournalEntry: (text: string, options?: InvokeOptions) => __TAURI_INVOKE<JournalEntryDto_Serialize>("capture_journal_entry", { text }, options),
 	/**  Entries of one day (`YYYY-MM-DD`), or of today when `date` is null. */
@@ -100,6 +100,8 @@ export const commands = {
 	cancelModelInstall: (options?: InvokeOptions) => __TAURI_INVOKE<void>("cancel_model_install", undefined, options),
 	/**  Answer with another downloaded chat model, from the next request on. */
 	setActiveChatModel: (id: string, options?: InvokeOptions) => __TAURI_INVOKE<null>("set_active_chat_model", { id }, options),
+	/**  Dictate with another downloaded speech model, from the next recording on. */
+	setActiveSpeechModel: (id: string, options?: InvokeOptions) => __TAURI_INVOKE<null>("set_active_speech_model", { id }, options),
 	/**  Delete a downloaded model that is not in use. */
 	deleteModel: (id: string, options?: InvokeOptions) => __TAURI_INVOKE<null>("delete_model", { id }, options),
 	/**  Delete a paused or interrupted download. */
@@ -119,13 +121,34 @@ export const commands = {
 	/**  Read pending entries for memories now (in the background). */
 	consolidateNow: (options?: InvokeOptions) => __TAURI_INVOKE<null>("consolidate_now", undefined, options),
 	listMemoryCandidates: (limit: number, options?: InvokeOptions) => __TAURI_INVOKE<CandidateDto_Serialize[]>("list_memory_candidates", { limit }, options),
-	/**  Approve a proposal, optionally reworded. Returns the memory's id. */
-	approveMemoryCandidate: (id: string, editedStatement: string | null, relation: RelationDto, options?: InvokeOptions) => __TAURI_INVOKE<string>("approve_memory_candidate", { id, editedStatement, relation }, options),
+	/**
+	 *  Approve a proposal, optionally reworded, with how often the owner says it
+	 *  is true. Returns the memory's id.
+	 */
+	approveMemoryCandidate: (id: string, editedStatement: string | null, relation: RelationDto, scope: ScopeDto | null, options?: InvokeOptions) => __TAURI_INVOKE<string>("approve_memory_candidate", { id, editedStatement, relation, scope }, options),
 	/**  Reject a proposal: it is not proposed again. */
 	rejectMemoryCandidate: (id: string, options?: InvokeOptions) => __TAURI_INVOKE<null>("reject_memory_candidate", { id }, options),
 	listMemories: (includeSuperseded: boolean, limit: number, options?: InvokeOptions) => __TAURI_INVOKE<MemoryDto_Serialize[]>("list_memories", { includeSuperseded, limit }, options),
+	/**  What the owner did next to how it felt, and what they said matters. */
+	memoryPatterns: (options?: InvokeOptions) => __TAURI_INVOKE<MemoryPatternsDto>("memory_patterns", undefined, options),
+	/**  What questions took for granted about the owner, newest first. */
+	premiseAssumptions: (options?: InvokeOptions) => __TAURI_INVOKE<AssumptionDto[]>("premise_assumptions", undefined, options),
+	/**  The 50 statements of the questionnaire, in order. */
+	questionnaireItems: (options?: InvokeOptions) => __TAURI_INVOKE<QuestionnaireItemDto[]>("questionnaire_items", undefined, options),
+	/**  The owner's questionnaire answers and the passages they chose. */
+	personalityMap: (options?: InvokeOptions) => __TAURI_INVOKE<PersonalityMapDto_Serialize>("personality_map", undefined, options),
+	/**  Keep the owner's 50 answers, replacing any before. */
+	saveQuestionnaire: (answers: number[], options?: InvokeOptions) => __TAURI_INVOKE<null>("save_questionnaire", { answers }, options),
+	/**  Permanently erase the owner's answers and the passages they chose. */
+	deleteQuestionnaire: (options?: InvokeOptions) => __TAURI_INVOKE<null>("delete_questionnaire", undefined, options),
+	/**  Show a passage beside a trait. It must be exact text of the entry. */
+	addTraitExample: (example: TraitExampleDto, options?: InvokeOptions) => __TAURI_INVOKE<null>("add_trait_example", { example }, options),
+	/**  Take a passage off the Map. The entry stays. */
+	removeTraitExample: (example: TraitExampleDto, options?: InvokeOptions) => __TAURI_INVOKE<null>("remove_trait_example", { example }, options),
 	/**  Permanently erase a memory (and answers that used it). */
 	forgetMemory: (id: string, options?: InvokeOptions) => __TAURI_INVOKE<null>("forget_memory", { id }, options),
+	/**  Keep a memory marked for review, with its wording as is or rewritten. */
+	confirmMemory: (id: string, statement: string | null, options?: InvokeOptions) => __TAURI_INVOKE<MemoryDto_Serialize>("confirm_memory", { id, statement }, options),
 	/**
 	 *  The text of one `.txt`, `.md` or `.pdf` file the owner dropped or picked,
 	 *  for the preview before import (ADR 0009). The UI reads the file and sends
@@ -178,6 +201,17 @@ export const commands = {
 	/**  Record the blind judgment. Draft texts are erased afterwards. */
 	judgeStyleTrial: (id: string, judgment: JudgmentDto_Deserialize, options?: InvokeOptions) => __TAURI_INVOKE<null>("judge_style_trial", { id, judgment }, options),
 	styleTestResults: (options?: InvokeOptions) => __TAURI_INVOKE<ContextResultsDto_Serialize[]>("style_test_results", undefined, options),
+	/**  Ask macOS for a folder. `None` when the owner cancels. */
+	pickFolder: (title: string, options?: InvokeOptions) => __TAURI_INVOKE<string | null>("pick_folder", { title }, options),
+	/**  What choosing these locations would do. Changes nothing. */
+	planStorage: (data: LocationDto, models: LocationDto, options?: InvokeOptions) => __TAURI_INVOKE<StoragePlanDto>("plan_storage", { data, models }, options),
+	/**
+	 *  Copy, verify and switch. The UI restarts the app afterwards
+	 *  ([`restart_app`]); until then the library reports itself unavailable.
+	 */
+	moveStorage: (data: LocationDto, models: LocationDto, keepOld: boolean, onProgress: Channel<MoveProgressDto>, options?: InvokeOptions) => __TAURI_INVOKE<null>("move_storage", { data, models, keepOld, onProgress }, options),
+	/**  Restart the app (after a storage move). The exit hook shuts the container down. */
+	restartApp: (options?: InvokeOptions) => __TAURI_INVOKE<void>("restart_app", undefined, options),
 	/**  Look in the updates folder for a newer version. Reads files only. */
 	checkUpdate: (options?: InvokeOptions) => __TAURI_INVOKE<UpdateCheckDto_Serialize>("check_update", undefined, options),
 	/**
@@ -185,6 +219,18 @@ export const commands = {
 	 *  then restart into it.
 	 */
 	installUpdate: (options?: InvokeOptions) => __TAURI_INVOKE<null>("install_update", undefined, options),
+	/**  Read and verify a `.kolplugin` file the owner picked. Installs nothing. */
+	previewPlugin: (contentBase64: string, options?: InvokeOptions) => __TAURI_INVOKE<PluginPreviewDto_Serialize>("preview_plugin", { contentBase64 }, options),
+	/**  Install the reviewed package, granting the permissions it showed. */
+	installPlugin: (contentBase64: string, sha256: string, options?: InvokeOptions) => __TAURI_INVOKE<PluginManifestDto_Serialize>("install_plugin", { contentBase64, sha256 }, options),
+	removePlugin: (id: string, options?: InvokeOptions) => __TAURI_INVOKE<null>("remove_plugin", { id }, options),
+	installedPlugins: (options?: InvokeOptions) => __TAURI_INVOKE<PluginManifestDto_Serialize[]>("installed_plugins", undefined, options),
+	/**
+	 *  A host API call from plugin `id`'s page, relayed by the page bridge. The
+	 *  plugin id comes from the frame the app opened, never from the message.
+	 *  `call` and the answer are JSON (`{"ok": …}` or `{"error": …, "code": …}`).
+	 */
+	pluginCall: (id: string, call: string, options?: InvokeOptions) => __TAURI_INVOKE<string>("plugin_call", { id, call }, options),
 };
 
 /* Types */
@@ -203,6 +249,8 @@ export type AgentMessageDto_Deserialize = {
 	evidence: EvidenceDto_Deserialize[],
 	/**  Memories still kept (forgotten ones are gone, with answers that used them). */
 	memories: MemoryRefDto_Deserialize[],
+	/**  Reference notes still kept (ADR 0022). */
+	notes: NoteRefDto[],
 	generation?: GenerationDto | null,
 };
 
@@ -219,6 +267,8 @@ export type AgentMessageDto_Serialize = {
 	evidence: EvidenceDto_Serialize[],
 	/**  Memories still kept (forgotten ones are gone, with answers that used them). */
 	memories: MemoryRefDto_Serialize[],
+	/**  Reference notes still kept (ADR 0022). */
+	notes: NoteRefDto[],
 	generation: GenerationDto | null,
 };
 
@@ -232,14 +282,18 @@ export type AgentStreamEvent_Deserialize = { type: "started"; conversationId: st
 /**  Entries given to the model, numbered as in the answer. */
 evidence: StartedEvidenceDto[]; 
 /**  Confirmed memories given to the model, cited as `[Mn]`. */
-memories: MemoryRefDto_Deserialize[] } | { type: "text"; text: string };
+memories: MemoryRefDto_Deserialize[]; 
+/**  Reference notes given to the model, cited as `[Nn]`. */
+notes: NoteRefDto[] } | { type: "text"; text: string };
 
 /**  Streamed to the UI while an answer is produced. */
 export type AgentStreamEvent_Serialize = { type: "started"; conversationId: string; questionId: string; 
 /**  Entries given to the model, numbered as in the answer. */
 evidence: StartedEvidenceDto[]; 
 /**  Confirmed memories given to the model, cited as `[Mn]`. */
-memories: MemoryRefDto_Serialize[] } | { type: "text"; text: string };
+memories: MemoryRefDto_Serialize[]; 
+/**  Reference notes given to the model, cited as `[Nn]`. */
+notes: NoteRefDto[] } | { type: "text"; text: string };
 
 /**  Answer in a writing profile's style for one context. */
 export type AgentVoiceDto = {
@@ -247,8 +301,20 @@ export type AgentVoiceDto = {
 	label: StyleLabelDto,
 };
 
+/**  What the owner answered. Built from the questionnaire only. */
+export type AnswerSheetDto = {
+	/**  50 answers from 1 to 5, in the items' order. */
+	answers: number[],
+	/**  Day it was answered (`YYYY-MM-DD`). */
+	answeredOn: string,
+	scores: TraitScoreDto[],
+};
+
 /**  Basic information about the running app, shown in Settings → About. */
-export type AppInfoDto = {
+export type AppInfoDto = AppInfoDto_Serialize | AppInfoDto_Deserialize;
+
+/**  Basic information about the running app, shown in Settings → About. */
+export type AppInfoDto_Deserialize = {
 	name: string,
 	version: string,
 	host: string,
@@ -264,6 +330,37 @@ export type AppInfoDto = {
 	library: LibraryStatusDto,
 	/**  Development build: dev library and a key file instead of the Keychain. */
 	devMode: boolean,
+	/**  The models folder exists (a chosen one may be on an unplugged drive). */
+	modelsReachable: boolean,
+	/**  The library folder the owner chose; `None` for the app data folder. */
+	chosenDataDir?: string | null,
+	/**  The models folder the owner chose; `None` for the app data folder. */
+	chosenModelsDir?: string | null,
+};
+
+/**  Basic information about the running app, shown in Settings → About. */
+export type AppInfoDto_Serialize = {
+	name: string,
+	version: string,
+	host: string,
+	hostVersion: string,
+	os: string,
+	arch: string,
+	domainModelVersion: string,
+	/**  Encrypted personal library folder. */
+	dataDir: string,
+	/**  Model weights folder (kept separate from user data). */
+	modelsDir: string,
+	/**  Whether the library is open; if not, why (safe to display). */
+	library: LibraryStatusDto,
+	/**  Development build: dev library and a key file instead of the Keychain. */
+	devMode: boolean,
+	/**  The models folder exists (a chosen one may be on an unplugged drive). */
+	modelsReachable: boolean,
+	/**  The library folder the owner chose; `None` for the app data folder. */
+	chosenDataDir: string | null,
+	/**  The models folder the owner chose; `None` for the app data folder. */
+	chosenModelsDir: string | null,
 };
 
 export type ArmResultDto = ArmResultDto_Serialize | ArmResultDto_Deserialize;
@@ -316,6 +413,24 @@ export type ArmResultDto_Serialize = {
 	meanDriftRewrites: number | null,
 	/**  Share of sentences closer to an example than to the brief, in meaning. */
 	meanBorrowed: number | null,
+};
+
+/**
+ *  What a question took for granted about the owner, and which entries given
+ *  with its answer show it or go against it. Read by the assistant, which can
+ *  be wrong; never used in answers. The check's verdict is stored but not
+ *  sent: with only the entries search found it confirms too often
+ *  (evals/premise-check-v1/RESULTS.md).
+ */
+export type AssumptionDto = {
+	answerId: string,
+	conversationId: string,
+	question: string,
+	/**  Day the question was asked (`YYYY-MM-DD`). */
+	askedOn: string,
+	claim: string,
+	supporting: CheckedEntryDto[],
+	opposing: CheckedEntryDto[],
 };
 
 export type AuthorshipDto = "user" | "third_party" | "ai_generated" | "unknown";
@@ -460,6 +575,13 @@ export type CandidateDto_Serialize = {
 
 export type ChatStatusDto = { state: "not_loaded" } | { state: "ready"; modelId: string } | { state: "unavailable"; message: string };
 
+/**  An entry a premise check named, with its opening words. */
+export type CheckedEntryDto = {
+	entryId: string,
+	localDate: string,
+	excerpt: string,
+};
+
 export type ConsolidationProgressDto = {
 	entriesProcessed: number,
 	candidatesProposed: number,
@@ -529,6 +651,19 @@ export type ConversationDto = {
 export type DaySummaryDto = {
 	date: string,
 	entryCount: number,
+};
+
+/**  Something the owner said matters to them, in their words. */
+export type DeclaredDto = {
+	id: string,
+	kind: MemoryKindDto,
+	statement: string,
+	evidence: DeclaredQuoteDto[],
+};
+
+export type DeclaredQuoteDto = {
+	localDate: string,
+	quote: string,
 };
 
 /**  A bundled demo person (ADR 0012). */
@@ -622,6 +757,8 @@ export type ExportSummaryDto = {
 	entries: number,
 	conversations: number,
 };
+
+export type FactorDto = "extraversion" | "agreeableness" | "conscientiousness" | "stability" | "intellect";
 
 export type FollowUpDto = FollowUpDto_Serialize | FollowUpDto_Deserialize;
 
@@ -761,6 +898,23 @@ export type LibraryStatusDto = { state: "ready" } | { state: "unavailable"; mess
 /**  Intact but its key is missing or wrong: the recovery code unlocks it. */
 { state: "locked"; message: string };
 
+/**  The same activity, with how it felt, across entries. */
+export type LivedPatternDto = {
+	/**  The approved wording of the activity. */
+	activity: string,
+	days: number,
+	first: string,
+	last: string,
+	moments: PatternMomentDto[],
+};
+
+/**  Where one kind of files should live. */
+export type LocationDto = 
+/**  The app data folder on this Mac. */
+{ kind: "default" } | 
+/**  A folder picked by the owner. The app makes its own sub-folder in it. */
+{ kind: "folder"; path: string };
+
 export type MachineMemoryDto = MachineMemoryDto_Serialize | MachineMemoryDto_Deserialize;
 
 export type MachineMemoryDto_Deserialize = {
@@ -785,6 +939,10 @@ export type MemoryDto_Deserialize = {
 	evidence: MemoryEvidenceDto[],
 	/**  Set when a newer memory replaced this one. */
 	supersededBy?: string | null,
+	/**  An entry it rested on was edited or deleted; kept out of answers until checked. */
+	needsReview: boolean,
+	/**  How often the owner said it is true; null if approved before this was asked. */
+	scope?: ScopeDto | null,
 };
 
 export type MemoryDto_Serialize = {
@@ -797,6 +955,10 @@ export type MemoryDto_Serialize = {
 	evidence: MemoryEvidenceDto[],
 	/**  Set when a newer memory replaced this one. */
 	supersededBy: string | null,
+	/**  An entry it rested on was edited or deleted; kept out of answers until checked. */
+	needsReview: boolean,
+	/**  How often the owner said it is true; null if approved before this was asked. */
+	scope: ScopeDto | null,
 };
 
 /**  The verbatim passage a memory comes from. */
@@ -810,6 +972,12 @@ export type MemoryEvidenceDto = {
 export type MemoryKindDto = "fact" | "experience" | "event" | "preference" | "opinion" | "value" | "decision" | "reasoning" | "idea" | "story" | 
 /**  A reading between the lines: always shown as a hypothesis. */
 "interpretation";
+
+/**  The Patterns view: built by rules from approved memories, read-only. */
+export type MemoryPatternsDto = {
+	lived: LivedPatternDto[],
+	declared: DeclaredDto[],
+};
 
 export type MemoryRefDto = MemoryRefDto_Serialize | MemoryRefDto_Deserialize;
 
@@ -834,6 +1002,8 @@ export type ModelDto_Deserialize = {
 	name: string,
 	role: ModelRoleDto,
 	purpose: string,
+	/**  What a speech model understands ("English"); `None` for other roles. */
+	languages?: string | null,
 	licence: string,
 	sizeBytes: number,
 	memoryGb: number | null,
@@ -851,6 +1021,8 @@ export type ModelDto_Serialize = {
 	name: string,
 	role: ModelRoleDto,
 	purpose: string,
+	/**  What a speech model understands ("English"); `None` for other roles. */
+	languages: string | null,
 	licence: string,
 	sizeBytes: number,
 	memoryGb: number | null,
@@ -868,6 +1040,29 @@ export type ModelRoleDto = "embedding" | "chat" | "speech";
 export type ModelStateDto = "missing" | 
 /**  Present, checked against its pinned hash on first use. */
 "unverified" | "verified";
+
+export type MoveActionDto = "stay" | "copy" | 
+/**  The folder already holds a library: switch to it, copy nothing. */
+"use_existing";
+
+export type MoveProgressDto = {
+	doneBytes: number,
+	totalBytes: number,
+	/**  File name being copied (never content). */
+	file: string,
+};
+
+/**  A note from another app found for a question. */
+export type NoteRefDto = {
+	number: number,
+	/**  Whether the model was given it. Otherwise it is only listed. */
+	given: boolean,
+	cited: boolean,
+	title: string,
+	path: string,
+	/**  How the note starts. */
+	excerpt: string,
+};
 
 export type ObservationDto = ObservationDto_Serialize | ObservationDto_Deserialize;
 
@@ -895,10 +1090,104 @@ export type ObservationOverrideDto = { type: "hidden" } | { type: "corrected"; t
 /**  One measured or textual observation. The UI words it; numbers are raw. */
 export type ObservedDto = { type: "sentence_length"; meanWords: number | null } | { type: "paragraph_length"; meanSentences: number | null } | { type: "emoji"; per100Words: number | null } | { type: "exclamations"; share: number | null } | { type: "questions"; share: number | null } | { type: "register"; tu: number; vous: number } | { type: "opening"; text: string; samples: number } | { type: "closing"; text: string; samples: number } | { type: "phrase"; text: string; samples: number };
 
+/**  One entry where the owner did something and wrote how it felt. */
+export type PatternMomentDto = {
+	/**  Day the entry was written (`YYYY-MM-DD`). */
+	localDate: string,
+	activityQuote: string,
+	reportQuote: string,
+};
+
+export type PersonalityMapDto = PersonalityMapDto_Serialize | PersonalityMapDto_Deserialize;
+
+export type PersonalityMapDto_Deserialize = {
+	sheet?: AnswerSheetDto | null,
+	examples: ShownExampleDto[],
+};
+
+export type PersonalityMapDto_Serialize = {
+	sheet: AnswerSheetDto | null,
+	examples: ShownExampleDto[],
+};
+
+export type PlannedFolderDto = {
+	current: string,
+	target: string,
+	action: MoveActionDto,
+	bytes: number,
+	/**  On an external drive. */
+	external: boolean,
+};
+
+export type PluginManifestDto = PluginManifestDto_Serialize | PluginManifestDto_Deserialize;
+
+export type PluginManifestDto_Deserialize = {
+	id: string,
+	name: string,
+	version: string,
+	author: string,
+	description: string,
+	permissions: PluginPermissionDto[],
+	/**  Path of its page inside the package, if it has one. */
+	page?: string | null,
+	hasLogic: boolean,
+};
+
+export type PluginManifestDto_Serialize = {
+	id: string,
+	name: string,
+	version: string,
+	author: string,
+	description: string,
+	permissions: PluginPermissionDto[],
+	/**  Path of its page inside the package, if it has one. */
+	page: string | null,
+	hasLogic: boolean,
+};
+
+export type PluginPermissionDto = {
+	/**  As in the manifest, e.g. `journal.write`, `network:api.example.com`. */
+	code: string,
+	/**  One line for the install prompt. */
+	description: string,
+	/**  Reads data the owner wrote (shown with a warning). */
+	sensitive: boolean,
+};
+
+export type PluginPreviewDto = PluginPreviewDto_Serialize | PluginPreviewDto_Deserialize;
+
+export type PluginPreviewDto_Deserialize = {
+	manifest: PluginManifestDto_Deserialize,
+	installedVersion?: string | null,
+	/**  Codes of the permissions the installed version did not have. */
+	newPermissions: string[],
+	/**  Pass back to `install_plugin`, so only the reviewed file installs. */
+	sha256: string,
+};
+
+export type PluginPreviewDto_Serialize = {
+	manifest: PluginManifestDto_Serialize,
+	installedVersion: string | null,
+	/**  Codes of the permissions the installed version did not have. */
+	newPermissions: string[],
+	/**  Pass back to `install_plugin`, so only the reviewed file installs. */
+	sha256: string,
+};
+
 export type PrivacyScopeDto = "private_only" | "personal_agent" | "professional" | "public_content_approved";
 
 /**  The voice the app asks in (a per-Mac preference, sent with each request). */
 export type QuestionVoiceDto = "reflective" | "gentle" | "curious" | "decisions" | "people" | "energy";
+
+/**
+ *  One statement of the questionnaire. Agreeing with a `reversed` one points
+ *  to the low end of its trait.
+ */
+export type QuestionnaireItemDto = {
+	text: string,
+	factor: FactorDto,
+	reversed: boolean,
+};
 
 /**  How an approved proposal relates to the similar memory. */
 export type RelationDto = { type: "new" } | { type: "same_as"; memoryId: string } | { type: "updates"; memoryId: string };
@@ -937,6 +1226,16 @@ export type SampleUploadDto_Serialize = {
 	/**  The UTC offset at that time, in minutes. */
 	writtenAtOffsetMinutes: number | null,
 };
+
+/**
+ *  How often the owner says a memory is true, chosen when approving it
+ *  (ADR 0019 phase 2).
+ */
+export type ScopeDto = 
+/**  One occasion. */
+"particular" | "some" | "most" | 
+/**  Always, or who the owner is. */
+"all";
 
 export type SearchHitDto = SearchHitDto_Serialize | SearchHitDto_Deserialize;
 
@@ -986,6 +1285,12 @@ export type SearchStatusDto_Serialize = {
 
 export type SemanticStatusDto = { state: "loading" } | { state: "ready"; modelId: string } | { state: "unavailable"; message: string };
 
+export type ShownExampleDto = {
+	example: TraitExampleDto,
+	/**  Day the entry was written (`YYYY-MM-DD`). */
+	localDate: string,
+};
+
 export type ShownQuestionDto = {
 	text: string,
 	/**  When the question appeared, ms since the Unix epoch (UTC). */
@@ -1008,6 +1313,11 @@ export type StartedEvidenceDto = {
 	number: number,
 	entryId: string,
 	localDate: string,
+};
+
+export type StoragePlanDto = {
+	data: PlannedFolderDto,
+	models: PlannedFolderDto,
 };
 
 export type StyleExampleDto = StyleExampleDto_Serialize | StyleExampleDto_Deserialize;
@@ -1087,6 +1397,20 @@ export type TestCaseDto_Serialize = {
 	trials: number,
 	/**  A trial written but not judged yet. */
 	pendingTrial: string | null,
+};
+
+/**  A passage the owner chose to show beside one end of a trait. */
+export type TraitExampleDto = {
+	entryId: string,
+	factor: FactorDto,
+	high: boolean,
+	quote: string,
+};
+
+export type TraitScoreDto = {
+	factor: FactorDto,
+	/**  Percent of the maximum, not a comparison with other people. */
+	percent: number,
 };
 
 export type UpdateCheckDto = UpdateCheckDto_Serialize | UpdateCheckDto_Deserialize;

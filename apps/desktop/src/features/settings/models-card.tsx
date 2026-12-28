@@ -17,7 +17,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { commands, type DownloadProgressDto, type ModelDto } from "@/lib/ipc/bindings";
-import { agentKeys, journalKeys, toIpcError } from "@/lib/ipc/queries";
+import { agentKeys, dictationKeys, journalKeys, modelKeys, toIpcError } from "@/lib/ipc/queries";
 
 const gb = (bytes: number) => `${(bytes / 1e9).toFixed(bytes < 1e9 ? 2 : 1)} GB`;
 /** Memory as Apple sells it (binary GB): 24 GB, not 25.8 GB. */
@@ -31,8 +31,10 @@ export function ModelsCard() {
         <CardTitle>Models</CardTitle>
         <CardDescription>
           They run on this Mac. Downloading is the only time the app goes online, and only when you click
-          Download. Each file is checked against its published fingerprint before use. The 9B model gives
-          better answers but is about half as fast; choose which one answers.
+          Download. Each file is checked against its published fingerprint before use. Qwen3.5 4B answers by
+          default. Qwen3.5 9B answers better but is about half as fast; Ministral 3 8B is there if you prefer
+          a model by Mistral. Choose which one answers. For dictation, Parakeet v2 is for English and v3 also
+          understands French.
         </CardDescription>
       </CardHeader>
       <CardContent>
@@ -44,13 +46,13 @@ export function ModelsCard() {
 
 /**
  * Local models: what they do, their size and licence, explicit downloads
- * (pause, resume, discard), which chat model answers, deleting unused files,
+ * (pause, resume, discard), which chat model answers, which speech model dictates, deleting unused files,
  * and a warning when a model needs more than half of this Mac's memory.
  * `defaultsOnly` hides the optional alternatives (first-run welcome).
  */
 export function ModelsList({ defaultsOnly = false }: { defaultsOnly?: boolean }) {
   const qc = useQueryClient();
-  const models = useQuery({ queryKey: ["models"], queryFn: () => commands.listModels() });
+  const models = useQuery({ queryKey: modelKeys.list, queryFn: () => commands.listModels() });
   const memory = useQuery({ queryKey: ["machine-memory"], queryFn: () => commands.machineMemory() });
   const [downloading, setDownloading] = useState<{ id: string; done: number; total: number } | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
@@ -58,8 +60,9 @@ export function ModelsList({ defaultsOnly = false }: { defaultsOnly?: boolean })
   const pausing = useRef(false);
 
   const refresh = () => {
-    qc.invalidateQueries({ queryKey: ["models"] });
+    qc.invalidateQueries({ queryKey: modelKeys.list });
     qc.invalidateQueries({ queryKey: agentKeys.chatStatus });
+    qc.invalidateQueries({ queryKey: dictationKeys.status });
   };
 
   const run = async (m: ModelDto, action: () => Promise<unknown>, success: string) => {
@@ -76,7 +79,17 @@ export function ModelsList({ defaultsOnly = false }: { defaultsOnly?: boolean })
   };
 
   const choose = (m: ModelDto) =>
-    run(m, () => commands.setActiveChatModel(m.id), `${m.name} now answers. It loads on your next question.`);
+    m.role === "speech"
+      ? run(
+          m,
+          () => commands.setActiveSpeechModel(m.id),
+          `${m.name} now writes what you dictate. It loads on your next recording.`,
+        )
+      : run(
+          m,
+          () => commands.setActiveChatModel(m.id),
+          `${m.name} now answers. It loads on your next question.`,
+        );
 
   const remove = (m: ModelDto) => {
     setConfirmDelete(null);
@@ -99,9 +112,10 @@ export function ModelsList({ defaultsOnly = false }: { defaultsOnly?: boolean })
       else toast.error(`${m.name}: ${toIpcError(e).message}`);
     } finally {
       setDownloading(null);
-      qc.invalidateQueries({ queryKey: ["models"] });
+      qc.invalidateQueries({ queryKey: modelKeys.list });
       qc.invalidateQueries({ queryKey: journalKeys.searchStatus });
       qc.invalidateQueries({ queryKey: agentKeys.chatStatus });
+      qc.invalidateQueries({ queryKey: dictationKeys.status });
     }
   };
 
@@ -123,7 +137,7 @@ export function ModelsList({ defaultsOnly = false }: { defaultsOnly?: boolean })
           const live = downloading?.id === m.id ? downloading : null;
           const installed = m.state !== "missing";
           const paused = !live && m.state === "missing" && m.partialBytes != null;
-          const chatChoice = m.role === "chat" && installed && !m.active;
+          const canChoose = m.role !== "embedding" && installed && !m.active;
           return (
             <div key={m.id} className="flex flex-col gap-2" data-testid={`model-${m.id}`}>
               <div className="flex items-start justify-between gap-4">
@@ -138,8 +152,10 @@ export function ModelsList({ defaultsOnly = false }: { defaultsOnly?: boolean })
                     {m.state === "unverified" && (
                       <Badge variant="outline">Present · checked on first use</Badge>
                     )}
-                    {m.active && installed && m.role === "chat" && (
-                      <Badge data-testid={`model-${m.id}-in-use`}>Answers</Badge>
+                    {m.active && installed && m.role !== "embedding" && (
+                      <Badge data-testid={`model-${m.id}-in-use`}>
+                        {m.role === "speech" ? "Dictation" : "Answers"}
+                      </Badge>
                     )}
                   </div>
                   <span className="text-sm text-muted-foreground">{m.purpose}</span>
@@ -158,9 +174,9 @@ export function ModelsList({ defaultsOnly = false }: { defaultsOnly?: boolean })
                   )}
                 </div>
                 <div className="flex shrink-0 gap-2">
-                  {chatChoice && (
+                  {canChoose && (
                     <Button size="sm" variant="outline" onClick={() => choose(m)} disabled={!!busy}>
-                      Use for answers
+                      {m.role === "speech" ? "Use for dictation" : "Use for answers"}
                     </Button>
                   )}
                   {installed &&

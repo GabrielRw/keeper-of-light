@@ -4,6 +4,7 @@ import { Icon } from "@/components/icon";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { PLUGINS, setPluginAdded, useAddedPlugins } from "@/features/plugins/catalog";
+import { ExternalPluginCards, InstallPluginButton } from "@/features/plugins/external";
 
 export const Route = createFileRoute("/_shell/plugins/")({ component: PluginStore });
 
@@ -56,6 +57,16 @@ function PluginStore() {
           );
         })}
       </div>
+      <div className="mt-4 flex items-center justify-between gap-4">
+        <div className="flex flex-col gap-0.5">
+          <h2 className="text-base font-semibold">From other authors</h2>
+          <p className="text-sm text-muted-foreground">
+            Signed plugins that run in a sandbox, with only the permissions you approve.
+          </p>
+        </div>
+        <InstallPluginButton />
+      </div>
+      <ExternalPluginCards />
     </div>
   );
 }

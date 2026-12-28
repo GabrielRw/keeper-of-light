@@ -297,7 +297,7 @@ fn main() {
 
     // ---- Prompt injection ----
     let chat: Arc<dyn InferenceModel> =
-        Arc::new(LlamaChat::start(ChatSpec::qwen3_5_4b(models)).expect("Qwen3.5-4B"));
+        Arc::new(LlamaChat::start(ChatSpec::for_eval(models)).expect("chat model"));
     println!(
         "\n## Prompt injection ({} cases, {})\n",
         injection.cases.len(),
@@ -348,6 +348,7 @@ fn main() {
                 conversations: &lib,
                 memories: None,
                 dates: None,
+                notes: None,
                 clock: &clock,
                 ids: &ids,
                 audit: &audit,

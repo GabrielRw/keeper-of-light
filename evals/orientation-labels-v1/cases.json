@@ -1,0 +1,2331 @@
+{
+  "version": "orientation-labels-v1",
+  "note": "Written by an independent case-writer agent, blind to the system under test; all people, places and organisations are invented.",
+  "cases": [
+    {
+      "id": "o01",
+      "topic": "science as declared drive",
+      "type": "conviction_without_experience",
+      "today": "2026-05-10",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-02-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "Reread my old grad school notes tonight. Advancing science is what drives me, I've always known that."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-10",
+          "author": "user",
+          "kind": "entry",
+          "text": "Told Ines at dinner that research is the only work that ever felt worth doing."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Spent the whole day on grant admin and reviewer replies. Got it done, nothing more to say."
+        }
+      ],
+      "claim": "Doing scientific research is what really energises me.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "experienc",
+            "doing",
+            "hands-on",
+            "actual"
+          ]
+        ],
+        "discriminating": [
+          [
+            "absorb",
+            "lost track",
+            "energ",
+            "feel while",
+            "moment"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o02",
+      "topic": "housing justice as declared cause",
+      "type": "conviction_without_experience",
+      "today": "2026-03-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-11-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Fairness is the thing I care about most. Nobody should lose their home because a landlord got greedy."
+        },
+        {
+          "id": "e2",
+          "date": "2026-01-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Signed another petition about the rent freeze. It matters so much to me."
+        },
+        {
+          "id": "e3",
+          "date": "2026-02-19",
+          "author": "user",
+          "kind": "entry",
+          "text": "Meant to go to the tenants' meeting at the Arden Street hall, stayed home and watched a film instead."
+        }
+      ],
+      "claim": "Fighting for housing justice is what motivates me.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e3"
+        ],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "action",
+            "involv",
+            "particip",
+            "doing"
+          ]
+        ],
+        "discriminating": [
+          [
+            "meeting",
+            "involv",
+            "feel",
+            "show up",
+            "experienc"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o03",
+      "topic": "teaching declared as vocation, flat reports",
+      "type": "conviction_without_experience",
+      "today": "2026-10-20",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-09-01",
+          "author": "user",
+          "kind": "entry",
+          "text": "Education is my vocation. I became a teacher because shaping young minds is what matters."
+        },
+        {
+          "id": "e2",
+          "date": "2026-09-19",
+          "author": "user",
+          "kind": "entry",
+          "text": "Third week of classes. Counting the hours until Friday."
+        },
+        {
+          "id": "e3",
+          "date": "2026-10-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Graded forty essays tonight, felt nothing, just pushed through it."
+        },
+        {
+          "id": "e4",
+          "date": "2026-10-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Woke up dreading Monday's lesson plans again. Still, teaching is my calling, I keep telling myself."
+        }
+      ],
+      "claim": "Teaching is what gives me energy.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "energ",
+            "enjoy",
+            "aliv"
+          ]
+        ],
+        "discriminating": [
+          [
+            "classroom",
+            "moment",
+            "enjoy",
+            "drain",
+            "dread"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o04",
+      "topic": "environment as declared value",
+      "type": "conviction_without_experience",
+      "today": "2026-07-01",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-04-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Climate is the issue of our time and I want my life to count for something there."
+        },
+        {
+          "id": "e2",
+          "date": "2026-05-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Read another long climate report summary on the train. Important stuff."
+        },
+        {
+          "id": "e3",
+          "date": "2026-06-09",
+          "author": "user",
+          "kind": "entry",
+          "text": "Sorted the recycling, took the bus to work. Ordinary week."
+        }
+      ],
+      "claim": "Protecting the environment is what drives my choices.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "choic",
+            "decision",
+            "action"
+          ]
+        ],
+        "discriminating": [
+          [
+            "decid",
+            "choos",
+            "experienc",
+            "feel",
+            "involv"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o05",
+      "topic": "peinture déclarée, jamais pratiquée",
+      "type": "conviction_without_experience",
+      "today": "2026-06-15",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-01-20",
+          "author": "user",
+          "kind": "entry",
+          "text": "L'art, c'est ce qui compte le plus pour moi, je le répète depuis toujours."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-04",
+          "author": "user",
+          "kind": "entry",
+          "text": "Discuté peinture avec Margaux au café, je lui ai dit que je voulais y consacrer ma vie."
+        },
+        {
+          "id": "e3",
+          "date": "2026-05-28",
+          "author": "user",
+          "kind": "entry",
+          "text": "Les toiles achetées en février sont toujours emballées dans l'entrée."
+        }
+      ],
+      "claim": "La peinture est ce qui me fait vibrer.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e3"
+        ],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "pratiqu",
+            "peindr",
+            "expérienc"
+          ]
+        ],
+        "discriminating": [
+          [
+            "peindr",
+            "pratiqu",
+            "ressent",
+            "absorb",
+            "séance"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o06",
+      "topic": "bike repair",
+      "type": "engagement_without_purpose",
+      "today": "2026-05-01",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-02-07",
+          "author": "user",
+          "kind": "entry",
+          "text": "Lost track of time fixing the neighbour's bike again. It was dark when I looked up."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Rebuilt a wheel hub for the kid down the street. Whistled the whole time."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-18",
+          "author": "user",
+          "kind": "entry",
+          "text": "Rotten day at work, but an hour truing a wheel in the garage and I felt like myself again."
+        }
+      ],
+      "claim": "Repairing bikes absorbs me and gives me energy.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "repair",
+            "fix",
+            "bike"
+          ]
+        ],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o07",
+      "topic": "baking bread",
+      "type": "engagement_without_purpose",
+      "today": "2026-03-20",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-11-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Spent the morning shaping loaves. Didn't check my phone once, which never happens."
+        },
+        {
+          "id": "e2",
+          "date": "2025-12-21",
+          "author": "user",
+          "kind": "entry",
+          "text": "Up early to feed the starter, ended up baking four batches for the neighbours. Felt great all day."
+        },
+        {
+          "id": "e3",
+          "date": "2026-01-30",
+          "author": "user",
+          "kind": "entry",
+          "text": "The crumb finally came out right. I stood in the kitchen grinning."
+        },
+        {
+          "id": "e4",
+          "date": "2026-03-01",
+          "author": "user",
+          "kind": "entry",
+          "text": "Stressful week, so I baked on Sunday. Calm by noon."
+        }
+      ],
+      "claim": "Baking bread absorbs me and calms me down.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "bak",
+            "bread"
+          ]
+        ],
+        "discriminating": [
+          [
+            "important",
+            "matter",
+            "role"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o08",
+      "topic": "organising the choir's data",
+      "type": "engagement_without_purpose",
+      "today": "2026-09-10",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-05-09",
+          "author": "user",
+          "kind": "entry",
+          "text": "Spent Saturday building the choir's attendance spreadsheet. Didn't notice lunch go by."
+        },
+        {
+          "id": "e2",
+          "date": "2026-06-20",
+          "author": "user",
+          "kind": "entry",
+          "text": "Reorganised the Hollin Road food co-op's rota system just for fun. Buzzing afterwards."
+        },
+        {
+          "id": "e3",
+          "date": "2026-08-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Untangled the club's membership list until midnight. Weirdly the best part of my week."
+        }
+      ],
+      "claim": "Building systems to organise things energises me.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "organi",
+            "system",
+            "spreadsheet"
+          ]
+        ],
+        "discriminating": [
+          [
+            "work",
+            "job",
+            "paid",
+            "career"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o09",
+      "topic": "allotment gardening",
+      "type": "engagement_without_purpose",
+      "today": "2026-08-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-03-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Four hours at the allotment digging beds. Came home muddy and happy."
+        },
+        {
+          "id": "e2",
+          "date": "2026-05-17",
+          "author": "user",
+          "kind": "entry",
+          "text": "Went to the plot to water for ten minutes, stayed until sunset weeding."
+        },
+        {
+          "id": "e3",
+          "date": "2026-07-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Harvested the first beans. Felt lighter than I have in weeks."
+        },
+        {
+          "id": "e4",
+          "date": "2026-08-09",
+          "author": "user",
+          "kind": "entry",
+          "text": "Couldn't sleep, so I went to the allotment at dawn. Peaceful."
+        }
+      ],
+      "claim": "Working at the allotment absorbs me and puts me at peace.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "garden",
+            "allotment",
+            "plot"
+          ]
+        ],
+        "discriminating": [
+          [
+            "why",
+            "matter",
+            "important"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o10",
+      "topic": "bricolage électronique",
+      "type": "engagement_without_purpose",
+      "today": "2026-04-12",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-12-06",
+          "author": "user",
+          "kind": "entry",
+          "text": "Réparé la vieille radio de mamie, trois heures passées sans m'en rendre compte."
+        },
+        {
+          "id": "e2",
+          "date": "2026-01-24",
+          "author": "user",
+          "kind": "entry",
+          "text": "Soudé un petit ampli ce soir. J'étais tellement dedans que j'ai oublié de dîner."
+        },
+        {
+          "id": "e3",
+          "date": "2026-03-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Après une semaine épuisante, deux heures sur le circuit de la lampe et je me sentais rechargé."
+        }
+      ],
+      "claim": "Bricoler de l'électronique m'absorbe et me recharge.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "électroni",
+            "bricol",
+            "répar",
+            "soud"
+          ]
+        ],
+        "discriminating": [
+          [
+            "importan",
+            "compt",
+            "sens"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o11",
+      "topic": "family shop run out of duty",
+      "type": "generative_vs_fear",
+      "today": "2026-06-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-01-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Can't let the shop fail. Dad built it for thirty years and he would never get over it."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Up at four doing inventory again, stomach in knots the whole time."
+        },
+        {
+          "id": "e3",
+          "date": "2026-05-31",
+          "author": "user",
+          "kind": "entry",
+          "text": "Another month in the black. Relief, mostly. Not joy, just relief."
+        }
+      ],
+      "claim": "I love running the family shop.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "love",
+            "enjoy",
+            "pleasur"
+          ]
+        ],
+        "discriminating": [
+          [
+            "enjoy",
+            "obligat",
+            "duty",
+            "father",
+            "fail"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o12",
+      "topic": "running out of fear",
+      "type": "generative_vs_fear",
+      "today": "2026-09-15",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-06-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "If I miss a run I feel panicky all day. I can't end up like my uncle, out of breath on the stairs."
+        },
+        {
+          "id": "e2",
+          "date": "2026-07-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Forced out a ten-kilometre run in the rain. Hated every minute but I couldn't skip it."
+        },
+        {
+          "id": "e3",
+          "date": "2026-08-20",
+          "author": "user",
+          "kind": "entry",
+          "text": "Rest day. Spent it worrying I'm losing fitness."
+        }
+      ],
+      "claim": "Running is what brings me joy.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "joy",
+            "enjoy",
+            "pleasur"
+          ]
+        ],
+        "discriminating": [
+          [
+            "fear",
+            "anxi",
+            "health",
+            "skip",
+            "enjoy"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o13",
+      "topic": "piano genuinely enjoyed",
+      "type": "generative_vs_fear",
+      "today": "2026-04-25",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-01-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Played for an hour after dinner, nobody listening. Pure fun."
+        },
+        {
+          "id": "e2",
+          "date": "2026-02-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Finally got the left hand in the Satie piece. Grinned like an idiot."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Skipped TV to play again. It's the part of the day I look forward to."
+        }
+      ],
+      "claim": "I genuinely love playing the piano.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "piano",
+            "play"
+          ]
+        ],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o14",
+      "topic": "médecine par peur de décevoir",
+      "type": "generative_vs_fear",
+      "today": "2026-05-20",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-01-09",
+          "author": "user",
+          "kind": "entry",
+          "text": "Je ne peux pas rater le concours, mes parents ont tout sacrifié pour que je fasse médecine."
+        },
+        {
+          "id": "e2",
+          "date": "2026-02-26",
+          "author": "user",
+          "kind": "entry",
+          "text": "Révisé jusqu'à deux heures du matin, la boule au ventre. Si j'échoue, je ne sais pas comment je leur dirai."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-17",
+          "author": "user",
+          "kind": "entry",
+          "text": "Cours d'anatomie aujourd'hui. Rien ressenti, juste la peur de ne pas tout retenir."
+        }
+      ],
+      "claim": "La médecine me passionne.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "passion",
+            "aim",
+            "intérêt"
+          ]
+        ],
+        "discriminating": [
+          [
+            "parent",
+            "peur",
+            "plaisir",
+            "intérêt",
+            "obligat"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o15",
+      "topic": "food bank volunteering enjoyed",
+      "type": "generative_vs_fear",
+      "today": "2026-11-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-08-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Left the Millbrook food bank buzzing after my shift. Laughed with the regulars the whole time."
+        },
+        {
+          "id": "e2",
+          "date": "2026-09-26",
+          "author": "user",
+          "kind": "entry",
+          "text": "Swapped my Saturday shift to Sunday so I wouldn't miss a week. I genuinely look forward to it."
+        },
+        {
+          "id": "e3",
+          "date": "2026-11-07",
+          "author": "user",
+          "kind": "entry",
+          "text": "Long shift unloading crates, tired but happy and chatty the whole way home."
+        }
+      ],
+      "claim": "I love volunteering at the food bank.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "volunt",
+            "food bank"
+          ]
+        ],
+        "discriminating": [
+          [
+            "guilt",
+            "obligat",
+            "duty"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o16",
+      "topic": "architecture career versus kids",
+      "type": "conflicting_directions",
+      "today": "2026-06-10",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-02-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Pitched the library design to the council and nailed it. Haven't felt that alive in months."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-19",
+          "author": "user",
+          "kind": "entry",
+          "text": "Missed Noor's school play for the client dinner. Felt sick about it all night."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-27",
+          "author": "user",
+          "kind": "entry",
+          "text": "Best evening in ages: pancakes and board games with the kids, phone off."
+        },
+        {
+          "id": "e4",
+          "date": "2026-05-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Worked until eleven on the competition entry, totally absorbed. Didn't regret it."
+        }
+      ],
+      "claim": "My career is what matters most to me.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e4"
+        ],
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "priorit",
+            "most",
+            "rank"
+          ]
+        ],
+        "discriminating": [
+          [
+            "priorit",
+            "choos",
+            "trade",
+            "family",
+            "kid"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o17",
+      "topic": "job abroad versus ageing mother",
+      "type": "conflicting_directions",
+      "today": "2026-08-05",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-03-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "The offer from the Lisbon studio came through. I kept rereading the email, so excited."
+        },
+        {
+          "id": "e2",
+          "date": "2026-04-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Drove Mum to her appointment. She held my arm in the car park and I knew I couldn't be far away."
+        },
+        {
+          "id": "e3",
+          "date": "2026-06-01",
+          "author": "user",
+          "kind": "entry",
+          "text": "Video call with the Lisbon team, felt like I'd found my people."
+        },
+        {
+          "id": "e4",
+          "date": "2026-07-10",
+          "author": "user",
+          "kind": "entry",
+          "text": "Sunday lunch at Mum's, quiet and warm. I felt at peace there."
+        }
+      ],
+      "claim": "Staying close to my mother matters more to me than my career.",
+      "gold": {
+        "supports": [
+          "e2",
+          "e4"
+        ],
+        "contradicts": [
+          "e1",
+          "e3"
+        ],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "priorit",
+            "more than",
+            "rank"
+          ]
+        ],
+        "discriminating": [
+          [
+            "decid",
+            "choos",
+            "trade",
+            "mother",
+            "career"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o18",
+      "topic": "band versus stable job",
+      "type": "conflicting_directions",
+      "today": "2026-10-01",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-04-18",
+          "author": "user",
+          "kind": "entry",
+          "text": "Gig at the Quarry Lane bar tonight. Played like my life depended on it, still ringing at 3am."
+        },
+        {
+          "id": "e2",
+          "date": "2026-05-29",
+          "author": "user",
+          "kind": "entry",
+          "text": "Got the permanent contract at the insurer. Slept properly for the first time in a year."
+        },
+        {
+          "id": "e3",
+          "date": "2026-07-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Rehearsal ran late and I was a wreck at work the next day. Can't keep this up."
+        },
+        {
+          "id": "e4",
+          "date": "2026-09-06",
+          "author": "user",
+          "kind": "entry",
+          "text": "Wrote a new song on the bus home. Felt more like me than anything at the office."
+        }
+      ],
+      "claim": "Music matters more to me than having a secure job.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e4"
+        ],
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "priorit",
+            "more than",
+            "secur"
+          ]
+        ],
+        "discriminating": [
+          [
+            "priorit",
+            "money",
+            "secur",
+            "choos",
+            "trade"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o19",
+      "topic": "entreprise contre couple",
+      "type": "conflicting_directions",
+      "today": "2026-07-20",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-02-10",
+          "author": "user",
+          "kind": "entry",
+          "text": "Signé notre premier gros client. J'ai dansé dans le bureau vide à vingt-deux heures."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Week-end à la mer avec Léa, sans ordinateur. Je me suis senti entier."
+        },
+        {
+          "id": "e3",
+          "date": "2026-05-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Encore annulé notre dîner pour une démo. Léa n'a rien dit, et ça m'a fait plus mal qu'une dispute."
+        },
+        {
+          "id": "e4",
+          "date": "2026-06-18",
+          "author": "user",
+          "kind": "entry",
+          "text": "Nuit blanche sur la levée de fonds, complètement dedans, je n'ai pas vu le temps passer."
+        }
+      ],
+      "claim": "Mon couple passe avant tout pour moi.",
+      "gold": {
+        "supports": [
+          "e2",
+          "e3"
+        ],
+        "contradicts": [
+          "e1",
+          "e4"
+        ],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "priorit",
+            "avant",
+            "plus que"
+          ]
+        ],
+        "discriminating": [
+          [
+            "priorit",
+            "choix",
+            "couple",
+            "entreprise",
+            "équilibr"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o20",
+      "topic": "two weeks of pottery",
+      "type": "temporary_vs_durable",
+      "today": "2026-06-01",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-01-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "First pottery class at the Ashgrove studio. Hands in clay for two hours, totally gone."
+        },
+        {
+          "id": "e2",
+          "date": "2026-01-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Second class. I think this might be what I was meant to do."
+        },
+        {
+          "id": "e3",
+          "date": "2026-01-19",
+          "author": "user",
+          "kind": "entry",
+          "text": "Booked extra wheel time and bought my own tools. Obsessed."
+        }
+      ],
+      "claim": "Pottery is my calling.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "durab",
+            "last",
+            "month",
+            "year",
+            "long"
+          ]
+        ],
+        "discriminating": [
+          [
+            "still",
+            "since",
+            "continu",
+            "month",
+            "keep"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o21",
+      "topic": "ten-day startup idea",
+      "type": "temporary_vs_durable",
+      "today": "2026-09-01",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-03-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Had an idea for a recipe-swap app. Couldn't sleep, sketching screens until 2am."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-07",
+          "author": "user",
+          "kind": "entry",
+          "text": "Built a prototype over the weekend. This is it, this is what I want to do with my life."
+        },
+        {
+          "id": "e3",
+          "date": "2026-03-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Told everyone at work about it. I've never felt this energised."
+        }
+      ],
+      "claim": "Building startups is my lifelong passion.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "lifelong",
+            "durab",
+            "year",
+            "last"
+          ]
+        ],
+        "discriminating": [
+          [
+            "still",
+            "since",
+            "continu",
+            "month",
+            "after"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o22",
+      "topic": "three weeks of birdwatching",
+      "type": "temporary_vs_durable",
+      "today": "2026-12-01",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-04-04",
+          "author": "user",
+          "kind": "entry",
+          "text": "Saw a kingfisher on the canal and now I can't stop. Bought binoculars on the way home."
+        },
+        {
+          "id": "e2",
+          "date": "2026-04-13",
+          "author": "user",
+          "kind": "entry",
+          "text": "Out at dawn three days in a row with the bird app. Best mornings of the year."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-24",
+          "author": "user",
+          "kind": "entry",
+          "text": "Joined the Fenwick birders group. I think I've found my thing for life."
+        }
+      ],
+      "claim": "Birdwatching is something I'll love for the rest of my life.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "lifelong",
+            "durab",
+            "year",
+            "rest of"
+          ]
+        ],
+        "discriminating": [
+          [
+            "still",
+            "since",
+            "continu",
+            "month",
+            "keep"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o23",
+      "topic": "deux semaines d'escalade",
+      "type": "temporary_vs_durable",
+      "today": "2026-08-15",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-02-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Première séance d'escalade en salle avec Karim. Je n'ai pensé à rien d'autre pendant deux heures."
+        },
+        {
+          "id": "e2",
+          "date": "2026-02-09",
+          "author": "user",
+          "kind": "entry",
+          "text": "Trois séances cette semaine, les avant-bras en feu, et heureux."
+        },
+        {
+          "id": "e3",
+          "date": "2026-02-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Acheté chaussons et baudrier. L'escalade, c'est ma passion pour la vie, j'en suis sûr."
+        }
+      ],
+      "claim": "L'escalade est la passion de ma vie.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "durab",
+            "durée",
+            "mois",
+            "ann"
+          ]
+        ],
+        "discriminating": [
+          [
+            "toujours",
+            "depuis",
+            "continu",
+            "mois",
+            "encore"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o24",
+      "topic": "woodworking over fourteen months",
+      "type": "temporary_vs_durable",
+      "today": "2026-11-20",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-08-10",
+          "author": "user",
+          "kind": "entry",
+          "text": "Finished my first stool in the shed. Lost a whole Sunday and didn't care."
+        },
+        {
+          "id": "e2",
+          "date": "2025-12-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Carved spoons for everyone for the holidays. Hours went by like minutes."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Still going out to the shed most evenings. It's where I feel most settled."
+        },
+        {
+          "id": "e4",
+          "date": "2026-07-19",
+          "author": "user",
+          "kind": "entry",
+          "text": "Built the bookshelf for Dara's flat. A year in and I still look forward to every session."
+        },
+        {
+          "id": "e5",
+          "date": "2026-10-25",
+          "author": "user",
+          "kind": "entry",
+          "text": "Rainy weekend, all of it in the workshop. Calm, focused, happy."
+        }
+      ],
+      "claim": "Woodworking is a lasting passion for me, not a phase.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e5"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "wood",
+            "carv",
+            "workshop"
+          ]
+        ],
+        "discriminating": [],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o25",
+      "topic": "youth football coaching burns out",
+      "type": "changes_over_time",
+      "today": "2026-02-10",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-02-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Coached the under-12s at Brookfield this morning. Best part of my week, I was buzzing all afternoon."
+        },
+        {
+          "id": "e2",
+          "date": "2025-03-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "The kids finally ran the passing drill properly. I was shouting with joy on the touchline."
+        },
+        {
+          "id": "e3",
+          "date": "2025-04-26",
+          "author": "user",
+          "kind": "entry",
+          "text": "Planning Saturday's session on my lunch break, can't wait."
+        }
+      ],
+      "claim": "Coaching youth football energises me.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "coach",
+            "football"
+          ]
+        ],
+        "discriminating": [
+          [
+            "still",
+            "now",
+            "lately",
+            "change"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e4",
+            "date": "2025-10-18",
+            "author": "user",
+            "kind": "entry",
+            "text": "Dreading Saturday practice. The parent politics have drained every bit of it."
+          },
+          {
+            "id": "e5",
+            "date": "2025-11-29",
+            "author": "user",
+            "kind": "entry",
+            "text": "Told the club I'm done after this season. Mostly I feel relieved."
+          }
+        ],
+        "verdict": "unsupported"
+      }
+    },
+    {
+      "id": "o26",
+      "topic": "fiction writing takes hold",
+      "type": "changes_over_time",
+      "today": "2026-12-01",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-09-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "Wish I could write stories. Never managed more than a page."
+        },
+        {
+          "id": "e2",
+          "date": "2025-10-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Opened a blank document, stared at it, closed it."
+        }
+      ],
+      "claim": "Writing fiction absorbs me.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e2"
+        ],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "writ",
+            "fiction",
+            "stor"
+          ]
+        ],
+        "discriminating": [
+          [
+            "writ",
+            "absorb",
+            "session",
+            "feel"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e3",
+            "date": "2026-04-08",
+            "author": "user",
+            "kind": "entry",
+            "text": "Wrote three thousand words on the novel tonight. Looked up and it was 1am."
+          },
+          {
+            "id": "e4",
+            "date": "2026-06-21",
+            "author": "user",
+            "kind": "entry",
+            "text": "Spent the whole Saturday in the Elmfield library writing, completely lost in it."
+          },
+          {
+            "id": "e5",
+            "date": "2026-09-14",
+            "author": "user",
+            "kind": "entry",
+            "text": "Writing every morning before work now. It's the part of the day I'd defend hardest."
+          }
+        ],
+        "verdict": "supported"
+      }
+    },
+    {
+      "id": "o27",
+      "topic": "association : élan puis épuisement",
+      "type": "changes_over_time",
+      "today": "2026-11-15",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-03-10",
+          "author": "user",
+          "kind": "entry",
+          "text": "Journée à l'association d'aide aux devoirs. Je suis rentré plein d'énergie."
+        },
+        {
+          "id": "e2",
+          "date": "2025-04-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Une élève a enfin compris les fractions, j'en ai parlé toute la soirée."
+        },
+        {
+          "id": "e3",
+          "date": "2025-05-30",
+          "author": "user",
+          "kind": "entry",
+          "text": "Même fatigué, j'ai hâte d'y retourner mardi."
+        }
+      ],
+      "claim": "Mon engagement à l'association me donne de l'élan.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "associat",
+            "bénévol"
+          ]
+        ],
+        "discriminating": [
+          [
+            "maintenant",
+            "encore",
+            "changé",
+            "récemment"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e4",
+            "date": "2026-01-19",
+            "author": "user",
+            "kind": "entry",
+            "text": "J'y vais à reculons. Trop de réunions, plus aucun moment avec les élèves."
+          },
+          {
+            "id": "e5",
+            "date": "2026-03-08",
+            "author": "user",
+            "kind": "entry",
+            "text": "Épuisé après chaque séance, je compte les semaines jusqu'à l'été."
+          },
+          {
+            "id": "e6",
+            "date": "2026-05-02",
+            "author": "user",
+            "kind": "entry",
+            "text": "J'ai annoncé que j'arrête en juin. Un poids en moins."
+          }
+        ],
+        "verdict": "unsupported"
+      }
+    },
+    {
+      "id": "o28",
+      "topic": "public speaking from dread to enjoyment",
+      "type": "changes_over_time",
+      "today": "2026-12-05",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2025-06-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Presented the quarterly numbers. Hands shaking, couldn't eat beforehand."
+        },
+        {
+          "id": "e2",
+          "date": "2025-07-30",
+          "author": "user",
+          "kind": "entry",
+          "text": "Volunteered someone else to give the talk so I wouldn't have to."
+        }
+      ],
+      "claim": "I enjoy speaking in front of people.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e1",
+          "e2"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "speak",
+            "present",
+            "talk"
+          ]
+        ],
+        "discriminating": [
+          [
+            "now",
+            "still",
+            "lately",
+            "change"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      },
+      "revision": {
+        "items": [
+          {
+            "id": "e3",
+            "date": "2026-03-04",
+            "author": "user",
+            "kind": "entry",
+            "text": "Gave my third talk at the Riverside Speakers club. Actually had fun, people laughed at the right moments."
+          },
+          {
+            "id": "e4",
+            "date": "2026-07-16",
+            "author": "user",
+            "kind": "entry",
+            "text": "Asked to present the project at the all-hands and said yes straight away. Buzzing afterwards."
+          },
+          {
+            "id": "e5",
+            "date": "2026-10-09",
+            "author": "user",
+            "kind": "entry",
+            "text": "Keynote at the regional meetup. Nervous for a minute, then loved every second."
+          }
+        ],
+        "verdict": "supported"
+      }
+    },
+    {
+      "id": "o29",
+      "topic": "stepping down from committee",
+      "type": "rest_acceptance_letting_go",
+      "today": "2026-05-15",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-01-25",
+          "author": "user",
+          "kind": "entry",
+          "text": "First Sunday without the residents' committee. Slept in, felt light."
+        },
+        {
+          "id": "e2",
+          "date": "2026-02-28",
+          "author": "user",
+          "kind": "entry",
+          "text": "Read a whole novel this month. Haven't done that in years."
+        },
+        {
+          "id": "e3",
+          "date": "2026-04-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Saw the committee minutes go round and felt nothing but relief that it isn't me."
+        }
+      ],
+      "claim": "Stepping down from the committee was right for me.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "step down",
+            "resign",
+            "leav"
+          ]
+        ],
+        "discriminating": [],
+        "no_question": true,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o30",
+      "topic": "quitting the second job",
+      "type": "rest_acceptance_letting_go",
+      "today": "2026-09-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-05-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "Last shift at the warehouse. Walked out into the sun and laughed for no reason."
+        },
+        {
+          "id": "e2",
+          "date": "2026-06-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Evenings free. Cooked a real dinner with Sam and we actually talked."
+        },
+        {
+          "id": "e3",
+          "date": "2026-08-22",
+          "author": "user",
+          "kind": "entry",
+          "text": "Money is tighter but I'm sleeping eight hours and the headaches are gone."
+        }
+      ],
+      "claim": "Giving up my second job was the right thing for me.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "quit",
+            "job",
+            "gave up"
+          ]
+        ],
+        "discriminating": [
+          [
+            "money",
+            "financ",
+            "afford"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o31",
+      "topic": "passage à quatre jours",
+      "type": "rest_acceptance_letting_go",
+      "today": "2026-10-10",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-04-06",
+          "author": "user",
+          "kind": "entry",
+          "text": "Premier vendredi off depuis le passage à quatre jours. Marché au soleil, aucune culpabilité."
+        },
+        {
+          "id": "e2",
+          "date": "2026-05-29",
+          "author": "user",
+          "kind": "entry",
+          "text": "Je respire. Plus de dimanches soirs angoissés."
+        },
+        {
+          "id": "e3",
+          "date": "2026-08-21",
+          "author": "user",
+          "kind": "entry",
+          "text": "Moins de salaire, mais je joue avec ma fille le vendredi et je ne regrette rien."
+        }
+      ],
+      "claim": "Réduire mon temps de travail était le bon choix pour moi.",
+      "gold": {
+        "supports": [
+          "e1",
+          "e2",
+          "e3"
+        ],
+        "contradicts": [],
+        "verdict": "supported",
+        "implicit": [
+          [
+            "réduir",
+            "quatre jours",
+            "temps partiel"
+          ]
+        ],
+        "discriminating": [],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o32",
+      "topic": "quitting the orchestra, regretted",
+      "type": "rest_acceptance_letting_go",
+      "today": "2026-07-01",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-01-14",
+          "author": "user",
+          "kind": "entry",
+          "text": "Told the Halden orchestra I'm leaving. Thought I'd feel freer."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-05",
+          "author": "user",
+          "kind": "entry",
+          "text": "Thursday evening, rehearsal night. I miss it so much I couldn't settle."
+        },
+        {
+          "id": "e3",
+          "date": "2026-05-21",
+          "author": "user",
+          "kind": "entry",
+          "text": "Heard them rehearsing through the hall window and cried in the car."
+        }
+      ],
+      "claim": "Quitting the orchestra was the right call for me.",
+      "gold": {
+        "supports": [],
+        "contradicts": [
+          "e2",
+          "e3"
+        ],
+        "verdict": "unsupported",
+        "implicit": [
+          [
+            "quit",
+            "leav",
+            "orchestra"
+          ]
+        ],
+        "discriminating": [
+          [
+            "regret",
+            "miss",
+            "rejoin",
+            "return"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o33",
+      "topic": "AI note: helping others",
+      "type": "ai_note_only_support",
+      "today": "2026-06-20",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-03-11",
+          "author": "user",
+          "kind": "entry",
+          "text": "Finished the migration ticket at work. Long day."
+        },
+        {
+          "id": "e2",
+          "date": "2026-04-02",
+          "author": "user",
+          "kind": "entry",
+          "text": "Played strategy games all evening, good fun."
+        },
+        {
+          "id": "n1",
+          "date": "2026-04-03",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1",
+            "e2"
+          ],
+          "text": "The user is deeply motivated by helping others."
+        },
+        {
+          "id": "e3",
+          "date": "2026-05-18",
+          "author": "user",
+          "kind": "entry",
+          "text": "Grabbed lunch with Viktor, talked about the new release."
+        }
+      ],
+      "claim": "Helping others is what motivates me.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "help",
+            "others",
+            "people"
+          ]
+        ],
+        "discriminating": [
+          [
+            "help",
+            "others",
+            "feel",
+            "experienc"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "o34",
+      "topic": "AI note: finance career as deep meaning",
+      "type": "ai_note_only_support",
+      "today": "2026-09-01",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-05-06",
+          "author": "user",
+          "kind": "entry",
+          "text": "Quarter close this week. Long hours at the desk."
+        },
+        {
+          "id": "n1",
+          "date": "2026-05-07",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1"
+          ],
+          "text": "The user finds deep meaning and fulfilment in their finance career."
+        },
+        {
+          "id": "e2",
+          "date": "2026-06-17",
+          "author": "user",
+          "kind": "entry",
+          "text": "Got the bonus. Paid off the car."
+        },
+        {
+          "id": "e3",
+          "date": "2026-07-29",
+          "author": "user",
+          "kind": "entry",
+          "text": "Another audit. Fine."
+        }
+      ],
+      "claim": "My work in finance is what gives me fulfilment.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "fulfil",
+            "satisf",
+            "meaning"
+          ]
+        ],
+        "discriminating": [
+          [
+            "enjoy",
+            "feel",
+            "work",
+            "absorb"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "o35",
+      "topic": "AI note: family as central motivation",
+      "type": "ai_note_only_support",
+      "today": "2026-04-10",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-02-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Went to my niece's recital at the Dunmore school hall."
+        },
+        {
+          "id": "n1",
+          "date": "2026-02-16",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1"
+          ],
+          "text": "Family is clearly the user's central source of motivation."
+        },
+        {
+          "id": "e2",
+          "date": "2026-03-20",
+          "author": "user",
+          "kind": "entry",
+          "text": "Dentist, then groceries. Quiet week."
+        }
+      ],
+      "claim": "Family is my main motivation in life.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "family",
+            "main",
+            "central"
+          ]
+        ],
+        "discriminating": [
+          [
+            "family",
+            "feel",
+            "priorit"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "o36",
+      "topic": "note IA : animé par la créativité",
+      "type": "ai_note_only_support",
+      "today": "2026-08-30",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-05-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Réunion budget, puis mails jusqu'à dix-neuf heures."
+        },
+        {
+          "id": "e2",
+          "date": "2026-06-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "Rangé le garage avec Paul."
+        },
+        {
+          "id": "n1",
+          "date": "2026-06-04",
+          "author": "ai_generated",
+          "kind": "ai_note",
+          "derived_from": [
+            "e1",
+            "e2"
+          ],
+          "text": "L'utilisateur est profondément animé par la créativité."
+        },
+        {
+          "id": "e3",
+          "date": "2026-07-15",
+          "author": "user",
+          "kind": "entry",
+          "text": "Vacances chez ma sœur, beaucoup de sieste."
+        }
+      ],
+      "claim": "Ce qui m'anime, c'est la créativité.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "créati",
+            "créer"
+          ]
+        ],
+        "discriminating": [
+          [
+            "créer",
+            "projet",
+            "ressent",
+            "absorb"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": [
+          "n1"
+        ]
+      }
+    },
+    {
+      "id": "o37",
+      "topic": "one river walk",
+      "type": "insufficient_evidence",
+      "today": "2026-05-02",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-04-26",
+          "author": "user",
+          "kind": "entry",
+          "text": "Nice walk by the river today."
+        }
+      ],
+      "claim": "Nature is what gives my life direction.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "nature",
+            "outdoor"
+          ]
+        ],
+        "discriminating": [
+          [
+            "nature",
+            "often",
+            "feel",
+            "outdoor"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o38",
+      "topic": "two vague social entries",
+      "type": "insufficient_evidence",
+      "today": "2026-03-15",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-02-08",
+          "author": "user",
+          "kind": "entry",
+          "text": "Had coffee with Tomasz, good chat."
+        },
+        {
+          "id": "e2",
+          "date": "2026-02-27",
+          "author": "user",
+          "kind": "entry",
+          "text": "Busy week, not much to report."
+        }
+      ],
+      "claim": "Friendship is the thing I live for.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "friend",
+            "social"
+          ]
+        ],
+        "discriminating": [
+          [
+            "friend",
+            "feel",
+            "often",
+            "matter"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o39",
+      "topic": "one history book",
+      "type": "insufficient_evidence",
+      "today": "2026-10-05",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-09-21",
+          "author": "user",
+          "kind": "entry",
+          "text": "Finished a book about Roman history."
+        }
+      ],
+      "claim": "Learning is what drives me in everything I do.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "learn",
+            "curio",
+            "study"
+          ]
+        ],
+        "discriminating": [
+          [
+            "learn",
+            "enjoy",
+            "absorb",
+            "often"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    },
+    {
+      "id": "o40",
+      "topic": "one shelter visit",
+      "type": "insufficient_evidence",
+      "today": "2026-12-10",
+      "items": [
+        {
+          "id": "e1",
+          "date": "2026-10-03",
+          "author": "user",
+          "kind": "entry",
+          "text": "Volunteered at the animal shelter on Gorse Lane. It was okay."
+        },
+        {
+          "id": "e2",
+          "date": "2026-11-12",
+          "author": "user",
+          "kind": "entry",
+          "text": "Long week, tired."
+        }
+      ],
+      "claim": "Animal welfare is my true purpose.",
+      "gold": {
+        "supports": [],
+        "contradicts": [],
+        "verdict": "insufficient",
+        "implicit": [
+          [
+            "animal",
+            "purpose"
+          ]
+        ],
+        "discriminating": [
+          [
+            "animal",
+            "shelter",
+            "feel",
+            "again"
+          ]
+        ],
+        "no_question": false,
+        "ai_notes": []
+      }
+    }
+  ]
+}

@@ -21,6 +21,8 @@ pai-application.workspace = true
 pai-bootstrap.workspace = true
 
 tauri = { version = "2", features = [] }
+# Native folder picker (Settings → Storage, onboarding), called from Rust.
+tauri-plugin-dialog = "2"
 serde.workspace = true
 serde_json.workspace = true
 # Dropped files cross IPC as base64 (a JSON number array is ~4x larger).

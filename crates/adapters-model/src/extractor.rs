@@ -174,6 +174,20 @@ impl LlamaMemoryExtractor {
         Ok(proposals)
     }
 
+    /// The same check `propose_and_check` runs, for any statement and quote
+    /// (eval runners: a memory as it was approved, not as proposed).
+    pub fn statement_holds(&self, text: &str, statement: &str, quote: &str) -> Result<bool, ModelError> {
+        let entry = text.replace('<', "‹").replace('>', "›");
+        let c = RawCandidate {
+            kind: String::new(),
+            statement: statement.to_owned(),
+            quote: quote.to_owned(),
+            doubted: false,
+            occurrence: None,
+        };
+        self.check(&entry, &c)
+    }
+
     fn system_prompt(&self) -> String {
         let gender = match self.gender {
             GrammaticalGender::Masculine => {

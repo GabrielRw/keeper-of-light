@@ -14,7 +14,7 @@ use crate::journal::corrupt;
 use crate::keywords::scopes_json;
 
 /// Sanity bound for a model's output size (bge-m3: 1024).
-const MAX_DIMENSIONS: usize = 8192;
+pub(crate) const MAX_DIMENSIONS: usize = 8192;
 
 pub(crate) fn table_exists(conn: &Connection) -> rusqlite::Result<bool> {
     conn.query_row(
@@ -24,7 +24,7 @@ pub(crate) fn table_exists(conn: &Connection) -> rusqlite::Result<bool> {
     )
 }
 
-fn to_blob(v: &[f32]) -> Vec<u8> {
+pub(crate) fn to_blob(v: &[f32]) -> Vec<u8> {
     v.iter().flat_map(|x| x.to_le_bytes()).collect()
 }
 

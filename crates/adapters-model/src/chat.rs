@@ -12,7 +12,7 @@ use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::mpsc;
 use std::thread;
-use std::time::Instant;
+use std::time::{Duration, Instant};
 
 use llama_cpp_2::context::params::LlamaContextParams;
 use llama_cpp_2::llama_backend::LlamaBackend;
@@ -23,6 +23,8 @@ use llama_cpp_2::sampling::LlamaSampler;
 use pai_application::ports::{
     ChatMessage, ChatRole, GenerationOptions, GenerationStats, InferenceModel, ModelError, StreamControl,
 };
+
+use pai_domain::agent::MINISTRAL_3_8B_ID;
 
 use crate::embedder::{backend, verify_sha256};
 
@@ -65,18 +67,60 @@ impl ChatSpec {
         }
     }
 
+    /// Ministral 3 8B Instruct Q4_K_M (Apache-2.0): the optional chat model by
+    /// Mistral. It answers with wording of its own (`AnswerWording`), chosen
+    /// by this id (evals/chat-models-v1).
+    pub fn ministral_3_8b(models_dir: &Path) -> Self {
+        Self {
+            path: models_dir.join("Ministral-3-8B-Instruct-2512-Q4_K_M.gguf"),
+            sha256: Some(MINISTRAL_3_8B_SHA256.into()),
+            model_id: MINISTRAL_3_8B_ID.into(),
+            context_tokens: 8192,
+            disable_thinking: true,
+        }
+    }
+
+    /// Any chat model file in the models folder, for evals (not the catalog:
+    /// the caller checked the file). The id is the file name in lower case.
+    pub fn from_file(models_dir: &Path, file: &str) -> Self {
+        Self {
+            path: models_dir.join(file),
+            sha256: None,
+            model_id: file.trim_end_matches(".gguf").to_lowercase(),
+            context_tokens: 8192,
+            disable_thinking: true,
+        }
+    }
+
+    /// The model an eval answers with: the file named by `CHAT_FILE`, or the
+    /// app's default (Qwen3.5-4B).
+    pub fn for_eval(models_dir: &Path) -> Self {
+        std::env::var("CHAT_FILE").map_or_else(
+            |_| Self::qwen3_5_4b(models_dir),
+            |file| Self::from_file(models_dir, &file),
+        )
+    }
+
     /// The spec for a chat model of the catalog, by id.
     pub fn for_catalog(models_dir: &Path, id: &str) -> Option<Self> {
         match id {
             "qwen3.5-4b-q4_k_m" => Some(Self::qwen3_5_4b(models_dir)),
             "qwen3.5-9b-q4_k_m" => Some(Self::qwen3_5_9b(models_dir)),
+            MINISTRAL_3_8B_ID => Some(Self::ministral_3_8b(models_dir)),
             _ => None,
         }
     }
 }
 
+/// Pinned SHA-256 of `Ministral-3-8B-Instruct-2512-Q4_K_M.gguf` (also in the install catalog).
+pub(crate) const MINISTRAL_3_8B_SHA256: &str =
+    "5dbc3647eb563b9f8d3c70ec3d906cce84b86bb35c5e0b8a36e7df3937ab7174";
+
 /// Pinned SHA-256 of `Qwen3.5-9B-Q4_K_M.gguf` (also in the install catalog).
 pub(crate) const QWEN3_5_9B_SHA256: &str = "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8";
+
+/// Internal: the worker stopped reading a prompt because the call gave way.
+const STOPPED_READING: &str = "stopped while reading the prompt";
 
 enum Event {
     Text(String),
@@ -157,8 +201,34 @@ impl InferenceModel for LlamaChat {
         options: &GenerationOptions,
         on_text: &mut dyn FnMut(&str) -> StreamControl,
     ) -> Result<GenerationStats, ModelError> {
+        self.run(messages, options, on_text, None)
+    }
+
+    fn generate_yielding(
+        &self,
+        messages: &[ChatMessage],
+        options: &GenerationOptions,
+        on_text: &mut dyn FnMut(&str) -> StreamControl,
+        give_way: &dyn Fn() -> bool,
+    ) -> Result<GenerationStats, ModelError> {
+        self.run(messages, options, on_text, Some(give_way))
+    }
+}
+
+/// How often a call that must give way asks, while it waits its turn or the
+/// prompt is read.
+const GIVE_WAY_POLL: Duration = Duration::from_millis(50);
+
+impl LlamaChat {
+    fn run(
+        &self,
+        messages: &[ChatMessage],
+        options: &GenerationOptions,
+        on_text: &mut dyn FnMut(&str) -> StreamControl,
+        give_way: Option<&dyn Fn() -> bool>,
+    ) -> Result<GenerationStats, ModelError> {
         let (events, inbox) = mpsc::channel();
-        let cancel = Arc::new(AtomicBool::new(false));
+        let cancel = Arc::new(AtomicBool::new(give_way.is_some_and(|g| g())));
         self.jobs
             .as_ref()
             .expect("sender lives until drop")
@@ -169,17 +239,34 @@ impl InferenceModel for LlamaChat {
                 events,
             })
             .map_err(|_| ModelError::Unavailable("chat thread is not running".into()))?;
-        for event in inbox {
+        loop {
+            let event = match give_way {
+                // Without a give-way check, wait for the next event.
+                None => inbox.recv().ok(),
+                Some(give_way) => match inbox.recv_timeout(GIVE_WAY_POLL) {
+                    Ok(event) => Some(event),
+                    Err(mpsc::RecvTimeoutError::Timeout) => {
+                        if give_way() {
+                            cancel.store(true, Ordering::Relaxed);
+                        }
+                        continue;
+                    }
+                    Err(mpsc::RecvTimeoutError::Disconnected) => None,
+                },
+            };
             match event {
-                Event::Text(text) => {
+                Some(Event::Text(text)) => {
+                    if give_way.is_some_and(|g| g()) {
+                        cancel.store(true, Ordering::Relaxed);
+                    }
                     if !cancel.load(Ordering::Relaxed) && on_text(&text) == StreamControl::Stop {
                         cancel.store(true, Ordering::Relaxed);
                     }
                 }
-                Event::Done(result) => return result,
+                Some(Event::Done(result)) => return result,
+                None => return Err(ModelError::Unavailable("chat thread stopped".into())),
             }
         }
-        Err(ModelError::Unavailable("chat thread stopped".into()))
     }
 }
 
@@ -367,6 +454,10 @@ fn worker(
                           logits_at_end: bool|
              -> Result<(), ModelError> {
                 for start in (from..to).step_by(BATCH) {
+                    // A call that gives way may be stopped while it reads.
+                    if job.cancel.load(Ordering::Relaxed) {
+                        return Err(ModelError::Failed(STOPPED_READING.into()));
+                    }
                     let end = (start + BATCH).min(to);
                     batch.clear();
                     for (pos, t) in tokens.iter().enumerate().take(end).skip(start) {
@@ -456,7 +547,23 @@ fn worker(
             stats.total_ms = started.elapsed().as_millis() as u32;
             Ok(stats)
         };
-        let result = run();
+        // Stopped before it started, or while it read the prompt: nothing
+        // was generated.
+        let result = if job.cancel.load(Ordering::Relaxed) {
+            Ok(GenerationStats {
+                stopped: true,
+                ..GenerationStats::default()
+            })
+        } else {
+            match run() {
+                Err(ModelError::Failed(m)) if m == STOPPED_READING => Ok(GenerationStats {
+                    stopped: true,
+                    total_ms: started.elapsed().as_millis() as u32,
+                    ..GenerationStats::default()
+                }),
+                other => other,
+            }
+        };
         let _ = job.events.send(Event::Done(result));
     }
 }

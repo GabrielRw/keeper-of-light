@@ -8,12 +8,13 @@ members = [
     "crates/adapters-documents",
     "crates/adapters-speech",
     "crates/adapters-update",
+    "crates/adapters-plugins",
     "crates/bootstrap",
     "apps/desktop/src-tauri",
 ]
 
 [workspace.package]
-version = "0.1.5"
+version = "0.1.9"
 edition = "2024"
 rust-version = "1.99"
 publish = false
@@ -27,6 +28,7 @@ pai-adapters-model = { path = "crates/adapters-model" }
 pai-adapters-documents = { path = "crates/adapters-documents" }
 pai-adapters-speech = { path = "crates/adapters-speech" }
 pai-adapters-update = { path = "crates/adapters-update" }
+pai-adapters-plugins = { path = "crates/adapters-plugins" }
 pai-bootstrap = { path = "crates/bootstrap" }
 
 # Shared third-party crates

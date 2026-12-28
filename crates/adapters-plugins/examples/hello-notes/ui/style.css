@@ -1,0 +1,12 @@
+:root { color-scheme: light dark; font-family: -apple-system, system-ui, sans-serif; font-size: 15px; }
+body { margin: 0; padding: 8px 4px; background: transparent; color: CanvasText; }
+main { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+h1 { font-size: 18px; font-weight: 600; margin: 0; }
+.muted { color: color-mix(in srgb, CanvasText 62%, transparent); font-size: 13px; margin: 0; }
+textarea { font: inherit; padding: 12px; border-radius: 12px; border: 1px solid color-mix(in srgb, CanvasText 15%, transparent); background: Canvas; color: inherit; resize: vertical; }
+.row { display: flex; gap: 12px; align-items: center; }
+button { font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 8px; border: 1px solid color-mix(in srgb, CanvasText 15%, transparent); background: Canvas; color: inherit; cursor: pointer; }
+button.primary, #save { background: CanvasText; color: Canvas; border-color: CanvasText; }
+ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+li { padding: 12px; border-radius: 12px; background: color-mix(in srgb, CanvasText 5%, transparent); display: flex; flex-direction: column; gap: 8px; }
+li .row button { padding: 4px 10px; }

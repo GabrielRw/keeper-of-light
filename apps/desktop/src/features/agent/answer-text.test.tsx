@@ -42,4 +42,18 @@ describe("AnswerText", () => {
     expect(links[0].getAttribute("title")).toBe("Préfère courir le matin.");
     expect(screen.getByText(/\[M7\]/)).toBeInTheDocument();
   });
+
+  it("names a cited note without linking it", async () => {
+    renderWithRouter(
+      <AnswerText
+        text="Tes notes citent Sénèque [N1, 2]. Et [N7]."
+        citations={citations}
+        notes={[{ number: 1, title: "On anger", path: "Ideas/On anger.md" }]}
+      />,
+    );
+    expect(await screen.findByText("Note: On anger")).toBeInTheDocument();
+    expect(screen.getByTitle("Ideas/On anger.md")).toBeInTheDocument();
+    expect(screen.getAllByRole("link").map((l) => l.textContent)).toEqual(["2"]);
+    expect(screen.getByText(/\[N7\]/)).toBeInTheDocument();
+  });
 });

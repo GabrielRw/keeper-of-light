@@ -1,0 +1,17 @@
+diff --git a/crates/domain/src/agent.rs b/crates/domain/src/agent.rs
+index 6fe4fcc..abb465c 100644
+--- a/crates/domain/src/agent.rs
++++ b/crates/domain/src/agent.rs
+@@ -502,7 +502,11 @@ you listed.\n\
+ tastes, plans, past experiences), say which entries you used, and then advise. Always give advice: never \
+ answer that the entries do not mention the request; when they say little about it, advise from what you know \
+ of the user and say so.\n\
+-8. {answer_language} Be warm, and brief when the question is simple.\n\
++8. A question can take for granted something about the user that the entries do not show: a habit or trait \
++drawn from a single occasion (\"always\", \"I can't stand\"), something another person does or is, given to the \
++user, or something never mentioned. Check what the question says about the user against the entries first. When \
++they do not show it, say so in one short sentence, with what they do show, then answer or advise from that.\n\
++9. {answer_language} Be warm, and brief when the question is simple.\n\
+ Today is {today}.",
+         today = describe_day(today, language),
+     );

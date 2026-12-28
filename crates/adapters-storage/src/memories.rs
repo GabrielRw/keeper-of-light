@@ -72,8 +72,8 @@ fn insert_evidence(tx: &Transaction<'_>, claim: ClaimId, seq: i64, e: &EvidenceS
 fn insert_claim(tx: &Transaction<'_>, c: &Claim) -> rusqlite::Result<()> {
     tx.execute(
         "INSERT INTO memory_claims (id, kind, statement, as_of_ms, as_of_offset_min, approved_at_ms,
-                                    approved_at_offset_min, superseded_by)
-         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)",
+                                    approved_at_offset_min, superseded_by, scope)
+         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)",
         params![
             c.id.to_string(),
             c.kind.code(),
@@ -83,6 +83,7 @@ fn insert_claim(tx: &Transaction<'_>, c: &Claim) -> rusqlite::Result<()> {
             c.approved_at.unix_ms(),
             c.approved_at.offset_minutes(),
             c.superseded_by.map(|s| s.to_string()),
+            c.scope.map(|s| s.code()),
         ],
     )?;
     for (i, e) in c.evidence.iter().enumerate() {
@@ -117,7 +118,7 @@ fn load_claim(conn: &Connection, id: &str) -> rusqlite::Result<Option<Claim>> {
     let Some(mut claim) = conn
         .query_row(
             "SELECT id, kind, statement, as_of_ms, as_of_offset_min, approved_at_ms, approved_at_offset_min,
-                    superseded_by
+                    superseded_by, needs_review, scope
              FROM memory_claims WHERE id = ?1",
             [id],
             |row| {
@@ -133,6 +134,12 @@ fn load_claim(conn: &Connection, id: &str) -> rusqlite::Result<Option<Claim>> {
                         .map(|s| s.parse())
                         .transpose()
                         .map_err(corrupt("memory id"))?,
+                    needs_review: row.get::<_, i64>(8)? != 0,
+                    scope: row
+                        .get::<_, Option<String>>(9)?
+                        .map(|s| s.parse())
+                        .transpose()
+                        .map_err(corrupt("memory scope"))?,
                 })
             },
         )
@@ -440,7 +447,7 @@ impl MemoryRepository for Library {
             let mut stmt = conn.prepare(
                 "SELECT v.claim_id, v.vector FROM claim_vectors v
                  JOIN memory_claims c ON c.id = v.claim_id
-                 WHERE v.model_id = ?1 AND c.superseded_by IS NULL",
+                 WHERE v.model_id = ?1 AND c.superseded_by IS NULL AND c.needs_review = 0",
             )?;
             stmt.query_map([model_id], |row| {
                 Ok(ClaimVector {
@@ -462,6 +469,21 @@ impl MemoryRepository for Library {
             )
             .map(|_| ())
             .map_err(|e| self.repo_error(e))
+    }
+
+    fn confirm_claim(&self, id: ClaimId, statement: &str) -> Result<bool, RepoError> {
+        let mut conn = self.conn();
+        let mut write = || -> rusqlite::Result<bool> {
+            let tx = conn.transaction()?;
+            let found = tx.execute(
+                "UPDATE memory_claims SET statement = ?2, needs_review = 0 WHERE id = ?1",
+                params![id.to_string(), statement],
+            )? > 0;
+            tx.execute("DELETE FROM claim_vectors WHERE claim_id = ?1", [id.to_string()])?;
+            tx.commit()?;
+            Ok(found)
+        };
+        write().map_err(|e| self.repo_error(e))
     }
 
     fn forget_claim(&self, id: ClaimId) -> Result<bool, RepoError> {

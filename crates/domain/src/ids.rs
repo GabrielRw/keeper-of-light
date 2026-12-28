@@ -62,6 +62,11 @@ id_type!(
     "journal session id"
 );
 id_type!(
+    /// A copy of a note kept elsewhere (ADR 0022).
+    NoteId,
+    "note id"
+);
+id_type!(
     /// One spoken or written turn inside a journal entry.
     TurnId,
     "turn id"
@@ -108,4 +113,15 @@ id_type!(
     /// One blind style trial: three drafts of one test sample (ADR 0007).
     TrialId,
     "trial id"
+);
+id_type!(
+    /// One statement in the inference graph (ADR 0019): recorded or generated.
+    PropositionId,
+    "proposition id"
+);
+id_type!(
+    /// One inferential step in the inference graph (ADR 0019): premises to
+    /// a conclusion.
+    InferenceId,
+    "inference id"
 );

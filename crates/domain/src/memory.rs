@@ -219,6 +219,13 @@ pub struct Claim {
     pub evidence: Vec<EvidenceSpan>,
     /// Set when a newer memory replaced this one; the old one is kept.
     pub superseded_by: Option<ClaimId>,
+    /// An entry it rested on was edited or deleted while another still
+    /// supports it. Its wording may echo the removed text, so it is kept out
+    /// of answers until the owner checks it.
+    pub needs_review: bool,
+    /// How often the owner said it is true, chosen when approving (ADR 0019
+    /// phase 2). `None` for memories approved before that was asked.
+    pub scope: Option<crate::inference::Scope>,
 }
 
 /// How a candidate relates to the similar existing memory, chosen by the user.

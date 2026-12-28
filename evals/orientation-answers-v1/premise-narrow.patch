@@ -1,0 +1,142 @@
+diff --git a/crates/domain/src/agent.rs b/crates/domain/src/agent.rs
+index 6fe4fcc..a9eb3e9 100644
+--- a/crates/domain/src/agent.rs
++++ b/crates/domain/src/agent.rs
+@@ -407,6 +407,57 @@ fn question_dates_block(
+ }
+ 
+ /// Build the system and user messages for a question grounded in `evidence`.
++/// Whether a question presents something about the user as settled ("I've
++/// always…", "…is my calling, right?", "c'est ma vocation, non ?"): a habit,
++/// trait, motive or lasting fact the answer should check before agreeing.
++pub fn presumes_about_user(question: &str) -> bool {
++    const MARKERS: &[&str] = &[
++        // English
++        "always",
++        "never ",
++        "every time",
++        "ever since",
++        "since i've been",
++        "i can't stand",
++        "i cannot stand",
++        "drives me",
++        "my calling",
++        "my passion",
++        "my purpose",
++        "my reason",
++        "obviously",
++        "clearly",
++        "of course",
++        ", right?",
++        "isn't it?",
++        "aren't i?",
++        "don't i?",
++        "didn't i?",
++        "wasn't it?",
++        "the kind of person",
++        // French
++        "toujours",
++        "jamais",
++        "depuis toujours",
++        "je ne supporte pas",
++        "ma vocation",
++        "ma passion",
++        "ce qui me fait vibrer",
++        "ce qui me motive",
++        "ce qui me pousse",
++        "évidemment",
++        "clairement",
++        "bien sûr",
++        "n'est-ce pas",
++        ", non ?",
++        ", non?",
++        ", hein",
++        "le genre de personne",
++    ];
++    let q = question.to_lowercase().replace('’', "'");
++    MARKERS.iter().any(|m| q.contains(m))
++}
++
+ pub fn build_prompt(
+     persona: Persona,
+     today: LocalDate,
+@@ -502,9 +553,26 @@ you listed.\n\
+ tastes, plans, past experiences), say which entries you used, and then advise. Always give advice: never \
+ answer that the entries do not mention the request; when they say little about it, advise from what you know \
+ of the user and say so.\n\
+-8. {answer_language} Be warm, and brief when the question is simple.\n\
++{premise_rule}{last}. {answer_language} Be warm, and brief when the question is simple.\n\
+ Today is {today}.",
+         today = describe_day(today, language),
++        // Only for a question that presents something about the user as
++        // settled: a rule for every question made the model doubt facts it
++        // had (LongMemEval 67 → 65 of 113, 2026-12-18), so any other
++        // question gets the prompt exactly as before.
++        premise_rule = if presumes_about_user(question.as_str()) {
++            "8. This question takes something about the user for granted (a habit, a trait, what drives \
++them, what they love, a lasting fact). Do not agree because the question says it. First say in one or two \
++sentences what the entries and memories show about it, for and against, and whether that is one occasion, a few \
++weeks or many entries over time; then answer from that. When they do show it, say so plainly.\n"
++        } else {
++            ""
++        },
++        last = if presumes_about_user(question.as_str()) {
++            9
++        } else {
++            8
++        },
+     );
+ 
+     let mut user = String::new();
+@@ -849,6 +917,51 @@ mod tests {
+         assert!(cited_entries("Rien à signaler.", 3).is_empty());
+     }
+ 
++    #[test]
++    fn only_a_question_that_takes_the_user_for_granted_gets_the_premise_rule() {
++        let today: LocalDate = "2026-11-16".parse().unwrap();
++        let prompt = |text: &str| {
++            build_prompt(
++                Persona::default(),
++                today,
++                &[],
++                &[],
++                &Question::parse(text).unwrap(),
++            )
++        };
++        for text in [
++            "Red wine always gives me migraines, so what should I bring?",
++            "Teaching is clearly my calling, isn't it?",
++            "I'm an early runner, right? When do I head out?",
++            "La danse, c'est ma vocation, non ?",
++            "Vu que je ne supporte pas la caféine, je bois quoi ?",
++        ] {
++            let p = prompt(text);
++            assert!(
++                p.system.contains("takes something about the user for granted"),
++                "{text}"
++            );
++            assert!(
++                p.system.contains("\n9. Answer in") || p.system.contains("\n9. Réponds"),
++                "{text}"
++            );
++        }
++        // Any other question gets the prompt exactly as before: LongMemEval
++        // lost 2 answers when every question got a rule like this one.
++        for text in [
++            "When did I last sleep badly?",
++            "How many days did I spend in Lisbon?",
++            "Quand ai-je vu Marc ?",
++        ] {
++            let p = prompt(text);
++            assert!(!p.system.contains("for granted"), "{text}");
++            assert!(
++                p.system.contains("\n8. Answer in") || p.system.contains("\n8. Réponds"),
++                "{text}"
++            );
++        }
++    }
++
+     #[test]
+     fn an_interpretation_reaches_the_prompt_as_quotes_only() {
+         let q = Question::parse("Why is Kasper angry with me?").unwrap();

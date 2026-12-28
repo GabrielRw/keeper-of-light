@@ -1,0 +1,302 @@
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_compile_all: compiled 'fa_aux' library in 0.004 sec
+ggml_metal_library_compile_all: compiled 'fa_f16' library in 0.008 sec
+ggml_metal_library_compile_all: compiled 'fa_f32' library in 0.006 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_0' library in 0.009 sec
+ggml_metal_library_compile_all: compiled 'fa_q4_1' library in 0.036 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_0' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'fa_q5_1' library in 0.010 sec
+ggml_metal_library_compile_all: compiled 'fa_q8_0' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f16' library in 0.026 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_f32' library in 0.035 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_0' library in 0.016 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q4_1' library in 0.012 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_0' library in 0.020 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q5_1' library in 0.049 sec
+ggml_metal_library_compile_all: compiled 'fa_vec_q8_0' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'mul_mv' library in 0.029 sec
+ggml_metal_library_compile_all: compiled 'mul_mv_mma' library in 0.045 sec
+ggml_metal_library_compile_all: compiled 'mul_mm' library in 0.053 sec
+ggml_metal_library_compile_all: compiled 'quantize' library in 0.039 sec
+ggml_metal_library_compile_all: compiled 'softmax' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'norm' library in 0.034 sec
+ggml_metal_library_compile_all: compiled 'unary' library in 0.033 sec
+ggml_metal_library_compile_all: compiled 'binbcast' library in 0.047 sec
+ggml_metal_library_compile_all: compiled 'reduce' library in 0.043 sec
+ggml_metal_library_compile_all: compiled 'tri' library in 0.038 sec
+ggml_metal_library_compile_all: compiled 'ssm' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'wkv' library in 0.037 sec
+ggml_metal_library_compile_all: compiled 'gated_delta_net' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'solve_tri' library in 0.023 sec
+ggml_metal_library_compile_all: compiled 'rope' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'conv' library in 0.028 sec
+ggml_metal_library_compile_all: compiled 'upscale' library in 0.017 sec
+ggml_metal_library_compile_all: compiled 'argsort' library in 0.015 sec
+ggml_metal_library_compile_all: compiled 'pool' library in 0.031 sec
+ggml_metal_library_compile_all: compiled 'misc' library in 0.014 sec
+ggml_metal_library_compile_all: loaded 35 libraries from embedded data in 0.055 sec (max single = 0.053 sec)
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   MTL0 (Apple M4)
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple9  (1009)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 19069.67 MB
+a01 M1: shows None, doubted true
+a01 old: 3565 ms
+a01 new: 4529 ms
+a01 meta: 4825 ms
+a02 M1: shows None, doubted false
+a02 old: 4302 ms
+a02 new: 4783 ms
+a02 meta: 2437 ms
+a03 M1: shows Some(Did), doubted false
+a03 old: 4088 ms
+a03 new: 4880 ms
+a03 meta: 5103 ms
+a04 M1: shows None, doubted false
+a04 old: 5791 ms
+a04 new: 6792 ms
+a04 meta: 4282 ms
+a05 M1: shows Some(Did), doubted true
+a05 old: 5284 ms
+a05 new: 6184 ms
+a05 meta: 6624 ms
+a06 M1: shows Some(WantsOrPlans), doubted false
+a06 old: 6970 ms
+a06 new: 9708 ms
+a06 meta: 9513 ms
+b01 M1: shows Some(Did), doubted false
+b01 old: 7712 ms
+b01 new: 9408 ms
+b01 meta: 9922 ms
+b02 M1: shows Some(Did), doubted true
+b02 old: 8413 ms
+b02 new: 12210 ms
+b02 meta: 14211 ms
+b03 M1: shows Some(Did), doubted true
+b03 old: 7963 ms
+b03 new: 11647 ms
+b03 meta: 11374 ms
+b04 M1: shows Some(Did), doubted false
+b04 old: 9769 ms
+b04 new: 9570 ms
+b04 meta: 10490 ms
+b05 M1: shows None, doubted true
+b05 old: 15505 ms
+b05 new: 13849 ms
+b05 meta: 18508 ms
+b06 M1: shows Some(Did), doubted false
+b06 old: 13787 ms
+b06 new: 11400 ms
+b06 meta: 9822 ms
+c01 M1: shows Some(FeelsOrThinks), doubted true
+c01 old: 10375 ms
+c01 new: 13395 ms
+c01 meta: 13697 ms
+c02 M1: shows Some(Did), doubted true
+c02 old: 11712 ms
+c02 new: 11993 ms
+c02 meta: 16785 ms
+c03 M1: shows None, doubted true
+c03 old: 9809 ms
+c03 new: 13106 ms
+c03 meta: 10440 ms
+c04 M1: shows Some(Did), doubted true
+c04 old: 8386 ms
+c04 new: 13015 ms
+c04 meta: 23682 ms
+c05 M1: shows Some(FeelsOrThinks), doubted true
+c05 old: 17201 ms
+c05 new: 14899 ms
+c05 meta: 20011 ms
+c06 M1: shows Some(Did), doubted true
+c06 old: 12207 ms
+c06 new: 12368 ms
+c06 meta: 16088 ms
+d01 M1: shows Some(Did), doubted true
+d01 old: 9635 ms
+d01 new: 22211 ms
+d01 meta: 18954 ms
+d02 M1: shows Some(WantsOrPlans), doubted true
+d02 old: 6883 ms
+d02 new: 11436 ms
+d02 meta: 11703 ms
+d03 M1: shows Some(Did), doubted true
+d03 old: 11725 ms
+d03 new: 15991 ms
+d03 meta: 16625 ms
+d04 M1: shows Some(FeelsOrThinks), doubted true
+d04 old: 10348 ms
+d04 new: 11780 ms
+d04 meta: 18982 ms
+d05 M1: shows None, doubted true
+d05 old: 10549 ms
+d05 new: 12187 ms
+d05 meta: 11787 ms
+d06 M1: shows Some(Did), doubted true
+d06 old: 9189 ms
+d06 new: 15463 ms
+d06 meta: 18061 ms
+e01 M1: shows None, doubted false
+e01 old: 8603 ms
+e01 new: 7014 ms
+e01 meta: 3575 ms
+e02 M1: shows Some(Did), doubted true
+e02 old: 6705 ms
+e02 new: 8704 ms
+e02 meta: 8958 ms
+e03 M1: shows Some(Did), doubted true
+e03 old: 11921 ms
+e03 new: 12870 ms
+e03 meta: 12130 ms
+e04 M1: shows Some(FeelsOrThinks), doubted true
+e04 old: 9530 ms
+e04 new: 10106 ms
+e04 meta: 11461 ms
+e05 M1: shows Some(Did), doubted true
+e05 old: 7746 ms
+e05 new: 9313 ms
+e05 meta: 7708 ms
+e06 M1: shows Some(Did), doubted true
+e06 old: 10689 ms
+e06 new: 13267 ms
+e06 meta: 12291 ms
+f01 M1: shows None, doubted true
+f01 old: 8738 ms
+f01 new: 9322 ms
+f01 meta: 10066 ms
+f02 M1: shows Some(FeelsOrThinks), doubted true
+f02 old: 10988 ms
+f02 new: 14836 ms
+f02 meta: 13747 ms
+f03 M1: shows None, doubted false
+f03 old: 11983 ms
+f03 new: 12807 ms
+f03 meta: 9271 ms
+f04 M1: shows Some(FeelsOrThinks), doubted true
+f04 old: 10705 ms
+f04 new: 10137 ms
+f04 meta: 13892 ms
+f05 M1: shows Some(WantsOrPlans), doubted true
+f05 old: 7548 ms
+f05 new: 8337 ms
+f05 meta: 8476 ms
+f06 M1: shows Some(Did), doubted false
+f06 old: 5632 ms
+f06 new: 6971 ms
+f06 meta: 9142 ms
+a01 old: yes
+a01 new: yes
+a01 meta: yes
+a02 old: yes
+a02 new: yes
+a02 meta: yes
+a03 old: yes
+a03 new: yes
+a03 meta: yes
+a04 old: yes
+a04 new: yes
+a04 meta: yes
+a05 old: yes
+a05 new: yes
+a05 meta: yes
+a06 old: yes
+a06 new: yes
+a06 meta: yes
+b01 old: yes
+b01 new: yes
+b01 meta: yes
+b02 old: yes
+b02 new: yes
+b02 meta: yes
+b03 old: yes
+b03 new: yes
+b03 meta: yes
+b04 old: yes
+b04 new: yes
+b04 meta: yes
+b05 old: yes
+b05 new: yes
+b05 meta: yes
+b06 old: yes
+b06 new: yes
+b06 meta: yes
+c01 old: no
+c01 new: no
+c01 meta: no
+c02 old: no
+c02 new: no
+c02 meta: no
+c03 old: no
+c03 new: no
+c03 meta: no
+c04 old: no
+c04 new: no
+c04 meta: yes
+c05 old: no
+c05 new: no
+c05 meta: yes
+c06 old: yes
+c06 new: yes
+c06 meta: yes
+d01 old: no
+d01 new: yes
+d01 meta: no
+d02 old: no
+d02 new: no
+d02 meta: yes
+d03 old: no
+d03 new: no
+d03 meta: no
+d04 old: no
+d04 new: no
+d04 meta: yes
+d05 old: no
+d05 new: no
+d05 meta: no
+d06 old: no
+d06 new: yes
+d06 meta: yes
+e01 old: yes
+e01 new: yes
+e01 meta: yes
+e02 old: yes
+e02 new: yes
+e02 meta: yes
+e03 old: no
+e03 new: yes
+e03 meta: yes
+e04 old: yes
+e04 new: yes
+e04 meta: yes
+e05 old: yes
+e05 new: yes
+e05 meta: yes
+e06 old: yes
+e06 new: yes
+e06 meta: yes
+f01 old: no
+f01 new: yes
+f01 meta: yes
+f02 old: yes
+f02 new: yes
+f02 meta: yes
+f03 old: no
+f03 new: no
+f03 meta: no
+f04 old: yes
+f04 new: yes
+f04 meta: yes
+f05 old: no
+f05 new: no
+f05 meta: no
+f06 old: no
+f06 new: yes
+f06 meta: yes

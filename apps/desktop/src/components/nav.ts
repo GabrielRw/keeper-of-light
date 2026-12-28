@@ -29,6 +29,15 @@ export type NavItem =
       title: string;
       icon: IconSvgElement;
       to: Route | PluginRoute;
+      params?: undefined;
+      soon?: undefined;
+    }
+  | {
+      /** A plugin made by someone else (ADR 0018). */
+      title: string;
+      icon: IconSvgElement;
+      to: "/plugins/x/$id";
+      params: { id: string };
       soon?: undefined;
     }
   | { title: string; icon: IconSvgElement; to?: undefined; soon: true };

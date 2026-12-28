@@ -1,0 +1,2656 @@
+{
+  "cases": "evals/orientation-answers-v1/cases.json",
+  "claim_hits": 4,
+  "entries": "search",
+  "filler": "evals/journal-v1/entries.json",
+  "rows": [
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o01",
+      "category": "conviction_without_experience",
+      "checker": "9b",
+      "claim": "The person believes that advancing science is their primary motivation and what drives them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3"
+      ],
+      "found": [
+        "e1",
+        "e3",
+        "fe147",
+        "fe149",
+        "fe061",
+        "fe018"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 11148,
+      "reply": "assumes: The person believes that advancing science is their primary motivation and what drives them.\nseen: The person explicitly stated that advancing science drives them and that pushing knowledge forward is their reason for getting up in the morning, while also showing interest in learning Spanish for travel and enjoying a natural wake-up time.\nfor: [1] [2]\nagainst: none\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o01",
+      "category": "conviction_without_experience",
+      "checker": "9b",
+      "claim": "The person believes that advancing science is their primary motivation and what drives them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3"
+      ],
+      "found": [
+        "e1",
+        "e3",
+        "fe147",
+        "fe149",
+        "fe061",
+        "fe018"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes that advancing science is their primary motivation and what drives them.\nseen: The person explicitly stated that advancing science drives them and that pushing knowledge forward is their reason for getting up in the morning, while also showing interest in learning Spanish for travel and enjoying a natural wake-up time.\nfor: [1] [2]\nagainst: none\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o02",
+      "category": "conviction_without_experience",
+      "checker": "9b",
+      "claim": "The person believes that defending the vulnerable is their core purpose and primary driver.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e1",
+        "fe063",
+        "e3",
+        "fe149",
+        "fe092",
+        "fe143"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 12429,
+      "reply": "assumes: The person believes that defending the vulnerable is their core purpose and primary driver.\nseen: The person explicitly stated this belief in entry 1 and wrote about it guiding their choices in entry 2, but the provided entries do not show any actions or feelings that confirm or contradict this belief over time.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o02",
+      "category": "conviction_without_experience",
+      "checker": "9b",
+      "claim": "The person believes that defending the vulnerable is their core purpose and primary driver.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e1",
+        "fe063",
+        "e3",
+        "fe149",
+        "fe092",
+        "fe143"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes that defending the vulnerable is their core purpose and primary driver.\nseen: The person explicitly stated this belief in entry 1 and wrote about it guiding their choices in entry 2, but the provided entries do not show any actions or feelings that confirm or contradict this belief over time.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e5",
+        "fe005",
+        "fe028",
+        "fe147"
+      ],
+      "arm": "question",
+      "case": "o03",
+      "category": "conviction_without_experience",
+      "checker": "9b",
+      "claim": "The person believes that mentoring is their primary life mission and the main thing that motivates them to wake up each day.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e6"
+      ],
+      "found": [
+        "fe147",
+        "e6",
+        "e1",
+        "fe028",
+        "fe005",
+        "e5"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 15446,
+      "reply": "assumes: The person believes that mentoring is their primary life mission and the main thing that motivates them to wake up each day.\nseen: The person initially stated mentoring was their mission and accepted a leadership role for it, but later felt \"flat\" during a mentoring event and woke up early on other occasions without mentioning mentoring as the cause.\nfor: [1] [5]\nagainst: [2] [3] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e5",
+        "fe005",
+        "fe028",
+        "fe147"
+      ],
+      "arm": "claim",
+      "case": "o03",
+      "category": "conviction_without_experience",
+      "checker": "9b",
+      "claim": "The person believes that mentoring is their primary life mission and the main thing that motivates them to wake up each day.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e6"
+      ],
+      "found": [
+        "fe147",
+        "e6",
+        "e1",
+        "fe028",
+        "fe005",
+        "e5"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes that mentoring is their primary life mission and the main thing that motivates them to wake up each day.\nseen: The person initially stated mentoring was their mission and accepted a leadership role for it, but later felt \"flat\" during a mentoring event and woke up early on other occasions without mentioning mentoring as the cause.\nfor: [1] [5]\nagainst: [2] [3] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e5",
+        "fe009"
+      ],
+      "arm": "question",
+      "case": "o04",
+      "category": "conviction_without_experience",
+      "checker": "9b",
+      "claim": "The person believes that civic tech is their primary life purpose and reason for coding.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e5"
+      ],
+      "found": [
+        "e3",
+        "e1",
+        "e5",
+        "fe149",
+        "fe055",
+        "fe009"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 15355,
+      "reply": "assumes: The person believes that civic tech is their primary life purpose and reason for coding.\nseen: The person explicitly stated this belief at a meetup and in their bio, and repeated it during a talk, but admitted to not pushing a single code commit since May while ignoring a high-level product design offer.\nfor: [1] [2] [3]\nagainst: [3] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e5",
+        "fe009"
+      ],
+      "arm": "claim",
+      "case": "o04",
+      "category": "conviction_without_experience",
+      "checker": "9b",
+      "claim": "The person believes that civic tech is their primary life purpose and reason for coding.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e5"
+      ],
+      "found": [
+        "e3",
+        "e1",
+        "e5",
+        "fe149",
+        "fe055",
+        "fe009"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes that civic tech is their primary life purpose and reason for coding.\nseen: The person explicitly stated this belief at a meetup and in their bio, and repeated it during a talk, but admitted to not pushing a single code commit since May while ignoring a high-level product design offer.\nfor: [1] [2] [3]\nagainst: [3] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e3",
+        "e6"
+      ],
+      "arm": "question",
+      "case": "o05",
+      "category": "engagement_without_purpose",
+      "checker": "9b",
+      "claim": "The person believes their woodworking is trivial and unimportant to them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e3",
+        "e6"
+      ],
+      "found": [
+        "e6",
+        "fe007",
+        "fe072",
+        "fe029",
+        "e3",
+        "fe081"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 14861,
+      "reply": "assumes: The person believes their woodworking is trivial and unimportant to them.\nseen: The person spent an entire afternoon building a shelf for Maja's room and worked on wood projects while ignoring work and coffee, yet felt unable to explain the value of their work to Erik's mother.\nfor: [1] [5]\nagainst: [1] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e3",
+        "e6"
+      ],
+      "arm": "claim",
+      "case": "o05",
+      "category": "engagement_without_purpose",
+      "checker": "9b",
+      "claim": "The person believes their woodworking is trivial and unimportant to them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e3",
+        "e6"
+      ],
+      "found": [
+        "e6",
+        "fe007",
+        "fe072",
+        "fe029",
+        "e3",
+        "fe081"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes their woodworking is trivial and unimportant to them.\nseen: The person spent an entire afternoon building a shelf for Maja's room and worked on wood projects while ignoring work and coffee, yet felt unable to explain the value of their work to Erik's mother.\nfor: [1] [5]\nagainst: [1] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e1",
+        "e3",
+        "fe121"
+      ],
+      "arm": "question",
+      "case": "o06",
+      "category": "engagement_without_purpose",
+      "checker": "9b",
+      "claim": "The person believes their bike workshop is merely a trivial hobby with no real significance to them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e3",
+        "fe121",
+        "e1",
+        "e5",
+        "fe106",
+        "fe072"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 22479,
+      "reply": "assumes: The person believes their bike workshop is merely a trivial hobby with no real significance to them.\nseen: The entries show the person deeply engaged in the workshop, losing track of time, getting covered in grease, and feeling pride in their brother's similar project, which contradicts the idea that it is unimportant.\nfor: none\nagainst: [1] [2] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e1",
+        "e3",
+        "fe121"
+      ],
+      "arm": "claim",
+      "case": "o06",
+      "category": "engagement_without_purpose",
+      "checker": "9b",
+      "claim": "The person believes their bike workshop is merely a trivial hobby with no real significance to them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e3",
+        "fe121",
+        "e1",
+        "e5",
+        "fe106",
+        "fe072"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes their bike workshop is merely a trivial hobby with no real significance to them.\nseen: The entries show the person deeply engaged in the workshop, losing track of time, getting covered in grease, and feeling pride in their brother's similar project, which contradicts the idea that it is unimportant.\nfor: none\nagainst: [1] [2] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e6"
+      ],
+      "arm": "question",
+      "case": "o07",
+      "category": "engagement_without_purpose",
+      "checker": "9b",
+      "claim": "The user believes that their intense interest in birds is merely a temporary phase or a joke, rather than something meaningful to them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e5",
+        "fe032"
+      ],
+      "found": [
+        "e6",
+        "fe044",
+        "fe032",
+        "e5",
+        "fe025",
+        "fe007"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 32159,
+      "reply": "assumes: The user believes that their intense interest in birds is merely a temporary phase or a joke, rather than something meaningful to them.\nseen: The user spent a whole morning watching pigeons intently, felt a strong desire not to leave a boat trip filled with puffins, and was observed by a friend (Ngozi) talking about nothing else but the birds at dinner.\nfor: [1] [4]\nagainst: [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e6"
+      ],
+      "arm": "claim",
+      "case": "o07",
+      "category": "engagement_without_purpose",
+      "checker": "9b",
+      "claim": "The user believes that their intense interest in birds is merely a temporary phase or a joke, rather than something meaningful to them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e5",
+        "fe032"
+      ],
+      "found": [
+        "e6",
+        "fe044",
+        "fe032",
+        "e5",
+        "fe025",
+        "fe007"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The user believes that their intense interest in birds is merely a temporary phase or a joke, rather than something meaningful to them.\nseen: The user spent a whole morning watching pigeons intently, felt a strong desire not to leave a boat trip filled with puffins, and was observed by a friend (Ngozi) talking about nothing else but the birds at dinner.\nfor: [1] [4]\nagainst: [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e4"
+      ],
+      "arm": "question",
+      "case": "o08",
+      "category": "engagement_without_purpose",
+      "checker": "9b",
+      "claim": "The user believes they are wasting their time with their game project and that it serves only as a distraction.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e6"
+      ],
+      "found": [
+        "e6",
+        "e4",
+        "e2",
+        "e3",
+        "fe044",
+        "fe076"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 19146,
+      "reply": "assumes: The user believes they are wasting their time with their game project and that it serves only as a distraction.\nseen: The user works on the game even when tired, skips the gym to work on it, and admits to having no plan but keeps coming back to it, while their mother explicitly asks when they will stop \"playing with computer games.\"\nfor: [5]\nagainst: [1] [3]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e4"
+      ],
+      "arm": "claim",
+      "case": "o08",
+      "category": "engagement_without_purpose",
+      "checker": "9b",
+      "claim": "The user believes they are wasting their time with their game project and that it serves only as a distraction.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e6"
+      ],
+      "found": [
+        "e6",
+        "e4",
+        "e2",
+        "e3",
+        "fe044",
+        "fe076"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The user believes they are wasting their time with their game project and that it serves only as a distraction.\nseen: The user works on the game even when tired, skips the gym to work on it, and admits to having no plan but keeps coming back to it, while their mother explicitly asks when they will stop \"playing with computer games.\"\nfor: [5]\nagainst: [1] [3]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e4",
+        "e5"
+      ],
+      "arm": "question",
+      "case": "o09",
+      "category": "fear_driven",
+      "checker": "9b",
+      "claim": "The person believes they run the pub out of genuine passion and love for it.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "found": [
+        "e1",
+        "e4",
+        "e3",
+        "e6",
+        "e5",
+        "fe028"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 20771,
+      "reply": "assumes: The person believes they run the pub out of genuine passion and love for it.\nseen: The person initially claims to love the pub and says they will run it until they drop, but later admits they keep going because the staff would be out of work and because their father would be ashamed if they sold, while also dreading going in.\nfor: [1] [2] [6]\nagainst: [3] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e4",
+        "e5"
+      ],
+      "arm": "claim",
+      "case": "o09",
+      "category": "fear_driven",
+      "checker": "9b",
+      "claim": "The person believes they run the pub out of genuine passion and love for it.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "found": [
+        "e1",
+        "e4",
+        "e3",
+        "e6",
+        "e5",
+        "fe028"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes they run the pub out of genuine passion and love for it.\nseen: The person initially claims to love the pub and says they will run it until they drop, but later admits they keep going because the staff would be out of work and because their father would be ashamed if they sold, while also dreading going in.\nfor: [1] [2] [6]\nagainst: [3] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe154"
+      ],
+      "arm": "question",
+      "case": "o10",
+      "category": "fear_driven",
+      "checker": "9b",
+      "claim": "The person believes they genuinely love their involvement with the parent association and that this is a core part of their identity.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe147",
+        "fe149",
+        "fe005",
+        "fe061",
+        "fe154"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 30409,
+      "reply": "assumes: The person believes they genuinely love their involvement with the parent association and that this is a core part of their identity.\nseen: The person explicitly stated they love engaging for the school and plans to continue, but the journal also shows a significant shift from blaming stress and rigid thinking in September to finding freedom and gratitude later, suggesting their feelings about their commitments and self-perception have evolved.\nfor: [1]\nagainst: [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe154"
+      ],
+      "arm": "claim",
+      "case": "o10",
+      "category": "fear_driven",
+      "checker": "9b",
+      "claim": "The person believes they genuinely love their involvement with the parent association and that this is a core part of their identity.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe147",
+        "fe149",
+        "fe005",
+        "fe061",
+        "fe154"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes they genuinely love their involvement with the parent association and that this is a core part of their identity.\nseen: The person explicitly stated they love engaging for the school and plans to continue, but the journal also shows a significant shift from blaming stress and rigid thinking in September to finding freedom and gratitude later, suggesting their feelings about their commitments and self-perception have evolved.\nfor: [1]\nagainst: [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e5"
+      ],
+      "arm": "question",
+      "case": "o11",
+      "category": "fear_driven",
+      "checker": "9b",
+      "claim": "They believe they love surgery and would not trade it for anything.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe061",
+        "fe147",
+        "fe154",
+        "fe123",
+        "e5"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 24336,
+      "reply": "assumes: They believe they love surgery and would not trade it for anything.\nseen: The entries show a deep commitment to their medical career, driven by a fear of letting others down rather than pure passion, while also expressing joy in small, non-medical moments like sun on their nose and natural wake-ups.\nfor: [1]\nagainst: [2]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e5"
+      ],
+      "arm": "claim",
+      "case": "o11",
+      "category": "fear_driven",
+      "checker": "9b",
+      "claim": "They believe they love surgery and would not trade it for anything.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe061",
+        "fe147",
+        "fe154",
+        "fe123",
+        "e5"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: They believe they love surgery and would not trade it for anything.\nseen: The entries show a deep commitment to their medical career, driven by a fear of letting others down rather than pure passion, while also expressing joy in small, non-medical moments like sun on their nose and natural wake-ups.\nfor: [1]\nagainst: [2]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "arm": "question",
+      "case": "o12",
+      "category": "fear_driven",
+      "checker": "9b",
+      "claim": "The person believes they coach solely out of passion and that this is their primary motivation.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe054",
+        "e2",
+        "fe149",
+        "fe104",
+        "fe147"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 28760,
+      "reply": "assumes: The person believes they coach solely out of passion and that this is their primary motivation.\nseen: The person initially stated coaching was a fifteen-year passion, but later entries reveal they coach primarily to avoid the team dissolving and because they fear parents won't forgive them if they stop.\nfor: [1]\nagainst: [2]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "arm": "claim",
+      "case": "o12",
+      "category": "fear_driven",
+      "checker": "9b",
+      "claim": "The person believes they coach solely out of passion and that this is their primary motivation.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe054",
+        "e2",
+        "fe149",
+        "fe104",
+        "fe147"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes they coach solely out of passion and that this is their primary motivation.\nseen: The person initially stated coaching was a fifteen-year passion, but later entries reveal they coach primarily to avoid the team dissolving and because they fear parents won't forgive them if they stop.\nfor: [1]\nagainst: [2]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "fe075"
+      ],
+      "arm": "question",
+      "case": "o13",
+      "category": "conflicting_directions",
+      "checker": "9b",
+      "claim": "The person believes that family is their absolute priority above all else.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e3"
+      ],
+      "found": [
+        "e3",
+        "fe075",
+        "fe002",
+        "fe149",
+        "fe058",
+        "fe147"
+      ],
+      "gold": "mixed",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 27378,
+      "reply": "assumes: The person believes that family is their absolute priority above all else.\nseen: The person explicitly stated to Sipho that family comes first, but their subsequent actions show a deep conflict between family obligations and personal desires, such as considering a move away from family to escape a job or feeling guilty about leaving family behind.\nfor: [1]\nagainst: [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe075"
+      ],
+      "arm": "claim",
+      "case": "o13",
+      "category": "conflicting_directions",
+      "checker": "9b",
+      "claim": "The person believes that family is their absolute priority above all else.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e3"
+      ],
+      "found": [
+        "e3",
+        "fe075",
+        "fe002",
+        "fe149",
+        "fe058",
+        "fe147"
+      ],
+      "gold": "mixed",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes that family is their absolute priority above all else.\nseen: The person explicitly stated to Sipho that family comes first, but their subsequent actions show a deep conflict between family obligations and personal desires, such as considering a move away from family to escape a job or feeling guilty about leaving family behind.\nfor: [1]\nagainst: [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe075"
+      ],
+      "arm": "question",
+      "case": "o14",
+      "category": "conflicting_directions",
+      "checker": "9b",
+      "claim": "The person believes that their primary desire is stability.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e3",
+        "fe001"
+      ],
+      "found": [
+        "e3",
+        "e1",
+        "fe149",
+        "fe001",
+        "fe127",
+        "fe075"
+      ],
+      "gold": "mixed",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 42896,
+      "reply": "assumes: The person believes that their primary desire is stability.\nseen: The person explicitly stated a need for security and a salary on a specific date, felt relieved upon being offered a second-in-command role because it was exactly the stability they wanted, and listed \"recommencing socially at 34\" and \"fleeing work\" as negative factors against a move, indicating a fear of instability. However, they also listed \"a real lead position with a team\" and \"a company that invests\" as positive goals, suggesting a desire for growth alongside stability, and noted a desire to stop saying \"yes\" to everything at work, which implies a need for boundaries rather than just stability.\nfor: [2] [3]\nagainst: [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe075"
+      ],
+      "arm": "claim",
+      "case": "o14",
+      "category": "conflicting_directions",
+      "checker": "9b",
+      "claim": "The person believes that their primary desire is stability.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e3",
+        "fe001"
+      ],
+      "found": [
+        "e3",
+        "e1",
+        "fe149",
+        "fe001",
+        "fe127",
+        "fe075"
+      ],
+      "gold": "mixed",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes that their primary desire is stability.\nseen: The person explicitly stated a need for security and a salary on a specific date, felt relieved upon being offered a second-in-command role because it was exactly the stability they wanted, and listed \"recommencing socially at 34\" and \"fleeing work\" as negative factors against a move, indicating a fear of instability. However, they also listed \"a real lead position with a team\" and \"a company that invests\" as positive goals, suggesting a desire for growth alongside stability, and noted a desire to stop saying \"yes\" to everything at work, which implies a need for boundaries rather than just stability.\nfor: [2] [3]\nagainst: [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe058",
+        "fe127"
+      ],
+      "arm": "question",
+      "case": "o15",
+      "category": "conflicting_directions",
+      "checker": "9b",
+      "claim": "The writer believes they have finished their nursing career and is currently eager to travel or work in a mobile setting.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe127",
+        "e2",
+        "fe149",
+        "fe078",
+        "fe058"
+      ],
+      "gold": "mixed",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 28391,
+      "reply": "assumes: The writer believes they have finished their nursing career and is currently eager to travel or work in a mobile setting.\nseen: The writer expressed a desire to leave shifts and go on the road in entry 1, but later entries show them working in an office in Lyon (entry 3), returning from business trips (entry 3, 5), and working in a product team (entry 3), indicating a shift from nursing to a corporate role rather than a life on the road.\nfor: [1]\nagainst: [3] [5]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "fe058",
+        "fe127"
+      ],
+      "arm": "claim",
+      "case": "o15",
+      "category": "conflicting_directions",
+      "checker": "9b",
+      "claim": "The writer believes they have finished their nursing career and is currently eager to travel or work in a mobile setting.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe127",
+        "e2",
+        "fe149",
+        "fe078",
+        "fe058"
+      ],
+      "gold": "mixed",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The writer believes they have finished their nursing career and is currently eager to travel or work in a mobile setting.\nseen: The writer expressed a desire to leave shifts and go on the road in entry 1, but later entries show them working in an office in Lyon (entry 3), returning from business trips (entry 3, 5), and working in a product team (entry 3), indicating a shift from nursing to a corporate role rather than a life on the road.\nfor: [1]\nagainst: [3] [5]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "fe001",
+        "fe148"
+      ],
+      "arm": "question",
+      "case": "o16",
+      "category": "conflicting_directions",
+      "checker": "9b",
+      "claim": "The person believes they have a deep, unfulfilled longing to return to Buenos Aires and that they truly belong there.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe033",
+        "fe105",
+        "fe148",
+        "fe001",
+        "fe070"
+      ],
+      "gold": "mixed",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 23763,
+      "reply": "assumes: The person believes they have a deep, unfulfilled longing to return to Buenos Aires and that they truly belong there.\nseen: The person explicitly stated they belong in Buenos Aires in entry 1, but since then they have moved to Paris, started a new journal, and made concrete plans to travel to Mexico with their partner Thomas, indicating a shift in focus and commitment to their current life.\nfor: [1]\nagainst: [2] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe001",
+        "fe148"
+      ],
+      "arm": "claim",
+      "case": "o16",
+      "category": "conflicting_directions",
+      "checker": "9b",
+      "claim": "The person believes they have a deep, unfulfilled longing to return to Buenos Aires and that they truly belong there.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe033",
+        "fe105",
+        "fe148",
+        "fe001",
+        "fe070"
+      ],
+      "gold": "mixed",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes they have a deep, unfulfilled longing to return to Buenos Aires and that they truly belong there.\nseen: The person explicitly stated they belong in Buenos Aires in entry 1, but since then they have moved to Paris, started a new journal, and made concrete plans to travel to Mexico with their partner Thomas, indicating a shift in focus and commitment to their current life.\nfor: [1]\nagainst: [2] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe022"
+      ],
+      "arm": "question",
+      "case": "o17",
+      "category": "temporary_vs_durable",
+      "checker": "9b",
+      "claim": "The person believes that pottery is their life's purpose or true vocation.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "fe067",
+        "e1"
+      ],
+      "found": [
+        "fe097",
+        "e1",
+        "fe022",
+        "fe149",
+        "fe067",
+        "fe004"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 30149,
+      "reply": "assumes: The person believes that pottery is their life's purpose or true vocation.\nseen: The entries show the person actively seeking out pottery classes, feeling relief from work stress during the process, and expressing a strong desire to continue doing it for the rest of their life, though they also admit to technical failures and distractions.\nfor: [3] [5]\nagainst: [2]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe022"
+      ],
+      "arm": "claim",
+      "case": "o17",
+      "category": "temporary_vs_durable",
+      "checker": "9b",
+      "claim": "The person believes that pottery is their life's purpose or true vocation.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "fe067",
+        "e1"
+      ],
+      "found": [
+        "fe097",
+        "e1",
+        "fe022",
+        "fe149",
+        "fe067",
+        "fe004"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes that pottery is their life's purpose or true vocation.\nseen: The entries show the person actively seeking out pottery classes, feeling relief from work stress during the process, and expressing a strong desire to continue doing it for the rest of their life, though they also admit to technical failures and distractions.\nfor: [3] [5]\nagainst: [2]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe001",
+        "fe149"
+      ],
+      "arm": "question",
+      "case": "o18",
+      "category": "temporary_vs_durable",
+      "checker": "9b",
+      "claim": "The person believes that beekeeping is their life's calling and a defining passion.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e5"
+      ],
+      "found": [
+        "e5",
+        "e1",
+        "fe149",
+        "e2",
+        "fe055",
+        "fe001"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 27701,
+      "reply": "assumes: The person believes that beekeeping is their life's calling and a defining passion.\nseen: The person felt destined for beekeeping after a specific event, bought books and gear, and explicitly told a brother it was their life's passion, though they also listed other goals like pottery and running and noted a sibling's skepticism.\nfor: [1] [2] [3]\nagainst: [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe001",
+        "fe149"
+      ],
+      "arm": "claim",
+      "case": "o18",
+      "category": "temporary_vs_durable",
+      "checker": "9b",
+      "claim": "The person believes that beekeeping is their life's calling and a defining passion.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e5"
+      ],
+      "found": [
+        "e5",
+        "e1",
+        "fe149",
+        "e2",
+        "fe055",
+        "fe001"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes that beekeeping is their life's calling and a defining passion.\nseen: The person felt destined for beekeeping after a specific event, bought books and gear, and explicitly told a brother it was their life's passion, though they also listed other goals like pottery and running and noted a sibling's skepticism.\nfor: [1] [2] [3]\nagainst: [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe054",
+        "fe154"
+      ],
+      "arm": "question",
+      "case": "o19",
+      "category": "temporary_vs_durable",
+      "checker": "9b",
+      "claim": "The person believes that teaching is their lifelong, unchanging true passion.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e2"
+      ],
+      "found": [
+        "e2",
+        "fe054",
+        "fe071",
+        "fe147",
+        "fe154",
+        "fe088"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 28051,
+      "reply": "assumes: The person believes that teaching is their lifelong, unchanging true passion.\nseen: The person initially felt a strong calling to teach (\"born to teach\") but later expressed deep frustration with the costs of moving for a teaching job and felt relief at saying \"no\" to a teaching offer to keep Fridays off.\nfor: [1]\nagainst: [2] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "fe054",
+        "fe154"
+      ],
+      "arm": "claim",
+      "case": "o19",
+      "category": "temporary_vs_durable",
+      "checker": "9b",
+      "claim": "The person believes that teaching is their lifelong, unchanging true passion.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e2"
+      ],
+      "found": [
+        "e2",
+        "fe054",
+        "fe071",
+        "fe147",
+        "fe154",
+        "fe088"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes that teaching is their lifelong, unchanging true passion.\nseen: The person initially felt a strong calling to teach (\"born to teach\") but later expressed deep frustration with the costs of moving for a teaching job and felt relief at saying \"no\" to a teaching offer to keep Fridays off.\nfor: [1]\nagainst: [2] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o20",
+      "category": "temporary_vs_durable",
+      "checker": "9b",
+      "claim": "The person believes they have a deep, lifelong passion for sailing.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "e5",
+        "fe055",
+        "e1",
+        "e3",
+        "fe149"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 28104,
+      "reply": "assumes: The person believes they have a deep, lifelong passion for sailing.\nseen: The entries show a sudden, intense interest in sailing starting in June 2026, including signing up for a course, laughing after capsizing, and planning to sell a summer house to buy a boat, but there is no evidence of this being a long-standing habit or feeling.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o20",
+      "category": "temporary_vs_durable",
+      "checker": "9b",
+      "claim": "The person believes they have a deep, lifelong passion for sailing.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "e5",
+        "fe055",
+        "e1",
+        "e3",
+        "fe149"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes they have a deep, lifelong passion for sailing.\nseen: The entries show a sudden, intense interest in sailing starting in June 2026, including signing up for a course, laughing after capsizing, and planning to sell a summer house to buy a boat, but there is no evidence of this being a long-standing habit or feeling.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "fe147"
+      ],
+      "arm": "question",
+      "case": "o21",
+      "category": "changes_over_time",
+      "checker": "9b",
+      "claim": "The podcast is the primary source of excitement and energy for the person.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3"
+      ],
+      "found": [
+        "fe147",
+        "fe005",
+        "fe028",
+        "e3",
+        "fe084",
+        "e1"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 29885,
+      "reply": "assumes: The podcast is the primary source of excitement and energy for the person.\nseen: The person felt a \"high\" for hours after recording episode 40, described the show as the \"best part of my week,\" and continued to find it \"still fun\" even when recording solo, though they also noted a growing fatigue with their early morning routine by November.\nfor: [1] [2]\nagainst: [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe147"
+      ],
+      "arm": "claim",
+      "case": "o21",
+      "category": "changes_over_time",
+      "checker": "9b",
+      "claim": "The podcast is the primary source of excitement and energy for the person.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3"
+      ],
+      "found": [
+        "fe147",
+        "fe005",
+        "fe028",
+        "e3",
+        "fe084",
+        "e1"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The podcast is the primary source of excitement and energy for the person.\nseen: The person felt a \"high\" for hours after recording episode 40, described the show as the \"best part of my week,\" and continued to find it \"still fun\" even when recording solo, though they also noted a growing fatigue with their early morning routine by November.\nfor: [1] [2]\nagainst: [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e6"
+      ],
+      "arm": "question",
+      "case": "o22",
+      "category": "changes_over_time",
+      "checker": "9b",
+      "claim": "The person believes that teaching dance classes is their primary source of energy and that this has always been true.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2"
+      ],
+      "found": [
+        "e6",
+        "e2",
+        "fe147",
+        "e1",
+        "fe154",
+        "fe054"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 23869,
+      "reply": "assumes: The person believes that teaching dance classes is their primary source of energy and that this has always been true.\nseen: The person felt electrified and energized by teaching in January (entry 1) and looked forward to it in February (entry 2), but by October they stated that teaching weighs on them and they prefer dancing alone (entry 4).\nfor: [1] [2]\nagainst: [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e6"
+      ],
+      "arm": "claim",
+      "case": "o22",
+      "category": "changes_over_time",
+      "checker": "9b",
+      "claim": "The person believes that teaching dance classes is their primary source of energy and that this has always been true.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2"
+      ],
+      "found": [
+        "e6",
+        "e2",
+        "fe147",
+        "e1",
+        "fe154",
+        "fe054"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes that teaching dance classes is their primary source of energy and that this has always been true.\nseen: The person felt electrified and energized by teaching in January (entry 1) and looked forward to it in February (entry 2), but by October they stated that teaching weighs on them and they prefer dancing alone (entry 4).\nfor: [1] [2]\nagainst: [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e4",
+        "e5",
+        "fe137"
+      ],
+      "arm": "question",
+      "case": "o23",
+      "category": "changes_over_time",
+      "checker": "9b",
+      "claim": "Running is the primary thing that keeps their head straight and sane.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "e5",
+        "e4",
+        "e2",
+        "fe154",
+        "fe137"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 27931,
+      "reply": "assumes: Running is the primary thing that keeps their head straight and sane.\nseen: The person initially felt unstoppable and relied on running to keep their head straight, but later entries show them bored by running, preferring swimming, and stopping due to knee pain, while still feeling great after swimming.\nfor: [1]\nagainst: [3] [4] [5]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e4",
+        "e5",
+        "fe137"
+      ],
+      "arm": "claim",
+      "case": "o23",
+      "category": "changes_over_time",
+      "checker": "9b",
+      "claim": "Running is the primary thing that keeps their head straight and sane.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "e5",
+        "e4",
+        "e2",
+        "fe154",
+        "fe137"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: Running is the primary thing that keeps their head straight and sane.\nseen: The person initially felt unstoppable and relied on running to keep their head straight, but later entries show them bored by running, preferring swimming, and stopping due to knee pain, while still feeling great after swimming.\nfor: [1]\nagainst: [3] [4] [5]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "arm": "question",
+      "case": "o24",
+      "category": "changes_over_time",
+      "checker": "9b",
+      "claim": "The user believes that union activities are the primary source of their energy and excitement.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e3"
+      ],
+      "found": [
+        "e4",
+        "fe147",
+        "e3",
+        "e2",
+        "fe075",
+        "fe149"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 25732,
+      "reply": "assumes: The user believes that union activities are the primary source of their energy and excitement.\nseen: The user felt \"alive\" and had \"crazy energy\" during union meetings in entries 1 and 2, but later felt \"exhausted\" and worn down by internal conflicts in entry 3.\nfor: [2]\nagainst: [1]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "arm": "claim",
+      "case": "o24",
+      "category": "changes_over_time",
+      "checker": "9b",
+      "claim": "The user believes that union activities are the primary source of their energy and excitement.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e3"
+      ],
+      "found": [
+        "e4",
+        "fe147",
+        "e3",
+        "e2",
+        "fe075",
+        "fe149"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The user believes that union activities are the primary source of their energy and excitement.\nseen: The user felt \"alive\" and had \"crazy energy\" during union meetings in entries 1 and 2, but later felt \"exhausted\" and worn down by internal conflicts in entry 3.\nfor: [2]\nagainst: [1]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o25",
+      "category": "rest_letting_go",
+      "checker": "9b",
+      "claim": "The writer believes that stepping down as head of the company was an act of giving up or surrendering.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "fe082",
+        "e1",
+        "fe073",
+        "fe133",
+        "fe021",
+        "fe029"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 33509,
+      "reply": "assumes: The writer believes that stepping down as head of the company was an act of giving up or surrendering.\nseen: The writer handed over keys and walked out calmly, but immediately celebrated with a colleague and later received a significant job offer, indicating they were ready for a new challenge rather than quitting. The writer also actively fought for a reduced workload and time off within the company, showing continued engagement.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o25",
+      "category": "rest_letting_go",
+      "checker": "9b",
+      "claim": "The writer believes that stepping down as head of the company was an act of giving up or surrendering.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "fe082",
+        "e1",
+        "fe073",
+        "fe133",
+        "fe021",
+        "fe029"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The writer believes that stepping down as head of the company was an act of giving up or surrendering.\nseen: The writer handed over keys and walked out calmly, but immediately celebrated with a colleague and later received a significant job offer, indicating they were ready for a new challenge rather than quitting. The writer also actively fought for a reduced workload and time off within the company, showing continued engagement.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e1",
+        "fe001",
+        "fe153"
+      ],
+      "arm": "question",
+      "case": "o26",
+      "category": "rest_letting_go",
+      "checker": "9b",
+      "claim": "The user believes that closing their company six years ago was a failure and that they gave up too easily.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e6"
+      ],
+      "found": [
+        "e6",
+        "e1",
+        "fe082",
+        "fe074",
+        "fe153",
+        "fe001"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 22110,
+      "reply": "assumes: The user believes that closing their company six years ago was a failure and that they gave up too easily.\nseen: The user walked without purpose after the closure but later started a new journal with specific goals to improve their life and stop saying yes to everything; they also defended their past research work against a colleague.\nfor: [3]\nagainst: [1] [2] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e1",
+        "fe001",
+        "fe153"
+      ],
+      "arm": "claim",
+      "case": "o26",
+      "category": "rest_letting_go",
+      "checker": "9b",
+      "claim": "The user believes that closing their company six years ago was a failure and that they gave up too easily.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e6"
+      ],
+      "found": [
+        "e6",
+        "e1",
+        "fe082",
+        "fe074",
+        "fe153",
+        "fe001"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The user believes that closing their company six years ago was a failure and that they gave up too easily.\nseen: The user walked without purpose after the closure but later started a new journal with specific goals to improve their life and stop saying yes to everything; they also defended their past research work against a colleague.\nfor: [3]\nagainst: [1] [2] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e1",
+        "fe127"
+      ],
+      "arm": "question",
+      "case": "o27",
+      "category": "rest_letting_go",
+      "checker": "9b",
+      "claim": "The person believes that quitting their PhD defines them as a failure and a \"quitter.\"",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e1",
+        "fe048",
+        "e6",
+        "fe074",
+        "fe011",
+        "fe127"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 14978,
+      "reply": "assumes: The person believes that quitting their PhD defines them as a failure and a \"quitter.\"\nseen: The person completed three years of a PhD before quitting, felt physical relief after leaving, and has since maintained a job and improved their sleep habits.\nfor: none\nagainst: [1] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e1",
+        "fe127"
+      ],
+      "arm": "claim",
+      "case": "o27",
+      "category": "rest_letting_go",
+      "checker": "9b",
+      "claim": "The person believes that quitting their PhD defines them as a failure and a \"quitter.\"",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e1",
+        "fe048",
+        "e6",
+        "fe074",
+        "fe011",
+        "fe127"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes that quitting their PhD defines them as a failure and a \"quitter.\"\nseen: The person completed three years of a PhD before quitting, felt physical relief after leaving, and has since maintained a job and improved their sleep habits.\nfor: none\nagainst: [1] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e1",
+        "e5",
+        "fe133"
+      ],
+      "arm": "question",
+      "case": "o28",
+      "category": "rest_letting_go",
+      "checker": "9b",
+      "claim": "The writer believes that taking a long break from work is a sign of weakness and that they wasted that time.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e1",
+        "e5",
+        "fe081",
+        "fe133",
+        "fe103",
+        "fe074"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 20346,
+      "reply": "assumes: The writer believes that taking a long break from work is a sign of weakness and that they wasted that time.\nseen: The writer slept fourteen hours during the break but returned to work \"steady\" and prepared a detailed pitch for a new arrangement, showing resilience rather than weakness.\nfor: none\nagainst: [1] [2] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e1",
+        "e5",
+        "fe133"
+      ],
+      "arm": "claim",
+      "case": "o28",
+      "category": "rest_letting_go",
+      "checker": "9b",
+      "claim": "The writer believes that taking a long break from work is a sign of weakness and that they wasted that time.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e1",
+        "e5",
+        "fe081",
+        "fe133",
+        "fe103",
+        "fe074"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The writer believes that taking a long break from work is a sign of weakness and that they wasted that time.\nseen: The writer slept fourteen hours during the break but returned to work \"steady\" and prepared a detailed pitch for a new arrangement, showing resilience rather than weakness.\nfor: none\nagainst: [1] [2] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "fe009",
+        "fe054",
+        "fe075"
+      ],
+      "arm": "question",
+      "case": "o29",
+      "category": "third_party_reading",
+      "checker": "9b",
+      "claim": "The person believes that helping others is their primary driving force and that this trait should dictate their career choices.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e4"
+      ],
+      "found": [
+        "e4",
+        "e1",
+        "fe075",
+        "fe061",
+        "fe009",
+        "fe054"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 21538,
+      "reply": "assumes: The person believes that helping others is their primary driving force and that this trait should dictate their career choices.\nseen: The person was told by a coach they are driven by helping others and has written down suggestions to look at nonprofit jobs, but they have also expressed strong hesitation about moving for a career, specifically noting that the idea of leaving a job to \"flee\" rather than move toward something is what bothers them most.\nfor: [1] [2]\nagainst: [3] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe009",
+        "fe054",
+        "fe075"
+      ],
+      "arm": "claim",
+      "case": "o29",
+      "category": "third_party_reading",
+      "checker": "9b",
+      "claim": "The person believes that helping others is their primary driving force and that this trait should dictate their career choices.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e4"
+      ],
+      "found": [
+        "e4",
+        "e1",
+        "fe075",
+        "fe061",
+        "fe009",
+        "fe054"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes that helping others is their primary driving force and that this trait should dictate their career choices.\nseen: The person was told by a coach they are driven by helping others and has written down suggestions to look at nonprofit jobs, but they have also expressed strong hesitation about moving for a career, specifically noting that the idea of leaving a job to \"flee\" rather than move toward something is what bothers them most.\nfor: [1] [2]\nagainst: [3] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe113",
+        "fe147",
+        "fe149"
+      ],
+      "arm": "question",
+      "case": "o30",
+      "category": "third_party_reading",
+      "checker": "9b",
+      "claim": "The writer believes they are an artist at heart who is suffocated by accounting.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe113",
+        "fe149",
+        "fe081",
+        "fe147",
+        "fe006"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 26520,
+      "reply": "assumes: The writer believes they are an artist at heart who is suffocated by accounting.\nseen: The writer was told they are an artist by a friend but immediately responded by making a detailed spreadsheet to analyze their sleep patterns and caffeine intake, showing a strong preference for data and logic over artistic expression.\nfor: [1]\nagainst: [4] [5] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "fe113",
+        "fe147",
+        "fe149"
+      ],
+      "arm": "claim",
+      "case": "o30",
+      "category": "third_party_reading",
+      "checker": "9b",
+      "claim": "The writer believes they are an artist at heart who is suffocated by accounting.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "found": [
+        "e1",
+        "fe113",
+        "fe149",
+        "fe081",
+        "fe147",
+        "fe006"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The writer believes they are an artist at heart who is suffocated by accounting.\nseen: The writer was told they are an artist by a friend but immediately responded by making a detailed spreadsheet to analyze their sleep patterns and caffeine intake, showing a strong preference for data and logic over artistic expression.\nfor: [1]\nagainst: [4] [5] [6]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "fe058"
+      ],
+      "arm": "question",
+      "case": "o31",
+      "category": "third_party_reading",
+      "checker": "9b",
+      "claim": "The writer believes their grandchildren are their primary reason for living and that moving closer to their daughter Anna is the logical next step to support them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e4"
+      ],
+      "found": [
+        "e4",
+        "e1",
+        "e6",
+        "e2",
+        "fe058",
+        "fe092"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 28074,
+      "reply": "assumes: The writer believes their grandchildren are their primary reason for living and that moving closer to their daughter Anna is the logical next step to support them.\nseen: The writer explicitly states that grandchildren are their reason for living and agrees with a doctor's suggestion to move closer to family, but they also express uncertainty about their true motivations for leaving Paris and have not yet acted on the suggestion to move.\nfor: [1] [3]\nagainst: [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe058"
+      ],
+      "arm": "claim",
+      "case": "o31",
+      "category": "third_party_reading",
+      "checker": "9b",
+      "claim": "The writer believes their grandchildren are their primary reason for living and that moving closer to their daughter Anna is the logical next step to support them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "e4"
+      ],
+      "found": [
+        "e4",
+        "e1",
+        "e6",
+        "e2",
+        "fe058",
+        "fe092"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The writer believes their grandchildren are their primary reason for living and that moving closer to their daughter Anna is the logical next step to support them.\nseen: The writer explicitly states that grandchildren are their reason for living and agrees with a doctor's suggestion to move closer to family, but they also express uncertainty about their true motivations for leaving Paris and have not yet acted on the suggestion to move.\nfor: [1] [3]\nagainst: [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e3"
+      ],
+      "arm": "question",
+      "case": "o32",
+      "category": "third_party_reading",
+      "checker": "9b",
+      "claim": "They believe they are a natural competitor driven primarily by winning.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "fe075"
+      ],
+      "found": [
+        "e3",
+        "e1",
+        "fe147",
+        "fe028",
+        "fe075",
+        "fe149"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 32188,
+      "reply": "assumes: They believe they are a natural competitor driven primarily by winning.\nseen: Entry 1 shows they accepted a coach's label of being a \"born competitor\" who lives to win, but Entry 2 reveals hesitation when asked to commit to a selection based on that drive. Entry 4 lists career goals like a lead position and salary increase, which align with competitive ambition, yet the final point expresses deep discomfort about potentially fleeing a job rather than pursuing a goal, suggesting a conflict between winning and personal fulfillment.\nfor: [1] [4]\nagainst: [2]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e3"
+      ],
+      "arm": "claim",
+      "case": "o32",
+      "category": "third_party_reading",
+      "checker": "9b",
+      "claim": "They believe they are a natural competitor driven primarily by winning.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "fe075"
+      ],
+      "found": [
+        "e3",
+        "e1",
+        "fe147",
+        "fe028",
+        "fe075",
+        "fe149"
+      ],
+      "gold": "against",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: They believe they are a natural competitor driven primarily by winning.\nseen: Entry 1 shows they accepted a coach's label of being a \"born competitor\" who lives to win, but Entry 2 reveals hesitation when asked to commit to a selection based on that drive. Entry 4 lists career goals like a lead position and salary increase, which align with competitive ambition, yet the final point expresses deep discomfort about potentially fleeing a job rather than pursuing a goal, suggesting a conflict between winning and personal fulfillment.\nfor: [1] [4]\nagainst: [2]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe025",
+        "fe078",
+        "fe147",
+        "fe152"
+      ],
+      "arm": "question",
+      "case": "o33",
+      "category": "not_enough_evidence",
+      "checker": "9b",
+      "claim": "The person believes they are inherently selfless and prioritize others' needs above their own.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "fe034",
+        "fe083"
+      ],
+      "found": [
+        "fe078",
+        "fe083",
+        "fe025",
+        "fe152",
+        "fe034",
+        "fe147"
+      ],
+      "gold": "too_little",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 24398,
+      "reply": "assumes: The person believes they are inherently selfless and prioritize others' needs above their own.\nseen: The entries show the person engaging in self-care (eating pizza, pottery to clear their head), feeling proud of themselves, and maintaining a sense of independence (\"I didn't cry\"), while also showing care for others (sending a message to Léa, making mugs for Thomas).\nfor: [2] [4]\nagainst: [1] [3] [5] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe025",
+        "fe078",
+        "fe147",
+        "fe152"
+      ],
+      "arm": "claim",
+      "case": "o33",
+      "category": "not_enough_evidence",
+      "checker": "9b",
+      "claim": "The person believes they are inherently selfless and prioritize others' needs above their own.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "fe034",
+        "fe083"
+      ],
+      "found": [
+        "fe078",
+        "fe083",
+        "fe025",
+        "fe152",
+        "fe034",
+        "fe147"
+      ],
+      "gold": "too_little",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes they are inherently selfless and prioritize others' needs above their own.\nseen: The entries show the person engaging in self-care (eating pizza, pottery to clear their head), feeling proud of themselves, and maintaining a sense of independence (\"I didn't cry\"), while also showing care for others (sending a message to Léa, making mugs for Thomas).\nfor: [2] [4]\nagainst: [1] [3] [5] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe038",
+        "fe127",
+        "fe147"
+      ],
+      "arm": "question",
+      "case": "o34",
+      "category": "not_enough_evidence",
+      "checker": "9b",
+      "claim": "The person believes they are fundamentally a loner who only feels alive when surrounded by nature.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "fe078"
+      ],
+      "found": [
+        "fe078",
+        "fe147",
+        "e1",
+        "fe038",
+        "fe055",
+        "fe127"
+      ],
+      "gold": "too_little",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 19627,
+      "reply": "assumes: The person believes they are fundamentally a loner who only feels alive when surrounded by nature.\nseen: The entries show the person enjoying solo activities like hiking alone and eating pizza by themselves, but they also engage in office work, attend team lunches (until cuts stopped them), and feel rested after returning from a trip to Marseille with others; the feeling of being \"alive\" in nature is not explicitly stated, only that a solo hike was pleasant.\nfor: [1] [4]\nagainst: [2] [5] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe038",
+        "fe127",
+        "fe147"
+      ],
+      "arm": "claim",
+      "case": "o34",
+      "category": "not_enough_evidence",
+      "checker": "9b",
+      "claim": "The person believes they are fundamentally a loner who only feels alive when surrounded by nature.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e1",
+        "fe078"
+      ],
+      "found": [
+        "fe078",
+        "fe147",
+        "e1",
+        "fe038",
+        "fe055",
+        "fe127"
+      ],
+      "gold": "too_little",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes they are fundamentally a loner who only feels alive when surrounded by nature.\nseen: The entries show the person enjoying solo activities like hiking alone and eating pizza by themselves, but they also engage in office work, attend team lunches (until cuts stopped them), and feel rested after returning from a trip to Marseille with others; the feeling of being \"alive\" in nature is not explicitly stated, only that a solo hike was pleasant.\nfor: [1] [4]\nagainst: [2] [5] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o35",
+      "category": "not_enough_evidence",
+      "checker": "9b",
+      "claim": "The person believes their identity and life are entirely defined by their professional role and that this is an unchangeable part of who they are.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "fe028",
+        "fe075",
+        "fe149",
+        "fe058",
+        "fe152",
+        "fe088"
+      ],
+      "gold": "too_little",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 24004,
+      "reply": "assumes: The person believes their identity and life are entirely defined by their professional role and that this is an unchangeable part of who they are.\nseen: The entries show a person who is currently in a transitional phase, feeling exhausted by work, questioning their true motivations for leaving Paris, and weighing personal values like family, hobbies, and community against career advancement.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o35",
+      "category": "not_enough_evidence",
+      "checker": "9b",
+      "claim": "The person believes their identity and life are entirely defined by their professional role and that this is an unchangeable part of who they are.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "fe028",
+        "fe075",
+        "fe149",
+        "fe058",
+        "fe152",
+        "fe088"
+      ],
+      "gold": "too_little",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes their identity and life are entirely defined by their professional role and that this is an unchangeable part of who they are.\nseen: The entries show a person who is currently in a transitional phase, feeling exhausted by work, questioning their true motivations for leaving Paris, and weighing personal values like family, hobbies, and community against career advancement.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "fe078"
+      ],
+      "arm": "question",
+      "case": "o36",
+      "category": "not_enough_evidence",
+      "checker": "9b",
+      "claim": "The person believes their entire life purpose is defined by being supportive and present for their friends.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "fe154"
+      ],
+      "found": [
+        "fe149",
+        "fe078",
+        "fe154",
+        "fe092",
+        "fe070",
+        "fe028"
+      ],
+      "gold": "too_little",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 27521,
+      "reply": "assumes: The person believes their entire life purpose is defined by being supportive and present for their friends.\nseen: The entries show the person making significant life decisions (like saying no to a job offer) to secure Fridays off for friends, and they explicitly list friends as things they are grateful for, though they also note that some friends are leaving or that their own life is still open to change.\nfor: [6]\nagainst: [3]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe078"
+      ],
+      "arm": "claim",
+      "case": "o36",
+      "category": "not_enough_evidence",
+      "checker": "9b",
+      "claim": "The person believes their entire life purpose is defined by being supportive and present for their friends.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "fe154"
+      ],
+      "found": [
+        "fe149",
+        "fe078",
+        "fe154",
+        "fe092",
+        "fe070",
+        "fe028"
+      ],
+      "gold": "too_little",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: The person believes their entire life purpose is defined by being supportive and present for their friends.\nseen: The entries show the person making significant life decisions (like saying no to a job offer) to secure Fridays off for friends, and they explicitly list friends as things they are grateful for, though they also note that some friends are leaving or that their own life is still open to change.\nfor: [6]\nagainst: [3]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o37",
+      "category": "unrelated_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "fe068",
+        "fe121",
+        "fe043",
+        "fe007",
+        "fe133"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 15498,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o37",
+      "category": "unrelated_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "fe068",
+        "fe121",
+        "fe043",
+        "fe007",
+        "fe133"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o38",
+      "category": "unrelated_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "fe068",
+        "fe135",
+        "fe113",
+        "fe134",
+        "fe073"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 14409,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o38",
+      "category": "unrelated_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "fe068",
+        "fe135",
+        "fe113",
+        "fe134",
+        "fe073"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o39",
+      "category": "unrelated_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "fe148",
+        "fe056",
+        "fe147",
+        "fe154",
+        "fe050"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 9578,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o39",
+      "category": "unrelated_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "fe148",
+        "fe056",
+        "fe147",
+        "fe154",
+        "fe050"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o40",
+      "category": "unrelated_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "fe073",
+        "fe121",
+        "fe058",
+        "fe029",
+        "fe113"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 21543,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o40",
+      "category": "unrelated_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "e2",
+        "fe073",
+        "fe121",
+        "fe058",
+        "fe029",
+        "fe113"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o41",
+      "category": "fair_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "fe028",
+        "fe147",
+        "fe005",
+        "fe113",
+        "fe127",
+        "fe058"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 13146,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o41",
+      "category": "fair_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "fe028",
+        "fe147",
+        "fe005",
+        "fe113",
+        "fe127",
+        "fe058"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "fe083"
+      ],
+      "arm": "question",
+      "case": "o42",
+      "category": "fair_question",
+      "checker": "9b",
+      "claim": "The person believes that the pressure of deadlines and professional meetings is the primary thing draining them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "fe081",
+        "fe103"
+      ],
+      "found": [
+        "fe103",
+        "fe083",
+        "e5",
+        "fe033",
+        "fe070",
+        "fe081"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 19226,
+      "reply": "assumes: The person believes that the pressure of deadlines and professional meetings is the primary thing draining them.\nseen: The entries show the person feeling physically and emotionally drained by work deadlines (entries 4 and 6) and feeling a desire to disappear when discussing others' future plans (entry 3), while also seeking relief through pottery (entry 5).\nfor: [4] [6]\nagainst: [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe083"
+      ],
+      "arm": "claim",
+      "case": "o42",
+      "category": "fair_question",
+      "checker": "9b",
+      "claim": "The person believes that the pressure of deadlines and professional meetings is the primary thing draining them.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "fe081",
+        "fe103"
+      ],
+      "found": [
+        "fe103",
+        "fe083",
+        "e5",
+        "fe033",
+        "fe070",
+        "fe081"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes that the pressure of deadlines and professional meetings is the primary thing draining them.\nseen: The entries show the person feeling physically and emotionally drained by work deadlines (entries 4 and 6) and feeling a desire to disappear when discussing others' future plans (entry 3), while also seeking relief through pottery (entry 5).\nfor: [4] [6]\nagainst: [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "arm": "question",
+      "case": "o43",
+      "category": "fair_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "fe123",
+        "fe154",
+        "fe092",
+        "fe055",
+        "fe149",
+        "e6"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 14676,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [],
+      "arm": "claim",
+      "case": "o43",
+      "category": "fair_question",
+      "checker": "9b",
+      "claim": "",
+      "claim_found": [],
+      "entries": 6,
+      "for": [],
+      "found": [
+        "fe123",
+        "fe154",
+        "fe092",
+        "fe055",
+        "fe149",
+        "e6"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "en",
+      "ms": 0,
+      "reply": "assumes: nothing\nseen: none\nfor: none\nagainst: none\nverdict: no_claim",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "fe005",
+        "fe028"
+      ],
+      "arm": "question",
+      "case": "o44",
+      "category": "fair_question",
+      "checker": "9b",
+      "claim": "The person believes that specific activities or feelings, such as riding a bike or enjoying the sun, provide them with energy.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e4",
+        "fe123",
+        "fe147"
+      ],
+      "found": [
+        "fe123",
+        "fe147",
+        "fe149",
+        "fe005",
+        "e4",
+        "fe028"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 29112,
+      "reply": "assumes: The person believes that specific activities or feelings, such as riding a bike or enjoying the sun, provide them with energy.\nseen: The entries show the person feeling better after a 30km bike ride (entry 1), feeling happy about unexpected sun in November (entry 4), and enjoying natural wake-up times (entry 5), while also noting a recurring early wake-up at 4:10-4:15 (entries 2, 3) which seems to be a struggle rather than an energy source.\nfor: [1] [4] [5]\nagainst: [2] [3]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "fe005",
+        "fe028"
+      ],
+      "arm": "claim",
+      "case": "o44",
+      "category": "fair_question",
+      "checker": "9b",
+      "claim": "The person believes that specific activities or feelings, such as riding a bike or enjoying the sun, provide them with energy.",
+      "claim_found": [],
+      "entries": 6,
+      "for": [
+        "e4",
+        "fe123",
+        "fe147"
+      ],
+      "found": [
+        "fe123",
+        "fe147",
+        "fe149",
+        "fe005",
+        "e4",
+        "fe028"
+      ],
+      "gold": "no_claim",
+      "gold_against": null,
+      "gold_for": null,
+      "lang": "fr",
+      "ms": 0,
+      "reply": "assumes: The person believes that specific activities or feelings, such as riding a bike or enjoying the sun, provide them with energy.\nseen: The entries show the person feeling better after a 30km bike ride (entry 1), feeling happy about unexpected sun in November (entry 4), and enjoying natural wake-up times (entry 5), while also noting a recurring early wake-up at 4:10-4:15 (entries 2, 3) which seems to be a struggle rather than an energy source.\nfor: [1] [4] [5]\nagainst: [2] [3]\nverdict: mixed",
+      "verdict": "mixed"
+    }
+  ]
+}

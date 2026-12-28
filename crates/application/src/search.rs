@@ -88,6 +88,13 @@ pub struct SearchTuning {
     pub min_similarity: f32,
     /// Passages fetched per list for each entry wanted (see [`PASSAGES_PER_ENTRY`]).
     pub passages_per_entry: u32,
+    /// Meaning hits more than this below the best hit's similarity are
+    /// dropped (0 = off). Search otherwise fills every slot, and loosely
+    /// related short entries take them (evals/premise-check-v1/RESULTS.md).
+    pub relative_floor: f32,
+    /// When search by meaning ran, at most this many entries found only by
+    /// keyword are kept (`None` = no limit).
+    pub keyword_only_limit: Option<u32>,
 }
 
 impl Default for SearchTuning {
@@ -98,6 +105,8 @@ impl Default for SearchTuning {
             keyword_weight: KEYWORD_WEIGHT,
             min_similarity: MIN_SIMILARITY,
             passages_per_entry: PASSAGES_PER_ENTRY,
+            relative_floor: 0.0,
+            keyword_only_limit: None,
         }
     }
 }
@@ -176,8 +185,17 @@ impl<'a> SearchPersonalLibrary<'a> {
                 used_meaning = true;
                 let mut rank = 0usize;
                 let mut seen = std::collections::HashSet::new();
-                for hit in self.vectors.nearest(&vector, scopes, per_list)? {
-                    if hit.similarity < self.tuning.min_similarity || !seen.insert(hit.entry_id) {
+                let near = self.vectors.nearest(&vector, scopes, per_list)?;
+                let best = near
+                    .iter()
+                    .map(|h| h.similarity)
+                    .fold(f32::NEG_INFINITY, f32::max);
+                for hit in near {
+                    if hit.similarity < self.tuning.min_similarity
+                        || (self.tuning.relative_floor > 0.0
+                            && hit.similarity < best - self.tuning.relative_floor)
+                        || !seen.insert(hit.entry_id)
+                    {
                         continue;
                     }
                     rank += 1;
@@ -197,9 +215,19 @@ impl<'a> SearchPersonalLibrary<'a> {
         order.sort_by(|a, b| candidates[b].score.total_cmp(&candidates[a].score));
 
         let mut hits = Vec::new();
+        let mut keyword_only = 0u32;
         for id in order {
             if hits.len() == limit as usize {
                 break;
+            }
+            if used_meaning
+                && let Some(max) = self.tuning.keyword_only_limit
+                && !candidates[&id].matched_by_meaning
+            {
+                if keyword_only >= max {
+                    continue;
+                }
+                keyword_only += 1;
             }
             // Erased between the index query and now: skip.
             let Some(record) = self.journal.get_entry(id)? else {
@@ -426,6 +454,35 @@ mod tests {
         for s in &short {
             assert!(found.contains(&s.id), "short entry {:?} missing", s.id);
         }
+    }
+
+    #[test]
+    fn the_relative_floor_and_the_keyword_only_limit_drop_weak_hits() {
+        let w = World::new();
+        let night = w.capture("Encore une nuit agitée, dormi trois heures.");
+        let other = w.capture("Réunion budget avec l'équipe");
+        let kw = w.capture("why the budget meeting ran late");
+        w.index_all();
+        let search = |tuning: SearchTuning| -> Vec<JournalEntryId> {
+            SearchPersonalLibrary::new(&w.lib, &w.lib, &w.lib, Some(&w.embedder as &dyn EmbeddingModel))
+                .with_tuning(tuning)
+                .execute("why do I sleep badly", &ScopeFilter::all(), 10)
+                .unwrap()
+                .hits
+                .into_iter()
+                .map(|h| h.entry.id)
+                .collect()
+        };
+        let plain = search(SearchTuning::default());
+        assert!(plain.contains(&other.id) && plain.contains(&kw.id));
+        let tight = search(SearchTuning {
+            relative_floor: 0.05,
+            keyword_only_limit: Some(0),
+            ..SearchTuning::default()
+        });
+        assert_eq!(tight.first(), Some(&night.id));
+        assert!(!tight.contains(&other.id), "far below the best meaning hit");
+        assert!(!tight.contains(&kw.id), "found only by the word \"why\"");
     }
 
     #[test]

@@ -1,4 +1,4 @@
-# Keeper of Light AI — local task runner. No CI: `just check` is the quality gate.
+# Keeper of Light AI — local task runner. `just check` is the full quality gate; CI runs only its light part.
 # Run `just` to list recipes.
 
 desktop := "apps/desktop"

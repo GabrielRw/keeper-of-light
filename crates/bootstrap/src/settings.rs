@@ -31,6 +31,19 @@ pub struct Settings {
     // it load fine: unknown keys are ignored.
     /// Which built-in models are used (Settings → Models).
     pub models: ModelSettings,
+    /// Old copies left by a storage move, deleted at the next start once the
+    /// library opens from its new folder (`storage_move`). Empty otherwise.
+    pub pending_cleanup: Vec<MovedFile>,
+}
+
+/// A file that was copied and verified: `from` may be deleted once `to` is in
+/// use and still has the same size.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "camelCase")]
+pub struct MovedFile {
+    pub from: PathBuf,
+    pub to: PathBuf,
+    pub size: u64,
 }
 
 /// The user's choice among the built-in (catalog) models.
@@ -39,6 +52,8 @@ pub struct Settings {
 pub struct ModelSettings {
     /// Catalog id of the chat model. `None` means the default (Qwen3.5-4B).
     pub active_chat: Option<String>,
+    /// Catalog id of the dictation model. `None` means the default (Parakeet v2, English).
+    pub active_speech: Option<String>,
 }
 
 impl Settings {

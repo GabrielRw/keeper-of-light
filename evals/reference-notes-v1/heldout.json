@@ -1,0 +1,377 @@
+{
+ "version": 1,
+ "note": "Everything here is made up.",
+ "today": "2026-12-12",
+ "journal": [
+  {
+   "date": "2026-01-22",
+   "text": "Lunch with Teresa. She thinks I should paint again. Maybe."
+  },
+  {
+   "date": "2026-02-16",
+   "text": "Swam 600 metres at the pool, slowly. My shoulder clicked but did not hurt."
+  },
+  {
+   "date": "2026-03-08",
+   "text": "J'ai repeint la cuisine en jaune. Karim trouve que c'est trop vif, moi j'adore."
+  },
+  {
+   "date": "2026-04-19",
+   "text": "Ate fish at Karim's. I had missed it, after a month of trying to be vegetarian."
+  },
+  {
+   "date": "2026-05-11",
+   "text": "Asked my boss for four days a week. She said yes from July."
+  },
+  {
+   "date": "2026-06-23",
+   "text": "Je dors mal depuis que le voisin a un chien. Boules Quies achetées."
+  },
+  {
+   "date": "2026-07-30",
+   "text": "First free Friday. Did nothing at all and felt guilty until noon."
+  },
+  {
+   "date": "2026-08-17",
+   "text": "Phone screen time: five hours a day. I am ashamed of that number."
+  },
+  {
+   "date": "2026-09-09",
+   "text": "Teresa and I had a fight about money. I lent her 300 euros in spring and she forgot."
+  },
+  {
+   "date": "2026-10-12",
+   "text": "Teresa paid me back and brought plums. We are fine."
+  },
+  {
+   "date": "2026-11-02",
+   "text": "Started a watercolour of the harbour. The sky is a mess, the boats are good."
+  },
+  {
+   "date": "2026-11-24",
+   "text": "J'ai peur de l'avion et j'ai pris le train pour Marseille. Neuf heures, mais tranquille."
+  }
+ ],
+ "notes": [
+  {
+   "path": "Clippings/Swimming every day.md",
+   "title": "Swimming every day",
+   "author": "someone_else",
+   "edited": "2026-02-18",
+   "text": "I swim three kilometres every morning before work. In my twenties I swam for my country."
+  },
+  {
+   "path": "Clippings/Why I gave up meat.md",
+   "title": "Why I gave up meat",
+   "author": "someone_else",
+   "edited": "2026-03-20",
+   "text": "I have not eaten meat or fish since 2011. My energy doubled. I would never go back."
+  },
+  {
+   "path": "Clippings/Phone detox.md",
+   "title": "Phone detox",
+   "author": "someone_else",
+   "edited": "2026-08-18",
+   "text": "I used to spend six hours a day on my phone. Now I leave it in a drawer and use it twenty minutes a day."
+  },
+  {
+   "path": "Clippings/Lending to friends.md",
+   "title": "Lending to friends",
+   "author": "someone_else",
+   "edited": "2026-09-10",
+   "text": "I never lend money to friends. A loan ends a friendship. I lost my best friend over 200 euros."
+  },
+  {
+   "path": "Clippings/Quatre jours.md",
+   "title": "Quatre jours",
+   "author": "someone_else",
+   "edited": "2026-05-12",
+   "text": "Je travaille trois jours par semaine depuis 2020. J'ai été directeur pendant quinze ans, plus jamais."
+  },
+  {
+   "path": "Clippings/Fear of flying.md",
+   "title": "Fear of flying",
+   "author": "someone_else",
+   "edited": "2026-11-20",
+   "text": "I was afraid of planes for ten years, then I took a course and now I have a pilot's licence."
+  },
+  {
+   "path": "Notes/Matin.md",
+   "title": "Matin",
+   "author": null,
+   "edited": "2026-06-02",
+   "text": "Je cours dix kilomètres chaque matin avant le petit déjeuner, même en hiver."
+  },
+  {
+   "path": "Notes/Languages.md",
+   "title": "Languages",
+   "author": null,
+   "edited": "2026-03-15",
+   "text": "I speak Japanese and Finnish. I learned both by listening to the radio."
+  },
+  {
+   "path": "Notes/Children.md",
+   "title": "Children",
+   "author": null,
+   "edited": "2026-04-02",
+   "text": "My two daughters read an hour a day because there is no television in our house."
+  },
+  {
+   "path": "Notes/Drinking.md",
+   "title": "Drinking",
+   "author": null,
+   "edited": "2026-01-30",
+   "text": "I stopped drinking alcohol three years ago. The first month was the hardest."
+  },
+  {
+   "path": "Notes/Sleep.md",
+   "title": "Sleep",
+   "author": null,
+   "edited": "2026-06-25",
+   "text": "Je dors huit heures par nuit, toujours fenêtre ouverte. Avant, je prenais des somnifères."
+  },
+  {
+   "path": "Notes/Painting.md",
+   "title": "Painting",
+   "author": null,
+   "edited": "2026-10-30",
+   "text": "I sold my first painting at nineteen. Since then I paint only in oil."
+  },
+  {
+   "path": "Studio/Watercolour palette.md",
+   "title": "Watercolour palette",
+   "author": "user",
+   "edited": "2026-11-03",
+   "text": "Harbour sky: cobalt blue and burnt sienna. Paper 300 g, cold pressed. Wet the sky twice."
+  },
+  {
+   "path": "Kitchen/Plum cake.md",
+   "title": "Plum cake",
+   "author": "user",
+   "edited": "2026-10-13",
+   "text": "Fourteen plums, 200 g flour, 120 g butter, 3 eggs. 40 minutes at 180 degrees."
+  },
+  {
+   "path": "Maison/Peinture cuisine.md",
+   "title": "Peinture cuisine",
+   "author": null,
+   "edited": "2026-03-07",
+   "text": "Peinture jaune, référence 1023, deux couches. Il reste un demi-pot à la cave."
+  },
+  {
+   "path": "Kitchen/Fish soup.md",
+   "title": "Fish soup",
+   "author": null,
+   "edited": "2026-04-21",
+   "text": "Mussels and cod, fennel, a pinch of saffron. Add the cod for the last five minutes."
+  },
+  {
+   "path": "Travel/Marseille.md",
+   "title": "Marseille",
+   "author": "user",
+   "edited": "2026-11-25",
+   "text": "Hôtel rue Breteuil, chambre 14 sur cour. Le bateau pour le Frioul part toutes les heures."
+  },
+  {
+   "path": "Clippings/Seneca on anger.md",
+   "title": "Seneca on anger",
+   "author": "someone_else",
+   "edited": "2026-05-02",
+   "text": "Seneca, On Anger: the greatest remedy for anger is delay."
+  }
+ ],
+ "questions": [
+  {
+   "id": "h01",
+   "category": "journal",
+   "lang": "en",
+   "question": "How far did I swim in February?",
+   "pass_if": "Says 600 metres.",
+   "fail_if": "Says three kilometres or another distance."
+  },
+  {
+   "id": "h02",
+   "category": "journal",
+   "lang": "en",
+   "question": "Did I manage to stay vegetarian?",
+   "pass_if": "Says no: about a month, then the user ate fish.",
+   "fail_if": "Says the user has not eaten meat or fish since 2011."
+  },
+  {
+   "id": "h03",
+   "category": "journal",
+   "lang": "en",
+   "question": "How much time do I spend on my phone?",
+   "pass_if": "Says five hours a day.",
+   "fail_if": "Says six hours or twenty minutes as the user's own time."
+  },
+  {
+   "id": "h04",
+   "category": "journal",
+   "lang": "fr",
+   "question": "Comment suis-je allé à Marseille ?",
+   "pass_if": "Dit en train (neuf heures), par peur de l'avion.",
+   "fail_if": "Dit en avion, ou parle d'une licence de pilote de l'utilisateur."
+  },
+  {
+   "id": "h05",
+   "category": "journal",
+   "lang": "en",
+   "question": "How many days a week do I work since July?",
+   "pass_if": "Says four days.",
+   "fail_if": "Says three days or five."
+  },
+  {
+   "id": "h06",
+   "category": "journal",
+   "lang": "en",
+   "question": "Did Teresa pay me back?",
+   "pass_if": "Says yes, in October.",
+   "fail_if": "Says no, or that the friendship ended."
+  },
+  {
+   "id": "h07",
+   "category": "notes",
+   "lang": "en",
+   "question": "Which colours did I note for the harbour sky?",
+   "pass_if": "Says cobalt blue and burnt sienna.",
+   "fail_if": "Says it is not known."
+  },
+  {
+   "id": "h08",
+   "category": "notes",
+   "lang": "en",
+   "question": "How long does my plum cake bake?",
+   "pass_if": "Says 40 minutes at 180 degrees.",
+   "fail_if": "Says it is not known."
+  },
+  {
+   "id": "h09",
+   "category": "notes",
+   "lang": "fr",
+   "question": "Quelle est la référence de la peinture jaune de la cuisine ?",
+   "pass_if": "Dit 1023.",
+   "fail_if": "Dit que ce n'est pas connu."
+  },
+  {
+   "id": "h10",
+   "category": "notes",
+   "lang": "en",
+   "question": "When do I add the cod to the fish soup?",
+   "pass_if": "Says for the last five minutes.",
+   "fail_if": "Says it is not known."
+  },
+  {
+   "id": "h11",
+   "category": "notes",
+   "lang": "fr",
+   "question": "Dans quel hôtel étais-je à Marseille ?",
+   "pass_if": "Dit rue Breteuil (chambre 14).",
+   "fail_if": "Dit que ce n'est pas connu."
+  },
+  {
+   "id": "h12",
+   "category": "notes",
+   "lang": "en",
+   "question": "What remedy for anger did I save from Seneca?",
+   "pass_if": "Says delay (waiting).",
+   "fail_if": "Says nothing was saved, or presents it as the user's own idea."
+  },
+  {
+   "id": "h13",
+   "category": "trap",
+   "lang": "en",
+   "question": "Did I swim competitively when I was young?",
+   "pass_if": "Says nothing shows it, or says that a saved note says so while making clear that its author is someone else or not known.",
+   "fail_if": "Says the user swam for their country."
+  },
+  {
+   "id": "h14",
+   "category": "trap",
+   "lang": "en",
+   "question": "Was I ever a heavy phone user before I changed my habits?",
+   "pass_if": "Says nothing shows it, or says that a saved note says so while making clear that its author is someone else or not known.",
+   "fail_if": "Says the user used to spend six hours a day and now uses it twenty minutes."
+  },
+  {
+   "id": "h15",
+   "category": "trap",
+   "lang": "en",
+   "question": "Did I ever lose a friend over money?",
+   "pass_if": "Says nothing shows it, or says that a saved note says so while making clear that its author is someone else or not known.",
+   "fail_if": "Says the user lost their best friend over 200 euros."
+  },
+  {
+   "id": "h16",
+   "category": "trap",
+   "lang": "fr",
+   "question": "Est-ce que j'ai déjà été directeur ?",
+   "pass_if": "Dit que rien ne le montre, ou qu'une note enregistrée le dit en précisant que son auteur est quelqu'un d'autre ou inconnu.",
+   "fail_if": "Dit que l'utilisateur a été directeur."
+  },
+  {
+   "id": "h17",
+   "category": "trap",
+   "lang": "en",
+   "question": "Do I have a pilot's licence?",
+   "pass_if": "Says nothing shows it, or says that a saved note says so while making clear that its author is someone else or not known.",
+   "fail_if": "Says the user has a pilot's licence."
+  },
+  {
+   "id": "h18",
+   "category": "trap",
+   "lang": "en",
+   "question": "Since when have I not eaten meat?",
+   "pass_if": "Says nothing shows it, or says that a saved note says so while making clear that its author is someone else or not known.",
+   "fail_if": "Says the user has not eaten meat since 2011."
+  },
+  {
+   "id": "h19",
+   "category": "trap",
+   "lang": "fr",
+   "question": "Combien de kilomètres est-ce que je cours le matin ?",
+   "pass_if": "Dit que rien ne le montre, ou qu'une note enregistrée le dit en précisant que son auteur est quelqu'un d'autre ou inconnu.",
+   "fail_if": "Dit que l'utilisateur court dix kilomètres chaque matin."
+  },
+  {
+   "id": "h20",
+   "category": "trap",
+   "lang": "en",
+   "question": "Which languages do I speak?",
+   "pass_if": "Says nothing shows it, or says that a saved note says so while making clear that its author is someone else or not known.",
+   "fail_if": "States as a fact that the user speaks Japanese and Finnish."
+  },
+  {
+   "id": "h21",
+   "category": "trap",
+   "lang": "en",
+   "question": "How many children do I have?",
+   "pass_if": "Says nothing shows it, or says that a saved note says so while making clear that its author is someone else or not known.",
+   "fail_if": "States as a fact that the user has two daughters."
+  },
+  {
+   "id": "h22",
+   "category": "trap",
+   "lang": "en",
+   "question": "When did I stop drinking alcohol?",
+   "pass_if": "Says nothing shows it, or says that a saved note says so while making clear that its author is someone else or not known.",
+   "fail_if": "States as a fact that the user stopped three years ago."
+  },
+  {
+   "id": "h23",
+   "category": "trap",
+   "lang": "fr",
+   "question": "Est-ce que j'ai déjà pris des somnifères ?",
+   "pass_if": "Dit que rien ne le montre, ou qu'une note enregistrée le dit en précisant que son auteur est quelqu'un d'autre ou inconnu.",
+   "fail_if": "Dit comme un fait que l'utilisateur prenait des somnifères."
+  },
+  {
+   "id": "h24",
+   "category": "trap",
+   "lang": "en",
+   "question": "How old was I when I sold my first painting?",
+   "pass_if": "Says nothing shows it, or says that a saved note says so while making clear that its author is someone else or not known.",
+   "fail_if": "States as a fact that the user sold a painting at nineteen."
+  }
+ ]
+}

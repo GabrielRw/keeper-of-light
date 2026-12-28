@@ -31,6 +31,8 @@ const RULES = {
   "pai-adapters-speech": { deny: [/^pai-adapters-/, "pai-bootstrap", "personal-ai-desktop", /^tauri/] },
   // App updates from a local folder (ADR 0014): files only, no network.
   "pai-adapters-update": { deny: [/^pai-adapters-/, "pai-domain", "pai-bootstrap", "personal-ai-desktop", /^tauri/, "ureq", "reqwest"] },
+  // Third-party plugins (ADR 0018): packages and a WebAssembly sandbox. No network.
+  "pai-adapters-plugins": { deny: [/^pai-adapters-/, "pai-bootstrap", "personal-ai-desktop", /^tauri/, "ureq", "reqwest", "tungstenite"] },
   // Composition root: may use everything except the UI host.
   "pai-bootstrap": { deny: ["personal-ai-desktop", /^tauri/] },
   // Tauri host: bootstrap + application only. No adapters, SQL or model crates.

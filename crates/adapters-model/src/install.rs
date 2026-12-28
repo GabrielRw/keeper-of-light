@@ -80,17 +80,34 @@ impl CatalogModel {
     pub fn total_bytes(&self) -> u64 {
         self.files().map(|f| f.size_bytes).sum()
     }
+
+    /// What a speech model understands, for the mic's hint. `None` for others.
+    pub fn languages(&self) -> Option<&'static str> {
+        match (self.role, self.id) {
+            (ModelRole::Speech, "parakeet-tdt-0.6b-v3-int8") => Some("French, English and more"),
+            (ModelRole::Speech, _) => Some("English"),
+            _ => None,
+        }
+    }
 }
 
-/// Folder of the speech model, under the models folder (ADR 0013).
-pub const SPEECH_MODEL_DIR: &str = "parakeet-tdt-0.6b-v2-int8";
-
-/// A file of the Parakeet export, at a pinned repository revision.
+/// A file of the English Parakeet export, at a pinned repository revision.
 macro_rules! parakeet_url {
     ($file:literal) => {
         concat!(
             "https://huggingface.co/istupakov/parakeet-tdt-0.6b-v2-onnx/resolve/",
             "0bbb45a3365852604aef28b538a8f066f4ccaa85/",
+            $file
+        )
+    };
+}
+
+/// A file of the multilingual Parakeet export, at a pinned repository revision.
+macro_rules! parakeet_v3_url {
+    ($file:literal) => {
+        concat!(
+            "https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx/resolve/",
+            "14bad591109f9512ad41f964d38c55b3c5d4a67e/",
             $file
         )
     };
@@ -153,6 +170,34 @@ pub const CATALOG: &[CatalogModel] = &[
             },
         ],
     },
+    // Optional speech model for French (ADR 0013, amendment): it picks the
+    // language itself, which can go wrong on clips of two or three words.
+    CatalogModel {
+        id: "parakeet-tdt-0.6b-v3-int8",
+        name: "Parakeet TDT 0.6B v3",
+        role: ModelRole::Speech,
+        purpose: "Turns what you say into journal text, in French, English and 23 other European languages.",
+        file: "parakeet-tdt-0.6b-v3-int8/encoder-model.int8.onnx",
+        url: parakeet_v3_url!("encoder-model.int8.onnx"),
+        sha256: "9aae7296cc0207f48dab8f983a8a359ec21cf7bdc224d0e70af1a817681cc441",
+        size_bytes: 636_386_400,
+        licence: "CC-BY-4.0",
+        memory_gb: 1.0,
+        parts: &[
+            CatalogFile {
+                file: "parakeet-tdt-0.6b-v3-int8/vocab.txt",
+                url: parakeet_v3_url!("vocab.txt"),
+                sha256: "d58544679ea4bc6ac563d1f545eb7d474bd6cfa467f0a6e2c1dc1c7d37e3c35d",
+                size_bytes: 93_939,
+            },
+            CatalogFile {
+                file: "parakeet-tdt-0.6b-v3-int8/decoder_joint-model.int8.onnx",
+                url: parakeet_v3_url!("decoder_joint-model.int8.onnx"),
+                sha256: "4a4a463225c6fb65618ce2d26b4a38e825a372a170b7dcbc1cd23a3e6d6dc5b0",
+                size_bytes: 23_543_873,
+            },
+        ],
+    },
     CatalogModel {
         id: "qwen3.5-9b-q4_k_m",
         name: "Qwen3.5 9B",
@@ -165,6 +210,23 @@ pub const CATALOG: &[CatalogModel] = &[
         licence: "Apache-2.0",
         // S1 report: 6.21 GB resident while generating.
         memory_gb: 6.2,
+        parts: &[],
+    },
+    // The only model here that is not picked for quality or speed: it does
+    // about as well as the 4B with its own wording, and is slower
+    // (evals/chat-models-v1). Pinned to one repository revision.
+    CatalogModel {
+        id: pai_domain::agent::MINISTRAL_3_8B_ID,
+        name: "Ministral 3 8B",
+        role: ModelRole::Chat,
+        purpose: "By Mistral, in France. About as good as Qwen3.5 4B in our tests, but slower. Needs more memory.",
+        file: "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+        url: "https://huggingface.co/unsloth/Ministral-3-8B-Instruct-2512-GGUF/resolve/3731507ec3e867db16d620f73e14d689125758f4/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+        sha256: crate::chat::MINISTRAL_3_8B_SHA256,
+        size_bytes: 5_198_386_720,
+        licence: "Apache-2.0",
+        // Weights (5.2 GB) plus 1.35 GB of context and buffers, measured 2026-12-28.
+        memory_gb: 6.6,
         parts: &[],
     },
 ];
@@ -197,7 +259,7 @@ struct ManifestEntry {
     verified_at_ms: u128,
 }
 
-const MANIFEST: &str = "manifest.json";
+pub const MANIFEST: &str = "manifest.json";
 
 fn now_ms() -> u128 {
     SystemTime::now()
@@ -951,13 +1013,23 @@ mod multi_file_tests {
     }
 
     #[test]
-    fn the_speech_model_is_a_pinned_folder() {
-        let m = catalog_model("parakeet-tdt-0.6b-v2-int8").unwrap();
-        assert_eq!(m.role, ModelRole::Speech);
-        assert_eq!(m.files().count(), 3);
-        for f in m.files() {
-            assert!(f.file.starts_with(SPEECH_MODEL_DIR), "{}", f.file);
-            assert!(f.url.contains("/resolve/0bbb45a"), "pinned revision: {}", f.url);
+    fn each_speech_model_is_a_pinned_folder_of_its_own() {
+        for (id, revision, languages) in [
+            ("parakeet-tdt-0.6b-v2-int8", "/resolve/0bbb45a", "English"),
+            (
+                "parakeet-tdt-0.6b-v3-int8",
+                "/resolve/14bad59",
+                "French, English and more",
+            ),
+        ] {
+            let m = catalog_model(id).unwrap();
+            assert_eq!(m.role, ModelRole::Speech);
+            assert_eq!(m.languages(), Some(languages));
+            assert_eq!(m.files().count(), 3);
+            for f in m.files() {
+                assert!(f.file.starts_with(&format!("{id}/")), "{}", f.file);
+                assert!(f.url.contains(revision), "pinned revision: {}", f.url);
+            }
         }
     }
 }

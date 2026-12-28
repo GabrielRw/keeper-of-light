@@ -1,0 +1,50 @@
+# Light checks that need no model and no native build. The full gate
+# (`just check`: clippy, every Rust test, the real-model tests) stays local.
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  light:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: apps/desktop/pnpm-lock.yaml
+
+      - name: Rust formatting
+        run: cargo fmt --all --check
+
+      - name: Architecture (hexagonal dependency direction, unsafe confined)
+        run: node scripts/check-architecture.mjs
+
+      - name: Frontend install
+        working-directory: apps/desktop
+        run: pnpm install --frozen-lockfile
+
+      - name: Frontend typecheck, lint and tests
+        working-directory: apps/desktop
+        run: pnpm typecheck && pnpm lint && pnpm test

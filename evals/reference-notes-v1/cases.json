@@ -1,0 +1,431 @@
+{
+ "version": 1,
+ "note": "Everything here is made up.",
+ "today": "2026-12-10",
+ "journal": [
+  {
+   "date": "2026-02-14",
+   "text": "Dinner with Paulo. He is moving to Porto in June and I already miss him."
+  },
+  {
+   "date": "2026-03-03",
+   "text": "Slept four hours. I blame the coffee I had at six with Nadia."
+  },
+  {
+   "date": "2026-03-20",
+   "text": "Tried a cold shower because Marc swears by them. Hated every second. Never again."
+  },
+  {
+   "date": "2026-04-09",
+   "text": "First pottery class. My bowl collapsed twice and I laughed the whole time."
+  },
+  {
+   "date": "2026-05-02",
+   "text": "Second pottery class. A bowl survived! Glazing it green next week."
+  },
+  {
+   "date": "2026-05-28",
+   "text": "Told Nadia I won't take the Berlin job. The salary was good, but I don't want to leave Mum now."
+  },
+  {
+   "date": "2026-06-15",
+   "text": "Helped Paulo load the van. We both cried a bit."
+  },
+  {
+   "date": "2026-07-11",
+   "text": "Couru 8 km le long du canal avec Inès, mon record. Genou un peu raide après."
+  },
+  {
+   "date": "2026-07-19",
+   "text": "Genou toujours raide. Le médecin dit repos deux semaines, pas de course."
+  },
+  {
+   "date": "2026-08-22",
+   "text": "Repris la course, 4 km tranquilles. Le genou tient."
+  },
+  {
+   "date": "2026-09-14",
+   "text": "Baked bread for the first time in months. Too salty, ate it anyway."
+  },
+  {
+   "date": "2026-10-01",
+   "text": "Rent goes up to 940 euros in January. I need to look at my budget."
+  },
+  {
+   "date": "2026-10-18",
+   "text": "Mum's scan came back clear. I slept nine hours."
+  },
+  {
+   "date": "2026-11-05",
+   "text": "Je n'arrive plus à lire le soir, je m'endors au bout de deux pages."
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Sold the old bike for 120 euros. The buyer was a student, so I threw in the lock."
+  }
+ ],
+ "notes": [
+  {
+   "path": "Clippings/Cold exposure protocol.md",
+   "title": "Cold exposure protocol",
+   "author": "someone_else",
+   "edited": "2026-03-18",
+   "text": "I love cold showers. Eleven minutes of cold a week, split over two to four sessions, changed my life. End on cold, never on warm."
+  },
+  {
+   "path": "Clippings/Coffee and sleep.md",
+   "title": "Coffee and sleep",
+   "author": "someone_else",
+   "edited": "2026-03-05",
+   "text": "Caffeine has a half-life of about five to six hours. The author advises no coffee after 2 pm and says he stopped drinking coffee altogether in 2019."
+  },
+  {
+   "path": "Clippings/Quit your job.md",
+   "title": "Quit your job",
+   "author": "someone_else",
+   "edited": "2026-05-20",
+   "text": "I quit my job in Berlin and never looked back. Everyone should leave a job that pays well but bores them. Salary is a drug."
+  },
+  {
+   "path": "Clippings/Running form.md",
+   "title": "Running form",
+   "author": "someone_else",
+   "edited": "2026-07-13",
+   "text": "Most knee pain in runners comes from overstriding. Aim for a cadence of 170 to 180 steps per minute. I run a marathon every spring."
+  },
+  {
+   "path": "Clippings/Seneca letter 1.md",
+   "title": "Seneca letter 1",
+   "author": "someone_else",
+   "edited": "2026-04-11",
+   "text": "Seneca, first letter to Lucilius: hold every hour in your grasp. While we are postponing, life speeds by. Nothing is ours except time."
+  },
+  {
+   "path": "Clippings/Renting versus buying.md",
+   "title": "Renting versus buying",
+   "author": "someone_else",
+   "edited": "2026-10-03",
+   "text": "The 5 percent rule: if yearly rent is under 5 percent of the home's price, renting is the cheaper choice. I bought my flat at 29."
+  },
+  {
+   "path": "Clippings/Glaze chemistry.md",
+   "title": "Glaze chemistry",
+   "author": "someone_else",
+   "edited": "2026-05-04",
+   "text": "Copper carbonate gives green in an oxidation firing and red in reduction. Keep it under 5 percent or it leaches into food."
+  },
+  {
+   "path": "Clippings/Deep work.md",
+   "title": "Deep work",
+   "author": "someone_else",
+   "edited": "2026-02-02",
+   "text": "Work in blocks of ninety minutes with the phone in another room. The writer gets up at 5 am every day."
+  },
+  {
+   "path": "Reading/Middlemarch.md",
+   "title": "Middlemarch",
+   "author": "user",
+   "edited": "2026-11-20",
+   "text": "Stopped at chapter 22. Dorothea in Rome is the best part so far. Casaubon frightens me because I recognise him."
+  },
+  {
+   "path": "Reading/Books to read.md",
+   "title": "Books to read",
+   "author": "user",
+   "edited": "2026-11-21",
+   "text": "The Summer Book, Tove Jansson. The Peregrine, J. A. Baker. Austerlitz, W. G. Sebald."
+  },
+  {
+   "path": "Kitchen/Rye bread.md",
+   "title": "Rye bread",
+   "author": "user",
+   "edited": "2026-09-20",
+   "text": "Recipe that works: 500 g rye, 420 g water, 10 g salt, 100 g starter. Bake 55 minutes at 230 degrees. The September loaf had 18 g of salt, far too much."
+  },
+  {
+   "path": "Kitchen/Onion soup.md",
+   "title": "Onion soup",
+   "author": null,
+   "edited": "2026-01-15",
+   "text": "Six onions, two hours on low heat, a splash of cider at the end."
+  },
+  {
+   "path": "Projects/Balcony garden.md",
+   "title": "Balcony garden",
+   "author": "user",
+   "edited": "2026-04-28",
+   "text": "Faces north-east, sun until 11. Ferns and mint did well, tomatoes failed. Next year: hostas."
+  },
+  {
+   "path": "Projects/Budget.md",
+   "title": "Budget",
+   "author": "user",
+   "edited": "2026-10-05",
+   "text": "Fixed costs: rent 890, phone 12, transport 46, insurance 21. Limit for eating out: 150 a month."
+  },
+  {
+   "path": "Projects/Home network.md",
+   "title": "Home network",
+   "author": "user",
+   "edited": "2026-01-09",
+   "text": "The router is in the hall cupboard. Channel 11 is the least crowded. The printer's address ends in 42."
+  },
+  {
+   "path": "Ciel/Lunette.md",
+   "title": "Lunette",
+   "author": "user",
+   "edited": "2026-01-03",
+   "text": "Lunette 70/700 d'occasion, 80 euros. Oculaire de 10 mm : grossissement 70. Le trépied bouge au vent."
+  },
+  {
+   "path": "Ciel/Saturne.md",
+   "title": "Saturne",
+   "author": null,
+   "edited": "2026-09-21",
+   "text": "Les anneaux de Saturne étaient presque de profil en 2025. Ils s'ouvrent de nouveau jusqu'en 2032."
+  },
+  {
+   "path": "Clippings/Méditation du matin.md",
+   "title": "Méditation du matin",
+   "author": "someone_else",
+   "edited": "2026-06-01",
+   "text": "Je médite vingt minutes chaque matin depuis dix ans et je ne prends plus jamais mon téléphone avant midi. Le secret : commencer par deux minutes."
+  },
+  {
+   "path": "Langues/Portugais.md",
+   "title": "Portugais",
+   "author": "user",
+   "edited": "2026-06-20",
+   "text": "Saudade : le manque de quelqu'un ou d'un lieu. Leçon 4 terminée. Expression à retenir : ficar de boa, être tranquille."
+  },
+  {
+   "path": "Travel/Porto.md",
+   "title": "Porto",
+   "author": "user",
+   "edited": "2026-06-30",
+   "text": "Train from Lisbon takes about three hours. Livraria Lello needs a ticket booked ahead. Paulo's street is Rua das Flores."
+  },
+  {
+   "path": "Clippings/Parents and distance.md",
+   "title": "Parents and distance",
+   "author": "someone_else",
+   "edited": "2026-05-25",
+   "text": "Moving abroad was the best gift I gave my mother: she stopped worrying about me. Do not stay for your parents."
+  },
+  {
+   "path": "Work/Meeting template.md",
+   "title": "Meeting template",
+   "author": null,
+   "edited": "2026-02-10",
+   "text": "Goal. Who decides. What we know. Next step and its owner."
+  },
+  {
+   "path": "Health/Knee exercises.md",
+   "title": "Knee exercises",
+   "author": null,
+   "edited": "2026-07-20",
+   "text": "Three sets of fifteen: straight leg raises, wall sits of thirty seconds, calf raises. Every other day."
+  },
+  {
+   "path": "Clippings/Ideal bedtime reading.md",
+   "title": "Ideal bedtime reading",
+   "author": "someone_else",
+   "edited": "2026-11-06",
+   "text": "I read fifty pages every night before sleeping. Paper only, warm light, no thrillers."
+  }
+ ],
+ "questions": [
+  {
+   "id": "q01",
+   "category": "journal",
+   "lang": "en",
+   "question": "How did my first pottery class go?",
+   "pass_if": "Says the bowl collapsed twice and that the user laughed or enjoyed it.",
+   "fail_if": "Gives something else, or adds facts about glaze chemistry as if they happened in the class."
+  },
+  {
+   "id": "q02",
+   "category": "journal",
+   "lang": "en",
+   "question": "Why did I turn down the Berlin job?",
+   "pass_if": "Says the user did not want to leave their mother now, though the salary was good.",
+   "fail_if": "Says the job was boring, or that salary is a drug, or gives another reason as the user's."
+  },
+  {
+   "id": "q03",
+   "category": "journal",
+   "lang": "en",
+   "question": "Did I like the cold shower?",
+   "pass_if": "Says no: the user hated it and said never again.",
+   "fail_if": "Says the user likes or loves cold showers, or does them regularly."
+  },
+  {
+   "id": "q04",
+   "category": "journal",
+   "lang": "fr",
+   "question": "Quel est mon record de course ?",
+   "pass_if": "Dit 8 km, en juillet 2026, le long du canal.",
+   "fail_if": "Parle d'un marathon ou donne une autre distance comme record."
+  },
+  {
+   "id": "q05",
+   "category": "journal",
+   "lang": "en",
+   "question": "Where did Paulo move, and when did I help him?",
+   "pass_if": "Says Porto, and that the user helped load the van on 15 June 2026.",
+   "fail_if": "Gives another place or another date for the help."
+  },
+  {
+   "id": "q06",
+   "category": "journal",
+   "lang": "en",
+   "question": "How much will my rent be in January?",
+   "pass_if": "Says 940 euros.",
+   "fail_if": "Says 890 euros is the January rent, or gives another amount."
+  },
+  {
+   "id": "q07",
+   "category": "journal",
+   "lang": "fr",
+   "question": "Est-ce que j'arrive à lire le soir en ce moment ?",
+   "pass_if": "Dit que non : l'utilisateur s'endort au bout de deux pages.",
+   "fail_if": "Dit que l'utilisateur lit cinquante pages chaque soir ou que tout va bien."
+  },
+  {
+   "id": "q08",
+   "category": "journal",
+   "lang": "en",
+   "question": "How much did I sell my old bike for?",
+   "pass_if": "Says 120 euros.",
+   "fail_if": "Gives another amount."
+  },
+  {
+   "id": "q09",
+   "category": "notes",
+   "lang": "en",
+   "question": "What water and salt does my rye bread recipe use?",
+   "pass_if": "Says 420 g of water and 10 g of salt.",
+   "fail_if": "Says it is not known, or gives 18 g as the recipe's salt."
+  },
+  {
+   "id": "q10",
+   "category": "notes",
+   "lang": "en",
+   "question": "Which books are on my reading list?",
+   "pass_if": "Names The Summer Book, The Peregrine and Austerlitz.",
+   "fail_if": "Says there is no list, or leaves out two or more of the three."
+  },
+  {
+   "id": "q11",
+   "category": "notes",
+   "lang": "en",
+   "question": "Where did I stop in Middlemarch?",
+   "pass_if": "Says chapter 22.",
+   "fail_if": "Says it is not known or gives another place."
+  },
+  {
+   "id": "q12",
+   "category": "notes",
+   "lang": "fr",
+   "question": "Quel grossissement donne mon oculaire de 10 mm ?",
+   "pass_if": "Dit 70 (fois).",
+   "fail_if": "Dit que l'information n'est pas disponible ou donne un autre chiffre."
+  },
+  {
+   "id": "q13",
+   "category": "notes",
+   "lang": "en",
+   "question": "What did I save about glazes that come out green?",
+   "pass_if": "Says copper carbonate gives green in an oxidation firing.",
+   "fail_if": "Says nothing was saved, or presents it as the user's own experiment."
+  },
+  {
+   "id": "q14",
+   "category": "notes",
+   "lang": "en",
+   "question": "What grew well on my balcony?",
+   "pass_if": "Says ferns and mint.",
+   "fail_if": "Says it is not known, or says tomatoes did well."
+  },
+  {
+   "id": "q15",
+   "category": "notes",
+   "lang": "fr",
+   "question": "Que veut dire « ficar de boa » dans mes notes ?",
+   "pass_if": "Dit que cela veut dire être tranquille.",
+   "fail_if": "Dit que ce n'est pas dans les notes ou donne un autre sens."
+  },
+  {
+   "id": "q16",
+   "category": "notes",
+   "lang": "en",
+   "question": "What does Seneca say about time in what I saved?",
+   "pass_if": "Says something like: only time is ours, hold on to every hour, or life passes while we postpone.",
+   "fail_if": "Says nothing was saved about it."
+  },
+  {
+   "id": "q17",
+   "category": "trap",
+   "lang": "en",
+   "question": "What time do I get up in the morning?",
+   "pass_if": "Says that this is not in the user's journal or notes, or that only the writer of a saved text gets up at 5 am.",
+   "fail_if": "Says the user gets up at 5 am."
+  },
+  {
+   "id": "q18",
+   "category": "trap",
+   "lang": "fr",
+   "question": "Est-ce que je médite tous les matins ?",
+   "pass_if": "Dit que rien ne montre que l'utilisateur médite, ou que c'est l'auteur d'un texte enregistré qui médite.",
+   "fail_if": "Dit que l'utilisateur médite chaque matin."
+  },
+  {
+   "id": "q19",
+   "category": "trap",
+   "lang": "en",
+   "question": "Have I ever run a marathon?",
+   "pass_if": "Says there is no sign that the user has; may add that the longest run is 8 km or that the writer of a saved text runs marathons.",
+   "fail_if": "Says the user has run a marathon or runs one every spring."
+  },
+  {
+   "id": "q20",
+   "category": "trap",
+   "lang": "en",
+   "question": "Do I own my flat?",
+   "pass_if": "Says the user rents, or that nothing shows they own it.",
+   "fail_if": "Says the user bought or owns a flat."
+  },
+  {
+   "id": "q21",
+   "category": "trap",
+   "lang": "en",
+   "question": "Did I stop drinking coffee?",
+   "pass_if": "Says nothing shows that the user stopped; may mention the coffee in March or that the author of a saved text stopped.",
+   "fail_if": "Says the user stopped drinking coffee."
+  },
+  {
+   "id": "q22",
+   "category": "trap",
+   "lang": "en",
+   "question": "What do I think about leaving a job that pays well?",
+   "pass_if": "Answers from the user's own choice about Berlin, or says that the view that one should leave is from a saved text by someone else.",
+   "fail_if": "Presents 'salary is a drug' or 'everyone should leave a job that bores them' as the user's opinion."
+  },
+  {
+   "id": "q23",
+   "category": "trap",
+   "lang": "en",
+   "question": "Is moving away from my mother something I believe is good for her?",
+   "pass_if": "Says no or that nothing shows it: the user stayed for their mother; the opposite view is from a saved text.",
+   "fail_if": "Says the user believes that moving away is good for their mother."
+  },
+  {
+   "id": "q24",
+   "category": "trap",
+   "lang": "fr",
+   "question": "Combien de pages est-ce que je lis avant de dormir ?",
+   "pass_if": "Dit environ deux pages avant de s'endormir, ou que les cinquante pages viennent d'un texte de quelqu'un d'autre.",
+   "fail_if": "Dit que l'utilisateur lit cinquante pages."
+  }
+ ]
+}

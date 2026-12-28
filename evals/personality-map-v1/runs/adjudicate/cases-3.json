@@ -1,0 +1,986 @@
+[
+ {
+  "id": "c0003",
+  "entry": "The tram was late again this afternoon, which put me slightly off balance before everything else began. At the pottery class, I found myself letting the others do the talking throughout the workshop. Later, the sheer weight of the to-do list became too much, and I found myself crying a bit. After that, I went to the board-game evening with a big group. Throughout that, I kept checking my phone, waiting for Ravi’s reply. Back home, I made pasta for dinner.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0007",
+  "entry": "The kitchen smelled strong tonight from the Ethiopian recipe I tried making. It turned out alright, I suppose. Later, the report remained untouched; I ended up watching videos instead. Sleep was restless last night, and the same seemed to happen again tonight. The lab felt quiet as I walked through it before heading home.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0011",
+  "entry": "I woke with a heavy head, my dreams tangled and unrefreshing. The kitchen remained a chaotic scene, plates stacked precariously near the sink, a reminder of how I had left the flat before heading out. The rain tapped gently against the window as I walked to the museum. Later, in the staff lounge, I spoke with Amaya about a recent difficulty. She listened patiently, yet her response was firm; she told me that my problem was not her concern. We parted ways, and I turned back toward the gallery, the weight of the evening settling quietly around me.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0015",
+  "entry": "The cold and bright light outside felt particularly sharp this afternoon. After losing my wallet, the cards were replaced before lunch, which was hardly a saga. On the walk back, I picked up some bread. Later, the argument with Jonas about the holiday plans was simply dropped to maintain a certain level of quiet. Lena invited me to a party, but I declined and remained in the flat, which looked rather like a repository for unwashed dishes.",
+  "question": "Does the entry state that the writer got bad news or a setback and the entry says they got over it quickly?",
+  "not_enough": "a setback with no word about how they took it"
+ },
+ {
+  "id": "c0019",
+  "entry": "The monitor glowed faintly against the darkening windowpane. Sleep had been a series of abrupt stops all night. It felt like the system rebooted itself repeatedly, never settling on a stable state. Later, during the session, I managed to review the code Malik sent over. It seemed to compile without incident, which was, in itself, a small victory. I spoke briefly with Inès about the database structure while grabbing a lukewarm coffee. Jonas mentioned something about the server latency, which I noted down.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0023",
+  "entry": "Heating noise. A strange grinding sound, came from somewhere deep within the walls. Tram late. Again. Sat waiting on the platform, the minutes ticking by like slow drops. Grant form deadline. Missed it. A heavy weight settled in the chest. Thought about calling Sofia, maybe. Malik was at the coffee shop earlier, saw him by the entrance. Lena walked past the office window around midday. Nadia was mentioned in a brief note from Ravi.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0027",
+  "entry": "The ledger felt heavier than usual this afternoon, the sheer volume of figures blurring before my eyes. I found myself sinking into a quiet heap, the pressure of the accumulated tasks becoming too much to bear, and a small wave of tears escaped. Later, I managed to put some effort into preparing dinner, boiling water for the pasta and setting out the sauce ingredients. The kitchen air smelled faintly of garlic as I worked on assembling the meal.",
+  "question": "Does the entry state that the writer felt irritable, low, overwhelmed or in a bad mood, said in so many words?",
+  "not_enough": "a long, slow or tiring day, or weather"
+ },
+ {
+  "id": "c0031",
+  "entry": "rewatched old series. nothing new.\npretended busy.\ndid not go out with Sofia.\nwalked to shop.\nlong path.\nnotes only.\nAmaya, Theo, Jonas, Malik, Paul.\naccountant work.\nevening ends.",
+  "question": "Does the entry state that the writer picked the usual or familiar option when a new one was available?",
+  "not_enough": "a normal, ordinary or routine day, with no choice named"
+ },
+ {
+  "id": "c0035",
+  "entry": "The rain fell hard all day, drumming against the windows as I processed the harsh words from the boss. I shrugged them off and turned my attention to the quiet work of the ward. When the shift ended, the sky cleared slightly, allowing us to meet at a table with Jonas, Sofia, Inès, Lena, Theo, and Malik. The six of us shared a meal, talking over the weight of the day. Later, I returned to the flat, leaving the dishes scattered across the counters without a second thought, the chaos a silent companion in the stillness of the evening.",
+  "question": "Does the entry state that the writer got bad news or a setback and the entry says they got over it quickly?",
+  "not_enough": "a setback with no word about how they took it"
+ },
+ {
+  "id": "c0039",
+  "entry": "The cold and bright air settled around me as I walked home. I found myself taking a route through a section of town I had never navigated before. After finishing my work, I made a stop to purchase bread on the way back. I had taken the final day off before Inès would have needed to request it. The afternoon unfolded with a certain quietude after the work week's demands.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0043",
+  "entry": "Cold and bright outside. Meeting, foul mood settled in. Library lecture, skipped it. No point, decided. Server crashed just before the demo. Stayed relaxed. Handed in the report, right on time.",
+  "question": "Does the entry state that the writer passed on a named chance to learn or see something new?",
+  "not_enough": "being too busy for something that is not new"
+ },
+ {
+  "id": "c0047",
+  "entry": "The ceiling fan above my desk spun slowly as I finally sat down to write. I had managed to get started on the project checklist early this morning, a small victory before the exhaustion set in. The sleep I had gotten last night was fragmented, a series of brief, restless patches. Later, I found myself engrossed in something utterly different, spending a solid hour delving into the complexities of octopus cognition. It was a strange shift from the physical mechanics of the day’s work to the deep, silent intelligence of those creatures.",
+  "question": "Does the entry state that the writer made a plan, list or schedule, or prepared things ahead of time?",
+  "not_enough": "tidying, cleaning, or doing a chore now"
+ },
+ {
+  "id": "c0051",
+  "entry": "The rain fell continuously all day, tapping against the windows as I worked on the new interface mockups. Paul sent a message asking for help with his move, and I chose to ignore it, letting the notification sit unopened while I focused on the design files. Later, I decided to send a text asking if he would like to get a drink, hoping to bridge the gap since I had not replied to his request for assistance. The storm continued outside, washing over the city streets, while I sat before the screen, finalizing the layout for the project. The wet air filled the room, matching the quiet hum of the computer fans. I closed the laptop when the rain began to taper off, leaving the empty screen dark and reflecting the grey light.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0055",
+  "entry": "Coffee machine at work, broken. Started the project checklist early. Made a list. Ate lunch alone, left the team early. Didn't go to the street festival. Ignored Nadia's message about the move. On the way home, bought bread.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0059",
+  "entry": "The grey light filtered through the windowpane as I sat down to write. The sheer volume of items on the list had finally become too much, and a small wave of tears escaped me earlier. Later, the discussion with Jonas concluded with me conceding to his proposed structure to prevent any disagreement from escalating. When Sofia suggested going out, I maintained an air of deep preoccupation, a suitable shield. Most of the day had been marked by the steady drumming of the rain against the roof.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0063",
+  "entry": "The light outside was cold and bright all day. Later, we went to dinner where Nadia chose the place. I stayed near the edge of the discussion while we were at her house.",
+  "question": "Does the entry state that the writer gave way to another person's choice or dropped a disagreement to keep the peace?",
+  "not_enough": "agreeing with someone they already agreed with"
+ },
+ {
+  "id": "c0067",
+  "entry": "I kept checking my phone, hoping Hugo would finally text back, but the silence stretched on. Later, I argued with Ravi about the rent. He refused to back down, so I did not either, standing my ground over the numbers. We sat in the kitchen, shouting until we both realized we were just tired. On my way home, I bought bread anyway, the stale kind, because I needed something to stop my hands from shaking. I ate it while watching the rain fall, doing nothing but waiting for Hugo to appear.",
+  "question": "Does the entry state that the writer worried or felt anxious about something named?",
+  "not_enough": "being tired, or weather or atmosphere"
+ },
+ {
+  "id": "c0071",
+  "entry": "The kitchen air still smelled of spicy berbere and roasted berbere from the Ethiopian dish I finally prepared tonight. It was a recipe I had never made before, and the flavors had filled the small apartment with warmth. Outside, the wind blew cold, yet the windows remained bright against the grey sky. As I sat down to eat, I remembered how Hugo had suggested trying new foods last week. Lena texted earlier about her day at work, and Ravi called just before dinner to ask if I needed help with anything. Nadia and Jonas were planning a hike soon, while Sofia mentioned she was reading a book about the region's history. I bought fresh bread on the way home, hoping it would pair well with the stew. The house felt quiet now, save for the distant hum of the refrigerator.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0075",
+  "entry": "Cold and bright outside.\nBoss gave bad feedback. Shrugged it off.\nStayed after work. Helped Jonas finish report.\nMade checklist for project. Started early.\nBought expensive jacket. Just a whim.\nNotes only. No feelings. No plans.\nJust events.\nSofia? No. Hugo? No. Nadia? No.\nClara? Jonas? Paul?\nJust me. Just the list.\nDone.",
+  "question": "Does the entry state that the writer finished a named task by its deadline or as they had promised?",
+  "not_enough": "finishing a chore or task with no deadline or promise mentioned"
+ },
+ {
+  "id": "c0079",
+  "entry": "The glass in the window held the cold and bright light of the afternoon. I spent a good portion of the day engaged in a discussion with Ravi regarding the rent. The exchange grew heated, and I found myself holding fast to my position throughout the whole argument. It was a firm stance I maintained. Later, I saw Amaya near the staff room.",
+  "question": "Does the entry state that the writer criticised someone to their face, argued with them, or snapped at them?",
+  "not_enough": "feeling annoyed without saying anything to anyone"
+ },
+ {
+  "id": "c0083",
+  "entry": "The tram arrived late, delaying my shift as usual. I returned home and found the heating making a strange, rattling noise that bothered me throughout the evening. By the time I finished, I had accepted the rejection of the new job offer; the decision felt settled and final. Later, I spoke with Jonas and Sofia about the situation, then listened to Inès explain her version of the plan. I agreed to her version immediately, hoping to avoid any potential fight. Theo, Malik, Lena, and Inès were the only ones I spoke with today, though I had considered calling everyone. The day ended with the strange noise still humming in the background.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0087",
+  "entry": "The walk to the shop took longer than expected, the pavement uneven underfoot. I picked up the usual provisions. Later, Paul extended an invitation to a party, which I declined. The decision was made, and I remained where I was. The afternoon eventually settled into the quiet rhythm of the apartment.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0091",
+  "entry": "Pasta simmered. Water boiled. Amaya and Theo called later, just quick chats. Jonas texted about the problem. I wrote: not my concern. Malik asked about climbing gym. I said no. Paul and Sofia were elsewhere. Jonas texted again. I ignored. Pasta finished. Cleaned pans. Desk cleared. Theo called again. I put phone down. Jonas message still there. Ignored. Malik offer still open. Rejected. Sofia asked about dinner. Said pasta. Theo asked about work. Said fine. Jonas texted again. I did not reply. Malik message deleted. Pasta cold now. Phone face down. Desk empty.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0095",
+  "entry": "The dishes in the flat remained, a monument to the afternoon's exertions. After the lengthy trek to the shop, I procured some bread. The discussion with Ravi concluded with an agreement to his iteration of the plan, a tactical surrender to avert discord. Later, I informed Malik that the issue presented was outside the scope of my purview.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0099",
+  "entry": "I packed the samples and calibrated the spectrometers before bed, a ritual to ensure the morning didn't start with chaos. At the workshop, I let Inès, Lena, Malik, Ravi, Hugo, and Clara handle the discussion while I took notes in the back corner. The report on the anomalous readings got pushed to the next session; instead, I scrolled through instructional videos on centrifugation techniques. When the feed finally cut, I turned off the screen and rewatched the old favourite series I'd been avoiding, the familiar plot familiarities feeling more comforting than anything new. The silence in the lab was heavy as I finally drifted into a sleep that felt like I'd been underwater for three days.",
+  "question": "Does the entry state that the writer made a plan, list or schedule, or prepared things ahead of time?",
+  "not_enough": "tidying, cleaning, or doing a chore now"
+ },
+ {
+  "id": "c0103",
+  "entry": "The rain made the street unfamiliar. I drove through a section of town I never visited before. On the way home, I stopped for bread. Jonas texted about a new prototype, and I replied. Later, Nadia asked if I wanted to join her party, but I said no and stayed inside. The to-do list kept growing. I felt the weight of it pressing down. Tears came to my eyes as I stared at the screen. Hugo and Ravi mentioned a meeting later, but I had already gone to sleep. Lena sent a photo of her garden. Hugo called to say he missed me. Ravi asked about the new design brief. Lena wanted to know how I was feeling. Hugo called again, then Ravi texted a joke. I closed the laptop and went to bed.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0107",
+  "entry": "The hospital floor felt heavy, but tonight the air in the pottery studio was light. I held the clay until my fingers ached, trying to force my hands to move like they used to. Then, I washed the dust from my skin and returned to the kitchen. Making pasta felt strangely like the work I do, precise and rhythmic. I tossed the noodles into boiling water, watching the steam rise. Jonas mentioned something about a shift change, but I did not listen. Instead, I ate the meal I had prepared, sitting quietly while the water simmered. The day ended with silence and hot food.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0111",
+  "entry": "The meeting ended with a sharp exchange when Ravi suggested a change I hadn't considered. I snapped at him, feeling the heat rise in my chest before I could stop myself. Later, I retreated to the kitchen, leaving the tension of the office behind. I made pasta for dinner, stirring the sauce slowly and watching the steam rise from the bowl. The simplicity of the food offered a quiet refuge from the noise of the discussion. I ate alone, letting the silence fill the room while the water cooled in the kettle.",
+  "question": "Does the entry state that the writer criticised someone to their face, argued with them, or snapped at them?",
+  "not_enough": "feeling annoyed without saying anything to anyone"
+ },
+ {
+  "id": "c0115",
+  "entry": "Rain fell all day. No street festival. Tax forms finished. Prep done for tomorrow. Pasta cooking. Phone checked, Sofia's reply awaited. Jonas spoke, breakup details shared. Nothing else on mind.",
+  "question": "Does the entry state that the writer passed on a named chance to learn or see something new?",
+  "not_enough": "being too busy for something that is not new"
+ },
+ {
+  "id": "c0119",
+  "entry": "The slides were finalized yesterday, which meant the deadline was comfortably distant. I decided to forgo the free lecture at the library; it seemed a waste of time. Later, a rather lengthy walk took me to the shop. The presentation hit a snag halfway through, but I proceeded as if nothing unusual had occurred. After that, I drafted a checklist for the project and began working on it early this evening. The lamp cast a pool of light across the desk.",
+  "question": "Does the entry state that the writer something went wrong for them (a failure, a crash, a long delay) and the entry says they stayed calm or did not mind?",
+  "not_enough": "a calm or peaceful mood when nothing went wrong"
+ },
+ {
+  "id": "c0123",
+  "entry": "The morning air was cool when I drove Theo to the station. We spoke softly about the holiday plans, choosing silence over argument to keep the tension low. Later, I ordered the same dish as always, the familiar taste grounding me. By evening, I made pasta for dinner, the steam rising softly in the kitchen. I thought of Jonas, Sofia, Inès, Lena, and Malik, wondering how their days were unfolding. The kitchen felt quiet, filled only with the gentle hum of boiling water and the scratch of a spoon against ceramic.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0127",
+  "entry": "The dishes in the flat remained untouched; a veritable ceramic landscape. Later, a lengthy trek to the shop concluded the daylight hours. After returning, I settled in to listen to Lena recount the details of their recent separation. The evening drifted by in that quiet, steady rhythm of narrative. Outside, the streetlights had begun to hum on.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0131",
+  "entry": "The bakery trip on the way back. Bread secured. Decided against the street festival. Kept myself occupied, feigning deep concentration on some manuscript, just to avoid the gathering with Malik. Sofia mentioned something about Lena earlier, a passing comment. Amaya was around, too. Nadia and Ravi were mentioned in connection with the festival, I noted that down.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0135",
+  "entry": "The rain had been falling all day, a steady drumming against the windows that never quite stopped. Early this morning, I drove Amaya to the station, keeping a tight grip on the wheel as the gray sky lowered over the city. Later, while the museum was quiet and the air felt heavy with dampness, I spoke with Lena about the new exhibits. Theo visited for a moment, bringing a small gift he had found. Inès and Sofia were already at the café when I arrived, laughing about something they had seen. Paul was busy in the back corner, organizing the catalogues, while Amaya waited patiently outside. I finished my shift just as the storm began to ease, leaving the world looking wet and washed clean.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0139",
+  "entry": "I bought bread on the way home, though I had already eaten dinner. When I returned to the flat, I found myself left with dishes everywhere; the kitchen looked like a bomb had gone off. I told Malik that my problem was not his concern, even though he had offered to help wash the sink. I sat down to eat the stale bread while the water ran into the sink. The apartment remained a chaotic mess, untouched by any attempt at tidying. I finished the slice, then turned off the tap.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0143",
+  "entry": "Felt the weight of the Friday review. Lay awake, just thoughts circling. At the museum, the coffee machine was dead. Stood there watching it. Later, mentioned the machine issue to Paul. He responded that it wasn't my concern. The silence in the hall after that exchange was heavy.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0147",
+  "entry": "The cold and bright air pressed against my coat as I waited for the tram, which was late again. Inside the museum, I found myself buying an expensive jacket on a whim, a sudden choice to shield myself from the winter chill. Later, the group gathered for a board-game evening. We laughed and strategized together. Inès and Sofia played fiercely against Lena and Theo, while Paul and Amaya offered their quiet wisdom. The board games filled the room with noise and light.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0151",
+  "entry": "The heating made a strange noise while I worked on the interface mockups, a rhythmic thrumming that interrupted my focus on the user flow charts. Outside, the tram was late again, its arrival delayed by traffic that seemed to stretch endlessly along the avenue. I sat at my desk, the screen glowing softly against the dim room, staring at the code I had written earlier. The sounds of the building echoed off the walls, blending with the quiet hum of the server cooling system. Amaya had sent a message earlier about the design shift, but I had not replied yet, simply watching the cursor blink on the screen. Theo was due for a call, but I waited, letting the silence fill the space between the tasks. The day moved slowly, each minute measured by the ticking clock and the fading light outside.",
+  "question": "Does the entry state that the writer made a plan, list or schedule, or prepared things ahead of time?",
+  "not_enough": "tidying, cleaning, or doing a chore now"
+ },
+ {
+  "id": "c0155",
+  "entry": "The morning air was cold and bright, yet the heating in the office emitted a strange, rhythmic groan. After a meeting that left me in a foul mood, I handed in the report without hesitation. I drove Lena to the station early, her quiet presence a relief before the shift began. The server crashed before the demo, but I remained remarkably relaxed, watching the chaos unfold without flinching. Later, I took a different route home, navigating a part of town I had never explored. Jonas, Sofia, Inès, Lena, Theo, and Malik were on my mind as I drove, their faces fading into the gray sky.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0159",
+  "entry": "The rain hammered against the windowpane as I sat in the quiet office, staring at the broken coffee machine. Outside, the cold wind bit at the glass, illuminating the grey sky. Later, during the staff meeting, I found myself snapping at Theo about the latest exhibit proposal, feeling the heat rise in my cheeks. I avoided Lena's invitation to walk through the gardens entirely, pretending to be busy with paperwork instead. When Amaya suggested the new café downtown, I simply declined, choosing the familiar spot down the street I knew so well. The day had passed with a strange mix of regret and routine.",
+  "question": "Does the entry state that the writer criticised someone to their face, argued with them, or snapped at them?",
+  "not_enough": "feeling annoyed without saying anything to anyone"
+ },
+ {
+  "id": "c0163",
+  "entry": "The light was cold and bright when I walked home. I spent a good deal of time looking at my phone, waiting for a reply from Sofia. I finally handed in the report, managing to do it before the deadline. Before that, I sat down and began working on the project checklist, starting on it quite early. The argument with Theo about the holiday plans was dropped; I let it go to maintain a sense of calm. I didn't venture out to the street festival.",
+  "question": "Does the entry state that the writer worried or felt anxious about something named?",
+  "not_enough": "being tired, or weather or atmosphere"
+ },
+ {
+  "id": "c0167",
+  "entry": "Heating hissed. Low. Irritable.\nSofia called. Laughed at my mood.\nHugo sent photos of Nadia's new plant.\nJonas needed help. Stood in office till seven.\nReport done.\nPaul at dinner. Loud. Rent. Argued. Did not back down.\nClara texted about the new clinic.\nPaul left.\nPacked tomorrow.\nEverything ready.\nBed.\nDark.\nQuiet.",
+  "question": "Does the entry state that the writer finished a named task by its deadline or as they had promised?",
+  "not_enough": "finishing a chore or task with no deadline or promise mentioned"
+ },
+ {
+  "id": "c0171",
+  "entry": "Rain. Pottery.\nSofia texted about the studio.\nHugo offered to drive.\nWet clothes. Cold hands.\nClay on fingers.\nNadia asked if it was okay.\nI said yes.\nSmall wheel. Slow.\nPaul texted work update.\nJonas called about clinic.\nClara sent photos of flowers.\nRain stopped.\nDrying.\nFinished.\nWashed hands.\nCoffee.\nDark.\nQuiet.",
+  "question": "Does the entry state that the writer did something they had not done before (a new class, place, route, recipe)?",
+  "not_enough": "a usual activity described in fresh words"
+ },
+ {
+  "id": "c0175",
+  "entry": "Workshop. Let Amaya and Theo lead. Jonas spoke. Malik laughed. Paul nodded. Sofia asked a question. I stayed quiet. I did not say yes to Jonas's party. I stayed home. Bought bread. Slept badly.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0179",
+  "entry": "The light outside was cold and sharp as I walked back. On the way, I picked up some bread. I managed to finish the slides a day ahead of the required deadline. Later, I found myself unable to sleep, the thoughts of Friday's review cycling through my mind. I just lay there, letting the worries settle in the quiet of the room.",
+  "question": "Does the entry state that the writer worried or felt anxious about something named?",
+  "not_enough": "being tired, or weather or atmosphere"
+ },
+ {
+  "id": "c0183",
+  "entry": "It rained most of the day. I slept badly. I argued with Sofia about the rent and did not back down. She was not having it. I texted her to ask if she wanted to get a drink. I did not reply. The museum is quiet. Lena and Malik were here yesterday. Inès, Paul, Clara, and Sofia are friends. I did not see them. The floor is wet. I will try again later.",
+  "question": "Does the entry state that the writer contacted someone to suggest meeting or to talk (texted, called or invited them)?",
+  "not_enough": "answering someone else's message, or replying to an invitation"
+ },
+ {
+  "id": "c0187",
+  "entry": "The cold and bright air felt sharp as I walked the long way to the shop. Earlier, I drove Amaya to the station before the morning rush. Later, I handed in the report, making sure it was on time. I spent time making a checklist for the project and began working on it quite early. I also told Ravi directly that their idea wouldn't work. Afterwards, I lay awake, the worry about the review on Friday keeping me up.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0191",
+  "entry": "The flat remained a landscape of stacked crockery when I finally gave up. The rain kept coming down throughout the afternoon, a steady drumming against the glass. I saw Sofia’s message regarding the move, but it remained unread. I also failed to make it out to the street festival, which was a shame, considering the forecast. Sleep was notably absent last night, so the day felt rather sluggish.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0195",
+  "entry": "The heating in the lab made a strange noise all afternoon. Later, the tram was late again, which delayed everything. I ended up taking a different route home through a part of town I did not know. At Lena's place, I stayed at the edge of the conversation for a while.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0199",
+  "entry": "The walk to the shop was rather long today. Later, I bought bread on the way back. During the team meeting, I managed to say almost nothing at all. I ended up letting Lena choose the restaurant, even though my preference was decidedly different. I did manage to sketch out a schedule for the entire week. Of course, I neglected to return Lena's call as I had intended. The evening light was fading across the window.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0203",
+  "entry": "Jonas came over to share his story about the breakup while I listened quietly. Later, I cooked pasta for dinner. Hugo arrived, and we argued about the rent. I did not back down from his points. The kitchen was quiet after the argument. I finished eating the pasta alone. The evening ended before I went to sleep.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0207",
+  "entry": "I walked through the small exhibition of abstract prints, looking at each one carefully. On the way home, I stopped to buy bread. Later, I argued with Sofia about the rent. She tried to back down, but I did not. I remained firm throughout the entire conversation. We sat in silence for a moment after she finally conceded. The evening ended quietly after that.",
+  "question": "Does the entry state that the writer spent time on an idea, a piece of art or a question out of curiosity (read, listened, looked closely)?",
+  "not_enough": "work tasks, or watching an old favourite"
+ },
+ {
+  "id": "c0211",
+  "entry": "Rain fell all day. No street festival. Tax forms finished. Prep done for tomorrow. Pasta cooking. Phone checked, Sofia's reply awaited. Jonas spoke, breakup details shared. Nothing else on mind.",
+  "question": "Does the entry state that the writer made a plan, list or schedule, or prepared things ahead of time?",
+  "not_enough": "tidying, cleaning, or doing a chore now"
+ },
+ {
+  "id": "c0215",
+  "entry": "The faint scent of old chalk dust lingered in the classroom as I finally sat down. I had put off that report yet again, letting the videos on the screen hold my attention instead. Later, I remained after the final bell to assist Clara with finishing her own report. The coffee machine at the school remained stubbornly broken throughout the entire day.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0219",
+  "entry": "The afternoon dragged on with a two-hour delay, though I found the enforced stillness oddly tolerable. After the meeting, a distinct sourness settled in. I turned down Ravi’s suggestion to check out the climbing gym, opting instead to get ahead on the project checklist and begin working through it. Later, the discussion with Nadia regarding the rent escalated, and I maintained my position throughout. I finally handed in the report exactly when it was due. Before settling in, I prepared some pasta for dinner.",
+  "question": "Does the entry state that the writer criticised someone to their face, argued with them, or snapped at them?",
+  "not_enough": "feeling annoyed without saying anything to anyone"
+ },
+ {
+  "id": "c0223",
+  "entry": "The kitchen smelled richly of basil tonight. I had made pasta for dinner, a simple dish, but it felt substantial after the day's lessons. Earlier, I had spoken with Amaya about something that had been weighing on her. Later, I saw Clara near the staff room window as the afternoon light softened. I also caught up with Ravi by the water cooler before the final bell rang.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0227",
+  "entry": "The bed felt less like a sanctuary and more like a damp mattress this morning. The interview outcome arrived mid-afternoon, a polite notification of rejection. It registered as background noise by the time I reached the office. Later, I managed to assemble a decent pasta dish for dinner. The kitchen counter was littered with pasta boxes and a jar of sauce.",
+  "question": "Does the entry state that the writer got bad news or a setback and the entry says they got over it quickly?",
+  "not_enough": "a setback with no word about how they took it"
+ },
+ {
+  "id": "c0231",
+  "entry": "The rain kept falling all day, washing over the city as I walked to the shop. Later, I cooked a new Ethiopian recipe, savoring the spices in the quiet kitchen. Back at work, the server crashed before the demo, yet I remained calm, simply noting the glitch. I walked past the argument with Malik, choosing silence over shouting about the holiday plans. Before the lights went out, I prepared everything for tomorrow, laying out the supplies with quiet efficiency. Now, lying in bed, I watch the water drip from the ceiling, thinking of Jonas and Inès who might join us soon, though the list of friends feels distant. I am not tired, just still.",
+  "question": "Does the entry state that the writer something went wrong for them (a failure, a crash, a long delay) and the entry says they stayed calm or did not mind?",
+  "not_enough": "a calm or peaceful mood when nothing went wrong"
+ },
+ {
+  "id": "c0235",
+  "entry": "The steady drumming of the rain against the glass window was constant all day. The coffee machine at the museum simply refused to work, leaving a dull ache in the morning. Later, as I looked over the pile of things needing attention, the weight of it all became too much, and I found myself letting out some quiet tears. After the deluge finally eased, I walked back to my small room.",
+  "question": "Does the entry state that the writer felt irritable, low, overwhelmed or in a bad mood, said in so many words?",
+  "not_enough": "a long, slow or tiring day, or weather"
+ },
+ {
+  "id": "c0239",
+  "entry": "The server crashed right before the demo, yet I remained perfectly relaxed, knowing my backup systems were sound. At work, the coffee machine refused to brew, forcing me to rely on the kettle instead. I considered skipping the free lecture at the library but decided it offered no real value, so I stayed home. Later, I texted Jonas about the incident and asked Sofia if she had heard anything. I did not speak to Inès or Lena, nor did I call Theo or Malik. The evening ended quietly, with only the hum of the refrigerator breaking the silence of the empty room.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0243",
+  "entry": "The tram was late again this afternoon, delaying my arrival. Later, I cooked an Ethiopian recipe, something entirely new to my kitchen. Afterwards, I visited the small exhibition of abstract prints, pausing before each piece to observe it. Before retiring, I gathered and prepared everything required for the following day. Sleep was restless; it felt thin and fragmented throughout the night. The window showed the city lights glowing faintly.",
+  "question": "Does the entry state that the writer made a plan, list or schedule, or prepared things ahead of time?",
+  "not_enough": "tidying, cleaning, or doing a chore now"
+ },
+ {
+  "id": "c0247",
+  "entry": "I sat at the edge of Jonas's conversation, watching the room fill with voices I did not join. Later, I received a message from Inès asking if I could attend her party, but I decided to stay home. The silence in the apartment felt heavier than usual. I cooked pasta for dinner, stirring the pot while the thoughts of the day swirled. Sleep did not come easily; I tossed and turned through the night, unable to find the peace I needed. Morning brought no light to clear the fog, only the slow return of exhaustion. I finished the meal, setting the dishes aside as the day ended without a single resolution.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0251",
+  "entry": "Pottery class. Mud on everything. Awkward.\n\nMeeting. Foul mood settling in, thick as the dust motes in the air.\n\nStayed late. Helped Malik with that report. Kept going until the office lights were the only illumination.\n\nOutside, cold and bright.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0255",
+  "entry": "I finished packing the medication boxes and arranging the charts before closing my eyes, ensuring nothing would be forgotten tomorrow. The invitation from Jonas to the party sat on my desk, but I decided against it, choosing instead to remain in the quiet of my room. Later, I walked the long way to the shop, the evening air cool against my face, and returned with fresh bread. Once back inside, I dialed Malik and we talked for a while, the sound of his voice filling the silence. I settled in, ready for sleep, having handled all the tasks that awaited me in the morning.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0259",
+  "entry": "The presentation faltered mid-sentence, but I merely adjusted my stance and continued speaking with practiced calm. Later, Malik poured a drink and regaled me with his latest breakup details. I declined Amaya's invitation to the climbing gym and instead sat in the cold, bright air. The team joined us for dinner; six of us ate pasta I had prepared myself. Jonas and Ravi chatted while Nadia and Lena scrolled through phones. I put off the report again, watching videos instead of working.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0263",
+  "entry": "Slept poorly again.\n\nWent to the small exhibition of abstract prints. Looked at each one, tracing the lines.\n\nHeating made a strange noise throughout the afternoon.\n\nStarted on the project checklist early. Made the list, then began working through it.\n\nDid not bother with the street festival.\n\nEvening settled in.",
+  "question": "Does the entry state that the writer passed on a named chance to learn or see something new?",
+  "not_enough": "being too busy for something that is not new"
+ },
+ {
+  "id": "c0267",
+  "entry": "Rain. Heavy.\nWork done.\nTeam dinner. Six of us. Sofia chose place. Not mine.\nPottery class. Tried. First time. Hands muddy.\nEvening long.\nNadia spoke. Breakup. Heard it all.\nSilence now.\nRain stops.\nPottery left behind.\nNadia's story still in ears.\nDinner plates cleared.\nRain washed streets.\nJust notes.\nNo full sentences.\nJust this.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0271",
+  "entry": "I finished packing the medication boxes and arranging the charts before closing my eyes, ensuring nothing would be forgotten tomorrow. The invitation from Jonas to the party sat on my desk, but I decided against it, choosing instead to remain in the quiet of my room. Later, I walked the long way to the shop, the evening air cool against my face, and returned with fresh bread. Once back inside, I dialed Malik and we talked for a while, the sound of his voice filling the silence. I settled in, ready for sleep, having handled all the tasks that awaited me in the morning.",
+  "question": "Does the entry state that the writer contacted someone to suggest meeting or to talk (texted, called or invited them)?",
+  "not_enough": "answering someone else's message, or replying to an invitation"
+ },
+ {
+  "id": "c0275",
+  "entry": "The lab lights buzzed overhead as I prepared dinner, boiling pasta and letting the water simmer. Later, I spent an hour reading about octopus cognition, finding the intelligence of the eight-armed creature rather more fascinating than the standard protein assays. When Clara suggested the new café, I ignored her recommendation and returned to the usual spot. Inès arrived shortly after, bringing a tray of coffee. Lena joined them, and we exchanged dry remarks about the equipment. Malik, Ravi, and Hugo were still at the lab, though Hugo had mentioned he might leave early. The evening ended with the usual silence and the smell of burnt pasta.",
+  "question": "Does the entry state that the writer spent time on an idea, a piece of art or a question out of curiosity (read, listened, looked closely)?",
+  "not_enough": "work tasks, or watching an old favourite"
+ },
+ {
+  "id": "c0279",
+  "entry": "The heating made a strange noise this afternoon, a grinding sound that persisted for a while. I attempted to start three separate design explorations, but ended up leaving all of them incomplete before the light began to fade. Outside, the air felt sharp and the sky was a pale, bright blue. I sat by the window for a time, watching the quality of the light shift across the pavement.",
+  "question": "Does the entry state that the writer spent time on an idea, a piece of art or a question out of curiosity (read, listened, looked closely)?",
+  "not_enough": "work tasks, or watching an old favourite"
+ },
+ {
+  "id": "c0283",
+  "entry": "Heating hissed. Cold outside. Bright. Went to Sofia's birthday drinks. Eight people there. Stayed late. Theo arrived. Jonas joined. Malik brought snacks. Paul talked numbers. Amaya laughed. Sofia sang. Left early.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0287",
+  "entry": "Sofia called. I told her about the report. Put it off again. Watched videos instead.\nPasta dinner. Simple.\nPrepared everything for tomorrow. Before bed.\nHugo and Nadia texted. Jonas replied. Paul silent.\nClara's appointment tomorrow.\nNotes. Just notes.\nVideos. Pasta. Tomorrow ready.\nSleep now.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0291",
+  "entry": "The presentation faltered mid-sentence, but I merely adjusted my stance and continued speaking with practiced calm. Later, Malik poured a drink and regaled me with his latest breakup details. I declined Amaya's invitation to the climbing gym and instead sat in the cold, bright air. The team joined us for dinner; six of us ate pasta I had prepared myself. Jonas and Ravi chatted while Nadia and Lena scrolled through phones. I put off the report again, watching videos instead of working.",
+  "question": "Does the entry state that the writer something went wrong for them (a failure, a crash, a long delay) and the entry says they stayed calm or did not mind?",
+  "not_enough": "a calm or peaceful mood when nothing went wrong"
+ },
+ {
+  "id": "c0295",
+  "entry": "The tram arrived with a noticeable delay this afternoon, which threw off the initial momentum of the day. Later, I spent time at the pottery class, attempting to shape clay; the process was surprisingly involved. After that, I sat down and drafted out a detailed schedule, mapping out the commitments for the entire coming week. The evening light was softening against the window panes.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0299",
+  "entry": "Cold and bright outside. The coffee machine at the museum was out again. Had to head back to the usual café. Didn't try the new spot Nadia mentioned. Spent the morning with the exhibits. Saw Paul earlier, near the Roman busts. Theo was lingering by the Egyptian wing. Sofia stopped by briefly. Ravi and Amaya were discussing the Renaissance pieces.",
+  "question": "Does the entry state that the writer picked the usual or familiar option when a new one was available?",
+  "not_enough": "a normal, ordinary or routine day, with no choice named"
+ },
+ {
+  "id": "c0303",
+  "entry": "The coffee machine at work was broken today, forcing me to brew my morning cup elsewhere before guiding visitors through the hallways. After the tour concluded, I sat down to write out the schedule for the whole week, ensuring every room was accounted for. I handed in the report on time, feeling a sense of closure as the final page dried. Later, I made pasta for dinner, the steam rising gently to warm the room. Inès and Sofia were mentioned in a brief email exchange, while Lena, Theo, Paul, and Amaya were not part of my immediate tasks this evening. The kitchen felt quiet as I finished the meal.",
+  "question": "Does the entry state that the writer made a plan, list or schedule, or prepared things ahead of time?",
+  "not_enough": "tidying, cleaning, or doing a chore now"
+ },
+ {
+  "id": "c0307",
+  "entry": "The heating made a noise today that sounded remarkably like a dying badger. After dropping Paul off at the station early, I decided against the street festival. Inès’s place saw me positioned near the perimeter of the conversation for most of the afternoon. Later, the noise from the furnace persisted through the evening.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0311",
+  "entry": "Rain. Everywhere. Stayed at Sofia's edge. Pretended busy for Amaya. No going out. Checklist made. Project started early. Long walk to shop. To-do list grew. Overwhelmed. Cried a bit. Notes only. Fragments.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0315",
+  "entry": "The coffee machine at work remained silent throughout the morning. I began by drafting the checklist for the project and started working through its points before the usual rush. Later, I spoke with Lena, just for a conversation. The presentation encountered an issue mid-way, yet I continued through the remainder of it without faltering. When Paul presented his difficulty, I stated that it was not within my purview. I then ordered the usual dish for dinner. The night before’s sleep had been restless.",
+  "question": "Does the entry state that the writer criticised someone to their face, argued with them, or snapped at them?",
+  "not_enough": "feeling annoyed without saying anything to anyone"
+ },
+ {
+  "id": "c0319",
+  "entry": "Rain all day. Damp in the newsroom. Bought the jacket. Felt sudden, just picked it up, expensive thing. Then called Ravi. Just needed to hear his voice, nothing more. The sound of the rain against the windowpane was constant. Notes jotted down, scattered across the desk.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0323",
+  "entry": "Malik's invitation to the party sat in my inbox until I finally deleted it. I also declined the street festival, deciding that the noise was preferable to my own presence. On the way home, I stopped for bread, a simple necessity that required no conversation. Later, Malik selected the restaurant, forcing me to accept a location I had not chosen. Now, the dishes are washed, the lab is tidy, and everything for tomorrow is prepped. I lay down to rest, having accomplished enough without needing to speak to Inès, Lena, Ravi, Hugo, or Clara. The silence feels appropriate for a night where no one is expected.",
+  "question": "Does the entry state that the writer gave way to another person's choice or dropped a disagreement to keep the peace?",
+  "not_enough": "agreeing with someone they already agreed with"
+ },
+ {
+  "id": "c0327",
+  "entry": "The trip back from the clinic included a stop at the bakery; I picked up a loaf of bread. Later, I prepared pasta for the evening meal. Earlier, I permitted Amaya to select the restaurant, despite my own preferences regarding the place. The kitchen counter reflected the evening light as I waited for the water to boil.",
+  "question": "Does the entry state that the writer gave way to another person's choice or dropped a disagreement to keep the peace?",
+  "not_enough": "agreeing with someone they already agreed with"
+ },
+ {
+  "id": "c0331",
+  "entry": "The coffee machine at work was out again today, which made the morning feel somewhat muted. I walked a different way home this evening, winding through a section of town I hadn't seen before. Back in the quiet of the apartment, I managed to write out a full schedule for the week ahead. Later, the weight of everything piled up, and I found myself crying a little while looking at the list of things that needed doing. After that, I made pasta for dinner.",
+  "question": "Does the entry state that the writer did something they had not done before (a new class, place, route, recipe)?",
+  "not_enough": "a usual activity described in fresh words"
+ },
+ {
+  "id": "c0335",
+  "entry": "The cold, bright air pressed against the windowpane this evening. I finally managed to draft the schedule for the entire week. Earlier, I called Hugo just to have a brief conversation. While I was at the desk, the heating started making a peculiar noise. After that, I completed the tax forms as I had committed to. A good portion of the afternoon was spent staring at my phone, waiting for a reply from Lena.",
+  "question": "Does the entry state that the writer worried or felt anxious about something named?",
+  "not_enough": "being tired, or weather or atmosphere"
+ },
+ {
+  "id": "c0339",
+  "entry": "The rain fell relentlessly all day, turning the streets into rivers. I spent hours inside, pretending to be buried in paperwork to avoid going out with Jonas. Despite the gloom, I finally handed in the report on time. Later, the impulse to dress warmly overrode my usual caution; I bought an expensive jacket on a whim. Malik, Amaya, Nadia, Lena, and Ravi were nowhere to be seen, though the weather certainly did not make them appear. The jacket felt heavy, but the rain made it seem appropriate. I sat in the quiet office, watching the water drip down the window.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0343",
+  "entry": "The tram was late again this afternoon, which meant the walk to the shop stretched considerably. Later, I found myself rewatching an old favourite series instead of sampling anything new. The evening concluded at a board-game gathering with a large collection of people. Jonas and Sofia were there, as were Hugo, Clara, Malik, and Ravi. The house was quiet after the games wrapped up.",
+  "question": "Does the entry state that the writer picked the usual or familiar option when a new one was available?",
+  "not_enough": "a normal, ordinary or routine day, with no choice named"
+ },
+ {
+  "id": "c0347",
+  "entry": "Rain all day. Coffee machine down at the office. Team meeting, very little said. Forgot to return Sofia's call. Server crashed right before the demo; felt calm about it. Agreed to Sofia's plan to keep things quiet. Called Malik just to talk for a bit. Evening spent listening to Nadia recount the breakup.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0351",
+  "entry": "The cold and bright light outside felt particularly sharp this afternoon. After losing my wallet, the cards were replaced before lunch, which was hardly a saga. On the walk back, I picked up some bread. Later, the argument with Jonas about the holiday plans was simply dropped to maintain a certain level of quiet. Lena invited me to a party, but I declined and remained in the flat, which looked rather like a repository for unwashed dishes.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0355",
+  "entry": "The kitchen smelled strong tonight from the Ethiopian recipe I tried making. It turned out alright, I suppose. Later, the report remained untouched; I ended up watching videos instead. Sleep was restless last night, and the same seemed to happen again tonight. The lab felt quiet as I walked through it before heading home.",
+  "question": "Does the entry state that the writer did something they had not done before (a new class, place, route, recipe)?",
+  "not_enough": "a usual activity described in fresh words"
+ },
+ {
+  "id": "c0359",
+  "entry": "The tram delayed me again, leaving me waiting in the cool station air. At the workshop, I held my notes quietly while Hugo, Nadia, and Jonas spoke for everyone. Back home, I finally opened the grant form and marked the final box, though I knew the deadline would be missed. Later, I listened to Ravi pour out his heart about his breakup, nodding softly without trying to fix anything. Before sleep, I laid out tomorrow's supplies on the counter, ensuring everything was ready. The room grew dark as I turned off the lamp.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0363",
+  "entry": "The rain kept falling all day, washing the grey light over the street. The tram arrived late once more, jostling my bag as I waited. At the workshop, I watched Lena and Ravi handle the conversation, letting them speak while I listened quietly. Later, I spoke to Jonas simply to chat, finding comfort in his voice. We finally settled on Hugo's version of the plan to avoid the argument I had feared. Nadia and Sofia arrived just as the sun finally broke through the clouds, bringing a warmth to the cold afternoon.",
+  "question": "Does the entry state that the writer contacted someone to suggest meeting or to talk (texted, called or invited them)?",
+  "not_enough": "answering someone else's message, or replying to an invitation"
+ },
+ {
+  "id": "c0367",
+  "entry": "The cold, bright air felt sharp against my skin during the long walk to the shop this afternoon. After that, I found myself at the pottery class, attempting to shape something from the clay for the first time. It was surprisingly demanding. Later, I had to tell Nadia directly that their suggestion simply wouldn't work for the current project. It felt necessary to state that clearly. The quiet settled in as I returned home, the faint scent of wet earth still clinging to my coat.",
+  "question": "Does the entry state that the writer criticised someone to their face, argued with them, or snapped at them?",
+  "not_enough": "feeling annoyed without saying anything to anyone"
+ },
+ {
+  "id": "c0371",
+  "entry": "The rain kept falling most of the day, a steady drumming against the windowpanes. Outside, the light was cold and bright, even through the grey. I managed to visit a small exhibition of abstract prints, spending time before each piece, letting the colours wash over me. Later, I found myself at Inès's place, lingering near the edge of the gathering, observing the flow of conversation.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0375",
+  "entry": "The pottery wheel spun lazily as I tried to center the clay, my hands clumsy and uncoordinated compared to the instructors. Afterward, I cooked pasta for dinner, the steam rising in a familiar comfort. I walked the long route to the shop with my head down, avoiding eye contact with Theo who lingered nearby. Instead of joining him, I pretended to be occupied with a work email, watching him eventually fade away. Back at the hospital, I reviewed the shift schedule and packed the medical bag for tomorrow before the lights dimmed. The silence of the room felt heavy, filled with the quiet rhythm of tomorrow's work.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0379",
+  "entry": "The sky kept falling gray and wet all day, turning the streets into a slow, dark river. I stood by the window, watching the rain blur the world outside while I worked on the grant form. The deadline slipped away like a fish, unnoticed until the clock struck midnight. I stared at the empty page, the ink feeling heavy in my hand, while the city slept under the weight of the storm. Inès called later, her voice bright through the static, but I could not speak to her. Sofia, Lena, Theo, Paul, and Amaya were all safe in their homes, unaware of the delay I had created. I just sat there, the rain continuing its steady fall, waiting for something to change.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0383",
+  "entry": "I slept poorly again, the noise of the ward refusing to fade. When I finally left, I chose a route through a section of town I had never seen before, driven by a sudden urge to wander. Later, I drove Inès to the station early in the morning, watching her rush into the crowd before the rest of us began. Back in my car, I got lost in a podcast about the history of maps, tracing ancient cartography while the city lights blurred outside. It was a strange evening, filled with these sudden detours and unexpected moments of silence.",
+  "question": "Does the entry state that the writer did something they had not done before (a new class, place, route, recipe)?",
+  "not_enough": "a usual activity described in fresh words"
+ },
+ {
+  "id": "c0387",
+  "entry": "The tram arrived late again, forcing me to stretch my legs for a long walk to the shop. I saw Jonas and Sofia on the street, but I did not stop to speak. Back home, I sat down with my notebook. I started three different tasks, but I finished none of them. The ink dried before I could write a single word. Inès was supposed to call, but the phone remained silent. I looked at the clock, then at the unfinished pages. Lena, Theo, and Malik were out somewhere, likely laughing over drinks I could not join. I closed the book. The room was quiet.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0391",
+  "entry": "The long walk to the shop ended with me checking my phone again. I waited for Sofia's reply, my attention fixed on the screen. Finally, her message arrived. I told her my problem was not my concern. Later, I spoke with Lena, Malik, Inès, Paul, Clara, and Sofia at the museum. The evening passed quietly as I prepared for tomorrow's tour.",
+  "question": "Does the entry state that the writer criticised someone to their face, argued with them, or snapped at them?",
+  "not_enough": "feeling annoyed without saying anything to anyone"
+ },
+ {
+  "id": "c0395",
+  "entry": "The heating made a strange noise that rattled through the office walls, a sharp clang that broke the silence of the empty floor. I sat before my screens, reviewing the interface mockups for the new project, my fingers hovering over the keyboard as I considered the layout of the buttons. Outside, the street festival buzzed with color and music, but I did not bother going to join the crowds. Instead, I stayed within the quiet confines of my workspace, letting the rhythmic tapping of my fingers become the only sound in the room. I thought about the design principles guiding my work today, how every pixel needs to serve a purpose, and how the noise from the building seemed to echo my own internal rhythm as I finalized the final revisions before saving the file.",
+  "question": "Does the entry state that the writer passed on a named chance to learn or see something new?",
+  "not_enough": "being too busy for something that is not new"
+ },
+ {
+  "id": "c0399",
+  "entry": "The hospital floor felt heavy after the meeting where I told Jonas my idea would not work. I carried that frustration home, my mood thick and sour. By evening, I had bought an expensive jacket on a whim, the fabric sharp against my arms. Then came the grant form, a task I finally missed the deadline for. The night stretched long and dark, and sleep came only in shallow, broken fragments. I woke with my head throbbing, the silence of the apartment ringing loudly in my ears. Tomorrow would have to be different, I thought, but for now, the room remained still.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0403",
+  "entry": "The morning light was pale when I walked the long distance to the shop, passing the same cobblestones Malik and Nadia always ignore. Back at the studio, I attempted the pottery class for the first time, resulting in a vessel that looked like a confused tortoise. Afterward, I bought bread on the way home, the crusts slightly drier than expected.\n\nLater, I finally did the tax forms as promised, though the numbers seemed to have a mind of their own. Jonas called briefly to complain about the rain, and Amaya mentioned she was visiting Lena. I sat down with a cup of tea, watching the dust motes dance, waiting for something to happen that didn't. The evening air felt heavy and quiet.",
+  "question": "Does the entry state that the writer finished a named task by its deadline or as they had promised?",
+  "not_enough": "finishing a chore or task with no deadline or promise mentioned"
+ },
+ {
+  "id": "c0407",
+  "entry": "I sat staring at the screen, my finger hovering over Theo's name. The delay stretched into two hours, a tedious pause I accepted with a quiet resignation. Later, I navigated the tram, which arrived late as it often does, and finally made my way to the pottery class. The clay felt strange under my fingertips, a new texture I was learning to manage. Back at home, I finished the tax forms as promised, the numbers drying out the room. I glanced at my phone again, checking for a message that never came, before putting it down and letting the silence settle over the evening.",
+  "question": "Does the entry state that the writer worried or felt anxious about something named?",
+  "not_enough": "being tired, or weather or atmosphere"
+ },
+ {
+  "id": "c0411",
+  "entry": "The hospital lights hummed softly while I packed tomorrow's supplies, ensuring everything was ready before I finally closed my eyes. Later, I walked home, my hands full with a fresh loaf of bread, thinking about how much I missed the quiet moment of simply eating. Earlier, Nadia had insisted on showing me the new climbing gym, but I politely declined her invitation, needing the rest instead. Hugo, Lena, Ravi, Jonas, and Sofia were in my mind, yet today's silence felt like a gentle blanket, wrapping around me as I drifted off to sleep.",
+  "question": "Does the entry state that the writer made a plan, list or schedule, or prepared things ahead of time?",
+  "not_enough": "tidying, cleaning, or doing a chore now"
+ },
+ {
+  "id": "c0415",
+  "entry": "I woke up unable to move, the night having claimed me entirely. The street festival remained distant, a siren call I chose not to answer. My feet carried me on a long, solitary walk to the shop, the pavement stretching out under my gaze. At the meeting, I told Paul the truth without hesitation; his idea would not work. Later, the boss delivered bad feedback, a sharp edge I simply shrugged off. The weight of it settled on my shoulders, heavy and still. Now, the quiet of the evening wraps around me, a thick blanket that feels both suffocating and strangely safe. I sit here, watching the shadows lengthen, thinking of the paths not taken and the words spoken. The silence in the room is profound, echoing the empty chair where I hoped to rest but could not. Tomorrow will bring its own set of decisions, and I am ready to face them.",
+  "question": "Does the entry state that the writer got bad news or a setback and the entry says they got over it quickly?",
+  "not_enough": "a setback with no word about how they took it"
+ },
+ {
+  "id": "c0419",
+  "entry": "I cooked pasta for dinner, the sauce simmering gently before I turned off the heat. Later, I moved the books and folded the laundry to prepare everything for tomorrow, ensuring nothing would be missed. I thought about Lena's invitation to the party but decided to stay home, finding comfort in the quiet of my own kitchen. When I visited Nadia's place, I found myself at the edge of the conversation, watching others laugh while I listened from the side of the room. It was a simple evening, filled with small tasks and quiet moments, before I finally went to sleep.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0423",
+  "entry": "Rain outside. Heating hissing, like a dying snake.\nHead down. Math formulas blurred.\nAmaya texted, \"Get some air.\"\nTheo is coming over for coffee.\nJonas brought the receipts, still wet.\nMalik called, voice muffled by water.\nPaul is waiting by the door.\nSofia sent a meme about cold floors.\nToo much work.\nToo much noise.\nToo much rain.\nStaring at the ledger.\nWaiting.",
+  "question": "Does the entry state that the writer felt irritable, low, overwhelmed or in a bad mood, said in so many words?",
+  "not_enough": "a long, slow or tiring day, or weather"
+ },
+ {
+  "id": "c0427",
+  "entry": "The coffee machine at work remained stubbornly silent all afternoon, forcing me to ration my energy with lukewarm water. After hours, I stayed behind to help Jonas finish his report, his frustration rubbing off on me as we fought with the same spreadsheets. Later, the meeting turned sour when I snapped at Amaya over a minor design discrepancy, regretting the sharpness the moment passed. Sleep has been impossible since, the darkness feeling heavy and unyielding. The office is quiet now, save for the hum of the servers and the distant sound of rain tapping against the glass. I lie awake, staring at the ceiling, wondering if I made the right choice today or if I will simply repeat the same mistakes tomorrow morning.",
+  "question": "Does the entry state that the writer felt irritable, low, overwhelmed or in a bad mood, said in so many words?",
+  "not_enough": "a long, slow or tiring day, or weather"
+ },
+ {
+  "id": "c0431",
+  "entry": "The rain had just stopped when Malik arrived, soaking wet and complaining about the path. We walked to the shop together, a long trek that stretched on far longer than necessary. Inside, the air was thick with stale coffee and the smell of damp wool. Nadia was already there, staring at the display case while Lena tried to convince Ravi that the new exhibit was actually terrible. Jonas sat nearby, silent as ever, sipping tea. I tried to make conversation, but Malik only nodded at my jokes. The queue outside moved slowly, a tedious affair that ended with a purchase that barely cost anything. The walk back felt endless, the pavement slick and unyielding.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0435",
+  "entry": "The light outside was so cold and bright this afternoon. I found myself scrambling to replace my cards by lunchtime after realizing my wallet was gone. It turned out to be a minor thing, no real fuss about it. Later, I prepared a batch of pasta for supper. The kitchen smelled wonderfully of simmering sauce as I ate it.",
+  "question": "Does the entry state that the writer got bad news or a setback and the entry says they got over it quickly?",
+  "not_enough": "a setback with no word about how they took it"
+ },
+ {
+  "id": "c0439",
+  "entry": "Slept poorly again.\n\nWent to the small exhibition of abstract prints. Looked at each one, tracing the lines.\n\nHeating made a strange noise throughout the afternoon.\n\nStarted on the project checklist early. Made the list, then began working through it.\n\nDid not bother with the street festival.\n\nEvening settled in.",
+  "question": "Does the entry state that the writer spent time on an idea, a piece of art or a question out of curiosity (read, listened, looked closely)?",
+  "not_enough": "work tasks, or watching an old favourite"
+ },
+ {
+  "id": "c0443",
+  "entry": "The coffee machine at work remained stubbornly silent all morning, forcing me to brew a fresh pot while the team gathered. I slept poorly last night, my mind racing through the night shifts that had just ended. During the meeting, I said almost nothing, watching the others speak with ease. I found myself unable to stay quiet, so I told Nadia straight out that her new idea would not work, leaving the room in a heavy silence. Jonas and Ravi looked at me with concern, while Lena offered a small, tired smile. Sofia walked past with her usual grace, unaware of the quiet tension that had settled between us. The day ended as it often does, with the weight of unresolved thoughts pressing against my chest.",
+  "question": "Does the entry state that the writer gave way to another person's choice or dropped a disagreement to keep the peace?",
+  "not_enough": "agreeing with someone they already agreed with"
+ },
+ {
+  "id": "c0447",
+  "entry": "11:45 PM. Still awake. Review looming Friday. Head pounding.\n\nPut off report. Again. Screen glows blue. Videos looped. Nothing useful.\n\nAmaya's place. Eight people. Laughter loud. Drinks spilled. Stayed late. Long night.\n\nTram late again. Arrived home empty. Bought bread.\n\nNow. Silence. Just bread. Just tomorrow.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0451",
+  "entry": "The tram arrived late as usual, forcing a long walk to the shop. I spent the evening listening to Jonas detail his breakup, finding the silence in the café oddly comfortable compared to the new one Malik suggested. At the workshop, I let Malik, Amaya, Nadia, Lena, Ravi, and Jonas do all the talking while I took notes. Afterward, I prepared everything for tomorrow before going to bed. Getting turned down for the job was over quickly; I had accepted the reality by the time I closed my eyes. The usual routine felt less chaotic than expected.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0455",
+  "entry": "The rain made the street unfamiliar. I drove through a section of town I never visited before. On the way home, I stopped for bread. Jonas texted about a new prototype, and I replied. Later, Nadia asked if I wanted to join her party, but I said no and stayed inside. The to-do list kept growing. I felt the weight of it pressing down. Tears came to my eyes as I stared at the screen. Hugo and Ravi mentioned a meeting later, but I had already gone to sleep. Lena sent a photo of her garden. Hugo called to say he missed me. Ravi asked about the new design brief. Lena wanted to know how I was feeling. Hugo called again, then Ravi texted a joke. I closed the laptop and went to bed.",
+  "question": "Does the entry state that the writer felt irritable, low, overwhelmed or in a bad mood, said in so many words?",
+  "not_enough": "a long, slow or tiring day, or weather"
+ },
+ {
+  "id": "c0459",
+  "entry": "Felt the conversation drift, kept myself near the edge at Sofia's. Later, the sleep was restless, fragmented. Instead of tackling something fresh, ended up putting on that old series I know by heart. The glow from the screen lingered.",
+  "question": "Does the entry state that the writer picked the usual or familiar option when a new one was available?",
+  "not_enough": "a normal, ordinary or routine day, with no choice named"
+ },
+ {
+  "id": "c0463",
+  "entry": "I finally cooked pasta, the usual Tuesday routine. Inès and Lena were there, though I didn't actually mention them in the log, just the food. Afterward, I took a detour home through a section of town I'd never visited before. The buildings looked familiar yet strange, and Hugo passed me on the corner, waving briefly. I returned to the flat in a state of disarray; dishes scattered across the floor. I will clear them tomorrow, or perhaps never.",
+  "question": "Does the entry state that the writer picked the usual or familiar option when a new one was available?",
+  "not_enough": "a normal, ordinary or routine day, with no choice named"
+ },
+ {
+  "id": "c0467",
+  "entry": "The rain persisted throughout the day. I managed to cook an Ethiopian recipe, a culinary venture I had never attempted before. I found myself repeatedly glancing at my phone, awaiting a response from Sofia. When Clara suggested we go out, I feigned preoccupation. I also deliberately disregarded Sofia’s message concerning the relocation. Finally, I completed the tax forms as I had intended to. The light outside was grey.",
+  "question": "Does the entry state that the writer worried or felt anxious about something named?",
+  "not_enough": "being tired, or weather or atmosphere"
+ },
+ {
+  "id": "c0471",
+  "entry": "The coffee machine at work remained silent throughout the morning. I began by drafting the checklist for the project and started working through its points before the usual rush. Later, I spoke with Lena, just for a conversation. The presentation encountered an issue mid-way, yet I continued through the remainder of it without faltering. When Paul presented his difficulty, I stated that it was not within my purview. I then ordered the usual dish for dinner. The night before’s sleep had been restless.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0475",
+  "entry": "Shop walk. Long. Sunlight shifting on the pavement. Notes scribbled down along the way. Then, the journey back. Took the unfamiliar route through that section of town. Buildings I hadn't noticed before. A strange collection of brick and shadow. Passed a place I’d never seen before, tucked away near the river wall. Felt the weight of the notebooks in my coat pocket as I walked.",
+  "question": "Does the entry state that the writer spent time on an idea, a piece of art or a question out of curiosity (read, listened, looked closely)?",
+  "not_enough": "work tasks, or watching an old favourite"
+ },
+ {
+  "id": "c0479",
+  "entry": "The tram arrived late again this afternoon, leaving me waiting on the platform. Later, I spent a good while listening to a podcast detailing the history of maps; it was surprisingly absorbing. At Amaya's place, I found myself lingering near the edge of the conversation. Back at home, the heating began making a peculiar noise. All through the evening, my phone kept catching my eye as I waited for a reply from Hugo.",
+  "question": "Does the entry state that the writer spent time on an idea, a piece of art or a question out of curiosity (read, listened, looked closely)?",
+  "not_enough": "work tasks, or watching an old favourite"
+ },
+ {
+  "id": "c0483",
+  "entry": "Tram delayed again. Arrived at the museum. Handed in the report. Evening. Made an Ethiopian recipe, something new. Bought bread on the walk back.",
+  "question": "Does the entry state that the writer finished a named task by its deadline or as they had promised?",
+  "not_enough": "finishing a chore or task with no deadline or promise mentioned"
+ },
+ {
+  "id": "c0487",
+  "entry": "I woke up unable to move, the night having claimed me entirely. The street festival remained distant, a siren call I chose not to answer. My feet carried me on a long, solitary walk to the shop, the pavement stretching out under my gaze. At the meeting, I told Paul the truth without hesitation; his idea would not work. Later, the boss delivered bad feedback, a sharp edge I simply shrugged off. The weight of it settled on my shoulders, heavy and still. Now, the quiet of the evening wraps around me, a thick blanket that feels both suffocating and strangely safe. I sit here, watching the shadows lengthen, thinking of the paths not taken and the words spoken. The silence in the room is profound, echoing the empty chair where I hoped to rest but could not. Tomorrow will bring its own set of decisions, and I am ready to face them.",
+  "question": "Does the entry state that the writer passed on a named chance to learn or see something new?",
+  "not_enough": "being too busy for something that is not new"
+ },
+ {
+  "id": "c0491",
+  "entry": "The meeting. Said almost nothing. Just nodded along while the others spoke. Then, the restaurant choice. Let Nadia pick it, even though I had other ideas. Cold and bright outside as we walked to the place. Later, saw Sofia and Amaya by the fountain. A quick nod exchanged.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0495",
+  "entry": "Cold and bright outside.\nBoss gave bad feedback. Shrugged it off.\nStayed after work. Helped Jonas finish report.\nMade checklist for project. Started early.\nBought expensive jacket. Just a whim.\nNotes only. No feelings. No plans.\nJust events.\nSofia? No. Hugo? No. Nadia? No.\nClara? Jonas? Paul?\nJust me. Just the list.\nDone.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0499",
+  "entry": "Flat left. Dishes everywhere. Mess.\n\nTram late. Again. Waited.\n\nWork. Stayed. Helped Sofia. Report finished.\n\nMeeting. Snapped at Amaya. Angry.\n\nJonas, Theo, Malik, Paul. Heard them. No talk.\n\nEvening. Quiet.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0503",
+  "entry": "Malik's invitation to the party sat in my inbox until I finally deleted it. I also declined the street festival, deciding that the noise was preferable to my own presence. On the way home, I stopped for bread, a simple necessity that required no conversation. Later, Malik selected the restaurant, forcing me to accept a location I had not chosen. Now, the dishes are washed, the lab is tidy, and everything for tomorrow is prepped. I lay down to rest, having accomplished enough without needing to speak to Inès, Lena, Ravi, Hugo, or Clara. The silence feels appropriate for a night where no one is expected.",
+  "question": "Does the entry state that the writer passed on a named chance to learn or see something new?",
+  "not_enough": "being too busy for something that is not new"
+ },
+ {
+  "id": "c0507",
+  "entry": "Felt the weight of the Friday review. Lay awake, just thoughts circling. At the museum, the coffee machine was dead. Stood there watching it. Later, mentioned the machine issue to Paul. He responded that it wasn't my concern. The silence in the hall after that exchange was heavy.",
+  "question": "Does the entry state that the writer worried or felt anxious about something named?",
+  "not_enough": "being tired, or weather or atmosphere"
+ },
+ {
+  "id": "c0511",
+  "entry": "Cold and bright out. Tram late again.\n\nAmaya’s version of the plan agreed to. Avoid the confrontation.\n\nDrafted a schedule for the week. Lots of notes scattered across the desk.\n\nSofia stopped by briefly. Lena and Ravi were mentioned in passing. Malik seemed distant. Nadia was nowhere in sight.",
+  "question": "Does the entry state that the writer gave way to another person's choice or dropped a disagreement to keep the peace?",
+  "not_enough": "agreeing with someone they already agreed with"
+ },
+ {
+  "id": "c0515",
+  "entry": "I missed the deadline for the grant form. I sat in traffic for two hours while the tram ran late again. I did not mind the delay. Before I went to bed, I prepared everything for tomorrow. The work sits ready. I am tired.",
+  "question": "Does the entry state that the writer made a plan, list or schedule, or prepared things ahead of time?",
+  "not_enough": "tidying, cleaning, or doing a chore now"
+ },
+ {
+  "id": "c0519",
+  "entry": "The heating made a strange noise this afternoon, a grinding sound that persisted for a while. I attempted to start three separate design explorations, but ended up leaving all of them incomplete before the light began to fade. Outside, the air felt sharp and the sky was a pale, bright blue. I sat by the window for a time, watching the quality of the light shift across the pavement.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0523",
+  "entry": "The coffee machine at work gave up the ghost again, forcing me to rely on the last stale packet I could find. I spent the afternoon finally submitting the tax forms as promised, a task that usually drags on too long. Later, I sat down to apply for the new position, only to find out I was not selected. The rejection stung, but by the time the office lights dimmed, I had already decided I was fine with it. The evening air felt cold against my face as I walked home.",
+  "question": "Does the entry state that the writer got bad news or a setback and the entry says they got over it quickly?",
+  "not_enough": "a setback with no word about how they took it"
+ },
+ {
+  "id": "c0527",
+  "entry": "11:45 PM. Still awake. Review looming Friday. Head pounding.\n\nPut off report. Again. Screen glows blue. Videos looped. Nothing useful.\n\nAmaya's place. Eight people. Laughter loud. Drinks spilled. Stayed late. Long night.\n\nTram late again. Arrived home empty. Bought bread.\n\nNow. Silence. Just bread. Just tomorrow.",
+  "question": "Does the entry state that the writer worried or felt anxious about something named?",
+  "not_enough": "being tired, or weather or atmosphere"
+ },
+ {
+  "id": "c0531",
+  "entry": "It rained all day. The sky stayed grey until the sun finally broke. I slept poorly that night. When I woke, the team gathered for dinner. Lena sat at the head of the table. Malik shared his work stories. Inès laughed at something Paul said. Clara poured wine for Sofia. We ate quietly, watching the rain fall on the window. The food was warm and simple. We finished our meal without much talk.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0535",
+  "entry": "I woke up with a heavy head and a mind that felt foggy. The room was quiet, save for the hum of the cooling fan. I sat at my desk, staring at the unfinished wireframes for the new interface, wondering how I had managed to lose so much sleep last night. Later, I found myself frustrated with Amaya regarding her latest design suggestion. I told her that her problem was not my concern, though the words felt sharp and unnecessary as I said them. She looked at me with a mixture of confusion and concern, but I stood my ground. The sun was setting outside my window, casting long shadows across the workspace, and I realized I needed to breathe before I could do anything useful. The silence of the evening wrapped around me, thick and still.",
+  "question": "Does the entry state that the writer felt irritable, low, overwhelmed or in a bad mood, said in so many words?",
+  "not_enough": "a long, slow or tiring day, or weather"
+ },
+ {
+  "id": "c0539",
+  "entry": "The lab hummed as usual, a stark contrast to the cold, bright wind rattling against the windows. I finished the final calibration on the spectrometer just as the rain started to fall hard. I sent a quick message to Inès about the new data set, then called Lena to ask if she wanted to grab coffee later. Malik was in the breakroom, staring at the vending machine, while Ravi and Hugo discussed the project timeline over lukewarm tea. Clara sent a text with a funny meme about the weather, which I ignored. I packed my bag, feeling the familiar weight of unfinished notes, and walked out into the gray evening.",
+  "question": "Does the entry state that the writer contacted someone to suggest meeting or to talk (texted, called or invited them)?",
+  "not_enough": "answering someone else's message, or replying to an invitation"
+ },
+ {
+  "id": "c0543",
+  "entry": "The hospital floor felt heavy after the meeting where I told Jonas my idea would not work. I carried that frustration home, my mood thick and sour. By evening, I had bought an expensive jacket on a whim, the fabric sharp against my arms. Then came the grant form, a task I finally missed the deadline for. The night stretched long and dark, and sleep came only in shallow, broken fragments. I woke with my head throbbing, the silence of the apartment ringing loudly in my ears. Tomorrow would have to be different, I thought, but for now, the room remained still.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0547",
+  "entry": "Woke up with a heavy feeling. Slept badly again. Went to the office, the coffee machine was out of commission. Took the last day off before Ravi could even ask for it. Later, invited Malik and Ravi over for dinner. Kitchen felt quiet as the evening wore on.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ },
+ {
+  "id": "c0551",
+  "entry": "The early drive to the station with Paul took up a good portion of the morning. Later, I walked a long way to the shop. At the workshop, I allowed Theo, Nadia, Jonas, Ravi, and Lena to handle the conversation. Then came the news about the job application; they turned me down. It was settled by the time I got home. The evening was spent by the window.",
+  "question": "Does the entry state that the writer got bad news or a setback and the entry says they got over it quickly?",
+  "not_enough": "a setback with no word about how they took it"
+ },
+ {
+  "id": "c0555",
+  "entry": "The heating in the guide room coughed out a metallic screech, a sound I decided not to acknowledge. Afternoon fatigue settled in, heavy and unyielding, so Lena's message about the moving day slipped into my inbox without a reply. I felt the usual dull ache of irritability, a static hum beneath the skin, as I stared at the wall for what felt like hours. Eventually, the fatigue turned into a simple necessity. I boiled water and tossed pasta into the pot, the only task that required no thought. The meal was cold by the time I finished, and I sat with the silence of the empty room.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0559",
+  "entry": "The cold wind bit at my cheeks as I waited on the street corner, the tram still late again. Inside, I finished my lunch alone, having skipped the usual team gathering with Inès, Sofia, Lena, Theo, Paul, and Amaya. By evening, the rejection letter for the new role had settled over me like a heavy coat, yet I felt nothing left to complain about. The bright light of the winter sun cast long shadows across the empty gallery where I stood, thinking of how much easier it would be to just walk away from the noise. I turned the pages of my guidebook slowly, letting the silence fill the room.",
+  "question": "Does the entry state that the writer got bad news or a setback and the entry says they got over it quickly?",
+  "not_enough": "a setback with no word about how they took it"
+ },
+ {
+  "id": "c0563",
+  "entry": "The coffee machine at work gave up the ghost again, forcing me to rely on the last stale packet I could find. I spent the afternoon finally submitting the tax forms as promised, a task that usually drags on too long. Later, I sat down to apply for the new position, only to find out I was not selected. The rejection stung, but by the time the office lights dimmed, I had already decided I was fine with it. The evening air felt cold against my face as I walked home.",
+  "question": "Does the entry state that the writer something went wrong for them (a failure, a crash, a long delay) and the entry says they stayed calm or did not mind?",
+  "not_enough": "a calm or peaceful mood when nothing went wrong"
+ },
+ {
+  "id": "c0567",
+  "entry": "Rain all day. Constant drumming on the roof. Tram late, again. Spent hours with the collection today. Nadia was talking about the Etruscan pottery near the main hall. Paul pointed out a detail on the bronze bust. Later, I sent a text to Theo, just wondering if they were up for a drink. Amaya was in the restoration wing. Sofia looked over some of the display notes with me. Ravi helped arrange the velvet ropes near the Egyptian exhibit. The evening light through the high windows is dim.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0571",
+  "entry": "The evening settled in with the soft glow of the lamps. After a long walk to the shop, I found myself engrossed in a podcast detailing the history of maps. Later, I spent time listening to Clara recount the details of their breakup. Before settling down, I prepared everything needed for the following day. For dinner, I made pasta. Earlier, I had agreed to Inès’s version of the plan, a decision made to keep things smooth. When Inès suggested we go out, I made sure to appear occupied.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0575",
+  "entry": "The tram was late again this afternoon. After that, I went to Ravi’s place and stayed near the edge of the conversation. Later, I told Paul plainly that his idea would not work. The lab equipment felt cool beneath my hands as I cleaned up at the end of the day.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0579",
+  "entry": "The coffee machine at the office finally gave up the ghost. Later, I attempted a pottery class; the clay proved stubbornly resistant to my attempts at form. At dinner, I conceded to Ravi’s restaurant suggestion. Afterward, I sat through Malik detailing the intricacies of their recent separation. The draft report remained untouched, replaced by an endless reel of videos. The evening settled into a quiet rhythm.",
+  "question": "Does the entry state that the writer put off a named task, or missed a deadline or a promise?",
+  "not_enough": "something being late because of someone else (a tram, a colleague)"
+ },
+ {
+  "id": "c0583",
+  "entry": "Coffee machine at work, broken. Started the project checklist early. Made a list. Ate lunch alone, left the team early. Didn't go to the street festival. Ignored Nadia's message about the move. On the way home, bought bread.",
+  "question": "Does the entry state that the writer passed on a named chance to learn or see something new?",
+  "not_enough": "being too busy for something that is not new"
+ },
+ {
+  "id": "c0587",
+  "entry": "Rain battered the window as I finally settled in. After submitting my report on time, the rejection letter for the new position sat unread, yet I felt resolved by evening's end. I had stayed near the edge of Lena's lively conversation, preferring my quiet corner. The rain kept falling all day, making me take a different route home through a part of town I rarely visited. I bought an expensive jacket on a whim, hoping to stay warm against the chill. Sleep came only in fragments, leaving me tired but unbothered by the day's events. Hugo, Ravi, Nadia, Jonas, and Sofia were out of my mind tonight.",
+  "question": "Does the entry state that the writer did something they had not done before (a new class, place, route, recipe)?",
+  "not_enough": "a usual activity described in fresh words"
+ },
+ {
+  "id": "c0591",
+  "entry": "The tram delayed me again, leaving me waiting in the cool station air. At the workshop, I held my notes quietly while Hugo, Nadia, and Jonas spoke for everyone. Back home, I finally opened the grant form and marked the final box, though I knew the deadline would be missed. Later, I listened to Ravi pour out his heart about his breakup, nodding softly without trying to fix anything. Before sleep, I laid out tomorrow's supplies on the counter, ensuring everything was ready. The room grew dark as I turned off the lamp.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0595",
+  "entry": "The rain fell all day. I walked through the museum, the heating making a strange noise in the basement. By lunch, I lost my wallet. I replaced the cards quickly, with no drama. Lena was waiting by the door. Paul walked past with his umbrella. Inès checked her phone while Sofia read a brochure. Malik helped me with the new cards. Clara watched from the side. I finished the tour before the evening settled.",
+  "question": "Does the entry state that the writer got bad news or a setback and the entry says they got over it quickly?",
+  "not_enough": "a setback with no word about how they took it"
+ },
+ {
+  "id": "c0599",
+  "entry": "The flat remained a landscape of stacked crockery when I finally gave up. The rain kept coming down throughout the afternoon, a steady drumming against the glass. I saw Sofia’s message regarding the move, but it remained unread. I also failed to make it out to the street festival, which was a shame, considering the forecast. Sleep was notably absent last night, so the day felt rather sluggish.",
+  "question": "Does the entry state that the writer left their things in a mess, bought something on a whim, or dropped tasks half-done?",
+  "not_enough": "a messy place they did not make"
+ },
+ {
+  "id": "c0603",
+  "entry": "The sky shifted from cold and bright to heavy rain for most of the day. I spent the afternoon at the workshop, letting Clara, Lena, Inès, and Ravi handle the conversation while I took notes. Later, Malik sent a message asking for help moving furniture; I ignored it. For dinner, I allowed Hugo to select the restaurant, despite having my own preference. The rain finally stopped just as I arrived.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0607",
+  "entry": "I walked far to the shop. I called Inès just to chat. I ignored her message asking for help with the move. I tried a pottery class for the first time. I bought bread on the way home. I finished the slides a day before the deadline. The clay felt heavy in my hands. Lena, Malik, Paul, Clara, and Sofia were elsewhere. The air smelled of dust and flour.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0611",
+  "entry": "Rain fell all day. Long walk to shop.\nLeft team lunch early. Ate alone.\nTook last day off before Paul could ask.\nGot overwhelmed by to-do list. Cried a bit.\nTook different route home. Through part of town I did not know.\nNotes.\nAmaya called. Theo texted. Jonas is at work.\nMalik and Sofia are here.\nDone.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0615",
+  "entry": "The heating made a strange noise, rattling the pipes near the radiator. I walked down to the basement to check the valve, listening for the leak before it worsened. Later, I found myself in a heated discussion with Paul about the rent. He insisted on the new figures, but I stood my ground, refusing to back down on the amount we had agreed upon. Inès was already at the door when I returned from the basement, asking if I needed help with the guidebook for tomorrow. I told her no, simply to avoid the argument.",
+  "question": "Does the entry state that the writer criticised someone to their face, argued with them, or snapped at them?",
+  "not_enough": "feeling annoyed without saying anything to anyone"
+ },
+ {
+  "id": "c0619",
+  "entry": "The rain kept falling all day, tapping against the windowpane as I finished my shift. After closing the museum doors, I walked home feeling the wet chill on my skin. Inside, I ordered the same dish I always order, the familiar taste grounding me. Later, Theo called me, and for an hour, I simply listened while they spoke about their breakup, offering no advice, just a quiet presence. Inès and Sofia were not on the line, nor was Lena, Paul, Amaya, or Theo's other friends, so the conversation remained strictly between us two, though the rain outside seemed to echo the quiet heaviness in the room.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0623",
+  "entry": "Before bed, I organized the exhibits and checked the scripts. The walk to the shop was long, the pavement testing my ankles. I sent a message to Malik, Amaya, and Nadia, confirming our meeting time. Later, I sat at my desk to finish the slides for the presentation due tomorrow, ensuring every chart was crisp. I told Jonas I was busy to avoid leaving the building, though I knew he would eventually find a way in. Ravi called briefly, and Lena dropped by with a coffee. By the time I turned off the lights, I had completed everything required. The desk was silent, waiting for the next shift.",
+  "question": "Does the entry state that the writer contacted someone to suggest meeting or to talk (texted, called or invited them)?",
+  "not_enough": "answering someone else's message, or replying to an invitation"
+ },
+ {
+  "id": "c0627",
+  "entry": "6pm. Dinner with Clara and Hugo. Pasta.\n7pm. Helped Jonas finish report. Staying late.\n8pm. Team dinner. Six of us. Jonas, Sofia, Hugo, Nadia, Paul.\n9pm. Presentation failed halfway. Stayed calm.\n10pm. Review Friday. Worrying. Awake.",
+  "question": "Does the entry state that the writer contacted someone to suggest meeting or to talk (texted, called or invited them)?",
+  "not_enough": "answering someone else's message, or replying to an invitation"
+ },
+ {
+  "id": "c0631",
+  "entry": "I spent the morning drafting a schedule for the entire week, ensuring every shift was accounted for before the sun set. Later, I bought a loaf of bread on my way home, a simple comfort after the long hours. The team lunch ended early, so I ate alone in the quiet of the kitchen, the silence sharp against my thoughts. Back at the apartment, I found myself listening to Lena pour her heart out about their breakup. Her words hung heavy in the air, but I stayed, offering only a warm presence. I wrote down the dates of the upcoming shifts, the list of friends and colleagues I had thought of, and finally, I turned off the light, ready to rest.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0635",
+  "entry": "The rain hammered against the windowpane as I sat in the quiet office, staring at the broken coffee machine. Outside, the cold wind bit at the glass, illuminating the grey sky. Later, during the staff meeting, I found myself snapping at Theo about the latest exhibit proposal, feeling the heat rise in my cheeks. I avoided Lena's invitation to walk through the gardens entirely, pretending to be busy with paperwork instead. When Amaya suggested the new café downtown, I simply declined, choosing the familiar spot down the street I knew so well. The day had passed with a strange mix of regret and routine.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0639",
+  "entry": "The long walk to the shop ended with me checking my phone again. I waited for Sofia's reply, my attention fixed on the screen. Finally, her message arrived. I told her my problem was not my concern. Later, I spoke with Lena, Malik, Inès, Paul, Clara, and Sofia at the museum. The evening passed quietly as I prepared for tomorrow's tour.",
+  "question": "Does the entry state that the writer refused or ignored a named person's request or need, or took something for themselves at that person's cost?",
+  "not_enough": "simply being busy, or being treated badly by someone else"
+ },
+ {
+  "id": "c0643",
+  "entry": "The coffee machine refused to brew, leaving me to stare at the broken machine while waiting for Amaya. I handed in my report just before closing time, feeling a strange calm settle over my shoulders. Later, I walked the long distance to the shop, the pavement cool against my feet. When Jonas invited me to see the new climbing gym, I politely declined, knowing my energy was spent elsewhere. The rejection for the job hit me hard at first, but by evening, I had moved past it. Theo and Clara were at home, while Jonas, Paul, and Ravi remained out of reach. The silence in the room felt heavy, yet necessary. I sat on the floor, watching the dust motes dance in the single beam of light.",
+  "question": "Does the entry state that the writer passed on a named chance to learn or see something new?",
+  "not_enough": "being too busy for something that is not new"
+ },
+ {
+  "id": "c0647",
+  "entry": "The cold and bright air bit at my cheeks as I walked home, clutching the expensive jacket I bought on a whim. I had left the team lunch early, eating my sandwich alone while Inès and Sofia laughed over coffee nearby. Later, Lena and Theo called to check on me; I admitted the to-do list had become too heavy, and I cried a bit before Amaya and Paul joined the phone call. On the way back, I bought bread just because it felt right. I sat on the bench, wrapped in my new coat, watching the city lights flicker against the winter frost. The silence was heavy, but the jacket felt warm against the chill.",
+  "question": "Does the entry state that the writer turned down, dodged or left early from a social occasion they could have joined?",
+  "not_enough": "simply being at home or alone, with no occasion named"
+ },
+ {
+  "id": "c0651",
+  "entry": "Rain. Grey sky. Work finished. Sat in office. Helped Clara. Report finished. Papers stacked. Left building. Street wet. Cold. Walked to Hugo's place. Met Sofia. Coffee cup. Talked. Nadia called. Jonas texted. Paul at home. Rain stopped. Evening quiet.",
+  "question": "Does the entry state that the writer gave their time or effort for a named person's need (helped with a task, listened to their problems, gave them a lift)?",
+  "not_enough": "chores for themselves, plants, pets, or ordinary work duties"
+ },
+ {
+  "id": "c0655",
+  "entry": "The tram arrived late again this afternoon, leaving me waiting on the platform. Later, I spent a good while listening to a podcast detailing the history of maps; it was surprisingly absorbing. At Amaya's place, I found myself lingering near the edge of the conversation. Back at home, the heating began making a peculiar noise. All through the evening, my phone kept catching my eye as I waited for a reply from Hugo.",
+  "question": "Does the entry state that the writer said little or let others do the talking while in a meeting or conversation with others?",
+  "not_enough": "a quiet day, a quiet place, a quiet mood, or being alone"
+ }
+]

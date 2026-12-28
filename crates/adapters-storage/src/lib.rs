@@ -8,11 +8,16 @@
 mod calendar;
 mod conversations;
 mod dates;
+mod inference;
 mod journal;
 mod keystore;
 mod keywords;
 mod library;
 mod memories;
+mod notes;
+mod plugins;
+mod premise_checks;
+mod questionnaire;
 mod style_eval;
 mod styles;
 mod vec_extension;
@@ -21,4 +26,4 @@ mod vectors;
 #[cfg(debug_assertions)]
 pub use keystore::DevFileKeyStore;
 pub use keystore::KeychainKeyStore;
-pub use library::{Library, LibraryError, OpenMode};
+pub use library::{FrozenLibrary, Library, LibraryError, OpenMode};

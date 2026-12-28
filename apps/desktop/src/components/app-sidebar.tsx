@@ -6,6 +6,8 @@ import { Icon, type IconSvgElement } from "@/components/icon";
 
 import { groups, type NavItem } from "@/components/nav";
 import { useAddedPlugins } from "@/features/plugins/catalog";
+import { EXTERNAL_PLUGIN_ICON } from "@/features/plugins/external";
+import { useInstalledPlugins } from "@/lib/ipc/plugins";
 import { Kbd } from "@/components/ui/kbd";
 import {
   Sidebar,
@@ -37,10 +39,25 @@ export function AppSidebar({
 }: React.ComponentProps<typeof Sidebar> & { onOpenCommand: () => void }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const plugins = useAddedPlugins();
-  // Added plugins sit under Plugins, after My agents.
+  const { data: external = [] } = useInstalledPlugins();
+  // Added plugins sit under Plugins, after My agents; then those made by
+  // others that have a page.
   const itemsOf = (label: string, items: NavItem[]): NavItem[] =>
     label === "Plugins"
-      ? [...items, ...plugins.map((p) => ({ title: p.name, icon: p.icon, to: p.to }))]
+      ? [
+          ...items,
+          ...plugins.map((p): NavItem => ({ title: p.name, icon: p.icon, to: p.to })),
+          ...external
+            .filter((p) => p.page)
+            .map(
+              (p): NavItem => ({
+                title: p.name,
+                icon: EXTERNAL_PLUGIN_ICON,
+                to: "/plugins/x/$id",
+                params: { id: p.id },
+              }),
+            ),
+        ]
       : items;
 
   return (
@@ -140,8 +157,13 @@ function NavRow({ item, pathname }: { item: NavItem; pathname: string }) {
   }
   return (
     <SidebarMenuItem>
-      <SidebarMenuButton asChild tooltip={item.title} isActive={pathname.startsWith(item.to)} className={row}>
-        <Link to={item.to}>
+      <SidebarMenuButton
+        asChild
+        tooltip={item.title}
+        isActive={pathname.startsWith(item.params ? `/plugins/x/${item.params.id}` : item.to)}
+        className={row}
+      >
+        <Link to={item.to} params={item.params}>
           <RowIcon icon={item.icon} />
           <span>{item.title}</span>
         </Link>

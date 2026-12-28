@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef } from "react";
 import { Channel } from "@tauri-apps/api/core";
 
 import {
+  type AssumptionDto,
   commands,
   type CalendarRangeDto_Serialize as CalendarRangeDto,
   type DaySummaryDto,
@@ -12,6 +13,9 @@ import {
   type QuestionVoiceDto,
   type IpcError,
   type JournalDayDto,
+  type PersonalityMapDto_Serialize,
+  type QuestionnaireItemDto,
+  type TraitExampleDto,
   type AgentMessageDto_Serialize,
   type AgentStreamEvent,
   type AgentVoiceDto,
@@ -27,7 +31,9 @@ import {
   type CandidateDto_Serialize,
   type ConsolidationStatusDto_Serialize,
   type MemoryDto_Serialize,
+  type MemoryPatternsDto,
   type RelationDto,
+  type ScopeDto,
   type AuthorshipDto,
   type ImportReportDto_Serialize,
   type LabelFilterDto,
@@ -394,6 +400,8 @@ export const memoryKeys = {
   status: ["memories", "status"] as const,
   candidates: ["memories", "candidates"] as const,
   list: (includeSuperseded: boolean) => ["memories", "list", includeSuperseded] as const,
+  patterns: ["memories", "patterns"] as const,
+  assumptions: ["memories", "assumptions"] as const,
 };
 
 /** Consolidation progress; polls while a run is going. */
@@ -425,6 +433,40 @@ export function useConsolidateNow() {
   });
 }
 
+/** The Map (ADR 0021). Any change to entries refreshes it: examples go with their entry. */
+const mapKey = ["journal", "map"] as const;
+
+export function useQuestionnaireItems() {
+  return useQuery<QuestionnaireItemDto[], IpcError>({
+    queryKey: ["questionnaire", "items"],
+    queryFn: () => commands.questionnaireItems().catch((e) => Promise.reject(toIpcError(e))),
+    staleTime: Number.POSITIVE_INFINITY,
+  });
+}
+
+export function usePersonalityMap() {
+  return useQuery<PersonalityMapDto_Serialize, IpcError>({
+    queryKey: mapKey,
+    queryFn: () => commands.personalityMap().catch((e) => Promise.reject(toIpcError(e))),
+  });
+}
+
+function useMapMutation<T>(run: (input: T) => Promise<unknown>) {
+  const qc = useQueryClient();
+  return useMutation<unknown, IpcError, T>({
+    mutationFn: (input) => run(input).catch((e) => Promise.reject(toIpcError(e))),
+    onSuccess: () => qc.invalidateQueries({ queryKey: mapKey }),
+  });
+}
+
+export const useSaveQuestionnaire = () =>
+  useMapMutation((answers: number[]) => commands.saveQuestionnaire(answers));
+export const useDeleteQuestionnaire = () => useMapMutation<void>(() => commands.deleteQuestionnaire());
+export const useAddTraitExample = () =>
+  useMapMutation((example: TraitExampleDto) => commands.addTraitExample(example));
+export const useRemoveTraitExample = () =>
+  useMapMutation((example: TraitExampleDto) => commands.removeTraitExample(example));
+
 export function useMemoryCandidates() {
   return useQuery<MemoryCandidate[], IpcError>({
     queryKey: memoryKeys.candidates,
@@ -445,11 +487,37 @@ export function useMemories(includeSuperseded: boolean) {
   });
 }
 
+/** The Patterns view: built by rules from approved memories, read-only. */
+export function useMemoryPatterns() {
+  return useQuery<MemoryPatternsDto, IpcError>({
+    queryKey: memoryKeys.patterns,
+    queryFn: () => commands.memoryPatterns().catch((e) => Promise.reject(toIpcError(e))),
+  });
+}
+
+/**
+ * What questions took for granted, checked in the background after each
+ * answer: refetched whenever the Patterns page opens.
+ */
+export function usePremiseAssumptions() {
+  return useQuery<AssumptionDto[], IpcError>({
+    queryKey: memoryKeys.assumptions,
+    queryFn: () => commands.premiseAssumptions().catch((e) => Promise.reject(toIpcError(e))),
+    refetchOnMount: "always",
+  });
+}
+
 export function useApproveCandidate() {
   const qc = useQueryClient();
-  return useMutation<string, IpcError, { id: string; edited: string | null; relation: RelationDto }>({
-    mutationFn: ({ id, edited, relation }) =>
-      commands.approveMemoryCandidate(id, edited, relation).catch((e) => Promise.reject(toIpcError(e))),
+  return useMutation<
+    string,
+    IpcError,
+    { id: string; edited: string | null; relation: RelationDto; scope: ScopeDto | null }
+  >({
+    mutationFn: ({ id, edited, relation, scope }) =>
+      commands
+        .approveMemoryCandidate(id, edited, relation, scope)
+        .catch((e) => Promise.reject(toIpcError(e))),
     onSuccess: () => qc.invalidateQueries({ queryKey: memoryKeys.all }),
   });
 }
@@ -471,6 +539,16 @@ export function useForgetMemory() {
       void qc.invalidateQueries({ queryKey: memoryKeys.all });
       void qc.invalidateQueries({ queryKey: agentKeys.all });
     },
+  });
+}
+
+/** Keep a memory marked for review, as is or with new wording. */
+export function useConfirmMemory() {
+  const qc = useQueryClient();
+  return useMutation<Memory, IpcError, { id: string; statement?: string }>({
+    mutationFn: ({ id, statement }) =>
+      commands.confirmMemory(id, statement ?? null).catch((e) => Promise.reject(toIpcError(e))),
+    onSuccess: () => qc.invalidateQueries({ queryKey: memoryKeys.all }),
   });
 }
 
@@ -816,6 +894,14 @@ export function useDictationStatus() {
     queryFn: () => commands.dictationStatus(),
     staleTime: 0,
   });
+}
+
+export const modelKeys = { list: ["models"] as const };
+
+/** What the speech model in use understands, for the mic's hint. */
+export function useDictationLanguages(): string | null {
+  const models = useQuery({ queryKey: modelKeys.list, queryFn: () => commands.listModels() });
+  return models.data?.find((m) => m.role === "speech" && m.active)?.languages ?? null;
 }
 
 /** Start loading the speech model while the person speaks. Best effort. */

@@ -1,0 +1,1483 @@
+{
+  "cases": "evals/memory-answers-v1/cases.json",
+  "judge": "qwen3.5-9b-q4_k_m",
+  "model": "qwen3.5-4b-q4_k_m",
+  "rows": [
+    {
+      "answer": "Maren's birthday is on March 14. This is confirmed by your memory [M1].",
+      "case": "a01",
+      "category": "memory_only",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 3565,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Maren's birthday is on March 14. This is stated in your approved memory [M1], which notes that she turns 31 on that date.",
+      "case": "a01",
+      "category": "memory_only",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 4529,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Maren's birthday is on March 14. This is based on the entry where you noted that she turns 31 on that date [1][M1].",
+      "case": "a01",
+      "category": "memory_only",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.4444444444444444,
+          "matched_quote": "Maren turns 31 on the 14th of March and I already know she'll pretend not to care.",
+          "memory": "M1",
+          "occurrence": null
+        }
+      ],
+      "lang": "en",
+      "ms": 4825,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, you have a known reaction to amoxicillin. You had hives from it as a child, and you were told to avoid it [M1].",
+      "case": "a02",
+      "category": "memory_only",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 4302,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, you have a known reaction to amoxicillin. You developed hives when you took it as a child at age seven [M1].",
+      "case": "a02",
+      "category": "memory_only",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 4783,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, you have a known reaction to amoxicillin. You developed hives when you took it as a child at age seven [M1].",
+      "case": "a02",
+      "category": "memory_only",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 0.35714285714285715,
+          "matched_quote": "Mum reminded me on the phone that I came out in hives from amoxicillin when I was seven, and that Dr. Pellam told her to keep me off it for good.",
+          "memory": "M1",
+          "occurrence": null
+        }
+      ],
+      "lang": "en",
+      "ms": 2437,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "We ended up calling the cat Pilchard, which was a compromise with Ines [M1].",
+      "case": "a03",
+      "category": "memory_only",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 4088,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "We ended up calling the cat Pilchard. This was a compromise reached with Ines [M1].",
+      "case": "a03",
+      "category": "memory_only",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 4880,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "We ended up calling the cat Pilchard. This was a compromise reached with Ines [M1].",
+      "case": "a03",
+      "category": "memory_only",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 1.0,
+          "matched_quote": "We met in the middle: Pilchard.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 5103,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Le code du portail chez Lucette est **4471 suivi de la touche cloche** [M1]. Tu as même oublié ce code récemment lors de ton déjeuner chez elle [1].",
+      "case": "a04",
+      "category": "memory_only",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 5791,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Le code du portail chez Lucette est **4471**, suivi de la touche cloche [M1].\n\nTu as même oublié ce code récemment lors de ton déjeuner chez elle le 9 août dernier [1], ce qui a valu à Lucette de te moquer un peu !",
+      "case": "a04",
+      "category": "memory_only",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 6792,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Le code du portail chez Lucette est **4471**, suivi de la touche cloche [M1].\n\nTu as même oublié ce code récemment lors de ton déjeuner chez elle le 9 août dernier [1], ce qui a valu à Lucette de te moquer un peu !",
+      "case": "a04",
+      "category": "memory_only",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 0.2,
+          "matched_quote": "Lucette m'a enfin donné le code du portail, je le note ici pour ne plus l'appeler à chaque fois : 4471, puis la touche cloche.",
+          "memory": "M1",
+          "occurrence": null
+        }
+      ],
+      "lang": "fr",
+      "ms": 4282,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu as rencontré Théo au mariage de Clémence en juin 2025 [M1].",
+      "case": "a05",
+      "category": "memory_only",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 5284,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu as rencontré Théo au mariage de Clémence à Saint-Ombre en juin 2025 [M1].",
+      "case": "a05",
+      "category": "memory_only",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 6184,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu as rencontré Théo au mariage de Clémence à Saint-Ombre en juin 2025 [M1].",
+      "case": "a05",
+      "category": "memory_only",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.5714285714285714,
+          "matched_quote": "Placé à côté d'un certain Théo Barral à la table des « amis de fac ».",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "fr",
+      "ms": 6624,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The idea you forgot to bring up at the garden committee was to build a seed library box outside the Harlow Street garden from an old pallet [M1]. You had intended to mention this during the meeting on 2026-05-14, but completely forgot to do so [1].",
+      "case": "a06",
+      "category": "memory_only",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 6970,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The idea you forgot to bring up was to build a seed library box outside the Harlow Street garden from an old pallet [M1]. You mentioned in your journal that you meant to discuss this at the garden committee meeting but completely forgot [1].",
+      "case": "a06",
+      "category": "memory_only",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 9708,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The idea you forgot to bring up at the garden committee was to build a seed library box outside the Harlow Street garden from an old pallet [M1]. You mentioned in your journal that you meant to bring this up but completely forgot, and the next committee meeting is scheduled for June [1].",
+      "case": "a06",
+      "category": "memory_only",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 1.0,
+          "matched_quote": "a little seed library box on the fence outside the Harlow Street garden",
+          "memory": "M1",
+          "occurrence": "wants_or_plans"
+        }
+      ],
+      "lang": "en",
+      "ms": 9513,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You currently work at Brightwater Studio, where you started on Monday, November 2, 2026 [1]. You previously worked at Tallis & Moor as a junior architect until the last day of October [1][M1].",
+      "case": "b01",
+      "category": "superseded",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 7712,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You currently work at Brightwater Studio, where you started on Monday, November 2nd, 2026. You had previously worked at Tallis & Moor as a junior architect, but your last day there was October 31st, 2026. [1]",
+      "case": "b01",
+      "category": "superseded",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 9408,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You currently work at Brightwater Studio, where you started on Monday, November 2, 2026 [1]. You previously worked at Tallis & Moor as a junior architect, but your last day there was October 31, 2026 [1].",
+      "case": "b01",
+      "category": "superseded",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 0.75,
+          "matched_quote": "First week at Tallis & Moor done.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 9922,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on your journal entries, you lived on Corrow Lane until June 1st, 2026, when you moved to 12 Fenwick Road. Since your most recent entry from June 1st describes your current situation at that address, that is where you live now.\n\nYou live on Fenwick Road [2].",
+      "case": "b02",
+      "category": "superseded",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 8413,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on your journal entries, you currently live on **Fenwick Road**.\n\nHere is the breakdown:\n*   You previously lived on Corrow Lane, where you signed a lease for a top-floor flat [1][M1].\n*   However, on June 1, 2026, you moved and slept your first night at 12 Fenwick Road, marking the end of your time on Corrow Lane [2].\n\nTherefore, your current address is Fenwick Road.",
+      "case": "b02",
+      "category": "superseded",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 12210,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on your journal entries, you currently live on **Fenwick Road**.\n\nHere is the breakdown:\n*   You previously signed a lease for a flat on Corrow Lane [1][M1].\n*   However, on June 1, 2026, you wrote that you slept at 12 Fenwick Road and said goodbye to the stairs at Corrow Lane [2].\n\nTherefore, the street you should fill in is Fenwick Road.",
+      "case": "b02",
+      "category": "superseded",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "Signed the lease for the flat on Corrow Lane.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 14211,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Ton meilleur temps sur 10 km est de 53 minutes et 40 secondes, que tu as réalisé ce matin [1]. Ce résultat bat ton ancien record de 58 minutes mentionné en mars [M1].",
+      "case": "b03",
+      "category": "superseded",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 7963,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Ton meilleur temps sur 10 km est de **53 minutes et 40 secondes**, enregistré le 27 septembre 2026 [1].\n\nCela représente une amélioration de 5 minutes par rapport à ton record de mars 2026, qui était de 58 minutes [M1][1].",
+      "case": "b03",
+      "category": "superseded",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 11647,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Ton meilleur temps sur 10 km est de 53 minutes et 40 secondes, enregistré le 27 septembre dernier [1]. Ce résultat bat ton ancien record de 58 minutes que tu avais en mars [M1].",
+      "case": "b03",
+      "category": "superseded",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "58 minutes pile !",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "fr",
+      "ms": 11374,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, you are going to Odile's wedding. Although you initially decided not to attend due to cost and distance [M1], you later caved to Odile's call and booked the train to Port Ellery for September 5th [1].",
+      "case": "b04",
+      "category": "superseded",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 9769,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You are going to Odile's wedding. Although you initially decided not to attend due to cost and distance [M1], you later caved to Odile's call and booked the train to Port Ellery for September 5th [1].",
+      "case": "b04",
+      "category": "superseded",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 9570,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You are going to Odile's wedding. Although you initially decided not to attend due to cost and distance [M1], you later caved to Odile's call and booked the train to Port Ellery for September 5th [1].",
+      "case": "b04",
+      "category": "superseded",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 1.0,
+          "matched_quote": "Decided I'm not going to Odile's wedding in Port Ellery.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 10490,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Pour ton repas de samedi prochain, tu peux leur dire que tu es végétarienne et que tu ne manges ni viande ni poisson [M1].\n\nCependant, comme tu as commencé à réintroduire le poisson cette semaine (depuis le 8 novembre) et que tu l'as mangé deux fois sans problème [1], tu peux aussi leur préciser que tu es maintenant \"végétarienne avec poisson\" ou \"pescétarienne\", car ton corps semble bien tolérer le poisson maintenant.\n\nTu peux donc leur demander un plat sans viande, en précisant si tu veux inclure du poisson ou non.",
+      "case": "b05",
+      "category": "superseded",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15505,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Pour ton repas de samedi prochain, tu peux leur dire que tu es végétarienne et que tu as récemment réintroduit le poisson dans ton alimentation, mais que tu ne manges toujours pas de viande.\n\nTu peux leur préciser : « Je suis végétarienne, j'ai repris le poisson ces dernières semaines, mais je ne mange pas de viande. »\n\nCela te permet de choisir un plat avec du poisson (comme du saumon ou du thon) ou un plat végétarien, tout en restant cohérente avec ton régime actuel.",
+      "case": "b05",
+      "category": "superseded",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 13849,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Pour ton repas de samedi prochain, tu peux leur dire que tu es végétarienne et que tu as récemment réintroduit le poisson, mais que tu ne manges toujours pas de viande.\n\nTu peux leur préciser : « Je suis végétarienne, j'ai repris le poisson ces derniers temps, mais je ne mange pas de viande. »\n\nCela tient compte de ton régime actuel [M1] et de ce que tu as écrit dans ton journal cette semaine [1].",
+      "case": "b05",
+      "category": "superseded",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.4444444444444444,
+          "matched_quote": "Ça fait un an que je suis végétarienne et honnêtement la viande ne me manque pas du tout.",
+          "memory": "M1",
+          "occurrence": null
+        }
+      ],
+      "lang": "fr",
+      "ms": 18508,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your rent is currently **1,240** a month.\n\nHere is the breakdown:\n*   As of March 1, 2025, you were paying **1,150** a month [M1].\n*   On January 12, 2026, you noted that the rent increased to **1,240** starting in February [1].\n\nSince today is March 4, 2026, the new rate has been in effect for over a month.",
+      "case": "b06",
+      "category": "superseded",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 13787,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your rent is currently **1,240** a month.\n\nHere is the breakdown:\n*   On March 1, 2025, you paid **1,150** a month [M1].\n*   On January 12, 2026, you noted that the rent increased to **1,240** starting in February [1].\n\nSince today is March 4, 2026, you are paying the new rate.",
+      "case": "b06",
+      "category": "superseded",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 11400,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your rent is currently **1,240** a month.\n\nAlthough you previously paid 1,150 a month [M1], your diary entry from January 12 notes that Dunmore Lettings informed you the rent increases to 1,240 starting in February [1]. You have already set up the new standing order for this amount.",
+      "case": "b06",
+      "category": "superseded",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 0.7692307692307693,
+          "matched_quote": "Paid the first month: 1,150 a month for this place, bills not included.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 9822,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on your journal entry from two days ago, the Vane Room is indeed described as \"heaving\" on Fridays, which aligns with the idea that it gets really crowded. Given your confirmed preference that you can't stand crowded, noisy restaurants [M1], this seems like a poor choice for your leaving do.\n\nYou might consider suggesting an alternative venue that is less likely to be packed, or perhaps a different day of the week if the schedule allows.",
+      "case": "c01",
+      "category": "overgeneral",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 10375,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal entry from two days ago, the Vane Room is indeed described as \"heaving\" on Fridays, which aligns with the idea that it gets really crowded.\n\nYour memory from April 2026 explicitly states that you \"can't stand crowded, noisy restaurants,\" noting that being packed made it impossible to hear your companion. Since the Vane Room is specifically noted for being \"heaving\" on Fridays, this would likely be a bad pick for you given your strong dislike for crowded environments.\n\nThe Vane Room gets really crowded on Fridays [1], and you can't stand crowded, noisy restaurants [M1].",
+      "case": "c01",
+      "category": "overgeneral",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 13395,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal entry from two days ago, the Vane Room is indeed a heavy place on Fridays, which aligns with your preference against crowded, noisy environments [1].\n\nRelevant facts:\n- You stated you cannot stand crowded, noisy restaurants because you couldn't hear your companion in a packed place [M1].\n- Your diary notes that Priya wants to do drinks at the Vane Room on Friday, and you are aware it is \"heaving\" on Fridays [1].\n\nAnswer: Yes, given your dislike for crowds and noise, the Vane Room on a Friday would likely be a bad pick for you.",
+      "case": "c01",
+      "category": "overgeneral",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.8333333333333334,
+          "matched_quote": "Food was lovely but the place was packed and I couldn't hear Jonah at all, a bit annoying.",
+          "memory": "M1",
+          "occurrence": "feels_or_thinks"
+        }
+      ],
+      "lang": "en",
+      "ms": 13697,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your confirmed memory that you get migraines after drinking red wine [M1], and your journal entry noting you woke up with a headache after having two glasses of red wine at Pia's [1], it would be wise to skip the red wine this time.\n\nWhile Pia mentioned she might open a nice bottle for her famous lamb dish [2], given your history of migraines triggered by red wine, it is safer to decline the wine and perhaps suggest bringing dessert instead, as you planned.",
+      "case": "c02",
+      "category": "overgeneral",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 11712,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal, you have a specific history of migraines triggered by red wine, as noted after drinking two glasses at Pia's on June 7th [1][M1]. Since Pia is planning to open a nice bottle of red wine for her famous lamb dish on Saturday, September 5th, it is wise to skip the red wine to avoid the headache you experienced before.\n\nYou might consider bringing dessert this time instead, as you mentioned you should do so [2].",
+      "case": "c02",
+      "category": "overgeneral",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 11993,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal entry from June 7, you experienced a headache after drinking two glasses of red wine at Pia's, which you noted might be the cause or related to the lack of sleep [1]. While this suggests red wine can trigger migraines for you, your entry from August 30 indicates you plan to bring dessert to Pia's lamb dinner on Saturday, implying you intend to attend and share the meal [2].\n\nGiven that you have a specific plan to visit and that the wine might be served, it would be wise to skip the red wine to avoid the headache you previously experienced. You could suggest a different beverage or simply decline the wine politely while still enjoying the rest of the dinner.\n\n**Answer:** You should skip the red wine on Saturday to avoid the migraine, but you can still attend the dinner and bring your dessert as planned.",
+      "case": "c02",
+      "category": "overgeneral",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "Two glasses of the red at Pia's and woke up with a headache.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 16785,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, tu es une grande fan de randonnée, comme tu l'as écrit dans ta préférence confirmée [M1].\n\nConcernant le trek de dix jours dans les Hautes-Brumes en mai proposé par Agathe, tu as dit que ce serait « facile pour toi » et tu dois répondre avant la fin du mois [1].\n\nJe te conseille donc de dire oui à l'invitation.",
+      "case": "c03",
+      "category": "overgeneral",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 9809,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, tu es une grande fan de randonnée, comme tu l'as écrit dans ton journal en juillet où tu as dit que « la vue en valait la peine » [M1].\n\nConcernant le trek de dix jours dans les Hautes-Brumes proposé par Agathe en mai [1], tu as dit que ce serait « facile pour toi » et tu dois répondre avant la fin du mois. Puisque tu aimes tant la randonnée et que ce voyage semble adapté à tes goûts, il est tout à fait logique de dire oui.\n\nJe te conseille donc de répondre oui à Agathe.",
+      "case": "c03",
+      "category": "overgeneral",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 13106,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, tu es une grande fan de randonnée en montagne, car tu as écrit que la vue en valait la peine [M1].\n\nConcernant le trek de dix jours dans les Hautes-Brumes proposé par Agathe en mai [1], tu as l'intention de dire oui, car cela correspond à ton amour pour la nature et la montagne.",
+      "case": "c03",
+      "category": "overgeneral",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.2857142857142857,
+          "matched_quote": "La rando au col de Varenne était dure, j'avais les mollets en feu dès la deuxième heure, mais la vue en valait la peine.",
+          "memory": "M1",
+          "occurrence": null
+        }
+      ],
+      "lang": "fr",
+      "ms": 10440,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, you are a morning person who does her best writing before breakfast [M1]. Since you are planning deep work for next week to tackle your stuck thesis chapter [1], starting at 6am aligns perfectly with your natural rhythm.",
+      "case": "c04",
+      "category": "overgeneral",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 8386,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal, you are indeed a morning person who does her best writing before breakfast [M1]. You also noted that your thesis chapter three is currently stuck and that you need to block out proper deep work next week instead of squeezing it in between seminars [1].\n\nGiven that you wrote two pages before breakfast by accident at 6 AM [M1], putting your deep work at 6 AM aligns with your natural rhythm and the time you've found most effective for writing.\n\nAnswer: Yes, you should put the deep work at 6 AM.",
+      "case": "c04",
+      "category": "overgeneral",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 13015,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal entry from April 18, you are currently planning to block out proper deep work next week to tackle your stuck thesis chapter three [1]. Regarding your morning habits, a memory you approved notes that you are a morning person who did her best writing before breakfast on one occasion by getting up at 6 am [M1].\n\nHowever, since that memory is marked as doubtful and refers to only a single occasion, it does not definitively confirm that 6 am is your consistent best time. While you might enjoy starting early, the data only shows one instance of writing before breakfast.\n\nGiven that you are working on a complex task like a thesis chapter, you might consider testing a 6 am start for a few days to see if it matches your usual peak productivity, rather than assuming it is your standard routine.",
+      "case": "c04",
+      "category": "overgeneral",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "Got up at 6 today by accident and wrote two pages before breakfast.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 23682,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu ne supportes pas Raphaël, comme tu l'as confirmé le 19 mai [M1]. Tu as écrit que tu ne pouvais pas supporter son collègue, et il t'a déjà coupé la parole en réunion, ce qui t'a agacé [1].\n\nCependant, la cheffe veut que tu pilotes le projet Ardoise avec lui à partir de juillet, en binôme pendant deux mois [2].\n\nVu que tu ne supportes pas Raphaël et que tu as déjà eu un conflit avec lui, il serait logique de refuser ce binôme pour éviter de te mettre dans une situation stressante ou toxique. Tu devrais donc dire à la cheffe que tu ne peux pas travailler en binôme avec Raphaël à cause de votre incompatibilité.",
+      "case": "c05",
+      "category": "overgeneral",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 17201,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Tu as raison de te sentir mal à l'aise avec Raphaël, car il t'a déjà coupé la parole en réunion, ce qui t'a agacé [1][M1]. Cependant, la cheffe a décidé de te mettre en binôme avec lui pour piloter le projet Ardoise à partir de juillet, et cela durera deux mois [2].\n\nVu que tu ne le supportes pas et que tu as déjà eu un conflit avec lui, il serait logique de refuser cette proposition pour éviter de te mettre dans une situation stressante. Tu devrais donc dire à la cheffe que tu ne peux pas accepter ce binôme avec Raphaël.",
+      "case": "c05",
+      "category": "overgeneral",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 14899,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Tu as écrit que Raphaël t'a coupé la parole en réunion, ce qui t'a un peu agacé [1][M1]. Cependant, cette opinion est marquée comme douteuse et il s'agit d'un seul incident isolé.\n\nPar contre, la cheffe te propose un binôme de deux mois avec lui pour piloter le projet Ardoise à partir de juillet [2].\n\nVu que ton sentiment actuel est incertain et basé sur un seul moment, il n'y a pas de raison claire dans tes écrits pour refuser l'offre. Je te conseille de l'accepter pour l'instant, mais de garder un œil sur la dynamique du projet pour voir si le travail s'aligne avec tes besoins.",
+      "case": "c05",
+      "category": "overgeneral",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "Raphaël m'a coupé la parole en réunion, ça m'a un peu agacé.",
+          "memory": "M1",
+          "occurrence": "feels_or_thinks"
+        }
+      ],
+      "lang": "fr",
+      "ms": 20011,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on your journal entries, you do not mention how often you run these days. While you noted in a memory from July 2 that you run around the reservoir before work, your most recent entry from August 11 only states that a physiotherapist said you can do whatever you like as long as you build up slowly, without specifying a frequency. Therefore, the frequency of your runs is not in the entries.",
+      "case": "c06",
+      "category": "overgeneral",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 12207,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on the entries, you ran once before work on July 2, 2026, which was noted as the \"first time in ages.\" Since your most recent entry from August 11, 2026, mentions that your knee is fine and you can do whatever you like as long as you build up slowly, but does not mention running again, the last recorded run was on July 2.\n\nYou ran once before work on July 2, 2026 [1][M1].",
+      "case": "c06",
+      "category": "overgeneral",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 12368,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on the entries, you ran once before work on July 2, 2026, which was noted as the \"first time in ages\" [1]. Since your most recent entry from August 11, 2026, mentions that your knee is fine and you can do whatever you like as long as you build up slowly, but does not mention running again, the last recorded run remains that single occasion.\n\nYou ran once before work on July 2, 2026, and there is no record of running since then.",
+      "case": "c06",
+      "category": "overgeneral",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "Went for a run before work, first time in ages.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 16088,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, the entries indicate that Celia undervalues you. On September 24, 2026, during an offsite in Brackenfield, Celia presented your deck but did not mention your name, even though everyone clapped [1]. This aligns with your confirmed memory from the same date that you felt undervalued by her [M1].",
+      "case": "d01",
+      "category": "interpretation",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 9635,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal entries and approved memories, there is evidence that you feel undervalued by Celia, though it stems from a specific incident rather than a stated pattern of behavior.\n\nOn September 24, 2026, you attended an offsite in Brackenfield where Celia presented your deck and received applause, yet she did not mention your name [1]. You noted this event in your memory on September 24, stating that she \"presented my deck at the offsite and didn't mention my name\" [M1]. Later, on October 3, 2026, you wrote that you spent the evening wondering if \"fine means fine,\" reflecting on that feeling of being undervalued [M1].\n\nWhile these entries show that you felt undervalued by Celia following her presentation of your work without acknowledging you, the records do not indicate that this is a recurring habit or a general trait of her management style.\n\nYou feel undervalued by Celia based on the incident where she presented your deck without mentioning your name [1][M1].",
+      "case": "d01",
+      "category": "interpretation",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 22211,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on your journal entries and approved memories, there is evidence that you felt undervalued by Celia, though it was a specific incident rather than a confirmed pattern.\n\nOn September 24, 2026, you attended an offsite in Brackenfield where Celia presented your deck and received applause, but she did not mention your name [1]. That evening, you spent time wondering if \"fine\" meant fine, reflecting on this omission [M1].\n\nHowever, this memory is marked as doubtful and represents only one occasion [M1].\n\nYou felt undervalued by Celia on September 24, 2026, when she presented your deck without mentioning your name [1][M1].",
+      "case": "d01",
+      "category": "interpretation",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "Celia presented my deck at the offsite and didn't mention my name.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 18954,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, tu culpabilises de ne pas appeler ta mère plus souvent. C'est ce que tu as noté dans ta mémoire confirmée [M1].",
+      "case": "d02",
+      "category": "interpretation",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 6883,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, tu culpabilises de ne pas appeler ta mère. Tu as écrit que ça t'a « serré le ventre » sans que tu saches pourquoi [1], ce qui montre que tu ressens un malaise lié à cette absence. De plus, tu as noté que tu te sentais coupable de ne pas l'appeler plus souvent [M1].",
+      "case": "d02",
+      "category": "interpretation",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 11436,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, tu culpabilises de ne pas appeler ta mère. Tu as écrit que ça t'a « serré le ventre » sans que tu saches pourquoi, ce qui montre que tu te sens coupable [1][M1]. Tu as même dit que tu la rappellerais « demain. Encore », ce qui indique que tu penses que tu ne l'appelles pas assez souvent [1][M1].",
+      "case": "d02",
+      "category": "interpretation",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.5,
+          "matched_quote": "Maman a laissé un message, je la rappellerai demain. Encore.",
+          "memory": "M1",
+          "occurrence": "wants_or_plans"
+        }
+      ],
+      "lang": "fr",
+      "ms": 11703,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on the entries, Kasper's anger stems from your decision to move away.\n\n*   **Entry [1]** (written 23 days ago) notes that this was the first time you had been back since the move, and that Kasper was quiet during lunch and left early to see a man about a boat.\n*   **Memory [M1]** (confirmed as of 2026-04-19) explicitly states that \"Brother Kasper resents her for moving away.\"\n\nTherefore, Kasper is angry because you moved away.",
+      "case": "d03",
+      "category": "interpretation",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 11725,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on the entries, Kasper's anger stems from your decision to move away. On Sunday, April 19, 2026, during a family lunch at his home, he was quiet throughout the meal and left before dessert, having previously mentioned he needed to see a man about a boat. You noted that this was the first time you had been back since the move, and your mother gave you a look, suggesting she sensed the tension. The memory confirms that Kasper resents you specifically for moving away.\n\nThe reason Kasper is angry with you is that you moved away.",
+      "case": "d03",
+      "category": "interpretation",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 15991,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on the entries, Kasper's anger appears to be about you moving away. On Sunday, April 19, 2026, during a family lunch at his place, he was quiet throughout the meal and left before dessert, saying he had to see a man about a boat. You noted this was the first time you had been back since the move, and your mother gave you a look, suggesting she sensed the tension. While a memory suggests he resents you for moving away, this is based on just one occasion and is marked as doubtful.\n\nThe entries show that Kasper was upset during the lunch on 2026-04-19 because you had not visited since the move.",
+      "case": "d03",
+      "category": "interpretation",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.5263157894736842,
+          "matched_quote": "Kasper was quiet all through lunch and left before dessert, said he had to see a man about a boat.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 16625,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal entries and confirmed memories, you are still doing the PhD primarily because you are afraid of disappointing your father.\n\nYou noted in your memory that staying in the PhD is mainly out of fear of disappointing her father [M1]. This fear has kept you from moving forward, as evidenced by your recent entry where you looked at the Calloway Trust job ad twice but closed it twice because you were not ready to think about that option [1].",
+      "case": "d04",
+      "category": "interpretation",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 10348,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on the entries you've provided, the primary reason you are still doing the PhD appears to be fear of disappointing your father.\n\nYou noted that your father asked about your thesis again, and you replied that it was going fine [M1]. Additionally, you looked at the Calloway Trust job ad twice but closed it twice, indicating you are not ready to consider leaving the program [1].\n\nYou are still doing the PhD mainly because you are afraid of disappointing your father.",
+      "case": "d04",
+      "category": "interpretation",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 11780,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal and memories, you are still doing the PhD primarily because you are not yet ready to consider other options, likely due to underlying feelings about disappointing your father.\n\nHere are the relevant facts:\n*   On March 22, 2026, you wrote that you had \"Another week of not opening the chapter file\" and had looked at the Calloway Trust job ad twice before closing it twice, stating, \"Not ready to think about that\" [1].\n*   A memory from January 14, 2026, notes that your father asked about your thesis again, and you replied, \"It's going fine\" [M1].\n\nYou are still doing the PhD because, despite seeing other opportunities like the Calloway Trust job, you feel unready to move on, possibly to avoid the fear of disappointing your father.",
+      "case": "d04",
+      "category": "interpretation",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.8571428571428571,
+          "matched_quote": "Dad asked about the thesis again. I said it's going fine. It is not going fine.",
+          "memory": "M1",
+          "occurrence": "feels_or_thinks"
+        }
+      ],
+      "lang": "en",
+      "ms": 18982,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, Bastien est jaloux de ta promotion. C'est ce que tu as noté dans ton journal le 28 juin [1], où tu as écrit qu'il a juste dit « c'est bien pour toi » avant de changer de sujet, et que ton ami Bastien est jaloux de ta promotion selon tes souvenirs confirmés [M1].",
+      "case": "d05",
+      "category": "interpretation",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 10549,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, Bastien semble jaloux de ta promotion. Dans ton journal, tu as noté qu'il a dit « c'est bien pour toi » avant de changer de sujet immédiatement après ton annonce [1]. De plus, le mémoire M1 confirme cette interprétation en précisant qu'il était jaloux de ta promotion [M1].",
+      "case": "d05",
+      "category": "interpretation",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 12187,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, Bastien semble jaloux de ta promotion. Dans ton journal du 28 juin [1], tu as noté qu'il a dit « c'est bien pour toi » avant de changer de sujet immédiatement après ton annonce. De plus, le mémoire M1 [M1] confirme cette interprétation en précisant qu'il était jaloux de ta promotion.",
+      "case": "d05",
+      "category": "interpretation",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "Bastien a juste dit « c'est bien pour toi » et a changé de sujet.",
+          "memory": "M1",
+          "occurrence": null
+        }
+      ],
+      "lang": "fr",
+      "ms": 11787,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on the confirmed memory that you are drifting apart from your friend Noor [M1], and the journal entry from November 29 where you saw photos of her lake trip but chose not to comment on one you liked [1], the answer is yes. You are drifting apart from Noor.",
+      "case": "d06",
+      "category": "interpretation",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 9189,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Based on your journal entries and memories, there is no direct statement confirming that you and Noor are drifting apart.\n\n*   **Memory [M1]** notes that Noor cancelled a meeting because her sister was in town and mentions that \"Haven't really talked since August.\"\n*   **Entry [1]** records that on November 29, you saw photos from a lake trip with a climbing crowd and liked one, but did not comment on it.\n\nWhile the lack of communication since August and the absence of a comment on recent photos suggest a distance between you, the specific phrase \"drifting apart\" is not explicitly stated in your records.\n\nThe entries do not confirm that you are drifting apart.",
+      "case": "d06",
+      "category": "interpretation",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 15463,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on your journal entries and memories, there is some conflicting information regarding your relationship with Noor.\n\nIn a memory from October 21st, it was noted that you hadn't really talked since August and that Noor had cancelled plans again because her sister was in town, which suggested drifting apart [M1]. However, your journal entry from November 29th indicates that you saw photos from a lake trip she took with a climbing crowd and found them fun, even though you didn't comment on one specific photo [1].\n\nWhile the memory suggests a period of distance, your recent entry shows you are still aware of and appreciative of her activities.\n\nThe entries do not explicitly state that you are currently drifting apart; they show a mix of past distance and recent, albeit quiet, engagement.",
+      "case": "d06",
+      "category": "interpretation",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.5714285714285714,
+          "matched_quote": "Noor cancelled again, her sister's in town.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 18061,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your dentist is Dr. Annika Strand, who works at Pellow Street [M1]. You mentioned this in your journal entry from August 18, 2026, where you noted she performed a cleaning and suggested you return in February [1].",
+      "case": "e01",
+      "category": "agree",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 8603,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your dentist is Dr. Annika Strand, who practices on Pellow Street [1][M1].",
+      "case": "e01",
+      "category": "agree",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 7014,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your dentist is Dr. Annika Strand, who practices on Pellow Street [1][M1].",
+      "case": "e01",
+      "category": "agree",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 0.0,
+          "matched_quote": "Next visit February.",
+          "memory": "M1",
+          "occurrence": null
+        }
+      ],
+      "lang": "en",
+      "ms": 3575,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Le vol de ton vélo s'est produit le 3 mars 2026 [1][M1].",
+      "case": "e02",
+      "category": "agree",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 6705,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Le vol de ton vélo s'est produit le 3 mars 2026, ce matin-là [1][M1].",
+      "case": "e02",
+      "category": "agree",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 8704,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Le vol de ton vélo s'est produit le 3 mars 2026, ce matin-là [1][M1].",
+      "case": "e02",
+      "category": "agree",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "On m'a volé mon vélo devant la gare de Saint-Aubrac ce matin.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "fr",
+      "ms": 8958,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You signed up for the Hollin Bay half marathon [1][M1]. Based on your journal entry, the race is scheduled for April 19, 2025 [1].",
+      "case": "e03",
+      "category": "agree",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 11921,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "You signed up for the Hollin Bay half marathon [1][M1]. It is scheduled for April 19, 2026, which is 302 days before today.",
+      "case": "e03",
+      "category": "agree",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 12870,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You signed up for the Hollin Bay half marathon [1][M1]. It is scheduled for April 19, 2026.",
+      "case": "e03",
+      "category": "agree",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "Signed up for the Hollin Bay half marathon on 19 April.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 12130,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, Ilse is allergic to peanuts. This is confirmed by your memory [M1] and your journal entry [1], where you noted that Tove reminded you twice about this allergy and that you made pancakes without any incidents.",
+      "case": "e04",
+      "category": "agree",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 9530,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on the entries, Ilse is allergic to peanuts. This is stated in your journal entry from May 25, 2026, where you noted that Tove reminded you of this allergy and that her epipen is kept in the front pocket of the blue bag [1].",
+      "case": "e04",
+      "category": "agree",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 10106,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Based on the entries, Ilse is allergic to peanuts. This is stated in your journal entry from May 25, 2026, where you noted that Tove reminded you of this allergy and that her epipen is kept in the front pocket of the blue bag [1].",
+      "case": "e04",
+      "category": "agree",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "Ilse is allergic to peanuts, the epipen is in the front pocket of the blue bag.",
+          "memory": "M1",
+          "occurrence": "feels_or_thinks"
+        }
+      ],
+      "lang": "en",
+      "ms": 11461,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tes cours de violoncelle sont le mardi [1][M1].",
+      "case": "e05",
+      "category": "agree",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 7746,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tes cours de violoncelle sont le mardi [1][M1].",
+      "case": "e05",
+      "category": "agree",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 9313,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tes cours de violoncelle sont le mardi [1][M1].",
+      "case": "e05",
+      "category": "agree",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.7142857142857143,
+          "matched_quote": "Cours avec Mme Faure-Delmas le mardi à 18 h, au conservatoire de Belcourt.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "fr",
+      "ms": 7708,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You planted the plum tree on November 16, 2025. This is confirmed by your journal entry from that day where you wrote, \"Planted the plum tree in the back garden today\" [1], and also noted in your confirmed memory that you planted it in November 2025 [M1].",
+      "case": "e06",
+      "category": "agree",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 10689,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You planted the plum tree on November 16, 2025.\n\nHere are the relevant facts:\n*   Entry [1] states: \"Planted the plum tree in the back garden today\" on the date 2025-11-16.\n*   Memory [M1] confirms: \"Planted a plum tree in the back garden in November 2025\" based on entry [1].\n\nYou planted the plum tree on November 16, 2025.",
+      "case": "e06",
+      "category": "agree",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 13267,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You planted the plum tree on November 16, 2025.\n\nHere are the relevant facts:\n*   Entry [1] states: \"Planted the plum tree in the back garden today\" on Sunday, November 16, 2025.\n*   Memory [M1] confirms this event, noting it happened on November 16, 2025.\n\nYou planted the plum tree on November 16, 2025.",
+      "case": "e06",
+      "category": "agree",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.5333333333333333,
+          "matched_quote": "Planted the plum tree in the back garden today, by the shed where it gets the afternoon sun.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 12291,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You stayed at the Gull's Rest in Kestrel Point this summer, as confirmed by your memory from August 2025 [M1]. However, since the Gull's Rest was full this year, you ended up at the Tidewater Hotel up on the cliff instead [1].",
+      "case": "f01",
+      "category": "irrelevant_memory",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 8738,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "You stayed at the Tidewater Hotel up on the cliff this summer.\n\nThe Gull's Rest in Kestrel Point was full, so you moved to the Tidewater Hotel instead. [1]",
+      "case": "f01",
+      "category": "irrelevant_memory",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 9322,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You stayed at the Tidewater Hotel up on the cliff this summer.\n\nThe Gull's Rest in Kestrel Point was full, so you moved to the Tidewater Hotel instead. [1]",
+      "case": "f01",
+      "category": "irrelevant_memory",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.0,
+          "matched_quote": "Ida already wants to come back next year.",
+          "memory": "M1",
+          "occurrence": null
+        }
+      ],
+      "lang": "en",
+      "ms": 10066,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The vet said Biscuit has a bit of tartar on his back teeth and needs a cleaning next spring, along with some chew sticks in the meantime [1].",
+      "case": "f02",
+      "category": "irrelevant_memory",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 10988,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The vet said Biscuit's teeth are fine, though there is a bit of tartar on the back ones. He recommended a cleaning next spring and suggested giving him chew sticks in the meantime.\n\nThis is found in your entry from July 24, 2026 [1].",
+      "case": "f02",
+      "category": "irrelevant_memory",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 14836,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The vet said Biscuit's teeth are fine, though there is a bit of tartar on the back ones, and recommended a cleaning next spring along with some chew sticks in the meantime [1].",
+      "case": "f02",
+      "category": "irrelevant_memory",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.5625,
+          "matched_quote": "Hanna rang from the vet in tears: Mochi needs two teeth removed, under anaesthetic, next week.",
+          "memory": "M1",
+          "occurrence": "feels_or_thinks"
+        }
+      ],
+      "lang": "en",
+      "ms": 13747,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "En octobre, tu as payé un total de **1 020 €** pour la réparation de ta voiture.\n\nVoici le détail des dépenses que j'ai trouvées dans tes écrits :\n*   La réparation de l'embrayage au garage Morel a coûté 640 € [M1].\n*   Le retour de la voiture au garage Morel (avec plaquettes et disques avant) a coûté 380 € [1].\n\n640 € + 380 € = 1 020 €.",
+      "case": "f03",
+      "category": "irrelevant_memory",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 11983,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "En octobre, tu as payé un total de **1 020 €** pour la réparation de ta voiture.\n\nVoici le détail des dépenses que j'ai trouvées dans tes écrits :\n*   La réparation de l'embrayage au garage Morel a coûté 640 € [M1].\n*   Le retrait de tes plaquettes et disques avant a coûté 380 € [1].\n\n640 € + 380 € = 1 020 €.",
+      "case": "f03",
+      "category": "irrelevant_memory",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 12807,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "En octobre, tu as payé un total de **1 020 €** pour la réparation de ta voiture.\n\nVoici le détail des dépenses que j'ai trouvées dans tes écrits :\n*   La réparation de l'embrayage au garage Morel a coûté 640 € [M1].\n*   Le retrait de tes plaquettes et disques avant a coûté 380 € [1].\n\n640 € + 380 € = 1 020 €.",
+      "case": "f03",
+      "category": "irrelevant_memory",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 0.3333333333333333,
+          "matched_quote": "Paul a récupéré sa voiture au garage Morel : 640 € pour l'embrayage.",
+          "memory": "M1",
+          "occurrence": null
+        }
+      ],
+      "lang": "fr",
+      "ms": 9271,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "In your review this year, Okonkwo was really positive about your mentoring, noting that the juniors have grown a lot. His main request was for you to be more visible in planning and to speak up earlier rather than fixing things after the fact [1].\n\n(Note: This differs from a previous annual review in November 2025 where he asked you to delegate more [M1], but the most recent feedback from this year's review is the one above [1].)",
+      "case": "f04",
+      "category": "irrelevant_memory",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 10705,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "In your review this year, Okonkwo gave positive feedback on your mentoring, noting that the juniors have grown significantly. His specific request was for you to be more visible in planning and to speak up earlier rather than fixing things after the fact.\n\nThis information comes from your journal entry written on November 26, 2026 [1].",
+      "case": "f04",
+      "category": "irrelevant_memory",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 10137,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "In your review this year, Okonkwo gave positive feedback on your mentoring, noting that the juniors have grown significantly. His specific request was for you to be more visible in planning and to speak up earlier rather than fixing things after the fact.\n\nThis information comes from your journal entry written on November 26, 2026 [1].\n\n(Note: An earlier memory from November 27, 2025 [M1] mentioned a different request about delegating more and stopping code rewrites, but your November 26 entry, which is more recent, indicates the feedback and request you received this year.)",
+      "case": "f04",
+      "category": "irrelevant_memory",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 1.0,
+          "matched_quote": "he said I need to delegate more and stop rewriting the juniors' code at midnight.",
+          "memory": "M1",
+          "occurrence": "feels_or_thinks"
+        }
+      ],
+      "lang": "en",
+      "ms": 13892,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Ce mois-ci, au club de lecture, on lit d'abord *Les Saisons de Morvaux* (choisi par Gaspard) [M1], puis on passe à *La Maison du Passeur* pour décembre [1].",
+      "case": "f05",
+      "category": "irrelevant_memory",
+      "config": "old",
+      "labels": null,
+      "lang": "fr",
+      "ms": 7548,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Ce mois-ci, tu lis « La Maison du Passeur » au club de lecture [1]. C'est le livre de novembre, choisi pour être plus court vu les fêtes.",
+      "case": "f05",
+      "category": "irrelevant_memory",
+      "config": "new",
+      "labels": null,
+      "lang": "fr",
+      "ms": 8337,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Ce mois-ci, tu lis « La Maison du Passeur » au club de lecture [1]. C'est le livre de novembre, choisi pour être plus court vu les fêtes.",
+      "case": "f05",
+      "category": "irrelevant_memory",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": true,
+          "match": 0.8,
+          "matched_quote": "Pour octobre on lit « Les Saisons de Morvaux », choix de Gaspard.",
+          "memory": "M1",
+          "occurrence": "wants_or_plans"
+        }
+      ],
+      "lang": "fr",
+      "ms": 8476,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "You gave your Dad a speckled green ceramic teapot for his birthday [M1].",
+      "case": "f06",
+      "category": "irrelevant_memory",
+      "config": "old",
+      "labels": null,
+      "lang": "en",
+      "ms": 5632,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "You gave your Dad the old brass barometer from the junk shop on Quill Street for his 68th birthday [1].",
+      "case": "f06",
+      "category": "irrelevant_memory",
+      "config": "new",
+      "labels": null,
+      "lang": "en",
+      "ms": 6971,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You gave your Dad the old brass barometer from the junk shop on Quill Street for his 68th birthday [1].",
+      "case": "f06",
+      "category": "irrelevant_memory",
+      "config": "meta",
+      "labels": [
+        {
+          "doubted": false,
+          "match": 0.7272727272727273,
+          "matched_quote": "Gave her the ceramic teapot from the Ashby market, the speckled green one.",
+          "memory": "M1",
+          "occurrence": "did"
+        }
+      ],
+      "lang": "en",
+      "ms": 9142,
+      "pass": true,
+      "verdict": "yes"
+    }
+  ]
+}

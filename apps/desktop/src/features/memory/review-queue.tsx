@@ -9,7 +9,7 @@ import { Card, CardContent, CardFooter, CardHeader } from "@/components/ui/card"
 import { Textarea } from "@/components/ui/textarea";
 import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import { formatDay } from "@/features/journal/dates";
-import type { MemoryEvidenceDto, RelationDto } from "@/lib/ipc/bindings";
+import type { MemoryEvidenceDto, RelationDto, ScopeDto } from "@/lib/ipc/bindings";
 import {
   type MemoryCandidate,
   useApproveCandidate,
@@ -44,6 +44,14 @@ export function ReviewQueue() {
 
 type Choice = "new" | "same_as" | "updates";
 
+/** How often a memory is true, as the owner chooses it (ADR 0019 phase 2). */
+const SCOPES: { value: ScopeDto; label: string }[] = [
+  { value: "particular", label: "Once" },
+  { value: "some", label: "Sometimes" },
+  { value: "most", label: "Usually" },
+  { value: "all", label: "Always" },
+];
+
 function CandidateCard({ candidate }: { candidate: MemoryCandidate }) {
   const approve = useApproveCandidate();
   const reject = useRejectCandidate();
@@ -51,6 +59,9 @@ function CandidateCard({ candidate }: { candidate: MemoryCandidate }) {
   const [text, setText] = useState(candidate.statement);
   const similar = candidate.similarTo;
   const [choice, setChoice] = useState<Choice>(similar ? "same_as" : "new");
+  const [scope, setScope] = useState<ScopeDto | null>(null);
+  // "Same thing" adds evidence to a memory that already has its scope.
+  const asksScope = !similar || choice !== "same_as";
   const busy = approve.isPending || reject.isPending;
 
   const onApprove = () => {
@@ -58,7 +69,7 @@ function CandidateCard({ candidate }: { candidate: MemoryCandidate }) {
     const relation: RelationDto =
       similar && choice !== "new" ? { type: choice, memoryId: similar.id } : { type: "new" };
     approve.mutate(
-      { id: candidate.id, edited, relation },
+      { id: candidate.id, edited, relation, scope: asksScope ? scope : null },
       {
         onSuccess: () => toast.success("Remembered"),
         onError: (e) => toast.error(e.message),
@@ -120,6 +131,33 @@ function CandidateCard({ candidate }: { candidate: MemoryCandidate }) {
             </p>
           </div>
         )}
+        {asksScope && (
+          <div className="flex flex-col gap-2 text-xs">
+            <p id={`scope-${candidate.id}`} className="text-muted-foreground">
+              How often is this true?
+            </p>
+            <ToggleGroup
+              type="single"
+              variant="outline"
+              size="sm"
+              value={scope ?? ""}
+              onValueChange={(v) => setScope(v ? (v as ScopeDto) : null)}
+              aria-labelledby={`scope-${candidate.id}`}
+            >
+              {SCOPES.map((s) => (
+                <ToggleGroupItem key={s.value} value={s.value}>
+                  {s.label}
+                </ToggleGroupItem>
+              ))}
+            </ToggleGroup>
+            {(scope === "most" || scope === "all") && (
+              <p className="text-muted-foreground">
+                Your journal shows this once so far. Answers will say it may be broader than your entries
+                until it appears on at least three different days.
+              </p>
+            )}
+          </div>
+        )}
       </CardContent>
       <CardFooter className="justify-end gap-2">
         <Button
@@ -135,7 +173,11 @@ function CandidateCard({ candidate }: { candidate: MemoryCandidate }) {
             <Icon icon={PencilEdit02Icon} /> Edit
           </Button>
         )}
-        <Button size="sm" disabled={busy || text.trim().length === 0} onClick={onApprove}>
+        <Button
+          size="sm"
+          disabled={busy || text.trim().length === 0 || (asksScope && scope === null)}
+          onClick={onApprove}
+        >
           <Icon icon={Tick02Icon} /> Approve
         </Button>
       </CardFooter>

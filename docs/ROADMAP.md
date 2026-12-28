@@ -1,10 +1,25 @@
 # Product Roadmap — Keeper of Light AI
 
-> **Version:** 0.3  
+> **Version:** 0.4  
 > **Status:** In progress. See "Where we are" below and the [implementation plan](IMPLEMENTATION_PLAN.md) for milestone detail.  
 > This file was first drafted because the original roadmap was not uploaded.
 
-## Where we are (2026-11-16)
+## Where we are (2026-12-19)
+
+Release 0.1.8 is the first release from main since 0.1.5. No pull requests are open.
+
+| Phase | State | Built | Still missing |
+| --- | --- | --- | --- |
+| 0 — Technical foundation | **Done** | Encrypted library, recovery code, plain export, local updates (ADR 0014), built-in 4B/9B model choice, storage location with safe moves (ADR 0020) | Notarization. CI runs only the checks that need no model; the full gate (`just check`) stays local. |
+| 1 — Journal and Personal Library | **Mostly built** | Today, guided journal (ADR 0008), dictation (ADR 0013, English), calendar, date mentions (ADR 0010), memories with review, scope at approval and quote checks (ADR 0019), Patterns, imports through plugins (Google Keep, Save Wisdom), topics and searchable notes from Obsidian (ADR 0022) | Daily digest. File import into the journal. Lighter memory review: about 18% of proposals are wrong and extraction takes about 21 s per entry. |
+| 2 — Style Studio | **Built, not yet run with the owner** | Profiles, samples from paste and files (ADR 0009), example retrieval, drafting arms, blind test, demo people (ADR 0012), LinkedIn style (ADR 0011) | Real blind-test runs with the owner, approved style corrections, versioned profiles. |
+| 3 — Unified Personal Agent | **Answers built; drafting partial** | My Agent with cited answers, Mail replies and inbox sorting (ADR 0016), the premise check after each answer | Drafting with privacy scopes for shared output, revisions and feedback. Search misses entries that go against the question (orientation-answers-v1, premise-check-v1). |
+| 4 — Research-gated personalization | **Evaluation groundwork** | Evals for retrieval, memory, LongMemEval (470 questions), orientation and premises | No steering or training yet; they must beat retrieval and a random control. |
+| 5 — Advanced capabilities | Plugins by other authors (ADR 0018) | Signed plugin packages, a per-plugin page and CSP | — |
+
+**Next:** search precision. Search always fills its 6 slots, and loosely related short entries crowd out the entries that matter (`evals/premise-check-v1/RESULTS.md`: searching for the claim a question assumes was tried and not kept). In parallel, two weeks of daily use by the owner, whose failures become the next eval set.
+
+## Where we were (2026-11-16)
 
 | Phase | State | Delivered by | Still missing |
 | --- | --- | --- | --- |
@@ -17,7 +32,7 @@
 
 **Guided journal (2026-11-18, [ADR 0008](adr/0008-guided-journal.md)):** the Today screen can start with a question; on Next the local model reflects on the answer and asks one follow-up. Answers are ordinary journal entries; questions are stored apart as AI-authored text and are never searched or sent to memory extraction.
 
-**Dictation (2026-11-24, [ADR 0013](adr/0013-local-dictation.md)):** the Today card's mic records English speech, Parakeet TDT 0.6B v2 transcribes it on the Mac, and the text lands in the editor to edit before saving. Audio is never stored.
+**Dictation (2026-11-24, [ADR 0013](adr/0013-local-dictation.md)):** the Today card's mic records English speech, Parakeet TDT 0.6B v2 transcribes it on the Mac, and the text lands in the editor to edit before saving. Audio is never stored. **French (2026-12-27):** Parakeet v3 is an optional second speech model, chosen in Settings → Models.
 
 **Next:** LongMemEval, to compare the local pipeline with published memory systems. Then file import or guided interviews (Phase 1).
 
@@ -283,6 +298,7 @@ All core operations should work offline after setup.
 - Unattended public publishing.
 - Unverified personality replication.
 - Mandatory cloud infrastructure.
+- Answering with models served elsewhere (local servers or cloud APIs). The plan for this (#30) was closed on 2026-12-19. Its first phase, choosing the built-in 4B or 9B model in Settings, is built and stays.
 - Training on unapproved third-party material.
 
 ## Related documents

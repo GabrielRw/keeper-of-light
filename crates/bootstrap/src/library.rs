@@ -21,6 +21,8 @@ const FILE_NAME: &str = "library.db";
 pub(crate) enum OpenLibraryError {
     #[error("the library exists but its key is missing; the library was left untouched")]
     KeyMissing,
+    #[error("there is no library in {0} (if it is on an external drive, connect it and restart the app)")]
+    NotFound(String),
     #[error("{0}")]
     KeyStore(#[from] KeyStoreError),
     #[error("{0}")]
@@ -63,14 +65,24 @@ pub(crate) fn restore(data_dir: &Path, keys: &dyn KeyStore, code: &str) -> Resul
 }
 
 /// Open the library in `data_dir`, creating it (and its key) only on a true
-/// first launch: no library file *and* no key yet.
-pub(crate) fn open(data_dir: &Path, keys: &dyn KeyStore) -> Result<Library, OpenLibraryError> {
+/// first launch: no library file *and* no key yet. With a key but no file, a
+/// new library is created only in the default folder (`may_create`): a chosen
+/// folder without its library is a drive that is not the right one, or not
+/// mounted, and is reported instead (ADR 0004).
+pub(crate) fn open(
+    data_dir: &Path,
+    keys: &dyn KeyStore,
+    may_create: bool,
+) -> Result<Library, OpenLibraryError> {
     let path = data_dir.join(FILE_NAME);
     let existing_key = keys.load(KEY_ID)?;
 
     if path.is_file() {
         let key = existing_key.ok_or(OpenLibraryError::KeyMissing)?;
         return Ok(Library::open(&path, &key, OpenMode::ExistingOnly)?);
+    }
+    if existing_key.is_some() && !may_create {
+        return Err(OpenLibraryError::NotFound(data_dir.display().to_string()));
     }
 
     let key = match existing_key {
@@ -84,4 +96,15 @@ pub(crate) fn open(data_dir: &Path, keys: &dyn KeyStore) -> Result<Library, Open
         }
     };
     Ok(Library::open(&path, &key, OpenMode::CreateIfMissing)?)
+}
+
+/// Prove a copied library opens with this installation's key.
+pub(crate) fn verify_copy(data_dir: &Path, keys: &dyn KeyStore) -> Result<(), OpenLibraryError> {
+    let key = keys.load(KEY_ID)?.ok_or(OpenLibraryError::KeyMissing)?;
+    drop(Library::open(
+        &data_dir.join(FILE_NAME),
+        &key,
+        OpenMode::ExistingOnly,
+    )?);
+    Ok(())
 }

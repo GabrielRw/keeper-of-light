@@ -5,11 +5,12 @@
 
 use pai_domain::dates::{DateMention, DateRange};
 use pai_domain::ids::{
-    AgentMessageId, CandidateId, ClaimId, ConversationId, JournalEntryId, JournalSessionId, SegmentId,
-    SourceId, TrialId, WritingProfileId, WritingSampleId,
+    AgentMessageId, CandidateId, ClaimId, ConversationId, JournalEntryId, JournalSessionId, NoteId,
+    SegmentId, SourceId, TrialId, WritingProfileId, WritingSampleId,
 };
 use pai_domain::journal::{CapturedEntry, JournalEntry};
 use pai_domain::memory::{Candidate, Claim, EvidenceSpan, RawCandidate, ReviewStatus};
+use pai_domain::note::{NoteChanges, NoteInput, ReferenceNote};
 use pai_domain::privacy::{Authorship, PrivacyScope};
 use pai_domain::search::{ScopeFilter, SearchQuery};
 use pai_domain::source::ContentHash;
@@ -458,6 +459,34 @@ pub trait InferenceModel: Send + Sync {
         options: &GenerationOptions,
         on_text: &mut dyn FnMut(&str) -> StreamControl,
     ) -> Result<GenerationStats, ModelError>;
+
+    /// `generate` for background work that must give way to the owner:
+    /// `give_way` is asked before starting, while the call waits its turn and
+    /// reads the prompt, and before each piece. Once it says `true` the call
+    /// stops (`stopped` in the stats) and no more text arrives. A model that
+    /// cannot be stopped while it reads keeps this default, which asks only
+    /// before starting and before each piece.
+    fn generate_yielding(
+        &self,
+        messages: &[ChatMessage],
+        options: &GenerationOptions,
+        on_text: &mut dyn FnMut(&str) -> StreamControl,
+        give_way: &dyn Fn() -> bool,
+    ) -> Result<GenerationStats, ModelError> {
+        if give_way() {
+            return Ok(GenerationStats {
+                stopped: true,
+                ..GenerationStats::default()
+            });
+        }
+        self.generate(messages, options, &mut |piece| {
+            if give_way() {
+                StreamControl::Stop
+            } else {
+                on_text(piece)
+            }
+        })
+    }
 }
 
 // ---------- agent conversations (M3) ----------
@@ -498,6 +527,67 @@ pub struct MemoryRef {
     pub cited: bool,
 }
 
+/// A reference note found for a question (ADR 0022).
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct NoteRef {
+    pub note_id: NoteId,
+    /// 1-based; the model sees a given note as `[Nn]`. Listed ones come after.
+    pub number: u32,
+    /// Whether the model was given it. Otherwise it is only listed under the
+    /// answer: a note the owner didn't say they wrote.
+    pub given: bool,
+    pub cited: bool,
+}
+
+/// A note ready to store: its id if it turns out to be new, and its passages.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct NewNote {
+    pub id: NoteId,
+    pub hash: ContentHash,
+    pub chunks: Vec<String>,
+    pub input: NoteInput,
+}
+
+#[derive(Debug, Clone, PartialEq)]
+pub struct NoteHit {
+    pub note_id: NoteId,
+    pub similarity: f32,
+    /// The passage's text.
+    pub text: String,
+}
+
+/// Port: reference notes and their own search index (ADR 0022), apart from
+/// the journal's so that notes can never change what journal search returns.
+///
+/// Erasing a note also erases the answers that were given it: they may
+/// paraphrase it. Replacing its text keeps them: the note lives in another
+/// app and is edited there all the time.
+pub trait NoteRepository: Send + Sync {
+    /// In one transaction. A note whose path is new and whose hash equals
+    /// that of a note in `missing` is that note, moved. A note whose text is
+    /// unchanged keeps its vectors; author and date are refreshed.
+    fn save_notes(
+        &self,
+        plugin: &str,
+        notes: &[NewNote],
+        missing: &[String],
+    ) -> Result<NoteChanges, RepoError>;
+    /// Paths of one plugin's notes, sorted.
+    fn note_paths(&self, plugin: &str) -> Result<Vec<String>, RepoError>;
+    /// Erase one plugin's notes at `paths`. Returns how many there were.
+    fn delete_notes(&self, plugin: &str, paths: &[String]) -> Result<u32, RepoError>;
+    fn get_note(&self, id: NoteId) -> Result<Option<ReferenceNote>, RepoError>;
+    /// Notes with a passage containing any query term, best passage first;
+    /// a note may repeat.
+    fn search_note_words(&self, query: &SearchQuery, limit: u32) -> Result<Vec<NoteId>, RepoError>;
+    /// Same meaning as in [`VectorIndex`].
+    fn use_note_model(&self, model_id: &str, dimensions: usize) -> Result<(), RepoError>;
+    fn pending_note_chunks(&self, limit: u32) -> Result<Vec<PendingChunk>, RepoError>;
+    fn pending_note_count(&self) -> Result<u64, RepoError>;
+    fn store_note_vectors(&self, vectors: &[(ChunkId, Vec<f32>)]) -> Result<u32, RepoError>;
+    fn nearest_notes(&self, query: &[f32], k: u32) -> Result<Vec<NoteHit>, RepoError>;
+}
+
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct AgentMessage {
     pub id: AgentMessageId,
@@ -509,6 +599,8 @@ pub struct AgentMessage {
     pub evidence: Vec<EvidenceRef>,
     /// Assistant messages: the approved memories it was given (`[Mn]`).
     pub memories: Vec<MemoryRef>,
+    /// Assistant messages: the reference notes it was given (`[Nn]`).
+    pub notes: Vec<NoteRef>,
     /// Assistant messages: which model produced it and how.
     pub generation: Option<(String, GenerationStats)>,
 }
@@ -535,6 +627,47 @@ pub trait ConversationRepository: Send + Sync {
     fn get_messages(&self, id: ConversationId) -> Result<Option<Vec<AgentMessage>>, RepoError>;
     /// Erase a conversation and its messages. `false` if it did not exist.
     fn delete_conversation(&self, id: ConversationId) -> Result<bool, RepoError>;
+}
+
+/// An entry a premise check named, for or against the claim.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct CheckedEntry {
+    pub entry_id: JournalEntryId,
+    pub source_id: SourceId,
+}
+
+/// What a question took for granted about the owner and which of the
+/// answer's entries show it or go against it (`pai_domain::premise`). Kept
+/// for the Patterns page; never given to the answer model.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct StoredPremiseCheck {
+    /// The answer whose entries were checked.
+    pub answer_id: AgentMessageId,
+    pub claim: String,
+    /// Never [`pai_domain::premise::Verdict::NoClaim`]: those are not kept.
+    pub verdict: pai_domain::premise::Verdict,
+    pub supporting: Vec<CheckedEntry>,
+    pub opposing: Vec<CheckedEntry>,
+    pub model_id: String,
+    pub checked_at: Timestamp,
+}
+
+/// A kept check with the question it came from.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct PremiseCheckRecord {
+    pub check: StoredPremiseCheck,
+    pub conversation_id: ConversationId,
+    pub question: String,
+    pub asked_at: Timestamp,
+}
+
+/// Port: premise checks. Deleting the answer (its conversation, or a source
+/// or memory it was given) deletes its check.
+pub trait PremiseCheckRepository: Send + Sync {
+    /// Keeps a check; a second check of the same answer replaces the first.
+    fn save_premise_check(&self, check: &StoredPremiseCheck) -> Result<(), RepoError>;
+    /// Newest first.
+    fn list_premise_checks(&self, limit: u32) -> Result<Vec<PremiseCheckRecord>, RepoError>;
 }
 
 // ---------- documents (ADR 0009) ----------
@@ -660,6 +793,9 @@ pub trait MemoryRepository: Send + Sync {
     fn set_claim_vector(&self, id: ClaimId, model_id: &str, vector: &[f32]) -> Result<(), RepoError>;
     /// The user forgets a memory: erased, with agent answers that used it.
     fn forget_claim(&self, id: ClaimId) -> Result<bool, RepoError>;
+    /// The user checked a memory marked for review and keeps it with
+    /// `statement`: it returns to answers and is embedded again.
+    fn confirm_claim(&self, id: ClaimId, statement: &str) -> Result<bool, RepoError>;
 }
 
 // ---------- Style Studio (ADR 0006) ----------
@@ -846,4 +982,178 @@ pub trait SpeechTranscriber: Send + Sync {
     /// Stable identifier of the model, for diagnostics.
     fn model_id(&self) -> &str;
     fn transcribe(&self, samples: &[f32]) -> Result<String, ModelError>;
+}
+
+// ---------- third-party plugins (ADR 0018) ----------
+
+/// A package that was read and whose signature checked out.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct PluginPackage {
+    pub manifest: pai_domain::plugin::PluginManifest,
+    /// SHA-256 of the whole archive, hex.
+    pub sha256: String,
+    pub files: u32,
+    pub unpacked_bytes: u64,
+}
+
+#[derive(Debug, Clone, Error, PartialEq, Eq)]
+pub enum PluginError {
+    #[error("this file is not a valid plugin package: {0}")]
+    BadPackage(String),
+    #[error("the plugin's signature does not match its files")]
+    BadSignature,
+    #[error("{0}")]
+    InvalidManifest(pai_domain::plugin::PluginProblem),
+    #[error("plugin not found")]
+    NotFound,
+    #[error("the plugin files could not be read or written: {0}")]
+    Io(String),
+    #[error("the plugin's logic failed: {0}")]
+    Runtime(String),
+}
+
+/// Port: plugin packages on disk. Reads archives, checks signatures, keeps
+/// the unpacked copy of each installed plugin. Never runs plugin code.
+pub trait PluginPackages: Send + Sync {
+    /// Read and verify an archive. Nothing is written.
+    fn inspect(&self, archive: &[u8]) -> Result<PluginPackage, PluginError>;
+    /// Make this verified archive the installed copy of its plugin.
+    fn unpack(&self, archive: &[u8]) -> Result<(), PluginError>;
+    fn remove(&self, id: &str) -> Result<(), PluginError>;
+    /// The installed plugin's manifest.
+    fn manifest(&self, id: &str) -> Result<pai_domain::plugin::PluginManifest, PluginError>;
+    /// A file of the installed plugin. `path` was checked by the caller.
+    fn read_file(&self, id: &str, path: &str) -> Result<Vec<u8>, PluginError>;
+}
+
+/// What the library keeps about an installed plugin.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct PluginRecord {
+    pub id: String,
+    pub version: String,
+    /// The author key pinned at first install.
+    pub key: String,
+    pub granted: Vec<pai_domain::plugin::Permission>,
+    pub installed_at: Timestamp,
+    pub updated_at: Timestamp,
+}
+
+/// Port: installed plugins and each plugin's own key-value data, in the
+/// encrypted library.
+pub trait PluginRepository: Send + Sync {
+    fn plugins(&self) -> Result<Vec<PluginRecord>, RepoError>;
+    fn plugin(&self, id: &str) -> Result<Option<PluginRecord>, RepoError>;
+    /// Insert or replace.
+    fn save_plugin(&self, record: &PluginRecord) -> Result<(), RepoError>;
+    /// Remove the plugin and all its data.
+    fn delete_plugin(&self, id: &str) -> Result<(), RepoError>;
+    fn storage_get(&self, id: &str, key: &str) -> Result<Option<String>, RepoError>;
+    fn storage_set(&self, id: &str, key: &str, value: &str) -> Result<(), RepoError>;
+    fn storage_delete(&self, id: &str, key: &str) -> Result<(), RepoError>;
+    /// Keys starting with `prefix`, sorted.
+    fn storage_keys(&self, id: &str, prefix: &str) -> Result<Vec<String>, RepoError>;
+    fn storage_count(&self, id: &str) -> Result<usize, RepoError>;
+}
+
+/// What a running plugin calls back into (implemented by the gate).
+pub trait PluginHost {
+    fn call(
+        &self,
+        call: pai_domain::plugin::HostCall,
+    ) -> Result<pai_domain::plugin::HostReply, pai_domain::plugin::HostCallError>;
+}
+
+/// Port: runs a plugin's WebAssembly logic in a sandbox (no files, no
+/// network, bounded time and memory). Its only way out is `host`.
+pub trait PluginRuntime: Send + Sync {
+    fn run(
+        &self,
+        wasm: &[u8],
+        function: &str,
+        input: &str,
+        host: &dyn PluginHost,
+    ) -> Result<String, PluginError>;
+}
+
+// ---------- Questionnaire (ADR 0021) ----------
+
+/// The owner's answers to the questionnaire, and when they gave them.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct AnswerSheet {
+    pub answers: pai_domain::questionnaire::Answers,
+    pub answered_at: Timestamp,
+}
+
+/// A passage of an entry the owner chose to show beside one end of a trait.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct TraitExample {
+    pub entry_id: JournalEntryId,
+    pub factor: pai_domain::questionnaire::Factor,
+    /// Beside the high end of the trait, or the low one.
+    pub high: bool,
+    /// Exact text of the entry.
+    pub quote: String,
+}
+
+/// Port: the questionnaire and the owner's examples. Only the Map reads it;
+/// nothing here is ever given to a model. Editing or forgetting an entry
+/// removes its examples.
+pub trait QuestionnaireRepository: Send + Sync {
+    /// Keep the sheet, replacing the one before.
+    fn save_sheet(&self, sheet: &AnswerSheet) -> Result<(), RepoError>;
+    fn sheet(&self) -> Result<Option<AnswerSheet>, RepoError>;
+    /// Erase the sheet and every example.
+    fn delete_sheet(&self) -> Result<(), RepoError>;
+    /// The same passage of a trait again only changes its end.
+    fn add_example(&self, example: &TraitExample) -> Result<(), RepoError>;
+    /// Returns `false` if there is no such example.
+    fn remove_example(&self, example: &TraitExample) -> Result<bool, RepoError>;
+    /// Oldest entry first.
+    fn examples(&self) -> Result<Vec<TraitExample>, RepoError>;
+}
+
+// ---------- inference graph (ADR 0019, experimental) ----------
+
+/// One change to a proposition's review or retraction, kept as history.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct RevisionRecord {
+    pub at: Timestamp,
+    pub review: pai_domain::inference::Review,
+    pub retracted: bool,
+}
+
+/// Port: the persistent inference graph (ADR 0019). Writes are validated by
+/// the domain graph before they reach this port.
+pub trait InferenceGraphRepository: Send + Sync {
+    /// The whole graph (one person's statements: small).
+    fn load_graph(&self) -> Result<pai_domain::inference::InferenceGraph, RepoError>;
+
+    /// Store a proposition, with an `added` revision at `at`.
+    fn add_proposition(
+        &self,
+        proposition: &pai_domain::inference::Proposition,
+        at: Timestamp,
+    ) -> Result<(), RepoError>;
+
+    fn add_inference(&self, inference: &pai_domain::inference::Inference) -> Result<(), RepoError>;
+
+    fn add_conflict(
+        &self,
+        a: pai_domain::ids::PropositionId,
+        b: pai_domain::ids::PropositionId,
+    ) -> Result<(), RepoError>;
+
+    /// Set a proposition's review and retraction, appending a revision.
+    fn record_revision(
+        &self,
+        id: pai_domain::ids::PropositionId,
+        revision: RevisionRecord,
+    ) -> Result<(), RepoError>;
+
+    /// A proposition's revisions, oldest first.
+    fn revisions(&self, id: pai_domain::ids::PropositionId) -> Result<Vec<RevisionRecord>, RepoError>;
+
+    /// Erase a proposition and every proposition derived from it (their text
+    /// was produced from it). Returns how many were erased.
+    fn forget_proposition(&self, id: pai_domain::ids::PropositionId) -> Result<u32, RepoError>;
 }

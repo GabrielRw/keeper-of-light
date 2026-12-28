@@ -2,7 +2,7 @@
 
 use pai_application::ports::{
     AgentMessage, AgentRole, Conversation, ConversationRepository, ConversationSummary, EvidenceRef,
-    GenerationStats, MemoryRef, RepoError,
+    GenerationStats, MemoryRef, NoteRef, RepoError,
 };
 use pai_domain::ids::ConversationId;
 use pai_domain::time::Timestamp;
@@ -99,6 +99,19 @@ impl ConversationRepository for Library {
                     params![m.id.to_string(), r.number, r.claim_id.to_string(), r.cited],
                 )?;
             }
+            for n in &m.notes {
+                tx.execute(
+                    "INSERT INTO agent_message_notes (message_id, number, note_id, given, cited)
+                     VALUES (?1, ?2, ?3, ?4, ?5)",
+                    params![
+                        m.id.to_string(),
+                        n.number,
+                        n.note_id.to_string(),
+                        n.given,
+                        n.cited
+                    ],
+                )?;
+            }
             tx.commit()
         };
         write().map_err(|e| {
@@ -157,6 +170,9 @@ impl ConversationRepository for Library {
             let mut memories_stmt = conn.prepare(
                 "SELECT claim_id, number, cited FROM agent_message_memories WHERE message_id = ?1 ORDER BY number",
             )?;
+            let mut notes_stmt = conn.prepare(
+                "SELECT note_id, number, given, cited FROM agent_message_notes WHERE message_id = ?1 ORDER BY number",
+            )?;
             let mut stmt = conn.prepare(
                 "SELECT id, role, content, created_at_ms, created_at_offset_min, model_id,
                         prompt_tokens, generated_tokens, ttft_ms, total_ms, stopped
@@ -196,6 +212,7 @@ impl ConversationRepository for Library {
                                 .map_err(corrupt("timestamp"))?,
                             evidence: Vec::new(),
                             memories: Vec::new(),
+                            notes: Vec::new(),
                             generation,
                         },
                     ))
@@ -209,6 +226,16 @@ impl ConversationRepository for Library {
                             claim_id: r.get::<_, String>(0)?.parse().map_err(corrupt("memory id"))?,
                             number: r.get(1)?,
                             cited: r.get(2)?,
+                        })
+                    })?
+                    .collect::<rusqlite::Result<_>>()?;
+                m.notes = notes_stmt
+                    .query_map([&message_id], |r| {
+                        Ok(NoteRef {
+                            note_id: r.get::<_, String>(0)?.parse().map_err(corrupt("note id"))?,
+                            number: r.get(1)?,
+                            given: r.get(2)?,
+                            cited: r.get(3)?,
                         })
                     })?
                     .collect::<rusqlite::Result<_>>()?;

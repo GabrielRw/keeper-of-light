@@ -18,14 +18,29 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { ModelsList } from "@/features/settings/models-card";
+import { StorageChooser } from "@/features/settings/storage-card";
 import { useAppInfo } from "@/lib/ipc/queries";
 
 export const Route = createFileRoute("/welcome")({ component: Welcome });
 
 const steps = ["Welcome", "Privacy", "Data folder", "Model", "First entry"] as const;
 
+/** The step to come back to after the restart that follows a storage move. */
+const RESUME_KEY = "personal-ai.welcome-step";
+
+function resumeStep(): number {
+  try {
+    const saved = Number(localStorage.getItem(RESUME_KEY));
+    localStorage.removeItem(RESUME_KEY);
+    return Number.isInteger(saved) && saved > 0 && saved < steps.length ? saved : 0;
+  } catch {
+    return 0;
+  }
+}
+
 function Welcome() {
-  const [step, setStep] = useState(0);
+  const [step, setStep] = useState(resumeStep);
+  const [choosing, setChoosing] = useState(false);
   const navigate = useNavigate();
   const info = useAppInfo();
 
@@ -70,7 +85,10 @@ function Welcome() {
           {step === 2 && (
             <>
               <CardTitle className="text-2xl">Choose a data folder</CardTitle>
-              <CardDescription>Everything is stored encrypted in one place you control.</CardDescription>
+              <CardDescription>
+                Everything is stored encrypted in one place you control. The app data folder on this Mac is
+                the default; you can choose another folder or an external drive.
+              </CardDescription>
             </>
           )}
           {step === 3 && (
@@ -104,12 +122,40 @@ function Welcome() {
             </ul>
           )}
           {step === 2 && (
-            <div className="flex items-center gap-3 rounded-lg border p-3 text-sm">
-              <Icon icon={Folder01Icon} className="size-5 shrink-0" />
-              <div className="min-w-0 flex-1">
-                <div className="font-medium break-all">{info.data?.dataDir ?? "…"}</div>
-                <div className="text-muted-foreground">Your encrypted library lives here, on this Mac.</div>
+            <div className="flex flex-col gap-3 text-sm">
+              <div className="flex items-center gap-3 rounded-lg border p-3">
+                <Icon icon={Folder01Icon} className="size-5 shrink-0" />
+                <div className="min-w-0 flex-1">
+                  <div className="font-medium break-all">{info.data?.dataDir ?? "…"}</div>
+                  <div className="text-muted-foreground">
+                    {info.data?.chosenDataDir
+                      ? "Your encrypted library lives here."
+                      : "Your encrypted library lives here, on this Mac."}
+                  </div>
+                  <div className="mt-1 break-all text-muted-foreground">
+                    Models: {info.data?.modelsDir ?? "…"}
+                  </div>
+                </div>
               </div>
+              <Button
+                variant="outline"
+                className="self-start"
+                onClick={() => setChoosing(true)}
+                disabled={!info.data}
+              >
+                Choose another folder…
+              </Button>
+              <StorageChooser
+                open={choosing}
+                onOpenChange={setChoosing}
+                beforeRestart={() => {
+                  try {
+                    localStorage.setItem(RESUME_KEY, "2");
+                  } catch {
+                    /* ignore: onboarding starts over */
+                  }
+                }}
+              />
             </div>
           )}
           {step === 3 && (

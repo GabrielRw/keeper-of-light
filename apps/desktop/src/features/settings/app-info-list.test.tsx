@@ -16,6 +16,9 @@ const info: AppInfoDto = {
   modelsDir: "/Users/me/Library/Application Support/com.personalai.desktop/models",
   library: { state: "ready" },
   devMode: false,
+  modelsReachable: true,
+  chosenDataDir: null,
+  chosenModelsDir: null,
 };
 
 describe("AppInfoList", () => {

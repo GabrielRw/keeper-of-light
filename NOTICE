@@ -18,16 +18,18 @@ layout say so in a header comment.
 
 ---
 
-Speech model for dictation (downloaded on request, not bundled)
+Speech models for dictation (downloaded on request, not bundled)
 
-NVIDIA Parakeet TDT 0.6B v2
+NVIDIA Parakeet TDT 0.6B v2 and v3
 https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2
+https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
 Copyright NVIDIA Corporation
 Licensed under the Creative Commons Attribution 4.0 International licence
 https://creativecommons.org/licenses/by/4.0/
 
-Changes: int8 ONNX export by istupakov
-(https://huggingface.co/istupakov/parakeet-tdt-0.6b-v2-onnx), used unmodified
+Changes: int8 ONNX exports by istupakov
+(https://huggingface.co/istupakov/parakeet-tdt-0.6b-v2-onnx and
+https://huggingface.co/istupakov/parakeet-tdt-0.6b-v3-onnx), used unmodified
 through parakeet-rs (MIT OR Apache-2.0) and ONNX Runtime (MIT).
 
 ---

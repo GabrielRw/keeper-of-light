@@ -1,0 +1,27 @@
+[package]
+name = "pai-adapters-plugins"
+description = "Third-party plugins (ADR 0018): signed packages on disk and a WebAssembly sandbox for their logic. No network."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+pai-application.workspace = true
+pai-domain.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+hex.workspace = true
+tempfile.workspace = true
+minisign-verify = "0.3"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+# Interpreter: small, pure Rust, fuel-metered. Plugin logic is light work.
+wasmi = "0.40"
+
+[dev-dependencies]
+minisign = "0.7"
+wat = "1"
+
+[lints]
+workspace = true
