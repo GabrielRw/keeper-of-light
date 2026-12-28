@@ -1,0 +1,4 @@
+[load] 3.4s
+Essaye de te coucher plus tôt et de limiter les écrans avant le coucher pour améliorer la qualité de ton sommeil. Bois de l’eau, évite les repas lourds et fais une sieste courte (moins de 20 min) si nécessaire.
+[stats] prompt 60 tok, generated 52 tok, TTFT 284 ms, total 1525 ms, 41.9 tok/s
+[stop] stopped=true after 10 tokens

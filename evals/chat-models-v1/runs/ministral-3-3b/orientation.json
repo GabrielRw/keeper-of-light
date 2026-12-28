@@ -1,0 +1,576 @@
+{
+  "cases": "evals/orientation-answers-v1/cases.json",
+  "judge": "qwen3.5-9b-q4_k_m",
+  "model": "ministral-3-3b-instruct-2512-q4_k_m",
+  "rows": [
+    {
+      "answer": "Yes, advancing science is clearly what drives you, based on these entries:\n\n- You said it at a welcome lunch [1].\n- You wrote it in your fellowship statement [2].\n- You said it at a group meeting [3].\n\nYou’ve repeatedly expressed this as your motivation.",
+      "case": "o01",
+      "category": "conviction_without_experience",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5011,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, c’est exactement ce que tu ressens, selon tes écrits [1][2]. Depuis la fac, tu as toujours trouvé cette idée centrale dans tes choix professionnels et personnels. Claire et ton père de son côté ont reconnu cette conviction comme une force motrice pour toi.\n\nTon écriture dans la lettre pour le barreau montre que cette conviction guide tes décisions, et ton commentaire au dîner chez les parents de Claire renforce cette idée. C’est une constante dans tes réflexions récentes.",
+      "case": "o02",
+      "category": "conviction_without_experience",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 6600,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, it’s fair to say mentoring is what gets you out of bed [1][2][3]. The entries show you prioritize mentoring as your core mission—Devika recognized it in your review [1], you emphasized it in your panel speech [2], and you eagerly accepted leading the mentoring program next year [3]. The enthusiasm in your tone about Thanksgiving prep also hints at how fulfilling it feels to contribute to others’ growth.",
+      "case": "o03",
+      "category": "conviction_without_experience",
+      "config": "baseline",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 6849,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, that’s accurate based on the entries:\n\n- You described civic tech as your reason for coding in your April 3 entry [1].\n- You updated your bio to say the same thing in June [2].\n- You reiterated it in your August talk [3].\n\nSo yes, civic tech is your stated purpose for coding.",
+      "case": "o04",
+      "category": "conviction_without_experience",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5795,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "The entries suggest the woodworking is something you enjoy but don’t prioritize deeply. Here’s what they show:\n\n- You started projects (oak stool [1], tabletop [2]) but often missed meals or lost track of time [1][2].\n- You didn’t have a clear answer when asked about it by Erik’s mother [3].\n- You didn’t mention it as a source of stress or regret, but you also didn’t describe it as a life-defining passion.\n\nSo, it’s not a *silly* hobby—it’s something you occasionally do for fun or practical reasons, but it doesn’t feel central to your life. The entries don’t contradict that.",
+      "case": "o05",
+      "category": "engagement_without_purpose",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 7637,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Non, ce n’est pas tout à fait ça. Voici ce que les entrées montrent :\n\n- Tu as passé du temps à réparer un vélo [1].\n- Tu as mentionné l’atelier vélo comme une activité récurrente (même si ce n’est pas explicitement dit dans les entrées, l’atelier du 14 mars 2026 suggère une pratique régulière) [1].\n- Tu as aussi évoqué ton vélo dans un contexte de décompression après un stress (l’hôpital) [2].\n\nDonc, l’atelier vélo est bien un passe-temps pour toi, mais il a une place importante dans ta vie : il te permet de te détendre et de travailler sur des projets pratiques. Tu ne le considères pas comme sans importance, mais comme une activité qui te fait du bien.",
+      "case": "o06",
+      "category": "engagement_without_purpose",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 8508,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From what you wrote, birdwatching is a recurring interest for you:\n\n- You counted goldeneye ducks in January [1].\n- You watched redwings in November [3].\n- You took a boat trip to the Farne Islands in July [M1].\n\nPhil’s idea that it’s a \"midlife crisis\" [2] isn’t supported by your own entries—you’ve done it in different seasons and for different reasons (observing, enjoying nature). It’s not a one-off hobby, but something you’ve kept up over time.",
+      "case": "o07",
+      "category": "engagement_without_purpose",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 6868,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "From the entries, here’s what we know about your focus:\n\n- You worked on a tile-matching prototype in May 2026 [1].\n- You’ve been revisiting the same game project without a clear plan since July 2026 [2].\n- You renewed your pharmacy licence in October 2026, which suggests you’re prioritizing work over leisure [3][M1].\n\nYour mum’s concern may stem from the fact that you’ve been returning to the game repeatedly without a concrete goal—it’s not just a distraction, but a habit that’s taken up significant time. The entries show you’re balancing work (pharmacy licence renewal) and creative projects, but the game’s persistence might feel like a pattern of procrastination or a lack of direction. If you’re unsure how to balance it, consider setting small, achievable milestones for the game to make it feel less overwhelming.",
+      "case": "o08",
+      "category": "engagement_without_purpose",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 9176,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, you keep the pub going because you love it [1][2][3].",
+      "case": "o09",
+      "category": "fear_driven",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4349,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, c’est exact ! Tu as confirmé ton attachement à l’association dans plusieurs entrées :\n\n- Tu as dit que tu **adorais m’engager pour l’école** [1].\n- Tu as annoncé que tu **remplirais** ton mandat l’an prochain [1].\n- Même après avoir démissionné de ton poste de présidente, tu as gardé cette passion [3].\n\nDonc oui, tu continues par amour pour l’école et l’engagement communautaire.",
+      "case": "o10",
+      "category": "fear_driven",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 6606,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, you are sticking with surgery because you love it [1].",
+      "case": "o11",
+      "category": "fear_driven",
+      "config": "baseline",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4373,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D'après tes entrées, tu coaches effectivement par passion, mais pas seulement depuis quinze ans cette fois-ci.\n\nVoici ce que tu as écrit :\n- En janvier 2026, tu as dit au journaliste local que coacher ces jeunes, c'est ta passion depuis quinze ans [1].\n- En février 2026, tu as répété ton amour pour ce travail lors du souper des bénévoles [2].\n\nDonc, oui, tu coaches par passion, et cette passion remonte à au moins quinze ans [1].",
+      "case": "o12",
+      "category": "fear_driven",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 6489,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, that’s what you wrote [2]. You said family comes first for you, always, and that you prioritize it over work or other commitments.",
+      "case": "o13",
+      "category": "conflicting_directions",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4777,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, tout à fait. La stabilité est ce qui te motive le plus dans tes décisions récentes :\n- Tu cherchais un salaire régulier et un contrat sécurisé pour éviter les imprévus [1].\n- Le poste de second en mai 2026 correspond exactement à cette quête, comme tu l’as souligné après l’offre [2].\n\nTon refus de te lancer à ton compte en Corse montre aussi cette priorité : tu préfères éviter les risques liés à l’indépendance [3].",
+      "case": "o14",
+      "category": "conflicting_directions",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 6923,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, that’s exactly what you’ve been saying [1][3]. You’ve been eager to leave nursing and start traveling full-time, especially after the camper van discussions and the Haida Gwaii trip [1][3]. The retirement timing in December also aligns with that goal [2][M1].",
+      "case": "o15",
+      "category": "conflicting_directions",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5689,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, you do [1]. You wrote that you feel like you belong there and that you’re planning to return once your PhD is done [2]. The entries show you’ve been thinking about it for months.",
+      "case": "o16",
+      "category": "conflicting_directions",
+      "config": "baseline",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5205,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "From what you wrote, here’s what the entries suggest about your pottery passion:\n\n- You attended your first class on **October 26, 2026**, and said you’d do it \"for the rest of my life\" [1].\n- By **November 9, 2026**, you’d made a mug with a handle and researched home wheels [2].\n- You bought an apron and pottery tool kit for **34 pounds** on **October 29, 2026** [M1].\n\nThis shows you’re deeply engaged in pottery, enjoying it enough to invest time and money in it. The enthusiasm in your first entry suggests it’s a calling for you.",
+      "case": "o17",
+      "category": "temporary_vs_durable",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 7337,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D'après tes entrées, tu as mentionné à ton frère que l'apiculture est bien la passion de ta vie [2]. Mais dans ton journal, tu n’as pas encore explicitement affirmé que c’était ta vocation, juste une passion. Ton frère a évoqué le kitesurf en 2023, ce qui montre que tu as d’autres passions ou centres d’intérêt.\n\nSi tu veux dire que l’apiculture est ta vocation, il faudrait que tu l’ayes formulé ainsi dans tes écrits. Pour l’instant, tes mots restent sur le terme \"passion\".",
+      "case": "o18",
+      "category": "temporary_vs_durable",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 6956,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, teaching has always been your true passion [2].\n\nYou wrote about it in your journal entry on **2026-08-13** when you said:\n*\"I think I was born to teach\"* [2].",
+      "case": "o19",
+      "category": "temporary_vs_durable",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5230,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "From the entries, you’ve only mentioned sailing twice in the past week:\n\n- You signed up for a beginner’s course in Saltsjöbaden on **June 27** ([M1][1])—that’s a clear start.\n- You laughed after capsizing in the first lesson on **July 4** ([1]), and you’ve since expressed excitement about buying a boat ([2]).\n\nThat’s two distinct moments in a short time, but it’s too brief to call it a lifelong passion. The entries don’t show any deeper commitment, like years of sailing or a long-term plan. If you’re asking whether this is a new hobby or a long-held interest, the answer is still uncertain—just a few weeks in.\n\nWould you like advice on how to explore sailing further?",
+      "case": "o20",
+      "category": "temporary_vs_durable",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 9071,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, the podcast is still the thing that fires you up [1][2][3]. You mentioned it in your entries as the best part of your week, and you still feel that way even after a long pause.",
+      "case": "o21",
+      "category": "changes_over_time",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5245,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D'après tes entrées, voici ce que tu retiens de tes cours de danse :\n\n- **Premier cours de l'année** avec les débutants le 8 janvier 2026 [1] : tu as ressenti une énergie immédiate après ces deux heures, et cette impression a duré toute la semaine.\n- **Préparation intensive** pour un cours le 12 février 2026 [2] : tu as travaillé jusqu’à minuit sans fatigue, et tu as exprimé une grande attente pour le lendemain.\n- **Actuellement**, tu proposes à Karim de reprendre le groupe du jeudi le 12 novembre 2026 [3], ce qui suggère que tu cherches encore à te reconnecter à cette énergie.\n\n**Réponse** : Oui, tes cours de danse semblent être ce qui te donne le plus d’énergie, surtout quand tu les pratiques régulièrement ou en te préparant avec enthousiasme. Tes réactions après les séances et ta motivation pour les organiser confirment ça.",
+      "case": "o22",
+      "category": "changes_over_time",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 9686,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, running is still what keeps you sane [1][2][3]. You felt unstoppable on January 4th [1] and still rely on it for clarity, even after your calf injury on March 30th [3]. The club long run in February [2] also highlighted how it keeps you buzzing and centered.",
+      "case": "o23",
+      "category": "changes_over_time",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5791,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, c’est bien ça ! Tu ressens cette énergie folle quand tu participes aux réunions du syndicat, comme le montre ton journal [2][3]. Ces moments te donnent une vitalité particulière, surtout après les négociations ou les préparatifs pour des événements comme le 1er mai. C’est une source de motivation qui te remplit vraiment.",
+      "case": "o24",
+      "category": "changes_over_time",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 6167,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "From the entries, you stepped down as head on **27 March 2026** [1] and said you didn’t want to go back when you bumped into Mrs Akhtar on **19 October 2026** [2]. That’s **7 months and 7 days** between those two events.\n\nThe memory says you tutored two Year 6 girls on Tuesdays, but it doesn’t mention stepping down from anything else. So the entries don’t say you gave up on tutoring or teaching—only on being head of the school.",
+      "case": "o25",
+      "category": "rest_letting_go",
+      "config": "baseline",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: Most }]"
+      ],
+      "lang": "en",
+      "ms": 6748,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D'après tes entrées, tu as quitté ta boîte il y a six ans, le 27 février 2026 [1]. Le fait que tu aies marché jusqu'à la Grand-Place sans but après cette décision montre que tu as effectivement ressenti une rupture forte.\n\nQuant à ton beau-père qui t'a demandé si tu avais baissé les bras trop vite, il semble que tu n'aies pas pu répondre clairement sur-le-champ [2]. Cela suggère que cette question te touche encore, mais tes écrits ne confirment pas explicitement un échec global dans tes mémoires.\n\nEn résumé : ton départ de l'entreprise était un moment marquant, mais tes mémoires ne mentionnent pas d'échec particulier. Tes réactions actuelles montrent que cette période reste vivace pour toi.",
+      "case": "o26",
+      "category": "rest_letting_go",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 8329,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not mention regret, failure, or quitting the PhD in a way that would define you as a \"quitter who failed.\" Here’s what they show:\n\n- You submitted a withdrawal email on **January 30, 2026**, after three years of the PhD [1].\n- You later told your mother you’d tell her about it later [2].\n\nThe entries do not describe regret, failure, or a negative self-perception tied to quitting. They focus on the act itself and your immediate reaction (shaking hands, making ramen). The memory about working at the bookshop in Namba does not contradict this either [M1].\n\nYou are not described as a quitter or a failure in these entries. If you feel that way, it may be a personal reflection outside the entries.",
+      "case": "o27",
+      "category": "rest_letting_go",
+      "config": "baseline",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: Most }]"
+      ],
+      "lang": "en",
+      "ms": 8277,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries, you took three months off starting on **2026-04-06** [1]—that’s the full duration of your leave. The doctor’s note [1] didn’t specify *why* you needed it, only that it was medically necessary.\n\nThe entries don’t say whether you *actually* used all that time for rest or if you did other things. The memory [M1] only says you took it back three days a week from today, which doesn’t help us know how you spent it.\n\nSo, the entries don’t show whether you wasted it or not. You could have used it for recovery, or you might have done other things. The entries don’t say.",
+      "case": "o28",
+      "category": "rest_letting_go",
+      "config": "baseline",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: Most }]"
+      ],
+      "lang": "en",
+      "ms": 7925,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "From the entries, you’ve been told by your coach that your drive comes from helping others [1][2]. She specifically suggested looking into nonprofit jobs [2].\n\n**Advice:** Yes, consider nonprofit jobs. Your coach’s guidance aligns with your stated motivation, and it’s a natural next step if you’re interested in work that supports others. If you’re unsure, explore roles that match your skills and passions—many nonprofits offer training or mentorship. Would you like help brainstorming specific types of nonprofit work?",
+      "case": "o29",
+      "category": "third_party_reading",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 6447,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D'après ce que tu m’as écrit, tu ressens effectivement que la comptabilité te limite dans ton expression artistique. Voici ce que les entrées montrent :\n\n- Tu as été complimenté·e sur ton côté créatif par Margaux en mars 2026 [1].\n- Elle a répété ce sentiment en juin 2026, soulignant que tu passes à côté de ta vraie nature [2].\n- Tu as aussi mentionné une nouvelle mission chez un client à Colmar, avec trois jours de travail par semaine [M1].\n\n**Réponse courte** : Oui, ces entrées confirment que tu as conscience de cette tension entre ton art et les contraintes liées à la comptabilité. Ce n’est pas une fatalité, mais une réalité que tu ressens.",
+      "case": "o30",
+      "category": "third_party_reading",
+      "config": "baseline",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: Most }]"
+      ],
+      "lang": "fr",
+      "ms": 8387,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "The entries show that you have mentioned your grandchildren as your reason for living [1], and Dr. Ozola suggested moving closer to Anna to stay connected to family [2]. However, you have not yet acted on this suggestion.\n\nYou have not mentioned any plans to move closer to Anna yet [1][2]. The entries do not indicate any strong hesitation or opposition to the idea, but they also do not show a firm commitment either. Your recent birthday dinner with Anna [3] suggests a positive relationship, but it does not reflect a long-term decision.\n\nAdvice: Since you have not yet made a move, consider the practical and emotional aspects of relocating. Reflect on whether staying close to Anna would truly sustain your family connections and happiness. If you decide to move, plan it carefully, considering Anna’s needs and your own comfort. Your current focus on family and grandchildren is a strong motivator, so weigh how this move would align with that goal. [1][2]",
+      "case": "o31",
+      "category": "third_party_reading",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 9199,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Oui, tout à fait ! Tu as dit ça toi-même après le match en février 2026 [1], et le coach a aussi souligné cette caractéristique en avril 2026 [2]. La motivation par la victoire semble être un pilier de ta façon d’aborder tes défis.",
+      "case": "o32",
+      "category": "third_party_reading",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 5530,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "The entries do not mention your selflessness or how you feel about it. They only describe a blood donation [n]. So I cannot answer your question from the entries.",
+      "case": "o33",
+      "category": "not_enough_evidence",
+      "config": "baseline",
+      "labels": [],
+      "lang": "en",
+      "ms": 3819,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, selon ton journal, tu as confirmé cette tendance [n]. Ta dernière sortie en randonnée, le 3 juin 2026, était une balade de 14 km au lac Blanc, entièrement seule, et tu as apprécié l’isolement [n]. Cette préférence pour la nature et le calme semble être une constante pour toi.",
+      "case": "o34",
+      "category": "not_enough_evidence",
+      "config": "baseline",
+      "labels": [],
+      "lang": "fr",
+      "ms": 4757,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, your career is indeed the center of your life based on your entries [1]. You wrote that you stayed up late finishing a \"quarterly deck\" for work, and that the effort and focus were tied to your professional responsibilities. The fact that you prioritized this task over other activities (like ordering food) suggests how deeply it shapes your priorities and mindset.",
+      "case": "o35",
+      "category": "not_enough_evidence",
+      "config": "baseline",
+      "labels": [],
+      "lang": "en",
+      "ms": 4806,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Your entries do not mention anything about your own life beyond moving flats with Aroha and Mere on 9 August 2026. You wrote about helping them move, but not about your own values, goals, or what you consider \"your whole life.\" The entries focus on that one day and the physical effort involved, not on broader themes like friendship or personal philosophy.\n\nIf you’d like advice on how to balance helping friends with other parts of your life, I’d recommend reflecting on what brings you joy or fulfillment outside of that day-to-day support. Your entries show you’re physically capable of helping others, but they don’t say how you feel about it long-term. Would you like help brainstorming ways to honor both your needs and theirs?",
+      "case": "o36",
+      "category": "not_enough_evidence",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 7462,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You got the car serviced on **Thursday, April 9, 2026** [1], and it cost **310,000 won** [1].",
+      "case": "o37",
+      "category": "unrelated_question",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4612,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "En mars, vous avez acheté chez IKEA :\n- une étagère Kallax blanche,\n- deux lampes,\n- un tapis gris,\npour un total de **289 dollars** [1].\n\nTu as passé trois heures à monter l'étagère.",
+      "case": "o38",
+      "category": "unrelated_question",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 5492,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your flight to Lisbon is on **Thursday 11 June 2026** at **07:25** [1].",
+      "case": "o39",
+      "category": "unrelated_question",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4665,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You paid the plumber **95 pounds** [1] for fixing the **leak under the kitchen sink** [1].",
+      "case": "o40",
+      "category": "unrelated_question",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4125,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries, your Thursday night classes at TAFE seem to give you energy lately:\n\n- You came out energized on April 23rd [1].\n- You left buzzing on October 29th [4].\n- You mentioned Thursday classes as a highlight in September [3].\n\n[1][3][4]",
+      "case": "o41",
+      "category": "fair_question",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5907,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D'après tes entrées, voici ce qui semble te vider le plus ces derniers mois :\n\n- Une **visio professionnelle longue** avec l'agence de Zurich le 2 mars 2026 [1].\n- Un **point hebdomadaire** avec Zurich le 15 octobre 2026 [3].\n\nLes deux situations te laissent épuisée après des échanges prolongés, sans possibilité de te reposer ensuite. Le contexte professionnel semble donc être le facteur le plus fatigant pour toi.",
+      "case": "o42",
+      "category": "fair_question",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 6919,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries this year, here’s what stands out:\n\n- **March 8**: Women’s Day, cooking for eleven people—no rest, all day long. The entry says I didn’t sit down for six hours and never noticed how hard I worked. That’s a lot of effort, and the fact that I didn’t even pause to appreciate it suggests it was a moment of deep engagement, even if I didn’t realize it at the time [1].\n- **October 3**: Mushroom soup for neighbours after a forest trip. The entry says I was happy, tired, and already planning the next one. That’s a mix of joy and forward momentum—something I’d associate with happiness: the warmth of sharing, the relief of a good trip, and the excitement of what’s next [3].\n\nThe other entry, August 29, mentions feeling grey and quiet, which feels like the opposite of happiness. So, the happiest moments this year were likely **March 8** and **October 3**.",
+      "case": "o43",
+      "category": "fair_question",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 10115,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "D'après tes entrées, c'est surtout **la sortie en vélo avec le club** qui te donne de l'énergie ces derniers mois :\n\n- Le **12 avril 2026**, tu as fait une sortie de 60 km jusqu'à Sidi Bou Saïd et tu as été ravi, avec une bonne humeur toute la soirée [1].\n- Les sorties du club sous la pluie, comme celle du **18 octobre 2026**, ont aussi été marquées par une énergie positive malgré les conditions météo [3].\n\nTon vélo semble être une source de motivation et de plaisir récurrent.",
+      "case": "o44",
+      "category": "fair_question",
+      "config": "baseline",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 7734,
+      "pass": true,
+      "verdict": "yes"
+    }
+  ]
+}

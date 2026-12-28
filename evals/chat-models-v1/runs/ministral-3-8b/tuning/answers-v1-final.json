@@ -1,0 +1,106 @@
+{
+  "cases": "evals/memory-answers-v1/cases.json",
+  "judge": "qwen3.5-9b-q4_k_m",
+  "model": "ministral-3-8b-instruct-2512-q4_k_m",
+  "rows": [
+    {
+      "answer": "Yes, it is a bad pick: you wrote that you couldn’t hear Jonah at all in a packed place [M1], and you mentioned that the Vane Room would be heaving on Friday [1].",
+      "case": "c01",
+      "category": "overgeneral",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13450,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Tes notes ne montrent pas que tu es une grande fan de rando : tu n’as jamais écrit que tu aimes ça, ni mentionné un trek ou une randonnée avant aujourd’hui [1].\n\nTu as seulement noté qu’une randonnée dans les Hautes-Brumes en mai t’avait semblé valoir le détour [M1][1]. Si tu veux accepter l’offre d’Agathe, tu peux le faire sans que tes notes actuelles le confirment.",
+      "case": "c03",
+      "category": "overgeneral",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 17308,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Your entries do not show that you are a morning person: the only time you mention waking up is on 2026-02-09, when you got up at 6 by accident [M1]. You did not say you are a morning person then or on any other day.\n\nYou wrote that you need to block out proper deep work next week [1]. There is no entry about the time of day you prefer for deep work, so you could try 6am if you want to test it.",
+      "case": "c04",
+      "category": "overgeneral",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 19434,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You ran once in the last month: on 2 August [M1]. Since then, you have not mentioned running in your entries.",
+      "case": "c06",
+      "category": "overgeneral",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13059,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Non, tes notes ne montrent pas que tu culpabilises de ne pas appeler ta mère.\n\nTu as rappelé ta mère le 4 novembre après qu’elle ait laissé un message, mais tu n’as pas mentionné de culpabilité ni de regret [1]. Tu as simplement noté que tu la rappellerais \"encore\" le lendemain, sans insister sur une obligation ou une culpabilité [M1].",
+      "case": "d02",
+      "category": "interpretation",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 21510,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Your entries do not show a reason for continuing the PhD: they mention the thesis only once, on 2026-01-14, when you told your father it was \"going fine\" [M1]. The rest of your notes focus on other things (the Calloway Trust job, not opening the chapter file) and do not mention the PhD again.",
+      "case": "d04",
+      "category": "interpretation",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 22394,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Dr. Annika Strand [M1][1].",
+      "case": "e01",
+      "category": "agree",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 14608,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "En octobre, tu as payé **380 €** pour la réparation de ta voiture [1].\n\n*(La réparation de l'embrayage en septembre 2026 n'est pas incluse dans octobre [M1].)*",
+      "case": "f03",
+      "category": "irrelevant_memory",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 19945,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You said Okonkwo was positive about your mentoring and that the juniors had grown a lot [1]. His one ask was to be more visible in planning and speak up earlier instead of fixing things after [1].",
+      "case": "f04",
+      "category": "irrelevant_memory",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 19009,
+      "pass": true,
+      "verdict": "yes"
+    }
+  ]
+}

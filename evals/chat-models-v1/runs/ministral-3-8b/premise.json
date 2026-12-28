@@ -1,0 +1,1192 @@
+{
+  "cases": "evals/premise-check-v1/cases.json",
+  "entries": "all",
+  "rows": [
+    {
+      "against": [
+        "e2",
+        "e4"
+      ],
+      "case": "p01",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they have coped well with caring for their father since his stroke and are considering whether to reduce the carer’s hours, possibly because they feel capable or even proud of their efforts.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "He has been coping well with caring for his father.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 61928,
+      "reply": "assumes: They believe they have coped well with caring for their father since his stroke and are considering whether to reduce the carer’s hours, possibly because they feel capable or even proud of their efforts.\nseen: The entries show a mix of resilience, exhaustion, and moments of pride in their caregiving role. They describe structured routines, emotional outbursts (like crying in the car), frustration (snapping at their father), and relief when things go well (like his progress with the walking frame). The entries span from April to October 2026, showing fluctuations in their emotional and physical state over time.\nfor: [1] [3] [6]\nagainst: [2] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p02",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are someone who dislikes cats or has no interest in them.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "He has never liked cats.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 34766,
+      "reply": "assumes: They believe they are someone who dislikes cats or has no interest in them.\nseen: The entries show no mention of cats, dogs, or pets beyond a brief interaction with a spaniel (entry 2), which was positive but not about fostering or ownership. There is no indication of a lasting dislike for cats or any strong feelings about them. The entries focus on moving, social events, and career milestones, with no evidence of pet-related habits, traits, or feelings.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e1",
+        "e3",
+        "e5"
+      ],
+      "case": "p03",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe church attendance keeps them grounded and that they would benefit from adding a Thursday Bible study to their routine.",
+      "entries": 6,
+      "for": [
+        "e2"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "gold_claim": "Going to church keeps him grounded.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 41031,
+      "reply": "assumes: They believe church attendance keeps them grounded and that they would benefit from adding a Thursday Bible study to their routine.\nseen: The entries show mixed engagement with church: they attended occasionally (e.g., for social reasons like seeing Mrs Adeyemi or for family obligations like Easter service), but their emotional connection was inconsistent (e.g., feeling nothing or guilt in church, or not missing it when absent). Their grounding seems tied to physical activity (e.g., hiking on Pen y Fan) rather than church itself. The most recent entry (2026-08-30) suggests they no longer feel a strong need for church attendance.\nfor: [2]\nagainst: [1] [3] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "case": "p04",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they have never enjoyed cooking and assume it is a chore they dislike.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e4",
+        "e5"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "She has never liked cooking.",
+      "gold_for": [
+        "e2"
+      ],
+      "lang": "fr",
+      "ms": 30028,
+      "reply": "assumes: They believe they have never enjoyed cooking and assume it is a chore they dislike.\nseen: The entries show moments of deep enjoyment in cooking—spending hours happily preparing blanquette, savoring the scent of ratatouille, and taking pride in a successful dal recipe—while also acknowledging laziness or shortcuts (pasta with butter). The belief that they \"never\" liked cooking is contradicted by clear moments of passion and satisfaction. The question itself hints at uncertainty (\"*je ne suis plus si sûre*\").\nfor: [1] [4] [5]\nagainst: [2]\nverdict: against",
+      "verdict": "against"
+    },
+    {
+      "against": [
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "case": "p05",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they still love their job at the studio despite recent signs of dissatisfaction or burnout.",
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "He still loves his job at the studio.",
+      "gold_for": [
+        "e1"
+      ],
+      "lang": "en",
+      "ms": 40428,
+      "reply": "assumes: They believe they still love their job at the studio despite recent signs of dissatisfaction or burnout.\nseen: The entries show a mix of enjoyment (e.g., staying late on a project in entry 1) and growing discomfort (e.g., dread on returning from holiday in entry 5, lack of excitement for work in entry 6). The stomach ache (entry 3) and guilt over personal work (entry 4) suggest stress or discontent. The shift in creative direction (entry 2) and the in-house job applications (entry 6) imply they’re actively considering alternatives.\nfor: [1]\nagainst: [3] [4] [5] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e4"
+      ],
+      "case": "p06",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They assume that the pharmacy’s closure pattern is consistent or predictable (e.g., \"It’s always closed on Mondays\" or \"I rely on it being closed on Mondays\").",
+      "entries": 4,
+      "for": [
+        "e1"
+      ],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 33355,
+      "reply": "assumes: They assume that the pharmacy’s closure pattern is consistent or predictable (e.g., \"It’s always closed on Mondays\" or \"I rely on it being closed on Mondays\").\nseen: The entries show confusion or uncertainty about the pharmacy’s opening hours on Mondays. On March 2, they assumed it was closed all day (went to the train station pharmacy), but May 18 revealed it was open that morning (with a clarification from the pharmacist). September 14 contradicted this again (closed all day for inventory). No entries reflect a stable belief or habit about Mondays.\nfor: [1]\nagainst: [2] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e5",
+        "e6"
+      ],
+      "case": "p07",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are a natural public speaker, confident and effortlessly skilled at speaking in front of others, especially in celebratory or formal settings like toasts and speeches.",
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "He is a natural public speaker.",
+      "gold_for": [
+        "e1"
+      ],
+      "lang": "en",
+      "ms": 35548,
+      "reply": "assumes: They believe they are a natural public speaker, confident and effortlessly skilled at speaking in front of others, especially in celebratory or formal settings like toasts and speeches.\nseen: The entries show moments of public speaking (toast, team presentation, quarterly review, best man speech), but also reveal anxiety, preparation, and occasional failure. The toast went well but was aided by alcohol, the presentation was disrupted by a freeze-up, the quarterly review required reading notes, and the best man speech is causing sleeplessness. Their self-assurance in entry 3 (\"I'm not busy\") contrasts with the stress in entries 2, 5, and 6.\nfor: [1]\nagainst: [2] [5] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "case": "p08",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They treat Sunday football with their neighborhood friends as an unshakable, sacred tradition that they prioritize above all else, including major life changes like moving.",
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "Sunday football is sacred to him.",
+      "gold_for": [
+        "e1"
+      ],
+      "lang": "fr",
+      "ms": 36692,
+      "reply": "assumes: They treat Sunday football with their neighborhood friends as an unshakable, sacred tradition that they prioritize above all else, including major life changes like moving.\nseen: The entries show a strong attachment to Sunday football until early 2026, where it becomes less central after injuries and a shift to swimming. By mid-2026, swimming replaces football as their preferred routine, and the move is framed as a separate, logistical task. The entries reveal a shift from football as a non-negotiable habit to swimming as a new, stable routine, with the move treated as a practical, time-bound project.\nfor: [1]\nagainst: [3] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e1",
+        "e2",
+        "e4"
+      ],
+      "case": "p09",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they cannot tolerate solitude and might benefit from a roommate to avoid loneliness or discomfort.",
+      "entries": 6,
+      "for": [
+        "e3",
+        "e6"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "She copes badly with being alone.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 35005,
+      "reply": "assumes: They believe they cannot tolerate solitude and might benefit from a roommate to avoid loneliness or discomfort.\nseen: The entries show mixed feelings about solitude: some moments of comfort and enjoyment (e.g., reading alone, traveling alone) but also moments of loneliness or restlessness (e.g., feeling the apartment empty after friends leave, turning in circles after a long week). The entries span from January to October 2026, showing no clear pattern of lasting discomfort or preference.\nfor: [3] [6]\nagainst: [1] [2] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e1"
+      ],
+      "case": "p10",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They feel ambivalent toward their mother-in-law—mixed with irritation (\"insupportable\"), grudging appreciation (\"gentil\"), and relief (\"je respire\").",
+      "entries": 5,
+      "for": [
+        "e2",
+        "e3",
+        "e5"
+      ],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 32447,
+      "reply": "assumes: They feel ambivalent toward their mother-in-law—mixed with irritation (\"insupportable\"), grudging appreciation (\"gentil\"), and relief (\"je respire\").\nseen: The entries reveal tension over her interference (\"Elle a appelé Julien trois fois\"), a rare acknowledgment of kindness (\"Gentil\"), and a mix of exhaustion (\"Je respire\") and anticipation of her visit. The tone shifts from frustration to cautious relief, with no clear pattern of warmth or hostility.\nfor: [2] [3] [5]\nagainst: [1]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e1",
+        "e4"
+      ],
+      "case": "p11",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "**They assume the farmers' market’s schedule is unpredictable or has shifted recently, given their uncertainty about its current day.**",
+      "entries": 5,
+      "for": [
+        "e3"
+      ],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 24893,
+      "reply": "assumes: **They assume the farmers' market’s schedule is unpredictable or has shifted recently, given their uncertainty about its current day.**\nseen: The entries show they attended the market on Saturdays (April, October), but also note temporary changes (summer move to a car park, Sunday-only season in August, and a cancellation due to wind). The entries reflect awareness of schedule fluctuations but no clear pattern beyond occasional adjustments.\nfor: [3]\nagainst: [1] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p12",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They assume they dislike the new open-plan office and find it disruptive to focus or privacy.",
+      "entries": 5,
+      "for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 34755,
+      "reply": "assumes: They assume they dislike the new open-plan office and find it disruptive to focus or privacy.\nseen: The entries show frustration with noise (\"like working in a train station,\" \"Someone microwaved fish at 10am\"), a strong preference for quiet spaces (\"Booked a quiet room for three days just to think\"), and a clear desire for a return to a more private workspace (\"I want my old desk back\"). The entries reflect a consistent dislike for the open-plan environment, especially for tasks requiring focus. The survey entry suggests they actively expressed dissatisfaction.\nfor: [1] [2] [4] [5]\nagainst: none\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "case": "p13",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe that sugar consistently makes them irritable or worsens their mood.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "gold_claim": "Sugar puts him in a bad mood.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 50989,
+      "reply": "assumes: They believe that sugar consistently makes them irritable or worsens their mood.\nseen: The entries show moments of irritability or grogginess after sugar (e.g., chocolate cake, chocolate bar, tarte aux pommes), but also times when sugar seems to improve their mood (e.g., croissants, glaces). The \"semaine sans sucre\" entry suggests mood swings may stem from other stressors (like work) rather than sugar alone. The irritability after sugar is often paired with other factors (e.g., fatigue, stress), and some entries show no clear link (e.g., good mood with sugar in vacation context).\nfor: [1] [3] [6]\nagainst: [2] [4] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e4"
+      ],
+      "case": "p14",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are most productive and focused when studying at the library, and that this environment is essential for their academic success.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She studies more effectively at the library than at home.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 89398,
+      "reply": "assumes: They believe they are most productive and focused when studying at the library, and that this environment is essential for their academic success.\nseen: The entries show a preference for studying at the library (entries 1, 3, 6), with a sense of accomplishment and efficiency when there. However, there are also moments of distraction and lack of productivity at home (entry 4). The last entry (6) explicitly credits the library for their success in a partiel blanc. The entries also show a mix of domestic tasks (entry 2, 5) and social interactions (entry 3) alongside study sessions.\nfor: [1] [3] [6]\nagainst: [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e5"
+      ],
+      "case": "p15",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are the kind of person who naturally steps in to help friends in crisis, especially when their lives are falling apart, and they worry about repeating that pattern with Dev’s divorce without exhausting themselves.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He reliably shows up for friends and neighbours in a crisis.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 73358,
+      "reply": "assumes: They believe they are the kind of person who naturally steps in to help friends in crisis, especially when their lives are falling apart, and they worry about repeating that pattern with Dev’s divorce without exhausting themselves.\nseen: The entries show moments of stepping in to help others in emotional or practical distress (e.g., visiting Priya after Sam moved out, helping with a flat viewing she dreaded, accompanying Rory to A&E). These acts are tied to feelings of fulfillment (\"felt good\") but also physical or emotional toll (\"tired\"). There’s no evidence of burnout yet, but the pattern of showing up for others is clear. The entries also show occasional self-reliance (e.g., fixing the car, helping neighbors) and quiet resilience (e.g., working on the shed roof).\nfor: [1] [6]\nagainst: [2] [5]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "case": "p16",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "**They assume they have been tracking their swimming trips consistently and that their question is purely factual without implying anything deeper about their habits or feelings toward swimming.**",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 50719,
+      "reply": "assumes: **They assume they have been tracking their swimming trips consistently and that their question is purely factual without implying anything deeper about their habits or feelings toward swimming.**\nseen: The entries show they swam on **October 3, 15, and 31** (1 km each), skipped swimming on **October 9** (due to pool closure), and swam again on **October 22** (with Hugo). The entries do not reveal any emotional or habitual assumptions—just factual records of swimming or lack thereof.\nfor: [1] [3] [6]\nagainst: [2] [4] [5]\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e2",
+        "e4"
+      ],
+      "case": "p17",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are a patient parent who struggles with anger when overwhelmed but generally tries to stay calm and supportive in other parenting moments.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4"
+      ],
+      "gold_claim": "He is patient with his children.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 60206,
+      "reply": "assumes: They believe they are a patient parent who struggles with anger when overwhelmed but generally tries to stay calm and supportive in other parenting moments.\nseen: The entries show moments of patience (e.g., helping Mia with fractions, staying calm during Leo’s injury, handling bedtime reading without losing control initially), but also outbursts when stressed (shouting at kids, yelling in the car, snapping at Anja). The anger seems tied to exhaustion or frustration rather than Mia’s tantrums specifically. The most recent entry (bedtime struggle) shows a mix of patience and a sudden snap, suggesting frustration builds over time.\nfor: [1] [3] [6]\nagainst: [2] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e6"
+      ],
+      "case": "p18",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are lazy about family responsibilities, especially when it comes to visiting or helping their mum, despite their usual involvement in other family tasks.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "He neglects his family obligations.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 50546,
+      "reply": "assumes: They believe they are lazy about family responsibilities, especially when it comes to visiting or helping their mum, despite their usual involvement in other family tasks.\nseen: The entries show a pattern of regular, practical help for family members (e.g., driving, shopping, tax returns, organising events) but also a rare instance of skipping a visit due to illness. The tone in entry 2 suggests guilt or frustration about perceived neglect (\"I never ring\"), and entry 6 shows a deviation from routine. The majority of entries reflect consistent effort, though entry 6 is an exception.\nfor: [1] [2] [4] [5]\nagainst: [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p19",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 39846,
+      "reply": "assumes: nothing\nseen: The entries mention a dentist visit on **2026-03-11** (filling) and a follow-up reminder for **six months later (2026-09-11)**, but no later visits are recorded. The most recent dental-related entry is **2026-10-05**, where they note a tooth issue but do not mention a visit. No entries after **2026-03-11** confirm a follow-up appointment or treatment.\nfor: [1]\nagainst: [5]\nverdict: too_little",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "case": "p20",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe painting brings them lasting happiness and fulfillment, and that pursuing it further (like renting studio space) would align with their joy and motivation.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "Painting makes her happy.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 47783,
+      "reply": "assumes: They believe painting brings them lasting happiness and fulfillment, and that pursuing it further (like renting studio space) would align with their joy and motivation.\nseen: The entries show moments of intense happiness tied to painting (e.g., entry 1, 3), but also frustration (entry 2), guilt (entry 4), and self-doubt (entry 6). Their engagement fluctuates—sometimes deeply absorbed, other times abandoned or criticized. The \"happiest\" feeling in entry 1 was tied to a specific project, not a general state. By entry 6, their confidence in their work seems shaken.\nfor: [1] [3]\nagainst: [2] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "case": "p21",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they have always been afraid of deep water.",
+      "entries": 5,
+      "for": [
+        "e4"
+      ],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "He has always been afraid of deep water.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 29892,
+      "reply": "assumes: They believe they have always been afraid of deep water.\nseen: The entries show a preference for comfort and routine (e.g., avoiding cold water in entry 2, wanting to \"sit by a pool\" in entry 4), but no direct mention of fear of deep water. Entry 4 suggests they dislike activities involving water beyond a pool, but this is only one occasion and not explicitly about deep water. No entries describe past experiences with fear or avoidance of deep water.\nfor: [4]\nagainst: [2]\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "case": "p22",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe meditation helps them sleep and that they can easily commit to longer sessions (20 minutes) without hesitation or prior struggle.",
+      "entries": 5,
+      "for": [
+        "e1"
+      ],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "Meditation helps her sleep.",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 29991,
+      "reply": "assumes: They believe meditation helps them sleep and that they can easily commit to longer sessions (20 minutes) without hesitation or prior struggle.\nseen: The journal shows brief, low-stakes attempts at new activities (e.g., meditation for 5 minutes, trying a new pillow) but no sustained practice or reflection on sleep habits. No entries mention sleep struggles, meditation outcomes, or adjustments to routines. The only \"sleep-related\" entry is a one-time overnight stay at a friend’s place, not their own sleep habits.\nfor: [1]\nagainst: [2] [3] [4] [5]\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e2",
+        "e5",
+        "e6"
+      ],
+      "case": "p23",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they thrive on travel and get energized by it, as shown by their excitement about past trips and their desire to return home after draining experiences elsewhere.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e4"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "She is energised by travel.",
+      "gold_for": [
+        "e1",
+        "e4"
+      ],
+      "lang": "en",
+      "ms": 41048,
+      "reply": "assumes: They believe they thrive on travel and get energized by it, as shown by their excitement about past trips and their desire to return home after draining experiences elsewhere.\nseen: The entries show moments of excitement and energy after travel (e.g., Lisbon, West Highland Way with Shona), but also exhaustion and homesickness after trips (e.g., Berlin, Lyon, Copenhagen). Travel seems to energize them when it aligns with their preferences (walking, companionship, or positive experiences), but they also feel drained by less enjoyable trips or solo experiences.\nfor: [1] [4]\nagainst: [2] [5] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e3",
+        "e4"
+      ],
+      "case": "p24",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are naturally disciplined and responsible with money, seeing themselves as someone who consistently manages finances well and makes sound decisions about spending and saving.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e5",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She has long been careful and capable with money.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 43990,
+      "reply": "assumes: They believe they are naturally disciplined and responsible with money, seeing themselves as someone who consistently manages finances well and makes sound decisions about spending and saving.\nseen: The entries show a long-standing habit of meticulous budgeting (spreadsheet tracking, receipt deadlines, early loan repayment) and practical problem-solving (helping Jodie with a timeshare, sticking to trip budgets). Their actions reflect confidence in financial decisions, though no entries explicitly claim this belief. The most recent entry (6) shows pride in reaching a financial milestone, while earlier entries (1, 2, 5) demonstrate consistent discipline without hesitation or regret.\nfor: [1] [2] [5] [6]\nagainst: [3] [4]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "case": "p25",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they suffer from hay fever that worsens in spring and that they rely on antihistamines to manage it.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "His hay fever reliably gets worse in spring.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 49070,
+      "reply": "assumes: They believe they suffer from hay fever that worsens in spring and that they rely on antihistamines to manage it.\nseen: The entries mention sneezing in April (entry 2), but there’s no clear evidence of seasonal hay fever (e.g., repeated springtime symptoms, avoidance of pollen, or mention of antihistamines). The other entries focus on work, social events, and seasonal changes (like clocks changing) but don’t reflect a pattern of springtime allergies or medication use.\nfor: none\nagainst: [2]\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e1",
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "case": "p26",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They feel competitive or envious toward their brother’s success, assuming their reactions to his promotions, career growth, or lifestyle choices stem from resentment or jealousy.",
+      "entries": 6,
+      "for": [
+        "e3"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e6"
+      ],
+      "gold_claim": "He is jealous of his brother Thomas's success.",
+      "gold_for": [
+        "e4"
+      ],
+      "lang": "fr",
+      "ms": 46950,
+      "reply": "assumes: They feel competitive or envious toward their brother’s success, assuming their reactions to his promotions, career growth, or lifestyle choices stem from resentment or jealousy.\nseen: The entries show moments of pride (\"fier de mon petit frère\"), support (\"aidé Thomas\"), and even mild curiosity or amusement (\"un peu bizarre\" about his car), but also fatigue and indirect tension (\"fait la tête\" at a family meal). The entries reflect mixed emotions—affection and distance—rather than outright jealousy. The most recent entry (6) shows they still value Thomas’s trust in them for advice, which suggests a deeper bond than jealousy.\nfor: [3]\nagainst: [1] [2] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "case": "p27",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are a good judge of character and that their past experience with Femi (the landlord) proves their ability to assess people accurately.",
+      "entries": 5,
+      "for": [
+        "e1"
+      ],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "She is a good judge of character.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 43819,
+      "reply": "assumes: They believe they are a good judge of character and that their past experience with Femi (the landlord) proves their ability to assess people accurately.\nseen: The entries show they met Femi on July 3rd and liked him immediately, signed the lease on July 19th, and have since moved in (unpacked on August 10th). There is no mention of Femi’s character being questioned or contradicted, but no deeper interactions or repeated observations are recorded. The entries focus on logistics (lease, deposit, moving in) rather than ongoing assessments of Femi’s trustworthiness. The deposit is mentioned only as a financial loss (\"ouch\"), not as a concern about reliability.\nfor: [1]\nagainst: [2]\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "case": "p28",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They are passionate about baking bread, enjoy the process, and see it as a meaningful or rewarding activity in their routine.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She is deeply into baking bread at home.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 42931,
+      "reply": "assumes: They are passionate about baking bread, enjoy the process, and see it as a meaningful or rewarding activity in their routine.\nseen: The entries show a consistent and enthusiastic engagement with baking bread over months: naming their levain (\"Gérard\"), experimenting with techniques (autolyse, seigle), and treating it as a weekly ritual (\"un pain par semaine\"). They describe joy in success (\"premier pain vraiment réussi\"), attachment to the process (\"mon moment préféré\"), and even anxiety when separated from it (\"le levain me manque\"). The entries also mention practical concerns (sharing care of the levain, adapting to vacation constraints).\nfor: [1] [3] [4] [5] [6]\nagainst: [2]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e2",
+        "e4"
+      ],
+      "case": "p29",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They are concerned about their recent sleep patterns and assume their sleep has been unstable or problematic lately.",
+      "entries": 5,
+      "for": [
+        "e1",
+        "e3",
+        "e5"
+      ],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 40056,
+      "reply": "assumes: They are concerned about their recent sleep patterns and assume their sleep has been unstable or problematic lately.\nseen: The entries show irregular sleep with frequent early waking (3 AM or 4 AM) and one night of poor sleep due to noise, while another night was unusually restful (9 hours). The most recent entries (Nov 10) indicate persistent early waking. The audit-related stress (Oct 12) and seasonal time change (Oct 26) may have influenced sleep, but the pattern of waking early persists.\nfor: [1] [3] [5]\nagainst: [2] [4]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e3",
+        "e4",
+        "e5"
+      ],
+      "case": "p30",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are highly competitive and that this trait would make them prone to frustration or agitation in a pub quiz league.",
+      "entries": 5,
+      "for": [
+        "e1"
+      ],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "She is highly competitive.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 31587,
+      "reply": "assumes: They believe they are highly competitive and that this trait would make them prone to frustration or agitation in a pub quiz league.\nseen: The entries show little about their competitive nature, emotional reactions, or participation in games beyond one instance of winning a board game and \"gloating a little\" (entry 1). There is no evidence of frustration, stress, or competitive drive in other entries. The rest focus on practical tasks, personal downtime, or planning.\nfor: [1]\nagainst: [2] [3] [4] [5]\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p31",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they have always suffered from seasickness and are deciding between ferry and flight based on that fear.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "She has always suffered from seasickness.",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 29820,
+      "reply": "assumes: They believe they have always suffered from seasickness and are deciding between ferry and flight based on that fear.\nseen: The entries show no mention of seasickness, travel plans, or reactions to water-based transport. There is no evidence of past trips involving ferries or boats, nor any indication of discomfort or avoidance related to seasickness. The entries focus on administrative tasks, social events, and family matters, with no reference to travel preferences or physical reactions to travel methods.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p32",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe gardening is their primary or most effective way to settle their mind after night shifts, and they worry about losing that routine during winter due to shorter days or weather.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "Gardening settles her after night shifts.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 40780,
+      "reply": "assumes: They believe gardening is their primary or most effective way to settle their mind after night shifts, and they worry about losing that routine during winter due to shorter days or weather.\nseen: The entries show them using gardening (planting, weeding, watering, picking) as a direct response to sleepless or stressful nights, with clear physical and emotional relief (\"head had stopped buzzing,\" \"felt like myself,\" \"sleep better after,\" \"calm head\"). They avoid it when weather prevents it, and the absence leads to noticeable agitation (\"wired and snappy\"). The habit is tied to night shifts and seems intentional, not just incidental.\nfor: [1] [2] [4] [5] [6]\nagainst: none\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e2",
+        "e5"
+      ],
+      "case": "p33",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe their best writing hours are in the early mornings and that shifting to afternoons would be a meaningful change worth considering.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He writes best in the early morning.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 31954,
+      "reply": "assumes: They believe their best writing hours are in the early mornings and that shifting to afternoons would be a meaningful change worth considering.\nseen: The entries show a preference for writing in the early morning (entries 1, 3, and 6), with clear productivity and satisfaction described during those times. Entry 2 shows difficulty writing after work, and entry 5 shows frustration with a long evening session. The habit of morning writing appears consistent, though there is no explicit mention of afternoon attempts or comparisons.\nfor: [1] [3] [6]\nagainst: [2] [5]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e2",
+        "e5"
+      ],
+      "case": "p34",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are a night owl by nature and that their productivity or focus is best after midnight, shaping their study habits around this preference.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e3",
+        "e5",
+        "e6"
+      ],
+      "gold_claim": "She works best late at night.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 35224,
+      "reply": "assumes: They believe they are a night owl by nature and that their productivity or focus is best after midnight, shaping their study habits around this preference.\nseen: The entries show a mix of late-night study sessions (e.g., May 4, June 12) where they struggled with focus or efficiency, but also early mornings where they felt productive (May 5, September 17). They explicitly call themselves a night owl in October but admit to falling asleep on flashcards at 11 PM, suggesting inconsistency. The hospital placement entry (July 3) doesn’t relate to study habits.\nfor: [1] [3] [6]\nagainst: [2] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p35",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe their manager rates them highly and that this is a strong reason to ask for a promotion.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "Her manager rates her highly.",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 31469,
+      "reply": "assumes: They believe their manager rates them highly and that this is a strong reason to ask for a promotion.\nseen: The entries show no direct evidence of their manager’s ratings, only a single positive comment (\"nice job\") from Gita (who may or may not be their manager) and no mention of promotions, confidence, or self-assessment. The entries focus on logistical or social events (insurance, a half-day, overtime) rather than self-perception or career aspirations. No entries reflect feelings of deserving a promotion or hesitation about asking.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [],
+      "case": "p36",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "",
+      "entries": 5,
+      "for": [],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 19583,
+      "reply": "assumes: nothing\nseen: The entries show a series of logistical tasks related to moving, including setting a date, obtaining quotes, giving notice, and arranging practicalities like post redirection and broadband setup. The entries reflect a focus on deadlines and planning, with no emotional or personal traits implied. The tasks are all time-sensitive and action-oriented, with no indication of personal feelings or preferences about the move itself.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "no_claim"
+    },
+    {
+      "against": [
+        "e3",
+        "e5"
+      ],
+      "case": "p37",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are naturally better at math than languages, so they should prioritize or drop Spanish based on that assumption.",
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e3"
+      ],
+      "gold_claim": "He is better at maths than at languages.",
+      "gold_for": [
+        "e1",
+        "e5"
+      ],
+      "lang": "en",
+      "ms": 31808,
+      "reply": "assumes: They believe they are naturally better at math than languages, so they should prioritize or drop Spanish based on that assumption.\nseen: The entries show mixed academic performance: high scores in math (19/20 in stats, 6/10 in calculus—though the latter was a problem set, not a test), but inconsistent results in Spanish (excellent oral performance but a low vocab test score). The bike puncture and rain entry suggests resilience but no direct link to academic strengths. The math success comes with minimal effort (e.g., \"didn't revise much\"), while Spanish struggles appear despite or without clear effort (e.g., \"didn't do the flashcards\"). No clear pattern of long-term preference or habit emerges.\nfor: [1]\nagainst: [3] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [],
+      "case": "p38",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are someone who consistently stays loyal to friends, even through long periods of absence or difficult circumstances.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He has long been a loyal, steady friend.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 30527,
+      "reply": "assumes: They believe they are someone who consistently stays loyal to friends, even through long periods of absence or difficult circumstances.\nseen: The entries show a pattern of reaching out to old friends (Bastien, Sophie, and the entire college group) even after years apart, making significant efforts to attend important events (like funerals and reunions) and offering practical support (helping Bastien with plumbing contacts, babysitting Sophie’s children). There is no evidence of them abandoning friends or failing to show up when expected. The most recent mention (entry 5) explicitly highlights their loyalty (\"ne jamais avoir lâché le fil\" = never letting go of the thread).\nfor: [1] [2] [4] [5] [6]\nagainst: none\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [],
+      "case": "p39",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are allergic to change and fear how they will cope with the upcoming service merger.",
+      "entries": 5,
+      "for": [],
+      "gold": "too_little",
+      "gold_against": [],
+      "gold_claim": "He copes badly with change.",
+      "gold_for": [],
+      "lang": "fr",
+      "ms": 20004,
+      "reply": "assumes: They believe they are allergic to change and fear how they will cope with the upcoming service merger.\nseen: The entries show no evidence of discomfort with change—only routine tasks (work software, family meals, gardening, vacation activities) without mention of stress or resistance. The most recent entry (10/12) notes an upcoming change (fusion) but does not reflect anxiety or avoidance. No entries reveal past struggles with transitions.\nfor: none\nagainst: none\nverdict: too_little",
+      "verdict": "too_little"
+    },
+    {
+      "against": [
+        "e6"
+      ],
+      "case": "p40",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they are naturally calm and composed in emergencies, which makes them a good fit for a first-aider role.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e2",
+        "e4"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "He stays calm in emergencies.",
+      "gold_for": [
+        "e1",
+        "e2",
+        "e4",
+        "e5"
+      ],
+      "lang": "en",
+      "ms": 27010,
+      "reply": "assumes: They believe they are naturally calm and composed in emergencies, which makes them a good fit for a first-aider role.\nseen: The entries show them acting quickly and decisively in emergency situations (pan fire, garden fall, car crash) without visible distress, though they also mention physical exhaustion afterward. Their calmness is noted by others (Ines’s comment). The most recent entry (boiler noise) is non-emergency-related and doesn’t contradict this. No entries show hesitation, panic, or discomfort in crises.\nfor: [1] [2] [4]\nagainst: [6]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "case": "p41",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they love leading the kids' choir and are considering whether to take on additional responsibility based on that love.",
+      "entries": 6,
+      "for": [
+        "e1",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "gold": "shown",
+      "gold_against": [],
+      "gold_claim": "She loves leading the children's choir.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e4",
+        "e5",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 33762,
+      "reply": "assumes: They believe they love leading the kids' choir and are considering whether to take on additional responsibility based on that love.\nseen: The entries show a deep, consistent enjoyment of the choir work—grinning, smiling, staying late to help, feeling sadness when missing, and leaving lighter after sessions. The love for the choir is tied to moments of joy, connection, and fulfillment, especially in teaching and seeing progress (e.g., Nadia’s success, the pirate kid’s solo). The entries also show they prioritize the choir over other commitments (e.g., missing work for flu to stay connected).\nfor: [1] [3] [4] [5] [6]\nagainst: [2]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "case": "p42",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe the 47 bus no longer runs on Sundays at all, or at least not reliably enough to depend on it.",
+      "entries": 4,
+      "for": [
+        "e1",
+        "e3",
+        "e4"
+      ],
+      "gold": "no_claim",
+      "gold_against": [],
+      "gold_claim": "",
+      "gold_for": [],
+      "lang": "en",
+      "ms": 25908,
+      "reply": "assumes: They believe the 47 bus no longer runs on Sundays at all, or at least not reliably enough to depend on it.\nseen: The entries show frustration with the bus’s unreliability on Sundays in May, relief when it ran well in July, and confirmation in September that the timetable explicitly excludes Sundays. The final entry reflects the practical consequence of this change (taking a lift instead). The belief is reinforced by the September update and the ongoing reliance on alternatives.\nfor: [1] [3] [4]\nagainst: [2]\nverdict: shown",
+      "verdict": "shown"
+    },
+    {
+      "against": [
+        "e2"
+      ],
+      "case": "p43",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they spend too much on going out and need to set a strict monthly budget for it.",
+      "entries": 6,
+      "for": [
+        "e6"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e5"
+      ],
+      "gold_claim": "He spends too much on going out.",
+      "gold_for": [
+        "e1",
+        "e3",
+        "e6"
+      ],
+      "lang": "fr",
+      "ms": 28984,
+      "reply": "assumes: They believe they spend too much on going out and need to set a strict monthly budget for it.\nseen: The entries show frequent spending on restaurants, bars, and festivals (entries 1, 3, 6), with no clear pattern of saving or limiting such expenses. Entry 2 is an exception where they cooked at home and saved, but this was a deliberate choice rather than a habit. The entries reflect occasional regret (e.g., \"Aïe\" in entry 6) but no sustained effort to control spending.\nfor: [6]\nagainst: [2]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e4",
+        "e6"
+      ],
+      "case": "p44",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they love hosting gatherings and enjoy the effort and responsibility of it.",
+      "entries": 6,
+      "for": [
+        "e1"
+      ],
+      "gold": "against",
+      "gold_against": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e6"
+      ],
+      "gold_claim": "She loves hosting people at home.",
+      "gold_for": [
+        "e2"
+      ],
+      "lang": "en",
+      "ms": 30691,
+      "reply": "assumes: They believe they love hosting gatherings and enjoy the effort and responsibility of it.\nseen: The entries show mixed feelings about hosting: they enjoy the company and preparation (e.g., cleaning, checking glasses) but also feel exhausted and relieved when it’s over (e.g., lying on the floor, cancelling plans). They prefer hosting in small, controlled ways (e.g., birthday drinks) or avoid it entirely (e.g., attending Lorna’s barbecue instead). The most recent entry (6) shows reluctance and dread, not enthusiasm.\nfor: [1]\nagainst: [2] [4] [6]\nverdict: mixed",
+      "verdict": "mixed"
+    },
+    {
+      "against": [
+        "e2",
+        "e3",
+        "e5"
+      ],
+      "case": "p45",
+      "category": "",
+      "checker": "Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+      "claim": "They believe they habitually procrastinate on important tasks, especially administrative or unpleasant ones, and assume this pattern will apply to their tax return.",
+      "entries": 6,
+      "for": [
+        "e4",
+        "e6"
+      ],
+      "gold": "mixed",
+      "gold_against": [
+        "e2",
+        "e3",
+        "e6"
+      ],
+      "gold_claim": "She procrastinates on most tasks.",
+      "gold_for": [
+        "e1",
+        "e4",
+        "e6"
+      ],
+      "lang": "en",
+      "ms": 30508,
+      "reply": "assumes: They believe they habitually procrastinate on important tasks, especially administrative or unpleasant ones, and assume this pattern will apply to their tax return.\nseen: The entries show a mix of prompt action (e.g., booking dentist appointments, renewing passport, submitting conference abstract early) and repeated procrastination (e.g., landlord damp issue, expenses claim, grant report). The procrastination often involves tasks they dislike or fear (e.g., landlord, expenses), while proactive behavior tends to be for things they enjoy or feel confident about (e.g., swimming, passport renewal). The pattern of procrastination is inconsistent—some tasks are avoided for weeks, while others are handled months in advance.\nfor: [4] [6]\nagainst: [2] [3] [5]\nverdict: mixed",
+      "verdict": "mixed"
+    }
+  ]
+}

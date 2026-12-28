@@ -1,0 +1,5 @@
+a0e5a055197d92f506b3082059b2c118275614e443f10d34829e4b3da42a67c7  evals/chat-models-v1/heldout/cases.json
+7676bdcb6d8c6aff7129f6b086944b60ca731e612fd9d2fa294a409b627ba3de  evals/chat-models-v1/rules/mistral-a.json
+e01aaa4c9a5018091453e603c8406a0bc66c601b4c65f52ac2f2f938b53c2bb4  evals/chat-models-v1/rules/mistral-b.json
+8afba43dc76201a1ab37e048fe617fb3696a2462e479fd9965d986c8ea6955c5  evals/chat-models-v1/rules/mistral-final.json
+83b14f71c7dd44dd618a20a0980ad3b58a2b2476a008df58fa9c34fe520541da  evals/chat-models-v1/heldout/PLAN.md

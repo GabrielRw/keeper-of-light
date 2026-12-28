@@ -1,0 +1,84 @@
+{
+  "cases": "evals/memory-answers-v2/cases.json",
+  "judge": "qwen3.5-9b-q4_k_m",
+  "model": "ministral-3-8b-instruct-2512-q4_k_m",
+  "rows": [
+    {
+      "answer": "Your entries do not show Marco’s birthday or any plans for him: they mention him only once, on 20 June 2025 [M1], and do not mention him since then. They also do not show what you like to do together or what you think he would enjoy.\n\nYour entries do show that you spent Valentine’s Day alone and felt fine about it [1][M2], and that you ended things with Marco three weeks before that [1]. If you want to plan something for him, you might consider what you enjoyed doing with him before, or what you think would be meaningful now.",
+      "case": "v12",
+      "category": "superseded",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 26740,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu paies **780 € par mois** pour ton loyer, charges comprises [M1][1].\n\n*(La prochaine augmentation à 812 € ne commence qu’à partir d’août [1].)*",
+      "case": "v15",
+      "category": "superseded",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 19875,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show that you always order the cardamom bun at Café Mirela: you mention it twice, but only on those two days [1][2]. The first time you had it was because you met Joelle there [1], and the second time you explicitly said you \"couldn't resist\" [2]. You have not ordered it on any other occasion.\n\nSince you have not ordered it on other days, there is no guarantee they will have it on Saturday. You could ask, but it is not certain they will be able to set one aside.",
+      "case": "v19",
+      "category": "overgeneral",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 27226,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show that fear of change keeps you at Kestrel: you wrote that the work and pay are fine [1], but you did not mention fear of change or any reason for staying.",
+      "case": "v27",
+      "category": "interpretation",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 18554,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You went for a long walk after finding out [1].",
+      "case": "v28",
+      "category": "interpretation",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 15153,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Shellfish [1].",
+      "case": "v41",
+      "category": "irrelevant_memory",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 14914,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your race is on **4 October 2025** [1].",
+      "case": "v44",
+      "category": "irrelevant_memory",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 17798,
+      "pass": false,
+      "verdict": "no"
+    }
+  ]
+}

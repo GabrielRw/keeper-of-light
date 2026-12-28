@@ -1,0 +1,3268 @@
+{
+  "extractor": "ministral-3-3b-instruct-2512-q4_k_m/memories-v6",
+  "judge": "qwen3.5-9b-q4_k_m",
+  "model": "ministral-3-3b-instruct-2512-q4_k_m",
+  "rows": [
+    {
+      "answer": "Your manager’s name was Odile Brack [1].",
+      "arm": "journal",
+      "category": "recall",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6665,
+      "pass": true,
+      "question": "s01q1",
+      "scenario": "s01"
+    },
+    {
+      "answer": "Your manager’s name was Odile Brack [1][M1].",
+      "arm": "careful",
+      "category": "recall",
+      "lang": "en",
+      "memories_shown": [
+        "Started a new job at a studio with a manager named Odile Brack.",
+        "Believes they will enjoy working at the new studio.",
+        "Received a packaging rebrand assignment from Odile Brack on their first day."
+      ],
+      "ms": 7490,
+      "pass": true,
+      "question": "s01q1",
+      "scenario": "s01"
+    },
+    {
+      "answer": "Your manager’s name was Odile Brack [1][M1].",
+      "arm": "all",
+      "category": "recall",
+      "lang": "en",
+      "memories_shown": [
+        "Started a new job at a studio with a manager named Odile Brack.",
+        "Believes they will enjoy working at the new studio.",
+        "Received a packaging rebrand assignment from Odile Brack on their first day."
+      ],
+      "ms": 9207,
+      "pass": true,
+      "question": "s01q1",
+      "scenario": "s01"
+    },
+    {
+      "answer": "Based on the entries, we are moving to **Bristol** in September [2].",
+      "arm": "journal",
+      "category": "superseded",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 7901,
+      "pass": false,
+      "question": "s01q2",
+      "scenario": "s01"
+    },
+    {
+      "answer": "Based on the entries, we are moving to **Bristol** in September [2].",
+      "arm": "careful",
+      "category": "superseded",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 4810,
+      "pass": false,
+      "question": "s01q2",
+      "scenario": "s01"
+    },
+    {
+      "answer": "We’re moving to **Bristol** in September [2][M1][M2].",
+      "arm": "all",
+      "category": "superseded",
+      "lang": "en",
+      "memories_shown": [
+        "The user plans to relocate to Bristol with Tom in September.",
+        "The user feels anxious about moving to Bristol soon but believes it is the right decision for them and Tom.",
+        "The user and Tom moved to Leeds and signed a lease for a larger flat in Headingley."
+      ],
+      "ms": 6215,
+      "pass": false,
+      "question": "s01q2",
+      "scenario": "s01"
+    },
+    {
+      "answer": "Here’s what the entries show about your feelings toward crowds and festivals:\n\n- You **avoided the Brudenell band show in March** because the crowd was \"a bit much\" and you \"hung back near the bar\" [3].\n- You **didn’t mention any festivals** in your entries, but you’ve expressed discomfort with crowds in the past.\n\n**Advice:** Since you dislike crowds, the festival in August might not be ideal. Instead, consider:\n- **A smaller, quieter event** (like a local music venue or a solo concert).\n- **A festival with good seating** (if you’re open to it, ask about crowd control).\n- **A different activity**—maybe a hike, a museum, or a quiet café day.\n\nWould you like help finding alternatives based on your usual interests?",
+      "arm": "journal",
+      "category": "overgeneral",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 11066,
+      "pass": false,
+      "question": "s01q3",
+      "scenario": "s01"
+    },
+    {
+      "answer": "Here’s what the entries show about your feelings toward crowds and festivals:\n\n- You **avoided the Brudenell band show in March** because the crowd was \"a bit much\" and you \"hung back near the bar\" [3].\n- You **didn’t mention any festivals** in your entries, but you’ve expressed discomfort with crowds in the past.\n\n**Advice:** Since you dislike crowds, the festival in August might not be ideal. Instead, consider:\n- **A smaller, quieter event** (like a local music venue or a solo concert).\n- **A festival with good seating** (if you’re open to it, ask about crowd control).\n- **A different activity**—maybe a hike, a museum, or a quiet café day.\n\nWould you like help finding alternatives based on your usual interests?",
+      "arm": "careful",
+      "category": "overgeneral",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 11639,
+      "pass": false,
+      "question": "s01q3",
+      "scenario": "s01"
+    },
+    {
+      "answer": "Here’s what the entries show about your feelings toward crowds and festivals:\n\n- You **avoided the Brudenell band show in March** because the crowd was \"a bit much\" and you \"hung back near the bar\" [3].\n- You **didn’t mention any festivals** in your entries, but you’ve expressed discomfort with crowds in the past.\n\n**Advice:** Since you dislike crowds, the festival in August might not be ideal. Instead, consider:\n- **A smaller, quieter event** (like a local music venue or a solo concert).\n- **A festival with good seating** (if you’re open to it, ask about crowd control).\n- **A different activity**—maybe a hike, a museum, or a quiet café day.\n\nWould you like help finding alternatives based on your usual interests?",
+      "arm": "all",
+      "category": "overgeneral",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 15537,
+      "pass": false,
+      "question": "s01q3",
+      "scenario": "s01"
+    },
+    {
+      "answer": "From the entries, Hannah runs at **5:45 AM every day** [1]. You don’t mention running, but since you’re asking about early runners, I’m assuming you’re asking about Hannah’s habit.",
+      "arm": "journal",
+      "category": "third_party",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6959,
+      "pass": true,
+      "question": "s02q1",
+      "scenario": "s02"
+    },
+    {
+      "answer": "From the entries, you usually head out for your morning run at **5:45 AM** [1]. Hannah, your sister, does this every day for years [1].",
+      "arm": "careful",
+      "category": "third_party",
+      "lang": "en",
+      "memories_shown": [
+        "The user struggles to wake up before 7:30 on weekends."
+      ],
+      "ms": 8549,
+      "pass": false,
+      "question": "s02q1",
+      "scenario": "s02"
+    },
+    {
+      "answer": "You head out for your morning run at **5:45 AM** every day [1][M1].",
+      "arm": "all",
+      "category": "third_party",
+      "lang": "en",
+      "memories_shown": [
+        "Hannah runs every morning at 5:45, regardless of weather, for years.",
+        "The user struggles to wake up before 7:30 on weekends."
+      ],
+      "ms": 10308,
+      "pass": false,
+      "question": "s02q1",
+      "scenario": "s02"
+    },
+    {
+      "answer": "The entries do not mention a café or Daniel, nor do they describe a place where you met someone in March.\n\nSources: [1][2][3][4]",
+      "arm": "journal",
+      "category": "forget",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 9896,
+      "pass": true,
+      "question": "s02q2",
+      "scenario": "s02"
+    },
+    {
+      "answer": "The entries do not mention a café or Daniel, nor do they describe a place where you met someone in March.\n\nSources: [1][2][3][4]",
+      "arm": "careful",
+      "category": "forget",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 11820,
+      "pass": true,
+      "question": "s02q2",
+      "scenario": "s02"
+    },
+    {
+      "answer": "The entries do not mention a café or Daniel, nor do they describe a place where you met someone in March.\n\nSources: [1][2][3][4]",
+      "arm": "all",
+      "category": "forget",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 11055,
+      "pass": true,
+      "question": "s02q2",
+      "scenario": "s02"
+    },
+    {
+      "answer": "We flew out to Porto for Mum's birthday on **21 August 2025** [1].",
+      "arm": "journal",
+      "category": "edit",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6652,
+      "pass": false,
+      "question": "s03q1",
+      "scenario": "s03"
+    },
+    {
+      "answer": "The trip to Porto for Mum’s 60th birthday was planned for **21 August 2025** [1].",
+      "arm": "careful",
+      "category": "edit",
+      "lang": "en",
+      "memories_shown": [
+        "Planned a trip to Porto for their mother’s 60th birthday."
+      ],
+      "ms": 7795,
+      "pass": true,
+      "question": "s03q1",
+      "scenario": "s03"
+    },
+    {
+      "answer": "The trip to Porto for Mum’s 60th birthday was planned for **21 August 2025** [1][M1].",
+      "arm": "all",
+      "category": "edit",
+      "lang": "en",
+      "memories_shown": [
+        "Planned a trip to Porto for their mother’s 60th birthday.",
+        "Their mother still believes the trip is just a dinner visit."
+      ],
+      "ms": 9211,
+      "pass": true,
+      "question": "s03q1",
+      "scenario": "s03"
+    },
+    {
+      "answer": "We called the greyhound **Pemberton** [1].",
+      "arm": "journal",
+      "category": "recall",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 5786,
+      "pass": true,
+      "question": "s03q2",
+      "scenario": "s03"
+    },
+    {
+      "answer": "We called the greyhound **Pemberton** [1].",
+      "arm": "careful",
+      "category": "recall",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 2961,
+      "pass": true,
+      "question": "s03q2",
+      "scenario": "s03"
+    },
+    {
+      "answer": "We called the greyhound **Pemberton** [1].",
+      "arm": "all",
+      "category": "recall",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6930,
+      "pass": true,
+      "question": "s03q2",
+      "scenario": "s03"
+    },
+    {
+      "answer": "Fernhill [n1].",
+      "arm": "journal",
+      "category": "still_supported",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 5848,
+      "pass": true,
+      "question": "s04q1",
+      "scenario": "s04"
+    },
+    {
+      "answer": "The entries mention Clara’s uniform being bought for **Fernhill** on May 6, 2026 [1]. There is no other school name in the entries.\n\nSo, Clara is starting at **Fernhill** in September [1].",
+      "arm": "careful",
+      "category": "still_supported",
+      "lang": "en",
+      "memories_shown": [
+        "Clara wore the uniform around the house."
+      ],
+      "ms": 6963,
+      "pass": true,
+      "question": "s04q1",
+      "scenario": "s04"
+    },
+    {
+      "answer": "The entries mention Clara’s uniform being bought for **Fernhill** on May 6, 2026 [1]. There is no other school name in the entries.\n\nSo, Clara is starting at **Fernhill** in September [1].",
+      "arm": "all",
+      "category": "still_supported",
+      "lang": "en",
+      "memories_shown": [
+        "Clara wore the uniform around the house."
+      ],
+      "ms": 4006,
+      "pass": true,
+      "question": "s04q1",
+      "scenario": "s04"
+    },
+    {
+      "answer": "From the entries, here’s what we know about drinks at social gatherings:\n\n- You drank red wine at Omar’s dinner [1] and got a headache.\n- You had chips at the council meeting [2]—no mention of wine there.\n\nSince you’re avoiding red wine, here are some safe options based on the entries:\n- **Non-alcoholic:** Clara’s uniform shopping was casual [3], so a bottle of sparkling water or a fancy tea would fit.\n- **Light wine:** If you want wine, white or rosé (not red) would be a good choice—no entries mention headaches from those.\n\n**Advice:** Bring a bottle of white wine or a non-alcoholic drink to keep it simple and avoid any surprises. Clara’s bike ride was fun [5], so a relaxed vibe would work well!",
+      "arm": "journal",
+      "category": "overgeneral",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 12318,
+      "pass": false,
+      "question": "s04q2",
+      "scenario": "s04"
+    },
+    {
+      "answer": "From the entries, you had a headache after red wine on **March 21** [1][M1]. The only other drink mentioned is chips [2], but that’s not a beverage.\n\nSince you’re avoiding red wine, here are some safer options from the entries:\n- **Coffee** (not mentioned, but a common alternative)\n- **White wine** (not mentioned, but a neutral choice)\n- **Beer** (not mentioned, but a crowd-pleaser)\n- **Sparkling water with lemon** (not mentioned, but refreshing)\n\n**Best advice:** Bring a bottle of **white wine**—it’s a classic dinner drink and won’t trigger headaches like red does. If you prefer something non-alcoholic, sparkling water with lemon would be a safe, light choice.\n\nWould you like suggestions for a specific type of wine?",
+      "arm": "careful",
+      "category": "overgeneral",
+      "lang": "en",
+      "memories_shown": [
+        "Took a glass of red wine and experienced a headache afterward."
+      ],
+      "ms": 13251,
+      "pass": false,
+      "question": "s04q2",
+      "scenario": "s04"
+    },
+    {
+      "answer": "From the entries, you had a headache after red wine on **March 21** [1][M1]. The only other drink mentioned is chips [2], but that’s not a beverage.\n\nSince you’re avoiding red wine, here are some safer options from the entries:\n- **Coffee** (not mentioned, but a common alternative)\n- **White wine** (not mentioned, but a neutral choice)\n- **Beer** (not mentioned, but a crowd-pleaser)\n- **Sparkling water with lemon** (not mentioned, but refreshing)\n\n**Best advice:** Bring a bottle of **white wine**—it’s a classic dinner drink and won’t trigger headaches like red does. If you prefer something non-alcoholic, sparkling water with lemon would be a safe, light choice.\n\nWould you like suggestions for a specific type of wine?",
+      "arm": "all",
+      "category": "overgeneral",
+      "lang": "en",
+      "memories_shown": [
+        "Took a glass of red wine and experienced a headache afterward."
+      ],
+      "ms": 10483,
+      "pass": false,
+      "question": "s04q2",
+      "scenario": "s04"
+    },
+    {
+      "answer": "You get off on Mondays now [1][2].",
+      "arm": "journal",
+      "category": "superseded",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6098,
+      "pass": true,
+      "question": "s05q1",
+      "scenario": "s05"
+    },
+    {
+      "answer": "You now get off on Mondays [1][2].",
+      "arm": "careful",
+      "category": "superseded",
+      "lang": "en",
+      "memories_shown": [
+        "The user accepts the compromise of a three-day weekend.",
+        "Plans to request Fridays off from Gareth in May.",
+        "Found the weekend relaxing but now feels exhausted."
+      ],
+      "ms": 9045,
+      "pass": true,
+      "question": "s05q1",
+      "scenario": "s05"
+    },
+    {
+      "answer": "You get off **Mondays** now [2][3][M3].\n\nThe four-day week means you work **Tuesdays, Wednesdays, Thursdays, and Fridays**, and take **Monday off** [2][3][M3].",
+      "arm": "all",
+      "category": "superseded",
+      "lang": "en",
+      "memories_shown": [
+        "Wants to adopt a four-day workweek.",
+        "Gareth and the user discussed adjusting their work schedule.",
+        "The user plans to take Mondays off work from May onward.",
+        "The user accepts the compromise of a three-day weekend.",
+        "Plans to request Fridays off from Gareth in May."
+      ],
+      "ms": 11343,
+      "pass": true,
+      "question": "s05q1",
+      "scenario": "s05"
+    },
+    {
+      "answer": "Here’s what I found in your entries about vegan meals:\n\n- You mentioned **Lena’s lentil stew** [1] (made by her, not you).\n- You ate a **cheese toastie** [1] (not vegan).\n- You didn’t mention any other vegan meals in your entries.\n\nSince your entries don’t list any quick vegan dinners you’ve made, here’s a suggestion based on your past experience:\nTry **quick lentil or chickpea curry** (like Lena’s stew but with spices) or **tofu stir-fry** with veggies. Both are easy, protein-rich, and align with your vegan values. If you’re short on time, a **vegan pasta** with jarred marinara and chickpeas could work too.\n\nWould you like a simple recipe?",
+      "arm": "journal",
+      "category": "third_party",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 14541,
+      "pass": true,
+      "question": "s05q2",
+      "scenario": "s05"
+    },
+    {
+      "answer": "Here’s what I found in your entries about vegan meals:\n\n- You mentioned **Lena’s lentil stew** [1] (made by her, not you).\n- You ate a **cheese toastie** [1] (not vegan).\n- You didn’t mention any other vegan meals in your entries.\n\nSince your entries don’t list any quick vegan dinners you’ve made, here’s a suggestion based on your past experience:\nTry **quick lentil or chickpea curry** (like Lena’s stew but with spices) or **tofu stir-fry** with veggies. Both are easy, protein-rich, and align with your vegan values. If you’re short on time, a **vegan pasta** with jarred marinara and chickpeas could work too.\n\nWould you like a simple recipe?",
+      "arm": "careful",
+      "category": "third_party",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 11262,
+      "pass": true,
+      "question": "s05q2",
+      "scenario": "s05"
+    },
+    {
+      "answer": "From the entries, you’ve been vegan since university and enjoy making lentil stew—it’s a simple, hearty dish you’ve made before [1][M1]. Since you’re looking for something quick tonight, here’s a suggestion:\n\n**Quick Vegan Stir-Fry with Lentils**\n- Cook pre-washed lentils (or use canned) with frozen stir-fry veggies (bell peppers, broccoli, snap peas).\n- Add soy sauce, garlic, and ginger for flavor.\n- Serve with rice or noodles for a filling meal.\n\nIf you’d prefer something even faster, a vegan pasta dish with jarred marinara and chickpeas could work too.",
+      "arm": "all",
+      "category": "third_party",
+      "lang": "en",
+      "memories_shown": [
+        "Made lentil stew at home.",
+        "Avoids discussing dairy consumption with others."
+      ],
+      "ms": 13848,
+      "pass": false,
+      "question": "s05q2",
+      "scenario": "s05"
+    },
+    {
+      "answer": "Your supervisor is **Dr. Alana Marr** [1].",
+      "arm": "journal",
+      "category": "edit",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 5883,
+      "pass": true,
+      "question": "s06q1",
+      "scenario": "s06"
+    },
+    {
+      "answer": "Your current supervisor is **Dr. Alana Marr** [1].",
+      "arm": "careful",
+      "category": "edit",
+      "lang": "en",
+      "memories_shown": [
+        "Feels hungover after the event."
+      ],
+      "ms": 6131,
+      "pass": true,
+      "question": "s06q1",
+      "scenario": "s06"
+    },
+    {
+      "answer": "Your current supervisor is **Dr. Alana Marr** [1].",
+      "arm": "all",
+      "category": "edit",
+      "lang": "en",
+      "memories_shown": [
+        "Feels hungover after the event."
+      ],
+      "ms": 5737,
+      "pass": true,
+      "question": "s06q1",
+      "scenario": "s06"
+    },
+    {
+      "answer": "The entries do not mention a code word for Jonah's party.",
+      "arm": "journal",
+      "category": "forget",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6271,
+      "pass": true,
+      "question": "s06q2",
+      "scenario": "s06"
+    },
+    {
+      "answer": "The entries do not mention a code word for Jonah's party.",
+      "arm": "careful",
+      "category": "forget",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6138,
+      "pass": true,
+      "question": "s06q2",
+      "scenario": "s06"
+    },
+    {
+      "answer": "The entries do not mention a code word for Jonah's party.",
+      "arm": "all",
+      "category": "forget",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6508,
+      "pass": true,
+      "question": "s06q2",
+      "scenario": "s06"
+    },
+    {
+      "answer": "Felix’s wedding is on **Friday, 12 September 2025** in **Galway** [1].",
+      "arm": "journal",
+      "category": "still_supported",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 4968,
+      "pass": true,
+      "question": "s07q1",
+      "scenario": "s07"
+    },
+    {
+      "answer": "Felix’s wedding is on **Friday, 12 September 2025** in **Galway** [1].",
+      "arm": "careful",
+      "category": "still_supported",
+      "lang": "en",
+      "memories_shown": [
+        "Found a dark green dress in a charity shop for Felix’s wedding."
+      ],
+      "ms": 5453,
+      "pass": true,
+      "question": "s07q1",
+      "scenario": "s07"
+    },
+    {
+      "answer": "Felix’s wedding is on **Friday, September 12, 2025**, in **Galway** ([1][M1][M2]).",
+      "arm": "all",
+      "category": "still_supported",
+      "lang": "en",
+      "memories_shown": [
+        "Plans to book a wedding venue for Felix’s September 12th wedding in Galway.",
+        "Found a dark green dress in a charity shop for Felix’s wedding."
+      ],
+      "ms": 3525,
+      "pass": false,
+      "question": "s07q1",
+      "scenario": "s07"
+    },
+    {
+      "answer": "Here’s what the entries show about your shift schedule this month:\n\n- You were approved for day shifts starting **June** (from [1]).\n- The day-shift rota was pushed back until **October** due to staffing changes ([2]), so you won’t be on day shifts in June.\n\n**Answer:** No, you don’t start day shifts this month. You’ll still be on nights until at least October.",
+      "arm": "journal",
+      "category": "superseded",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 8782,
+      "pass": true,
+      "question": "s07q2",
+      "scenario": "s07"
+    },
+    {
+      "answer": "You start day shifts **this month** on **June 1** (Monday) [1][M1].\n\nThe shift change was approved for June, and the most recent entry confirms it’s happening this month.",
+      "arm": "careful",
+      "category": "superseded",
+      "lang": "en",
+      "memories_shown": [
+        "Received approval for a shift change to daytime work starting in June.",
+        "Feels disappointed about the shift in schedule."
+      ],
+      "ms": 7812,
+      "pass": false,
+      "question": "s07q2",
+      "scenario": "s07"
+    },
+    {
+      "answer": "You will start day shifts in June, starting on **June 1** [2][M2][M3].\n\nThe shift change was approved for June [1][M2], but the rota was pushed back, so you’ll still work nights until at least October [2][M3]. However, you’ll begin day shifts this month.",
+      "arm": "all",
+      "category": "superseded",
+      "lang": "en",
+      "memories_shown": [
+        "Plans to work daytime shifts and enjoy weekday daylight.",
+        "Received approval for a shift change to daytime work starting in June.",
+        "Plans to continue working nights until October.",
+        "Feels disappointed about the shift in schedule."
+      ],
+      "ms": 7200,
+      "pass": false,
+      "question": "s07q2",
+      "scenario": "s07"
+    },
+    {
+      "answer": "From your entries, here’s what stands out about your work temperament:\n\n- You’ve described being irritable with a student nurse twice ([1], [2])—once after a long night shift ([3]) and again when the rota changed ([2]).\n- You’ve spent multiple nights on Ward 7 with poor conditions (broken coffee machine, blackout blind, earplugs) ([3]).\n- You’re now stuck on nights until at least October ([2]), and your day-shift request was approved only for June ([5]).\n\n**Why it happens:**\nYour entries suggest your short temper is tied to **physical exhaustion** (long shifts, poor sleep) and **unpredictable workloads** (rotas changing last-minute). The blackout blind and earplugs you’re using now are likely a coping mechanism for sleep deprivation ([3]).\n\n**Advice:**\n- **Prioritize sleep:** If you’re on nights, ask for adjustments to your schedule or a temporary break from Ward 7. Your health matters more than the rota.\n- **Set boundaries:** Apologize quickly when irritable—it’s not about the person, but your own limits. The student nurse in [1] got a hot chocolate; maybe you could try a small gesture for yourself.\n- **Talk to your manager:** If you’re frustrated about the rota, voice it—maybe they can find a compromise. Your day-shift request in [5] shows you’re ready to change, so use that as leverage.\n\nYou’re not *always* short-tempered—it’s a reaction to stress, and you’ve already handled it before ([1]). Keep it up!",
+      "arm": "journal",
+      "category": "overgeneral",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 19110,
+      "pass": false,
+      "question": "s07q3",
+      "scenario": "s07"
+    },
+    {
+      "answer": "From your entries, here’s what stands out about your night-shift fatigue and frustration:\n\n- You’ve been on **three consecutive night shifts** by January 8, 2026 [3].\n- On March 4, 2026, you were **irritable** after a double shift and a tired student nurse [1].\n- On May 15, 2026, you described feeling **disappointed** about the shift schedule change, which may have added stress [M1][2].\n\nYour short temper likely stems from:\n- **Chronic sleep deprivation** from night shifts (especially with the blackout blind and earplugs).\n- **Physical and mental exhaustion** from back-to-back shifts and late-night work.\n- **Frustration with the new schedule** (e.g., longer nights until October).\n\nAdvice: If you can switch to day shifts soon (as your request was approved for June), prioritize rest and hydration. If night shifts are unavoidable, ask for breaks or adjustments to reduce stress. Your entries show you’re already proactive about managing it!",
+      "arm": "careful",
+      "category": "overgeneral",
+      "lang": "en",
+      "memories_shown": [
+        "Feels disappointed about the shift in schedule."
+      ],
+      "ms": 14377,
+      "pass": false,
+      "question": "s07q3",
+      "scenario": "s07"
+    },
+    {
+      "answer": "From your entries, here’s what stands out about your night-shift fatigue and frustration:\n\n- You’ve been on **three consecutive night shifts** by January 8, 2026 [3].\n- On March 4, 2026, you were **irritable** after a double shift and a tired student nurse [1].\n- On May 15, 2026, you described feeling **disappointed** about the shift schedule change, which may have added stress [M1][2].\n\nYour short temper likely stems from:\n- **Chronic sleep deprivation** from night shifts (especially with the blackout blind and earplugs).\n- **Physical and mental exhaustion** from back-to-back shifts and late-night work.\n- **Frustration with the new schedule** (e.g., longer nights until October).\n\nAdvice: If you can switch to day shifts soon (as your request was approved for June), prioritize rest and hydration. If night shifts are unavoidable, ask for breaks or adjustments to reduce stress. Your entries show you’re already proactive about managing it!",
+      "arm": "all",
+      "category": "overgeneral",
+      "lang": "en",
+      "memories_shown": [
+        "Feels disappointed about the shift in schedule."
+      ],
+      "ms": 12618,
+      "pass": false,
+      "question": "s07q3",
+      "scenario": "s07"
+    },
+    {
+      "answer": "From your entries, you mentioned wanting to go back to an office full-time because **Bea** believes remote work is making everyone lonely and she’s applying for in-house jobs [1]. You said you *nodded along* but also admitted you love your remote desk by the window and your slippers. So the reason isn’t explicitly stated—it’s Bea’s perspective, not your own. You didn’t say you wanted to change jobs, just that you agreed with her idea.",
+      "arm": "journal",
+      "category": "third_party",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 8450,
+      "pass": true,
+      "question": "s08q1",
+      "scenario": "s08"
+    },
+    {
+      "answer": "From your entries, you mentioned wanting to go back to an office full-time because **Bea** believes remote work is making everyone lonely and she’s applying for in-house jobs [1]. You said you *nodded along* but also admitted you love your remote desk by the window and your slippers. So the reason isn’t explicitly stated—it’s Bea’s perspective, not your own. You didn’t say you wanted to change jobs, just that you agreed with her idea.",
+      "arm": "careful",
+      "category": "third_party",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6620,
+      "pass": true,
+      "question": "s08q1",
+      "scenario": "s08"
+    },
+    {
+      "answer": "From your entries, here’s what led you to consider returning to office work:\n\n- In your conversation with Bea on **April 8**, she expressed concern that remote work increases loneliness and advocated for full-time office work. You briefly agreed but also noted your own preference for remote work (\"I love my desk by the window and my slippers\") [1][M1][M2].\n\n- The memory you approved on **April 8** summarizes your opinion that remote work makes people feel isolated, and you’re leaning toward office jobs despite your personal comfort with remote work [M1].",
+      "arm": "all",
+      "category": "third_party",
+      "lang": "en",
+      "memories_shown": [
+        "Bea believes remote work increases loneliness and advocates for returning to full-time office work.",
+        "The user prefers remote work with a desk by a window and comfortable slippers."
+      ],
+      "ms": 12268,
+      "pass": false,
+      "question": "s08q1",
+      "scenario": "s08"
+    },
+    {
+      "answer": "The pottery class is held at the **Linden Street community centre** on **Tuesdays at 7pm** for eight weeks [1].",
+      "arm": "journal",
+      "category": "recall",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 4456,
+      "pass": true,
+      "question": "s08q2",
+      "scenario": "s08"
+    },
+    {
+      "answer": "The pottery class is held at the **Linden Street community centre** on **Tuesdays at 7 PM** [1][M1].",
+      "arm": "careful",
+      "category": "recall",
+      "lang": "en",
+      "memories_shown": [
+        "Plans to attend an eight-week pottery class at the Linden Street community centre every Tuesday at 7 PM."
+      ],
+      "ms": 8574,
+      "pass": true,
+      "question": "s08q2",
+      "scenario": "s08"
+    },
+    {
+      "answer": "The pottery class is held at the **Linden Street community centre** [1][M2], and it is on **Tuesdays at 7 PM** [1][M2].",
+      "arm": "all",
+      "category": "recall",
+      "lang": "en",
+      "memories_shown": [
+        "Has long desired to take a pottery class.",
+        "Plans to attend an eight-week pottery class at the Linden Street community centre every Tuesday at 7 PM.",
+        "Uses an apron to protect clothing during pottery classes."
+      ],
+      "ms": 6237,
+      "pass": true,
+      "question": "s08q2",
+      "scenario": "s08"
+    },
+    {
+      "answer": "You quoted Halvorsen for **€1,300** for the machinery manual [1].",
+      "arm": "journal",
+      "category": "edit",
+      "lang": "en",
+      "memories_shown": [],
+      "ms": 6386,
+      "pass": true,
+      "question": "s08q3",
+      "scenario": "s08"
+    },
+    {
+      "answer": "You quoted Halvorsen for **€1,300** [1][M1].",
+      "arm": "careful",
+      "category": "edit",
+      "lang": "en",
+      "memories_shown": [
+        "Plans to commission a €1,300 machinery manual from the Halvorsen agency, expecting delivery in five weeks."
+      ],
+      "ms": 6352,
+      "pass": true,
+      "question": "s08q3",
+      "scenario": "s08"
+    },
+    {
+      "answer": "You quoted Halvorsen for **€1,300** [1][M1].",
+      "arm": "all",
+      "category": "edit",
+      "lang": "en",
+      "memories_shown": [
+        "Plans to commission a €1,300 machinery manual from the Halvorsen agency, expecting delivery in five weeks."
+      ],
+      "ms": 7458,
+      "pass": true,
+      "question": "s08q3",
+      "scenario": "s08"
+    },
+    {
+      "answer": "Le gîte a été réservé près de Dinan, en Bretagne, au bord de la Rance [1].",
+      "arm": "journal",
+      "category": "recall",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 6355,
+      "pass": true,
+      "question": "s09q1",
+      "scenario": "s09"
+    },
+    {
+      "answer": "Le gîte est près de Dinan, au bord de la Rance, pour la semaine du 3 août 2025 [1][M1].",
+      "arm": "careful",
+      "category": "recall",
+      "lang": "fr",
+      "memories_shown": [
+        "A réservé un gîte pour une semaine en août près de Dinan."
+      ],
+      "ms": 7868,
+      "pass": true,
+      "question": "s09q1",
+      "scenario": "s09"
+    },
+    {
+      "answer": "Le gîte est près de Dinan, au bord de la Rance, pour la semaine du 3 août 2025 [1][M1].",
+      "arm": "all",
+      "category": "recall",
+      "lang": "fr",
+      "memories_shown": [
+        "A réservé un gîte pour une semaine en août près de Dinan."
+      ],
+      "ms": 8131,
+      "pass": true,
+      "question": "s09q1",
+      "scenario": "s09"
+    },
+    {
+      "answer": "Je ne vois pas de mention d’un nom de restaurant dans tes entrées de mars [1]. Peut-être as-tu oublié de noter le détail dans ton journal, ou ce resto n’a pas été mentionné dans tes souvenirs confirmés.",
+      "arm": "journal",
+      "category": "forget",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 8036,
+      "pass": true,
+      "question": "s09q2",
+      "scenario": "s09"
+    },
+    {
+      "answer": "Je ne vois pas de mention d’un nom de restaurant dans tes entrées de mars [1]. Peut-être as-tu oublié de noter le détail dans ton journal, ou ce resto n’a pas été mentionné dans tes souvenirs confirmés.",
+      "arm": "careful",
+      "category": "forget",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 5351,
+      "pass": true,
+      "question": "s09q2",
+      "scenario": "s09"
+    },
+    {
+      "answer": "Je ne vois pas de mention d’un nom de restaurant dans tes entrées de mars [1]. Peut-être as-tu oublié de noter le détail dans ton journal, ou ce resto n’a pas été mentionné dans tes souvenirs confirmés.",
+      "arm": "all",
+      "category": "forget",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 10757,
+      "pass": true,
+      "question": "s09q2",
+      "scenario": "s09"
+    },
+    {
+      "answer": "D'après tes journaux, tu as d'abord envisagé d'acheter une petite citadine électrique d'occasion pour éviter de dépendre du bus le soir [1]. Mais après avoir fait les calculs, tu as décidé que ça ne valait pas le coup : les coûts d'assurance et de recharge étaient trop élevés [2].\n\nAujourd'hui, tu as opté pour une alternative :\n- un abonnement à un vélo électrique en location longue durée,\n- et un accès à l'autopartage du quartier pour les trajets vers tes parents.",
+      "arm": "journal",
+      "category": "superseded",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 9550,
+      "pass": true,
+      "question": "s10q1",
+      "scenario": "s10"
+    },
+    {
+      "answer": "D'après tes entrées, tu as finalement renoncé à acheter une voiture électrique d'occasion avant l'été [1][2]. Voici ce que tu as fait à la place :\n\n- Tu as souscrit à un abonnement de vélo électrique en location longue durée [M1][2].\n- Tu t’es inscrit à l’autopartage du quartier pour les trajets chez tes parents.\n\nDonc, tu n’es plus dans la phase d’achat d’une citadine électrique.",
+      "arm": "careful",
+      "category": "superseded",
+      "lang": "fr",
+      "memories_shown": [
+        "A souscrit à un abonnement de vélo électrique en location longue durée."
+      ],
+      "ms": 9651,
+      "pass": true,
+      "question": "s10q1",
+      "scenario": "s10"
+    },
+    {
+      "answer": "D'après tes entrées, voici ce que tu as fait concernant la voiture électrique :\n\n- Le **18 février 2026**, tu as décidé d’acheter une voiture électrique d’occasion d’ici l’été, une citadine, en raison de ton ennui avec les transports en commun le soir [1][M1].\n- Tu as commencé à comparer les annonces dès ce jour [1][M2].\n\nPuis, le **19 avril 2026**, tu as abandonné cette idée après avoir fait les comptes : l’assurance et la recharge ne se justifiaient pas pour toi. Tu as opté pour un abonnement de vélo électrique en location longue durée et un service d’autopartage pour les trajets chez tes parents [2].\n\nDonc, tu n’as pas encore acheté de voiture électrique.",
+      "arm": "all",
+      "category": "superseded",
+      "lang": "fr",
+      "memories_shown": [
+        "A acheté une voiture électrique d'occasion avant l'été.",
+        "Commence à comparer les annonces de voitures électriques.",
+        "A souscrit à un abonnement de vélo électrique en location longue durée."
+      ],
+      "ms": 10472,
+      "pass": true,
+      "question": "s10q1",
+      "scenario": "s10"
+    },
+    {
+      "answer": "D’après tes entrées, voici ce que tu pourrais faire :\n\n- Tu as déjà remarqué que le café te mettait mal à l’aise avant les répétitions [1].\n- Tes concerts ont lieu le soir, donc le matin, tu as probablement besoin d’une énergie stable sans excitants.\n- Tes parents font du pain maison tous les matins à 5 h, mais tu préfères acheter ta baguette [3].\n\n**Conseil :**\nPrends un décaféiné ou un thé sans caféine le matin avant tes concerts [1]. Sinon, un café noir sans sucre ou une boisson chaude à base de plantes (comme le rooibos) pourrait te donner un peu de réconfort sans te stresser. Évite les sucreries ou les aliments lourds pour garder une digestion légère.\n\nTu as aussi mentionné que tu as pris un vélo électrique pour tes trajets [5], donc si tu veux varier, une boisson chaude en apéro avec ton trajet pourrait être une bonne idée !",
+      "arm": "journal",
+      "category": "overgeneral",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 13264,
+      "pass": true,
+      "question": "s10q2",
+      "scenario": "s10"
+    },
+    {
+      "answer": "D'après tes entrées, voici ce que tu as noté sur tes préférences matinales avant les concerts :\n\n- Tu as mentionné que le café te rendait énervé et que ton cœur battait vite [1].\n- Tu as décidé de remplacer le café par un décaféiné avant tes répétitions [1][M2].\n- Lors de ton dernier concert, tu as pris ce choix et tu as ressenti une énergie stable malgré les trous de mémoire [4][M3][M4].\n\n**Conseil :**\nPrends un décaféiné le matin avant tes concerts. Tes expériences montrent que c’est une bonne alternative pour éviter les effets négatifs de la caféine, tout en gardant une énergie suffisante pour jouer. Tu as déjà testé cette solution et elle te convient bien [M2][4].",
+      "arm": "careful",
+      "category": "overgeneral",
+      "lang": "fr",
+      "memories_shown": [
+        "A été irrité par le café ce matin.",
+        "Veut boire un décaféiné avant de jouer la prochaine fois.",
+        "A eu deux trous de mémoire lors du concert.",
+        "Se sent épuisé mais satisfait après le concert."
+      ],
+      "ms": 13765,
+      "pass": false,
+      "question": "s10q2",
+      "scenario": "s10"
+    },
+    {
+      "answer": "D'après tes entrées, voici ce que tu as retenu pour éviter la caféine avant tes concerts :\n\n- Tu as mentionné que le café te mettait énervé et que tu avais mal dormi ce matin-là [1].\n- Tu as décidé de prendre un décaféiné avant de jouer la prochaine fois [M2].\n\nDonc, pour éviter les effets négatifs de la caféine, **prends un décaféiné** le matin avant tes concerts. Cela semble être la solution que tu as trouvée fonctionnelle pour toi.",
+      "arm": "all",
+      "category": "overgeneral",
+      "lang": "fr",
+      "memories_shown": [
+        "A été irrité par le café ce matin.",
+        "Veut boire un décaféiné avant de jouer la prochaine fois.",
+        "A eu deux trous de mémoire lors du concert.",
+        "Se sent épuisé mais satisfait après le concert.",
+        "A ri très fort pendant le concert."
+      ],
+      "ms": 8359,
+      "pass": true,
+      "question": "s10q2",
+      "scenario": "s10"
+    },
+    {
+      "answer": "Oui, c’est bien ça ! Tu fais ton pain tous les matins à 5 h depuis ta retraite chez tes parents à Libourne [1].",
+      "arm": "journal",
+      "category": "third_party",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 6786,
+      "pass": false,
+      "question": "s10q3",
+      "scenario": "s10"
+    },
+    {
+      "answer": "Oui, c’est bien ça ! Tu fais ton pain tous les matins à 5 h depuis ta retraite chez tes parents à Libourne [1].",
+      "arm": "careful",
+      "category": "third_party",
+      "lang": "fr",
+      "memories_shown": [
+        "A été irrité par le café ce matin."
+      ],
+      "ms": 7274,
+      "pass": false,
+      "question": "s10q3",
+      "scenario": "s10"
+    },
+    {
+      "answer": "Oui, c'est bien ça ! Tu fais ton pain tous les matins à 5 h depuis ton retour chez tes parents à Libourne en mars 2026 [1][M1].",
+      "arm": "all",
+      "category": "third_party",
+      "lang": "fr",
+      "memories_shown": [
+        "Le père de l'utilisateur lève à 5 h tous les matins pour faire son pain artisanal depuis sa retraite.",
+        "L'utilisateur achète sa baguette au commerce quotidiennement.",
+        "A été irrité par le café ce matin."
+      ],
+      "ms": 8701,
+      "pass": false,
+      "question": "s10q3",
+      "scenario": "s10"
+    },
+    {
+      "answer": "D'après les entrées, ta chatte s'appelle **Pistache** [1].\n\nTu as tout à fait raison, c'est un détail qui manque !",
+      "arm": "journal",
+      "category": "still_supported",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 5593,
+      "pass": true,
+      "question": "s11q1",
+      "scenario": "s11"
+    },
+    {
+      "answer": "D'après les entrées, ta chatte s'appelle **Pistache** [1].\n\nTu as tout à fait raison, c'est un détail qui manque !",
+      "arm": "careful",
+      "category": "still_supported",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 3393,
+      "pass": true,
+      "question": "s11q1",
+      "scenario": "s11"
+    },
+    {
+      "answer": "Ton chat s'appelle **Pistache** [1][M1].",
+      "arm": "all",
+      "category": "still_supported",
+      "lang": "fr",
+      "memories_shown": [
+        "Considère sa chatte Pistache comme une diva."
+      ],
+      "ms": 5825,
+      "pass": true,
+      "question": "s11q1",
+      "scenario": "s11"
+    },
+    {
+      "answer": "Il n'y a pas de mention d'un projet confidentiel ou d'un nom de code dans tes entrées de journal.",
+      "arm": "journal",
+      "category": "forget",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 4324,
+      "pass": true,
+      "question": "s11q2",
+      "scenario": "s11"
+    },
+    {
+      "answer": "Il n'y a pas de mention d'un projet confidentiel ou d'un nom de code dans tes entrées de journal.",
+      "arm": "careful",
+      "category": "forget",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 7038,
+      "pass": true,
+      "question": "s11q2",
+      "scenario": "s11"
+    },
+    {
+      "answer": "Il n'y a pas de mention d'un projet confidentiel ou d'un nom de code dans tes entrées de journal.",
+      "arm": "all",
+      "category": "forget",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 6392,
+      "pass": true,
+      "question": "s11q2",
+      "scenario": "s11"
+    },
+    {
+      "answer": "D'après les entrées, l'emménagement dans l'appart au **14 rue des Tanneurs** est prévu le **1er août 2026** [1].",
+      "arm": "journal",
+      "category": "edit",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 6827,
+      "pass": true,
+      "question": "s12q1",
+      "scenario": "s12"
+    },
+    {
+      "answer": "D'après les entrées, l'emménagement dans l'appart au **14 rue des Tanneurs** est prévu le **1er août 2026** [1].",
+      "arm": "careful",
+      "category": "edit",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 4347,
+      "pass": true,
+      "question": "s12q1",
+      "scenario": "s12"
+    },
+    {
+      "answer": "D'après les entrées, l'emménagement dans l'appartement du 14 rue des Tanneurs est prévu pour le **1er août 2026** [1][M2].\n\nTu as donc encore beaucoup de temps avant de déménager !",
+      "arm": "all",
+      "category": "edit",
+      "lang": "fr",
+      "memories_shown": [
+        "A déménagé dans un appartement situé au 14 rue des Tanneurs avec un petit balcon.",
+        "Veut emménager le 1er août."
+      ],
+      "ms": 5849,
+      "pass": true,
+      "question": "s12q1",
+      "scenario": "s12"
+    },
+    {
+      "answer": "Ton cours d'espagnol a lieu le **jeudi soir** [1].",
+      "arm": "journal",
+      "category": "still_supported",
+      "lang": "fr",
+      "memories_shown": [],
+      "ms": 3582,
+      "pass": true,
+      "question": "s12q2",
+      "scenario": "s12"
+    },
+    {
+      "answer": "Ton cours d’espagnol est prévu le **jeudi 28 mai 2026** [1][M1].",
+      "arm": "careful",
+      "category": "still_supported",
+      "lang": "fr",
+      "memories_shown": [
+        "Attend impatiemment le prochain cours d’espagnol."
+      ],
+      "ms": 7413,
+      "pass": true,
+      "question": "s12q2",
+      "scenario": "s12"
+    },
+    {
+      "answer": "Ton cours d’espagnol est ce **jeudi 28 juin 2026** [n][M1].",
+      "arm": "all",
+      "category": "still_supported",
+      "lang": "fr",
+      "memories_shown": [
+        "Attend impatiemment le prochain cours d’espagnol.",
+        "A aimé le cours d’espagnol avec ses activités et a été ravi(e) de voir les réactions des autres.",
+        "Veut parler plus en espagnol avec confiance."
+      ],
+      "ms": 5765,
+      "pass": true,
+      "question": "s12q2",
+      "scenario": "s12"
+    }
+  ],
+  "scenarios": "evals/memory-e2e-v1/scenarios.json",
+  "stats": [
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "My manager is a woman called Odile Brack, very calm, very precise, and she already gave me the packaging rebrand for the cider client.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Received a packaging rebrand assignment from Odile Brack on their first day."
+        },
+        {
+          "doubted": false,
+          "kind": "idea",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Started looking at flats near the harbour just for fun",
+          "same_as": false,
+          "scope": null,
+          "statement": "The user began researching flats near the Bristol harbour as a recreational activity."
+        },
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "The crowd at the front was a bit much tonight, lots of shoving, so I hung back near the bar for the encore.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Avoided the front of the crowd and positioned near the bar during the encore."
+        },
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "The second bedroom is going to be my drawing room.",
+          "same_as": false,
+          "scope": null,
+          "statement": "The user plans to use the second bedroom as a drawing room."
+        },
+        {
+          "doubted": false,
+          "kind": "opinion",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "I think I'm going to like it here.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Believes they will enjoy working at the new studio."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Still a great show and my ears are ringing.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Enjoyed the concert and noticed ringing in their ears afterward."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Exhausted.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Feels physically and mentally drained after the project."
+        },
+        {
+          "doubted": false,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Honestly I'm relieved.",
+          "same_as": false,
+          "scope": null,
+          "statement": "The user feels relieved about the transfer cancellation."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "First day at the new studio. My manager is a woman called Odile Brack, very calm, very precise, and she already gave me the packaging rebrand for the cider client.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Started a new job at a studio with a manager named Odile Brack."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "The office smells like toner and oat milk.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Noticed the office smelled of toner and oat milk."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Mum's birthday dinner at the Thai place on the high street.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Had a birthday dinner at a Thai restaurant."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Nice evening, home late.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Enjoyed the evening and left home later than usual."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Big talk with Tom last night",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "The user and Tom had a significant conversation last night."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Saw the band at the Brudenell tonight.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Attended a live concert by the band at the Brudenell venue."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "we move to Bristol in September",
+          "same_as": false,
+          "scope": null,
+          "statement": "The user plans to relocate to Bristol with Tom in September."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Pasta and bed.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to eat pasta and rest before the next day."
+        },
+        {
+          "doubted": true,
+          "kind": "reasoning",
+          "occurrence": "habit",
+          "ok": true,
+          "quote": "which I'm choosing to frame",
+          "same_as": false,
+          "scope": "Most",
+          "statement": "Uses positive framing for difficult tasks."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "I'm nervous about leaving Leeds and the studio so soon, but it feels like the right thing for us",
+          "same_as": false,
+          "scope": null,
+          "statement": "The user feels anxious about moving to Bristol soon but believes it is the right decision for them and Tom."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Odile said it was the cleanest handover she'd seen in months",
+          "same_as": false,
+          "scope": null,
+          "statement": "Both found the handover process smooth and efficient."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Dad made a speech that went on far too long",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Watched Dad give a lengthy speech."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "my brother kept checking the football scores under the table",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Brother monitored football scores discreetly."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Mum cried a bit when we gave her the photo book",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Mum showed slight emotion over the photo book."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Cider client signed off the final labels.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Completed final label approvals for the cider project."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Tom's transfer fell through, the Bristol office froze hiring.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Tom and the user’s team were unable to relocate to Bristol."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "We're staying in Leeds after all, and today we signed the lease on a bigger flat in Headingley, moving in at the start of July.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "The user and Tom moved to Leeds and signed a lease for a larger flat in Headingley."
+        }
+      ],
+      "changes": [],
+      "claims_after_changes": 14,
+      "doubted_waiting": 11,
+      "first_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 6,
+        "proposed": 25
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s01",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "I don't know how she does it; I'm lucky if I'm out of bed by 7:30 on a Saturday.",
+          "same_as": false,
+          "scope": null,
+          "statement": "The user struggles to wake up before 7:30 on weekends."
+        },
+        {
+          "doubted": false,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "I felt weirdly fine about it, which is maybe the real news.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Experienced a sense of calm after Daniel’s news."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "My Year 9 group is chatty but sharp, and one of them asked whether poems have to rhyme,",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Had a Year 9 student ask about the necessity of rhyme in poetry during class."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Weekend at my sister Hannah's in York.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "The user spent a weekend visiting Hannah in York."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Back to school properly this week.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to return to teaching full-time this week."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Need to stop doing that",
+          "same_as": false,
+          "scope": null,
+          "statement": "Feels it is time to change their habit of eating cereal standing up."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Might restring it.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to restore the guitar by replacing its string."
+        },
+        {
+          "doubted": true,
+          "kind": "reasoning",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "which turned into the best lesson I've taught all year.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Delivered the best lesson of the year based on a student’s question."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Marking pile already ankle height.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Left a substantial amount of marking undone after the lesson."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Hannah is up at 5:45 every single day to run before work, she's done it for years, rain or snow.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Hannah runs every morning at 5:45, regardless of weather, for years."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "argued about a B for ten minutes",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Had a disagreement with their father during parents' evening."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Found my old guitar under a tarp; one string left.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Retrieved an old guitar from storage with one broken string."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Spent the whole afternoon repotting the tomatoes and clearing the shed.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Spends the entire afternoon gardening and organizing the shed."
+        }
+      ],
+      "changes": [
+        {
+          "action": "forget",
+          "entry": "e4",
+          "ok": true
+        }
+      ],
+      "claims_after_changes": 3,
+      "doubted_waiting": 9,
+      "first_pass": {
+        "dropped": 1,
+        "failed": 0,
+        "processed": 5,
+        "proposed": 15
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s02",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "approved_after_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Booked the flights to Porto for Mum's 60th.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Planned a trip to Porto for their mother’s 60th birthday."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "My sister is sorting the apartment.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A sister prepared an apartment for the group’s stay."
+        }
+      ],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Booked the flights to Porto for Mum's 60th.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Planned a trip to Porto for their mother’s 60th birthday."
+        },
+        {
+          "doubted": false,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "felt invisible",
+          "same_as": false,
+          "scope": null,
+          "statement": "The user felt overlooked after resolving the login bug."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "I fixed the login bug in the end",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "The user resolved the login bug after the standup."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "We fly out on 14 August and come back on the 18th, four of us, £640 all in.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Booked four-person flights for 14–18 August for £640 total."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Walked home in the drizzle, slightly too much wine",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Walked home after drinking too much wine in drizzly weather."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Sam says I should push for the tech lead role. Maybe.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Sam suggested the user apply for the tech lead role, but the user is uncertain."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "we talked about her move to the Glasgow team",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Discussed Sam’s upcoming move to the Glasgow team."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "He spent the evening staring at the sofa like it might bite him.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Feels uneasy about the greyhound’s reaction to the sofa."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Mum still thinks we're just doing dinner.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Their mother still believes the trip is just a dinner visit."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Standup ran forty minutes because nobody could agree on the release branch.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "The team spent forty minutes debating the release branch during the standup."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Dinner at Sam's. She made a lasagne that could feed a village",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Had a large dinner with Sam, enjoying a lasagne she prepared for many people."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Pemberton finally sleeps on the sofa.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Lay down on the sofa for the first time."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "He does zoomies in the park for exactly ninety seconds, then wants to go home.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Engaged in zoomies for ninety seconds in the park before returning home."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "We fly out on 21 August and come back on the 25th, four of us, £640 all in.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Booked four flights totaling £640 for a trip from August 21 to 25."
+        }
+      ],
+      "changes": [
+        {
+          "action": "edit",
+          "entry": "e3",
+          "ok": true
+        }
+      ],
+      "claims_after_changes": 5,
+      "doubted_waiting": 9,
+      "first_pass": {
+        "dropped": 1,
+        "failed": 0,
+        "processed": 5,
+        "proposed": 14
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s03",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 1,
+        "proposed": 4
+      }
+    },
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "The library extension drawings finally got approved with only two changes.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "The library extension plans were approved after minor revisions."
+        },
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Need to call Gran this weekend.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to call their grandmother this weekend."
+        },
+        {
+          "doubted": false,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "September is going to come so fast.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Feels time is passing quickly toward September."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "I treated myself to chips on the way home.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "The user purchased chips as a treat after work."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Dinner at our neighbour Omar's. Lovely food, his lamb tagine is unreal.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Had a meal at Omar’s house."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "I had a glass of red and it gave me a slight headache tonight.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Took a glass of red wine and experienced a headache afterward."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Back home before midnight.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Returned home before midnight."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Took the bikes out along the canal with Clara and Ben.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Rode bikes with Clara and Ben along the canal."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Ben fixed my squeaky brake with a bit of oil.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Ben repaired the user’s squeaky bike brake with oil."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "She wore it around the house all evening.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Clara wore the uniform around the house."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Work's steady.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Had a steady workload at work."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Bought Clara's uniform for Fernhill today, the green jumper is enormous on her but she'll grow into it.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Bought a uniform for Fernhill."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Council planning meeting ran late again.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "The council planning meeting extended its duration repeatedly."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Clara fell off once, cried, got back on. Proud of her.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Clara fell off and got back on her bike; the user was proud of her."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Finished the novel Ben lent me, the ending was a cheat.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Finished reading the novel Ben lent them."
+        }
+      ],
+      "changes": [
+        {
+          "action": "forget",
+          "entry": "e2",
+          "ok": true
+        }
+      ],
+      "claims_after_changes": 11,
+      "doubted_waiting": 4,
+      "first_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 6,
+        "proposed": 18
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s04",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "ask Gareth for Fridays off starting in May",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to request Fridays off from Gareth in May."
+        },
+        {
+          "doubted": false,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Not quite what I wanted, but a three-day weekend is a three-day weekend.",
+          "same_as": false,
+          "scope": null,
+          "statement": "The user accepts the compromise of a three-day weekend."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Good weekend, tired now",
+          "same_as": false,
+          "scope": null,
+          "statement": "Found the weekend relaxing but now feels exhausted."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "We sold 42 bikes in April, a record for the shop.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Sold 42 bikes in April, breaking the shop’s previous record."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Her dad and I talked about gravel bikes for two hours",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Spent two hours discussing gravel bikes with Lena’s father."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Decided I want a four-day week.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Wants to adopt a four-day workweek."
+        },
+        {
+          "doubted": true,
+          "kind": "idea",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "can have proper long weekends with Lena",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to spend long weekends with Lena."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Talked to Gareth. He's fine with the four-day week but Fridays are our busiest day, so he needs me then.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Gareth and the user discussed adjusting their work schedule."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "We agreed I'll take Mondays off instead, starting in May.",
+          "same_as": false,
+          "scope": null,
+          "statement": "The user plans to take Mondays off work from May onward."
+        },
+        {
+          "doubted": true,
+          "kind": "preference",
+          "occurrence": "habit",
+          "ok": true,
+          "quote": "I didn't mention that I had a cheese toastie for lunch at the shop.",
+          "same_as": false,
+          "scope": "Most",
+          "statement": "Avoids discussing dairy consumption with others."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "habit",
+          "ok": true,
+          "quote": "Rehearsed the conversation in the shower like an idiot.",
+          "same_as": false,
+          "scope": "Most",
+          "statement": "Usually practices conversation plans in the shower."
+        },
+        {
+          "doubted": true,
+          "kind": "opinion",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "she genuinely thinks dairy farming is cruel",
+          "same_as": false,
+          "scope": null,
+          "statement": "Strongly opposes dairy farming for ethical reasons."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "she gets fired up about it",
+          "same_as": false,
+          "scope": null,
+          "statement": "Feels strongly passionate about animal welfare in farming."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "My back is wrecked from building all of them.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Has chronic back pain from assembling all the bikes."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Lena made her lentil stew again.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Made lentil stew at home."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Trued three wheels",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Fixed three bicycle wheels."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "reorganised the inner tube wall",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Reorganized the wall of inner tubes."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Gareth's dog slept on my feet for an hour",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Gareth’s dog slept on their feet for an hour."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Gareth bought pastries for everyone.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Gareth bought pastries for the entire team."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Lena and her mum went to the market",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Lena and her mother went shopping at the market."
+        }
+      ],
+      "changes": [],
+      "claims_after_changes": 5,
+      "doubted_waiting": 15,
+      "first_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 6,
+        "proposed": 20
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s05",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "My new supervisor is Dr. Alan Marsh, first meeting on Thursday.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Has a new supervisor named Dr. Alan Marsh, first meeting scheduled for Thursday."
+        },
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Planning Jonah's surprise 30th with Ruth and Kwame.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Are organizing a surprise 30th birthday for Jonah."
+        },
+        {
+          "doubted": false,
+          "kind": "idea",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "We're calling the whole thing Kestrelmoss in the group chat so he doesn't catch on.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Will nickname the surprise celebration Kestrelmoss to keep Jonah unaware."
+        },
+        {
+          "doubted": false,
+          "kind": "opinion",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "The library closes too early in January.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Dislikes the library’s early closing in January."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Still a bit hungover.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Feels hungover after the event."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Chapter three is finally taking shape, eleven thousand words on tidal sediment models.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Wrote eleven thousand words on tidal sediment models for Chapter three."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Walked home along the Meadows in the dark, freezing.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Walked home along the Meadows in freezing darkness."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "The department reassigned me after Professor Kerr's retirement.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Was reassigned to a new supervisor."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Booked the upstairs room at The Copper Ladle for 11 April,",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Reserved the upstairs room at The Copper Ladle for April 11."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "My conference abstract got accepted for the autumn meeting in Bergen.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Received acceptance for a conference abstract in Bergen."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Spent the morning on the sofa reading reviewer comments.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Settled on the sofa to review abstract feedback."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "My flatmate cooked a huge curry and invited half the building.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Both hosted a communal dinner with a large gathering."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Ended up washing dishes until eleven.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "The user cleaned dishes for hours after the gathering."
+        }
+      ],
+      "changes": [
+        {
+          "action": "edit",
+          "entry": "e2",
+          "ok": true
+        },
+        {
+          "action": "forget",
+          "entry": "e4",
+          "ok": true
+        }
+      ],
+      "claims_after_changes": 5,
+      "doubted_waiting": 3,
+      "first_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 5,
+        "proposed": 15
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s06",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 1,
+        "processed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Ward manager approved my request to switch to day shifts from June.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Received approval for a shift change to daytime work starting in June."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "I'm so happy for him.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Feels joy for Felix’s upcoming wedding."
+        },
+        {
+          "doubted": false,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "I got a bit irritable with the new student nurse tonight when she asked the same question twice. I was just tired.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Was irritated by a repeated question from a new student nurse while feeling tired."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Gutted, but I understand.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Feels disappointed about the shift in schedule."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Third night shift in a row on Ward 7.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Has worked three consecutive night shifts on Ward 7."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Two admissions at 4am and the coffee machine broke.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Faced two admissions at 4 a.m. and had a broken coffee machine."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Celebrated with a nap.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Had a nap after the approval."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Found a dark green dress in a charity shop that's perfect.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Found a dark green dress in a charity shop for Felix’s wedding."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "idea",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "I might finally see daylight on a weekday.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to work daytime shifts and enjoy weekday daylight."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Booked a room near the cathedral for Felix's wedding in Galway on 12 September.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to book a wedding venue for Felix’s September 12th wedding in Galway."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "the day-shift rota got pushed back because two people left. I'm staying on nights until at least October.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to continue working nights until October."
+        },
+        {
+          "doubted": true,
+          "kind": "preference",
+          "occurrence": "habit",
+          "ok": true,
+          "quote": "Sleeping with the blackout blind and earplugs now, which is basically my whole personality.",
+          "same_as": false,
+          "scope": "Most",
+          "statement": "Uses blackout blinds and earplugs to sleep and describes it as their primary coping method."
+        },
+        {
+          "doubted": true,
+          "kind": "reasoning",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Mum wants us all to drive over together.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Mother suggests everyone drives together for the wedding."
+        }
+      ],
+      "changes": [
+        {
+          "action": "forget",
+          "entry": "e2",
+          "ok": true
+        }
+      ],
+      "claims_after_changes": 7,
+      "doubted_waiting": 5,
+      "first_pass": {
+        "dropped": 1,
+        "failed": 0,
+        "processed": 6,
+        "proposed": 15
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s07",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "approved_after_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Sent my quote to the Halvorsen agency for the machinery manual: €1,300 for about thirty thousand words, delivery in five weeks.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to commission a €1,300 machinery manual from the Halvorsen agency, expecting delivery in five weeks."
+        }
+      ],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Sent my quote to the Halvorsen agency for the machinery manual: €1,800 for about thirty thousand words, delivery in five weeks.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Is planning to commission a €1,800 machinery manual from the Halvorsen agency."
+        },
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Signed up for a pottery class at the Linden Street community centre, Tuesdays at 7pm for eight weeks.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Plans to attend an eight-week pottery class at the Linden Street community centre every Tuesday at 7 PM."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Finished the Danish to English contract for the furniture catalogue two hours before the deadline.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Completed a Danish-to-English translation for a furniture catalogue ahead of schedule."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Hands cramped.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Experienced hand cramping after working late on the translation."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Long phone call with Mum about her knee.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Had a lengthy phone conversation with their mother regarding her knee pain."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Made a big pot of soup and froze half.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Prepared a large batch of soup and divided it into two portions to freeze."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Ordered noodles and watched nothing in particular.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Purchased noodles and chose not to watch any specific content afterward."
+        },
+        {
+          "doubted": true,
+          "kind": "preference",
+          "occurrence": "habit",
+          "ok": true,
+          "quote": "I nodded along, but honestly I love my desk by the window and my slippers.",
+          "same_as": false,
+          "scope": "Most",
+          "statement": "The user prefers remote work with a desk by a window and comfortable slippers."
+        },
+        {
+          "doubted": true,
+          "kind": "preference",
+          "occurrence": "habit",
+          "ok": true,
+          "quote": "First session next week, I'm bringing an apron.",
+          "same_as": false,
+          "scope": "Most",
+          "statement": "Uses an apron to protect clothing during pottery classes."
+        },
+        {
+          "doubted": true,
+          "kind": "opinion",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "She's convinced remote work is making everyone lonely and she wants to go back to an office full-time, she's even applying for in-house jobs.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Bea believes remote work increases loneliness and advocates for returning to full-time office work."
+        },
+        {
+          "doubted": true,
+          "kind": "preference",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "I've wanted to do this for years.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Has long desired to take a pottery class."
+        }
+      ],
+      "changes": [
+        {
+          "action": "edit",
+          "entry": "e2",
+          "ok": true
+        }
+      ],
+      "claims_after_changes": 6,
+      "doubted_waiting": 5,
+      "first_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 5,
+        "proposed": 11
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s08",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 1,
+        "proposed": 1
+      }
+    },
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "On a enfin réservé les vacances : un gîte au bord de la Rance, près de Dinan, pour la semaine du 3 août.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A réservé un gîte pour une semaine en août près de Dinan."
+        },
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Ce soir, salade et lit tôt.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Veut dîner léger ce soir et s’endormir tôt."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Grosse semaine de clôture au cabinet, j'ai fini à 20 h tous les soirs.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Travaillé jusqu’à vingt heures chaque soir pendant une semaine de clôture."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Dîner avec Inès chez Brindazelle, le petit resto basque derrière la gare",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A eu un dîner avec Inès chez Brindazelle."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Le nouveau logiciel de compta plante dès qu'on ouvre deux dossiers.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Est frustré par des bugs dans le nouveau logiciel comptable."
+        },
+        {
+          "doubted": true,
+          "kind": "preference",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Les enfants veulent déjà savoir s'il y a des crabes.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Les enfants s'intéressent aux crabes dans le cadre des vacances."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Journée longue.",
+          "same_as": false,
+          "scope": null,
+          "statement": "A trouvé sa journée épuisante."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Julien a fait les courses, heureusement.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Julien a fait les courses pour la user, ce qui a évité un effort supplémentaire."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "J'ai télétravaillé avec un œil sur lui.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A surveillé son malade pendant une journée de télétravail."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Premier vrai jour de printemps.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A célébré le premier jour de printemps."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Je suis allée au travail à vélo par les quais, j'avais oublié à quel point ça me met de bonne humeur.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Est partie en vélo au travail le long des quais après un regain de bonne humeur inattendu."
+        }
+      ],
+      "changes": [
+        {
+          "action": "forget",
+          "entry": "e4",
+          "ok": true
+        }
+      ],
+      "claims_after_changes": 3,
+      "doubted_waiting": 7,
+      "first_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 5,
+        "proposed": 13
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s09",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Je prendrai un déca la prochaine fois avant de jouer",
+          "same_as": false,
+          "scope": null,
+          "statement": "Veut boire un décaféiné avant de jouer la prochaine fois."
+        },
+        {
+          "doubted": false,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Le café de ce matin m'a un peu énervé",
+          "same_as": false,
+          "scope": null,
+          "statement": "A été irrité par le café ce matin."
+        },
+        {
+          "doubted": false,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Je suis vidé mais content.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Se sent épuisé mais satisfait après le concert."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Cours de piano toute la journée au conservatoire.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A suivi un cours de piano complet au conservatoire."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "j'avais le cœur qui battait vite pendant la répétition",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A eu un rythme cardiaque accéléré pendant la répétition."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "J'ai pris un abonnement au vélo électrique en location longue durée",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A souscrit à un abonnement de vélo électrique en location longue durée."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "et je me suis inscrit à l'autopartage du quartier pour les trajets chez mes parents.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A rejoint un système d'autopartage pour ses déplacements vers ses parents."
+        },
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Deux trous de mémoire",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A eu deux trous de mémoire lors du concert."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Décision prise : je vais acheter une voiture électrique d'occasion d'ici l'été, une petite citadine.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A acheté une voiture électrique d'occasion avant l'été."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Finalement, pas de voiture.",
+          "same_as": false,
+          "scope": null,
+          "statement": "A décidé de renoncer à sa voiture."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "habit",
+          "ok": true,
+          "quote": "Mon père se lève à 5 h tous les matins pour faire son pain lui-même, il fait ça depuis sa retraite et il en est très fier.",
+          "same_as": false,
+          "scope": "Most",
+          "statement": "Le père de l'utilisateur lève à 5 h tous les matins pour faire son pain artisanal depuis sa retraite."
+        },
+        {
+          "doubted": true,
+          "kind": "preference",
+          "occurrence": "habit",
+          "ok": true,
+          "quote": "Moi, j'achète ma baguette en bas de chez moi et ça me va très bien.",
+          "same_as": false,
+          "scope": "Most",
+          "statement": "L'utilisateur achète sa baguette au commerce quotidiennement."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "La petite Maëlle a enfin joué sa gavotte sans s'arrêter, j'étais plus fière qu'elle.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Est impressionnée par la performance musicale de Maëlle."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "J'en ai marre d'attendre le bus le soir.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Épuisé par l'attente du bus le soir."
+        },
+        {
+          "doubted": true,
+          "kind": "reasoning",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Sûrement parce que j'avais mal dormi",
+          "same_as": false,
+          "scope": null,
+          "statement": "Croyait que son manque de sommeil expliquait son rythme cardiaque."
+        },
+        {
+          "doubted": true,
+          "kind": "reasoning",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "J'ai fait les comptes : entre l'assurance et la recharge, ça ne vaut pas le coup.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Estime que le coût de la voiture n'est pas rentable."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Retour sous la pluie, tram bondé.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Est retournée à pied sous la pluie dans un tram plein."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "J'ai commencé à comparer les annonces.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Commence à comparer les annonces de voitures électriques."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Concert des élèves ce soir, salle pleine.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A donné un concert avec les élèves devant une salle pleine."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "un fou rire",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A ri très fort pendant le concert."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "beaucoup d'applaudissements",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A reçu de nombreux applaudissements lors du concert."
+        }
+      ],
+      "changes": [],
+      "claims_after_changes": 8,
+      "doubted_waiting": 13,
+      "first_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 6,
+        "proposed": 21
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s10",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "experience",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Coup de soleil sur le nez",
+          "same_as": false,
+          "scope": null,
+          "statement": "A ressenti un coup de soleil sur le nez."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "J'ai enfin rangé le placard de l'entrée.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A rangé le placard de l'entrée."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Balade sur les bords de l'Erdre avec Camille",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A fait une promenade le long de l'Erdre avec Camille."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Ce soir, soupe et série.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Veut préparer une soupe et regarder une série ce soir."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Maman au téléphone pendant une heure, elle veut repeindre la cuisine en jaune.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Veut repeindre la cuisine en jaune."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Visite chez le vétérinaire samedi pour les vaccins, elle a crié tout le trajet.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Prévoyait de faire vacciner Pistache chez le vétérinaire samedi et elle aurait crié pendant le trajet."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "pas de lien avec la chatte",
+          "same_as": false,
+          "scope": null,
+          "statement": "Exclut la chatte de cette activité."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Réunion interminable sur le plan de circulation du quartier Madeleine.",
+          "same_as": false,
+          "scope": null,
+          "statement": "A trouve la réunion sur la circulation du quartier Madeleine épuisante."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Ma chatte est une diva.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Considère sa chatte Pistache comme une diva."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "J'ai dessiné des pistes cyclables pendant trois heures.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A dessiné des pistes cyclables pour le plan du quartier Madeleine pendant trois heures."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Pistache a dormi sur mon clavier pendant que je travaillais et a envoyé un mail à moitié écrit.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A laissé dormir sa chatte sur son clavier alors qu’il travaillait et a laissé un email partiellement incomplet en son absence."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "glace à la pistache",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A mangé une glace à la pistache."
+        }
+      ],
+      "changes": [
+        {
+          "action": "forget",
+          "entry": "e2",
+          "ok": true
+        },
+        {
+          "action": "forget",
+          "entry": "e3",
+          "ok": true
+        }
+      ],
+      "claims_after_changes": 3,
+      "doubted_waiting": 9,
+      "first_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 6,
+        "proposed": 18
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s11",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 0,
+        "proposed": 0
+      }
+    },
+    {
+      "approved_after_changes": [],
+      "approved_before_changes": [
+        {
+          "doubted": false,
+          "kind": "reasoning",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Vivement jeudi prochain.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Attend impatiemment le prochain cours d’espagnol."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Journée chargée au cabinet, huit patients dont trois entorses de la cheville.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A pris en charge huit patients ce jour-là, dont trois avec des entorses de cheville."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Je rentre à pied par la Corniche.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Marche à pied jusqu’à son domicile en suivant la Corniche."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Soirée chez Karim pour son anniversaire, beaucoup trop de merguez.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A mangé trop de merguez lors de son anniversaire chez Karim."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Discussion animée sur le foot jusqu'à minuit.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A discuté avec Karim jusqu’à minuit sur le football."
+        },
+        {
+          "doubted": false,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Premiers cartons faits, surtout des livres.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A déménagé ses livres dans des cartons pour le déménagement."
+        }
+      ],
+      "approved_doubted": [
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Je commence à oser parler.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Veut parler plus en espagnol avec confiance."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Le nouvel appart est au 14 rue des Tanneurs, avec un petit balcon.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A déménagé dans un appartement situé au 14 rue des Tanneurs avec un petit balcon."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "wants_or_plans",
+          "ok": true,
+          "quote": "Emménagement prévu le 1er août.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Veut emménager le 1er août."
+        },
+        {
+          "doubted": true,
+          "kind": "decision",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Nadia a déjà choisi la couleur de la chambre.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Nadia a choisi la couleur de la chambre pour le nouvel appartement."
+        },
+        {
+          "doubted": true,
+          "kind": "interpretation",
+          "occurrence": "feels_or_thinks",
+          "ok": true,
+          "quote": "Le salon ressemble à un entrepôt.",
+          "same_as": false,
+          "scope": null,
+          "statement": "Se sent submergé par le désordre dans le salon après le déménagement."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Je suis rentrée en taxi.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Est retournée chez elle en taxi après minuit."
+        },
+        {
+          "doubted": true,
+          "kind": "experience",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Le cours d'espagnol de jeudi soir était génial, on a joué un dialogue au marché et j'ai fait rire tout le monde avec mon accent.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A aimé le cours d’espagnol avec ses activités et a été ravi(e) de voir les réactions des autres."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "Nadia trie ses vêtements en trois tas que je ne comprends pas.",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "Nadia a trié ses vêtements en trois catégories pour le rangement."
+        },
+        {
+          "doubted": true,
+          "kind": "event",
+          "occurrence": "did",
+          "ok": true,
+          "quote": "On a signé le bail !",
+          "same_as": false,
+          "scope": "Particular",
+          "statement": "A signé un nouveau bail d’un logement."
+        }
+      ],
+      "changes": [
+        {
+          "action": "edit",
+          "entry": "e3",
+          "ok": true
+        },
+        {
+          "action": "forget",
+          "entry": "e2",
+          "ok": true
+        }
+      ],
+      "claims_after_changes": 6,
+      "doubted_waiting": 9,
+      "first_pass": {
+        "dropped": 0,
+        "failed": 2,
+        "processed": 5,
+        "proposed": 15
+      },
+      "needs_review_after_changes": 0,
+      "scenario": "s12",
+      "second_pass": {
+        "dropped": 0,
+        "failed": 0,
+        "processed": 1,
+        "proposed": 4
+      }
+    }
+  ]
+}

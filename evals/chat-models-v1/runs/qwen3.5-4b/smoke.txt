@@ -1,0 +1,4 @@
+[load] 5.3s
+Fais-toi un petit bain chaud et écoute un peu de musique douce pour te détendre. Demain, essaie de te lever plus tôt pour bien rééquilibrer ton rythme de sommeil.
+[stats] prompt 70 tok, generated 41 tok, TTFT 491 ms, total 2585 ms, 19.6 tok/s
+[stop] stopped=true after 10 tokens

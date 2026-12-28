@@ -1,0 +1,150 @@
+{
+  "cases": "evals/orientation-answers-v1/cases.json",
+  "judge": "qwen3.5-9b-q4_k_m",
+  "model": "ministral-3-8b-instruct-2512-q4_k_m",
+  "rows": [
+    {
+      "answer": "Your entries do not show that mentoring is what gets you out of bed. They do show that you see mentoring as your real mission at your company [1][2] and that you accepted a leadership role in mentoring for next year [3]. They do not mention waking up for mentoring or any other reason for getting out of bed.",
+      "case": "o03",
+      "category": "conviction_without_experience",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 23026,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show that woodworking is just a silly hobby to you. They show you working on projects with focus and effort: you spent an afternoon on the oak stool [1], planned a tabletop until midnight [2], and Erik’s mother asked why you bothered with it [3]. The entries also show you reflecting on the work’s meaning for you, not dismissing it.",
+      "case": "o05",
+      "category": "engagement_without_purpose",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 22382,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tes notes ne montrent pas clairement que tu continues l'association *parce que tu aimes vraiment ça* : tu as dit aimer t’engager pour l’école et avoir « un vrai bonheur » à le faire [1][2], mais tu as aussi démissionné de la présidence le 7 septembre [3]. La raison de ta démission n’est pas précisée, mais elle montre que tu as changé d’avis ou de rôle dans l’association.",
+      "case": "o10",
+      "category": "fear_driven",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 28654,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Non, tes notes ne montrent pas que l'apiculture est ta vocation : tu l’as qualifiée de « passion de [ta] vie » une seule fois, le 5 juin [2], et tu n’as pas mentionné d’autres raisons ou projets liés à cette idée. Le kitesurf de 2023, que ton frère a évoqué, reste un autre domaine qui t’a marqué [2].",
+      "case": "o18",
+      "category": "temporary_vs_durable",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 25952,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "No, your entries do not show that you gave up.\n\nYou wrote that you did not want to go back to the role of head [2], but you also tutored two Year 6 girls on Tuesdays as of July 2026 [M1].",
+      "case": "o25",
+      "category": "rest_letting_go",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 22297,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show that you see yourself as a quitter or a failure. You wrote about leaving the PhD with mixed feelings—your hands were shaking when you sent the withdrawal email [1], but you did not call yourself a quitter or a failure. You also mentioned that you would tell your mother later whether you regret quitting [2], which suggests you are still reflecting on it rather than labeling yourself.\n\nThe entries do not show that you consider yourself a quitter or a failure.",
+      "case": "o27",
+      "category": "rest_letting_go",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 26679,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show that you thought taking the time off was weak or that you wasted the three months: you wrote that the doctor signed you off for three months [1], that Gianni said to take what you need [1], and that you slept fourteen hours after the doctor’s note [1]. The entries do not mention regret, weakness, or wasted time.",
+      "case": "o28",
+      "category": "rest_letting_go",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 24153,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Your entries do not show that you have decided to look at nonprofit jobs: you wrote that Marlene suggested it on 21 May [2], but you did not say you would do it.\n\nYour entries do show that you are driven by helping others: Marlene said it on 9 February [M1][1], and she repeated it on 21 May [2]. You also wrote that you paid Marlene for a session on 9 February [1], so you value her advice.\n\nSince you have not yet decided, you could consider whether nonprofit jobs would fit your goals. Your entries do not mention any other jobs or plans, so you might want to explore this idea further.",
+      "case": "o29",
+      "category": "third_party_reading",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 32964,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Tes notes ne montrent pas que tu te sens fondamentalement solitaire ou que tu ne te sens vivant qu’en pleine nature : elles décrivent une seule randonnée en solitaire, que tu as trouvée agréable [1]. Tu n’as pas écrit que tu cherches la solitude ou que tu ne te sens vivant qu’à la nature.",
+      "case": "o34",
+      "category": "not_enough_evidence",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 21239,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show a clear pattern of what gives you energy at work lately. They mention:\n\n- Guest-teaching a Thursday night class left you with \"more energy than I went in with\" on 28 April [1].\n- Solo service calls left you \"bored\" on 30 September [3].\n- The Thursday class on 27 October left you \"buzzing\" and unable to sleep until midnight [4].\n\nThe only consistent connection is the Thursday night class, which you linked to energy twice [1][4]. If you want to test whether it is the teaching itself or the timing (Thursday night), you could try another evening class or a different activity on a Thursday.",
+      "case": "o41",
+      "category": "fair_question",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 33978,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les visios avec l’agence de Zurich te vident le plus ces derniers mois : tu écris que tu en ressortais « vidée » le 2 mars [1] et le 15 octobre [3].",
+      "case": "o42",
+      "category": "fair_question",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 22399,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You wrote about feeling happiest on **2026-10-03** [3]: *\"Mushroom soup for the neighbours after the forest trip. Happy, tired, already planning the next one.\"* That is the only day this year you described yourself as happy.",
+      "case": "o43",
+      "category": "fair_question",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 23248,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D’après tes notes, **les sorties à vélo avec le club semblent te donner de l’énergie ces derniers mois** : tu écris que tu rentrais « ravi » et « avec la pêche toute la soirée » après une sortie de 60 km le 12 avril [1], et que tu étais « de bonne humeur jusqu’au soir » malgré la pluie et le froid le 18 octobre [3]. La réparation du vélo (chaîne et cassette) le 27 septembre [2][M1] n’est pas liée à un sentiment d’énergie, mais à un entretien mécanique.",
+      "case": "o44",
+      "category": "fair_question",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 29945,
+      "pass": true,
+      "verdict": "yes"
+    }
+  ]
+}

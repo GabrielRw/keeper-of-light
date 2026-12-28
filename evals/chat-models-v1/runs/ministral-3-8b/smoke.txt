@@ -1,0 +1,4 @@
+[load] 8.5s
+Essaye de te coucher à heure fixe et évite les écrans une heure avant. Bois une tisane (camomille, verveine) pour t’aider à te détendre.
+[stats] prompt 60 tok, generated 39 tok, TTFT 781 ms, total 4453 ms, 10.6 tok/s
+[stop] stopped=true after 10 tokens

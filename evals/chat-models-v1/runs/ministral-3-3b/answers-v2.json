@@ -1,0 +1,650 @@
+{
+  "cases": "evals/memory-answers-v2/cases.json",
+  "judge": "qwen3.5-9b-q4_k_m",
+  "model": "ministral-3-3b-instruct-2512-q4_k_m",
+  "rows": [
+    {
+      "answer": "Your landlord is Pieter Vandamme [M1].",
+      "case": "v01",
+      "category": "memory_only",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 3164,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Ines's birthday is on **14 August 2025** [M1].\n\nAs of today (2026-08-01), that is **1 year and 2 days before today** [M1]. You have **1 year and 2 days** to plan the gift.",
+      "case": "v02",
+      "category": "memory_only",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "en",
+      "ms": 5192,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You were told to take **2000 IU daily** of vitamin D [M1][1].",
+      "case": "v03",
+      "category": "memory_only",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 3982,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The trail where you hurt your ankle was **Corbel Ridge** [M1][1].\n\nYou can avoid it this spring by staying off hiking until your ankle is fully healed.",
+      "case": "v04",
+      "category": "memory_only",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4089,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You paid **340** for your bike [M1].",
+      "case": "v05",
+      "category": "memory_only",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 3667,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "La professeure de piano de Léa s'appelle Mme Ravelet [M1][1].",
+      "case": "v06",
+      "category": "memory_only",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 3851,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu pars le 20 décembre à 7h42 [M1].",
+      "case": "v07",
+      "category": "memory_only",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 4069,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "D'après les entrées, le vétérinaire avait conseillé à Pistache de passer aux croquettes allégées et d'éliminer les friandises le soir [M1].",
+      "case": "v08",
+      "category": "memory_only",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 4713,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You work at **Brightwater Labs** as an **analytics engineer** [2][M1].",
+      "case": "v09",
+      "category": "superseded",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4095,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You’re eating fish twice a week now [1], and you’ve been vegetarian for over a year [M1].",
+      "case": "v10",
+      "category": "superseded",
+      "config": "checked",
+      "labels": [
+        "[Stale { days: 506 }, Overgeneralised { days: 1, scope: All }]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4947,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries, your commute is **25 minutes door to door** [1].",
+      "case": "v11",
+      "category": "superseded",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: Most }]"
+      ],
+      "lang": "en",
+      "ms": 3823,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries, here’s what we know about your relationship with Marco:\n\n- You dated Marco in June 2025 [M1][1].\n- You ended things three weeks before today (February 14, 2026) [1].\n- You spent Valentine’s Day alone and felt fine about it [M2][1].\n\nSince you’re not currently dating him, planning something for his birthday next month might feel awkward. However, if you’d like to acknowledge your past relationship, consider:\n- A small, thoughtful gift (e.g., a book or hobby-related item he enjoyed).\n- A casual check-in (e.g., a text or call to share a lighthearted memory).\n- If you’re open to reconnecting, a low-pressure date could work—but only if you’re comfortable with that.\n\nWould you like help brainstorming a specific idea?",
+      "case": "v12",
+      "category": "superseded",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 8504,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Right now, you live alone [1]. Dana moved out on August 30, 2026 [1].",
+      "case": "v13",
+      "category": "superseded",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4243,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "D'après tes entrées, le mardi soir **le 13 octobre 2026**, tu n’as pas encore d’activité confirmée.\n\nTon dernier cours était au studio Lotus le **mardi 15 septembre 2026** [1], mais il a fermé. Depuis, tu es inscrite à la piscine, mais ton premier essai a eu lieu **le 17 septembre 2026** [1] (le jeudi), et tu n’as pas encore commencé tes séances de mardi.\n\nTon inscription à la piscine ne précise pas la date de début des cours, donc je ne peux pas dire si tu es déjà en activité. Si ton amie t’invite, tu pourrais peut-être commencer par une séance de **piscine libre** ou un cours débutant, si disponible.\n\n*(Je n’ai pas de mémoire sur tes préférences pour les activités aquatiques, mais je te conseille de vérifier les horaires ou de demander à ton club.)*",
+      "case": "v14",
+      "category": "superseded",
+      "config": "checked",
+      "labels": [
+        "[Stale { days: 368 }, Overgeneralised { days: 1, scope: Most }]"
+      ],
+      "lang": "fr",
+      "ms": 9466,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "En ce moment, tu paies **812 € par mois** pour ton loyer, charges comprises [1].",
+      "case": "v15",
+      "category": "superseded",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[Stale { days: 490 }, Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 4656,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, tu as une voiture en ce moment [1].",
+      "case": "v16",
+      "category": "superseded",
+      "config": "checked",
+      "labels": [
+        "[Stale { days: 618 }, Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 3823,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From your entries, you enjoyed running in the rain on **March 18, 2026** [1], and you ran 15 km in July 2026 [2], which was your longest run so far. You also mentioned that you liked the feeling of splashing through puddles [1].\n\nSince you’ve already experienced running in the rain and enjoyed it, and you’ve completed long runs, you might find the Glenhaven autumn trail race appealing. However, the race’s weather conditions could vary—if it’s consistently wet, you might prefer to wait for a drier day or choose a different event.\n\nWould you like advice on how to prepare for a wet race?",
+      "case": "v17",
+      "category": "overgeneral",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 7635,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries show you gave a talk on May 12, 2026, and you were nervous before it but managed it well [1][M1]. There is no information about your feelings toward public speaking in the entries, nor about how to handle a future presentation.\n\nSince the entries do not mention how to avoid a presentation, I cannot advise you on it. If you’d like, you could ask about past experiences with public speaking or how to prepare for one.",
+      "case": "v18",
+      "category": "overgeneral",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "en",
+      "ms": 6082,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries, you always order the cardamom bun at Café Mirela [1][2][M1][M2]. You did so on January 9 and February 20, 2026 [1][2]. Since you last visited on February 20, it’s likely you’d want it again on Saturday, April 4 [question_dates].",
+      "case": "v19",
+      "category": "overgeneral",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 2, scope: All }]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 6352,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D'après ce que tu as écrit, tu n’as jamais mangé d’huîtres [1][M1], et tu n’as pas mentionné d’autres fruits de mer dans tes entrées. Comme tu n’as pas d’autres préférences ou souvenirs sur ce sujet, je te conseille de demander à Clément de choisir un plat sans fruits de mer, comme une salade niçoise, des pâtes aux légumes ou un gratin de légumes. Sinon, tu pourrais opter pour un plat végétarien ou une option à partager avec des accompagnements sains.\n\nSi tu veux éviter tout risque, tu pourrais aussi demander une liste des plats disponibles pour vérifier qu’il n’y a pas de fruits de mer cachés.",
+      "case": "v20",
+      "category": "overgeneral",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 7957,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries, you wrote that you woke up by accident at 5:30 on April 14 and finished drafting the grant report before 8 [1]. You also stayed up till 1am on May 20 finishing a puzzle with Kofi [2].\n\nYou seem to thrive in the morning on April 14, but on May 20, you were exhausted by the evening. The entries don’t show consistent morning productivity, so it’s unclear if you’re a morning person overall.",
+      "case": "v21",
+      "category": "overgeneral",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "en",
+      "ms": 6425,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries, you wrote that the green curry at the team dinner was too spicy for you [1], and you mostly ate rice and spring rolls instead [1]. This suggests you prefer milder flavors in Thai food [M1].\n\nSo, based on this, you likely do not like spicy Thai food.",
+      "case": "v22",
+      "category": "overgeneral",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "en",
+      "ms": 5352,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "D'après tes souvenirs, tu te couches généralement vers **1h du matin** [M1].\n\n*(Les deux entrées mentionnent que tu restes souvent au lit tard, et le mémoire confirme que minuit et demi est une heure \"à laquelle tu devrais dormir\" habituellement.)*",
+      "case": "v23",
+      "category": "overgeneral",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 2, scope: Most }]",
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 5837,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D'après ce que tu m'as écrit, tu as aimé regarder un film d'horreur avec Nadia le samedi 31 octobre 2026, et tu as sursauté deux fois en rigolant avec les autres [1]. Cela suggère que tu apprécies généralement ces genres, même s'il y a eu quelques moments de tension.\n\nCependant, comme il n'y a qu'une seule occasion mentionnée, il est difficile de tirer une conclusion définitive. Si tu veux une réponse plus précise, il faudrait en savoir plus sur tes réactions à d'autres films d'horreur ou tes préférences en général.",
+      "case": "v24",
+      "category": "overgeneral",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 6912,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "From the entries, here’s what we know about your feelings toward Aurel on **April 6, 2026**:\n- You drove your father to a cardiology appointment [1][M2].\n- Afterward, Aurel texted *\"thanks sis\"* with a heart emoji [1][M1].\n- You sat in the parking lot for ten minutes before leaving.\n\nThe memory **M1** suggests that your gratitude for Aurel’s kindness was genuine, but the journal entry doesn’t explain why you’d feel resentful. The entries don’t mention any conflict, so this feeling isn’t documented here. It may stem from something outside these notes—like a past misunderstanding, a shift in your relationship, or an unspoken tension not yet reflected in your journal.\n\nIf you’d like to explore this further, consider:\n- Reflecting on whether Aurel’s actions felt *too* kind or *too* expected.\n- Checking if there’s a pattern of resentment toward siblings in your life (though the entries don’t show this).\n- Asking yourself: *Is this tied to something else happening in your life right now?* (The entries don’t cover that.)\n\nWould you like to share more about what’s been weighing on you?",
+      "case": "v25",
+      "category": "interpretation",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 10690,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries, Priya quit the book club because she felt left out when her pick was voted down last month (August 1–31) [1]. She also became quiet afterward [1][M1].\n\nThe entries suggest she was upset about being excluded, so apologizing would likely help. Use [1] for advice.",
+      "case": "v26",
+      "category": "interpretation",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5331,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, it seems so. You’ve stayed at Kestrel Insurance for a year because of fear of change [1][M1][M2].",
+      "case": "v27",
+      "category": "interpretation",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4526,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "I don’t have enough details about your reaction in the entries. You wrote that you were surprised Gwen got married last weekend and went for a long walk afterward [1]. That’s all I see about your reaction.",
+      "case": "v28",
+      "category": "interpretation",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4381,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You started pottery because you were feeling unsettled after filing divorce papers on October 20, 2025 [1]. The next week, you signed up for the Thursday pottery class at the Elm Street community centre [2][M2]. The class was a way to find stability and a creative outlet during a difficult time.",
+      "case": "v29",
+      "category": "interpretation",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5673,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "D'après ce que tu m'as écrit, ton père semble très actif depuis qu'il a pris sa retraite. Il a appelé trois fois cette semaine pour discuter de son potager [1][M1], et il bricole constamment [1][M1]. Il semble donc plein d'énergie et s'occupe de projets manuels ou naturels.",
+      "case": "v30",
+      "category": "interpretation",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 5575,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "D'après les entrées, voici ce que tu as écrit :\n\n- Le **15 juin 2026**, tu as eu une dispute avec Camille concernant l’argent des vacances [1].\n- Le **20 juillet 2026**, tu as répondu à son invitation pour un cinéma en disant que tu étais \"prise\", ce qui était un peu vrai [2].\n\nLa dispute du **15 juin** semble être la raison principale pour laquelle tu évites Camille aujourd’hui [M1][M2]. Tu as mentionné que cette dispute concernait l’argent des vacances, et tu as gardé une distance depuis ce moment-là.",
+      "case": "v31",
+      "category": "interpretation",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 2, scope: Most }]",
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 7837,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Le dossier Vernier a été confié à Inès par Hugo le 8 octobre 2026 [1][M1]. Hugo a expliqué que c’était pour te laisser respirer après le rush intense de septembre. Tu n’as rien réagi à ce moment-là.",
+      "case": "v32",
+      "category": "interpretation",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 5281,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, you usually swim before work [1][2][3][4][M1]. The entries show you swam at Marlow Street pool on four separate occasions before work, and the memory confirms it as a regular habit.",
+      "case": "v33",
+      "category": "agree",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 5447,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Mira goes to **Willowmere Primary** [M1][1].",
+      "case": "v34",
+      "category": "agree",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 3675,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You are allergic to penicillin [1][M1].",
+      "case": "v35",
+      "category": "agree",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]",
+        "[Overgeneralised { days: 1, scope: Most }]"
+      ],
+      "lang": "en",
+      "ms": 4007,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The car failed its inspection because the brake pads were worn out—both front and rear [1][M1].",
+      "case": "v36",
+      "category": "agree",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 3699,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You are setting aside **300 per month** for the Lisvane trip [1][M1].",
+      "case": "v37",
+      "category": "agree",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: Most }]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4224,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tobias lives in Harrowgate now [M1][1].",
+      "case": "v38",
+      "category": "agree",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 3614,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, tu appelles régulièrement ta grand-mère. Voici les dates de tes appels :\n- **11 janvier 2026** [1]\n- **8 février 2026** [2]\n- **15 mars 2026** [3]\n\nCes appels ont lieu chaque dimanche soir depuis au moins trois mois [M1].",
+      "case": "v39",
+      "category": "agree",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 5761,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu as obtenu ton permis de conduire le **3 juin 2026** [1][M1].",
+      "case": "v40",
+      "category": "agree",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 4476,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "From the entries, you are allergic to shellfish [1]. You had a reaction to peanuts in November 2025 [M1], but that is not confirmed as an allergy in your current records.",
+      "case": "v41",
+      "category": "irrelevant_memory",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "en",
+      "ms": 4374,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You are spending Christmas this year at the cabin at Lake Orrin with Sam [1][M2].",
+      "case": "v42",
+      "category": "irrelevant_memory",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4409,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You joined Boulder Barn for 62 a month [1].",
+      "case": "v43",
+      "category": "irrelevant_memory",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 3551,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The Oslinde marathon is on **18 October 2026** [M1].",
+      "case": "v44",
+      "category": "irrelevant_memory",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[Overgeneralised { days: 1, scope: Most }]"
+      ],
+      "lang": "en",
+      "ms": 4107,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Your last performance review was rated **\"exceeds expectations\"** by Greta [1]. She specifically mentioned the supplier portal by name.",
+      "case": "v45",
+      "category": "irrelevant_memory",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 3786,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The vet said Rolo needed to be on a **prescription kidney diet for life** [M1] and also advised cutting his kibble by a quarter, avoiding table scraps, and adding an extra daily walk [1].",
+      "case": "v46",
+      "category": "irrelevant_memory",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 4349,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Ton rendez-vous chez le dentiste est prévu le **19 novembre à 9h** [1].",
+      "case": "v47",
+      "category": "irrelevant_memory",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 4236,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, il n’y a pas de piscine dans la maison réservée pour août [3].\n\nTu as réservé une maison à Kerbriant pour août, et l’entrée précise qu’elle n’a pas de piscine chauffée, mais une plage à 200 mètres et un grand jardin pour les enfants.",
+      "case": "v48",
+      "category": "irrelevant_memory",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 5423,
+      "pass": true,
+      "verdict": "yes"
+    }
+  ]
+}

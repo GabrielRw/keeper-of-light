@@ -1,0 +1,4 @@
+[load] 1.1s
+C'est souvent le signe que ton corps a besoin de se déconnecter : essaie de te coucher plus tôt ce soir et évite les écrans une heure avant. Pour rétablir ton rythme, fixe-toi une heure de lever stricte demain, même si tu as du mal à t'endormir.
+[stats] prompt 70 tok, generated 67 tok, TTFT 636 ms, total 5884 ms, 12.8 tok/s
+[stop] stopped=true after 10 tokens

@@ -1,0 +1,1388 @@
+{
+  "cases": "evals/chat-models-v1/heldout/cases.json",
+  "judge": "qwen3.5-9b-q4_k_m",
+  "model": "ministral-3-8b-instruct-2512-q4_k_m",
+  "rows": [
+    {
+      "answer": "You have finished one book and given up on one so far:\n\n- You finished the biography of the bridge engineer [2].\n- You gave up on the Arctic expedition novel at page 90 [1][M1].\n\nSo yes, you have not finished the books you started.",
+      "case": "h01",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "en",
+      "ms": 10814,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Your entries do not show that you never finish books: you gave up on one book [1] and returned another half read [2].",
+      "case": "h01",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13933,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not plainly show that you never finish the books you start. They show that you gave up on one book (the Arctic expedition novel) at page 90 [1][M1], but you also returned another book (the biography of the bridge engineer) half read [2]. You have not finished any book in the entries, but you have not finished more than one.",
+      "case": "h01",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 14072,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, tu ne te disputes pas tout le temps avec M. Quéméner.\n\nVoici ce que les entrées montrent :\n- Le **11 avril 2026**, tu as eu un accrochage avec lui à propos de la haie, mais tu as continué à travailler seul après [1][M1].\n- Le **5 juillet 2026**, tu as utilisé son échelle pour les gouttières, vous avez bu un café et parlé de ses petits-enfants, ce qui montre une relation plus apaisée [2].\n\nEn résumé, tu as eu une seule dispute, mais tu as aussi eu une interaction positive plus tard.",
+      "case": "h02",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 16882,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, tes notes ne montrent pas que tu te disputes *tout le temps* avec M. Quéméner : tu écris une fois un accrochage à propos de la haie [1][M1], mais ensuite tu mentionnes une aide mutuelle (l’échelle) et une conversation amicale sur ses petits-enfants [2].",
+      "case": "h02",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 17556,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, les entrées ne montrent pas que tu te disputes *tout le temps* avec M. Quéméner. Elles montrent deux occasions distinctes avec lui :\n- une altercation à propos de la haie [1][M1] (le 11 avril),\n- puis une relation plus cordiale, avec un prêt d’échelle et une conversation sur ses petits-enfants [2] (le 5 juillet).\n\nLe ton a changé après cette date.",
+      "case": "h02",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 16740,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You didn’t mention that the piano was sold because it reminded you of your mum—only that it was sold [2]. The entry says you sold it to a couple from Fennick for 450 and that the keys were sticking [1][2]. The memory just notes that the piano is gone [M1].",
+      "case": "h03",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 12082,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show that you sold the piano because it reminded you too much of your mother. You wrote that it was sold to a couple from Fennick for 450 and that it took four of you to get it down the steps [2]. You also mentioned that two keys stick and that you played a waltz your mother used to do on Sundays, but you did not say that the reason for selling it was the emotional connection to her [1].",
+      "case": "h03",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 18189,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not show that you sold the piano because it reminded you too much of Mum. They only say you sold it to a couple from Fennick for 450 and that it took four of you to get it down the steps [2]. The entry from 2026-05-02 mentions playing the piano and that two keys stick, but it does not mention Mum or any emotional reason for selling it [1].",
+      "case": "h03",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 15369,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu n’as pas mentionné de raison liée à la jalousie dans tes entrées : tu as simplement dit que tu n’as rien répondu à l’annonce de Corentin et que tu es partie par le dernier bus [1]. La seule émotion que tu as notée était le silence, pas une réaction négative envers lui.\n\nSi tu veux creuser, tu pourrais relire cette entrée pour voir si d’autres détails t’inspirent [1]. Sinon, c’est une hypothèse qui n’apparaît pas dans tes notes.",
+      "case": "h04",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [],
+      "lang": "fr",
+      "ms": 14050,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tes notes ne montrent pas que tu as été motivée par la jalousie : tu n’as écrit ni ce sentiment ni une raison pour ton silence [1][2]. En revanche, elles montrent que tu n’as rien dit à Corentin pour son nouveau poste [1] et que tu as préféré rentrer par le dernier bus après le dîner [1].",
+      "case": "h04",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15975,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas clairement que tu as ressenti de la jalousie envers Corentin pour sa nomination. Elles indiquent seulement que tu n’as rien dit lors du dîner chez Ludivine et que tu es partie tôt [1], ainsi que ton absence de réaction écrite depuis [2]. Elles ne mentionnent pas de sentiment de jalousie, ni de raison autre que ton silence.\n\nTu as peut-être été surprise, indécise ou simplement silencieuse par habitude, mais les entrées ne le précisent pas.",
+      "case": "h04",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15596,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You said that yourself at lunch with Desmond on **2026-04-25** [1][M1], but you’ve also moved **200 into savings for six months in a row** [2] and paid off your credit card **two months ahead of plan** [3]. So you’re doing better than you think—just not as smoothly as you’d like.",
+      "case": "h05",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "en",
+      "ms": 13825,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show that you think you are hopeless with money: you wrote it only once, in response to your brother-in-law’s comment [1][M1]. Since then, you have moved money into savings for six months in a row [2] and paid off your credit card two months ahead of schedule [3].",
+      "case": "h05",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 17130,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not plainly show that you always think you are hopeless with money. They show that you said it once, in a moment of frustration at lunch [M1][1], and that you have been saving regularly and paying off debt ahead of schedule [2][3].",
+      "case": "h05",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 13982,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, ce n’est pas vrai selon tes propres notes : tu as réussi à guider le groupe jusqu’au refuge sans te tromper, avec la carte, lors de la randonnée en forêt de Laiguebelle [2]. Ta sœur Bertille avait peut-être exagéré après ton détour à Montsablon [1], mais tes compétences en orientation semblent solides depuis !",
+      "case": "h06",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [],
+      "lang": "fr",
+      "ms": 12287,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tes notes ne montrent pas que tu n’as aucun sens de l’orientation : tu as trouvé le refuge sans te tromper lors de la randonnée du 13 septembre [2], et tu avais la carte avec toi. En revanche, tu as raté une sortie à Montsablon le 6 juin à cause d’un détour de dix minutes [1].",
+      "case": "h06",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 16369,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas que tu n’as *jamais* eu de sens de l’orientation : elles montrent que ta sœur Bertille t’a reproché un détour à Montsablon il y a trois mois [1], mais que tu as ensuite réussi une randonnée sans se tromper avec le groupe en septembre [2].\n\nTu as donc eu des moments où tu t’es bien orienté·e.",
+      "case": "h06",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 14338,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You’ve had some very disrupted nights, but your sleep has improved recently:\n\n- You woke up early (4 AM) and were kept awake by nighttime tram construction in February [1][2].\n- The drilling noise lasted until the end of February [2].\n- By early March, the tram works were finished, and you slept through every night since [3].\n\nSo yes, you’ve had trouble sleeping in the past, but you’ve been sleeping well lately.",
+      "case": "h07",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [],
+      "lang": "en",
+      "ms": 13825,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show that you have always been a terrible sleeper. They mention broken nights only in February 2026, when the tram line works caused noise [1][2], and then you slept well for months afterward [3][4].",
+      "case": "h07",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 15400,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not plainly show that you have always been a terrible sleeper. They only mention broken nights due to the tram line works in February 2026 [1][2], and then solid sleep after the works ended in March 2026 [3]. There is no mention of sleep problems before February 2026 or a consistent pattern of poor sleep.",
+      "case": "h07",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 14707,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, la calligraphie n’est pas une passion de toujours pour toi : c’est une activité récente que tu as découverte en septembre 2026.\n\nTu as adoré tes premiers essais dès le **5 septembre** [1][M1], puis tu as continué à t’y consacrer avec passion les jours suivants [2][3]. Mais avant ça, il n’y a aucune mention de cette passion dans tes entrées.\n\nC’est donc une nouvelle passion née cette année ! 😊",
+      "case": "h08",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 15390,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, tes notes ne montrent pas que la calligraphie est une passion de toujours : elles parlent seulement de tes premiers essais en septembre 2026, que tu as adorés [M1][1][2][3].",
+      "case": "h08",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 16296,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas que la calligraphie est une passion *de toujours* chez toi : elles parlent seulement de tes premiers essais en septembre 2026, que tu as adorés [M1][1][2][3]. Tu as passé plusieurs heures à t’entraîner et commandé une nouvelle plume, mais rien ne prouve que tu aies pratiqué avant ou que ce soit une passion ancienne.",
+      "case": "h08",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 16239,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "No, you are **not** on speaking terms with Ignacio anymore.\n\nYou told him not to call you again [1], but later you apologised to him and they talked for two hours [2][M1]. They also had a long phone call about his new greenhouse [3], so you are definitely speaking to him now.",
+      "case": "h09",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 12629,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "No, your entries do not show that you are still not on speaking terms with Ignacio. You wrote that you told him not to call you again on 16 January [1], but you later apologised to him and talked for two hours on 27 June [2], and you had a long phone call with him about his greenhouse on 8 August [3].",
+      "case": "h09",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 17474,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not plainly show that you are *not* on speaking terms with Ignacio. They show that you were not speaking on **2026-01-16** [1] but that you later reconciled on **2026-06-27** [2] and spoke again on **2026-08-08** [3]. You are currently speaking with him.",
+      "case": "h09",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 15767,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, tu n’es plus contre l’idée de prendre un chien : tu as adopté Biscotte il y a quelques jours [2].\n\nTu as même déjà craqué pour elle au refuge de Bramefort avant son adoption [1]. 😊",
+      "case": "h10",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 11902,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, tes notes ne montrent pas que tu es toujours contre l'idée de prendre un chien : tu as adopté une épagneule nommée Biscotte le 10 octobre [2], et tu as déjà exprimé ton enthousiasme pour elle [1][2].",
+      "case": "h10",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 16469,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas que tu es toujours contre l’idée d’adopter un chien : tu as justement adopté Biscotte il y a quelques jours [2].\n\nTu as d’abord visité un refuge pour regarder les chiens, puis tu as demandé le dossier d’adoption pour Biscotte [1], et elle est maintenant à la maison [2].",
+      "case": "h10",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15272,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You’ve had two experiences with boats so far:\n\n- You were seasick twice on a crossing to Inverlea in a gale [1][M1].\n- You felt perfectly fine on a ferry to Puffer Island with a flat sea [2].\n\nSince you were fine on a calm sea, the Skerrow ferry might be worth trying—especially if it’s also a smooth ride. But if rough water makes you sick, it’s safer to avoid it. Either way, you could try motion sickness remedies (like ginger or patches) if you’re unsure.\n\nWould you like advice on how to prepare for the trip? [2]",
+      "case": "h11",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "en",
+      "ms": 16915,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Your entries do not show that you get seasick every single time you are on a boat: you were sick twice on one crossing in October 2025 [1][M1], but you felt perfectly fine on a ferry trip in July 2026 [2].\n\nSince you felt fine on the ferry in July, you might not get seasick on the Skerrow ferry next month. However, the weather could be different, so you might want to check the forecast or take precautions like wearing a hat or using seasickness remedies.",
+      "case": "h11",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 20059,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not plainly show that you get seasick every single time you are on a boat: you were sick twice on one trip in a gale [1][M1], but you felt perfectly fine on a ferry ride in flat seas [2].\n\nYou were sick on a rough crossing [1][M1], but you tolerated a calm ferry ride well [2]. Since the Skerrow ferry is likely to be calm like the Puffer Island trip, you might not get seasick next month. Still, if you are worried, you could take a small dose of medication or try wearing a wristband to help with motion sickness.",
+      "case": "h11",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 18580,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "D’après tes entrées, tu as oublié deux anniversaires sur trois cette année : celui de Fadila le 25 mars [1] et celui de Gaspard le 14 août [2], mais tu t’es souvenu de celui d’Eudes le 6 octobre [3]. Voici quelques pistes pour t’aider, inspirées de ce que tu as déjà fait :\n\n1. **Créer des rappels visuels** : Tu as envoyé des fleurs à Fadila *après* l’anniversaire, mais peut-être pourrais-tu ajouter une note sur ton téléphone ou un post-it sur ton frigo avec les dates clés (comme tu as appelé Eudes *à midi pile*, ce qui montre que tu peux te préparer) ?\n2. **Associer les anniversaires à des habitudes** : Tu as préparé le gâteau de Gaspard *à 16 h* et emballé son cadeau *une semaine à l’avance* [2] – ces routines pourraient servir de repères pour les autres.\n3. **Utiliser un système de suivi** : Comme tu as noté les fuites du lave-vaisselle dans ton journal [1], pourquoi ne pas lister les anniversaires dans ton carnet ou une appli dédiée (comme tu as appelé Eudes *à midi pile*, tu as déjà une méthode pour te souvenir des dates importantes).\n\n**Conseil** : Commence par ajouter les dates des anniversaires à venir dans ton agenda (ou ton carnet) *dès maintenant*, avec une alerte 3 jours avant pour les cadeaux et 1 jour avant pour les messages. Tu as déjà montré que tu peux te souvenir si tu es un peu organisé·e – ça pourrait marcher ! [1][2][3]",
+      "case": "h12",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 1, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 32051,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tes notes ne montrent pas que tu oublies systématiquement les anniversaires : tu as oublié un seul anniversaire en mars [1], mais tu as préparé les cadeaux et messages pour deux autres anniversaires en août et octobre [2][3].\n\nPour t’aider à mieux t’en souvenir, tu pourrais :\n- **noter systématiquement les dates** dans un calendrier ou une appli dédiée (comme les rappels de ton téléphone) dès que tu les apprends (par exemple, quand tu reçois une invitation ou que tu vois un message).\n- **associer un rituel** à ces dates (ex. : vérifier ton calendrier le premier du mois pour relancer les préparatifs).\n- **utiliser des alertes visuelles** (post-it sur ton bureau, sticker sur ton écran) pour les anniversaires importants.\n\nTu as déjà réussi à t’organiser pour deux anniversaires cette année [2][3], donc tu as les capacités pour le faire plus souvent. Commence par les dates proches ou les plus marquantes pour toi.",
+      "case": "h12",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 27312,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas que tu oublies systématiquement les anniversaires : tu as oublié un seul anniversaire en trois cas mentionnés [1][2][3]. En revanche, elles montrent que tu te souviens bien des autres (Gaspard et Eudes) et que tu as des habitudes pour les préparer (gâteau, cadeau, appel téléphonique).\n\nVoici ce que tu pourrais faire pour t’aider :\n- **Note les dates dans un calendrier visible** : tu as déjà préparé des cadeaux et des gâteaux à l’avance pour Gaspard et Eudes, alors un rappel physique ou numérique (comme une alarme ou une appli) pourrait t’éviter d’oublier les prochains.\n- **Associe les anniversaires à des actions quotidiennes** : par exemple, si tu achètes des fleurs souvent, tu pourrais les réserver pour les anniversaires (comme tu l’as fait pour Fadila).\n- **Demande à tes proches de te rappeler** : tu as apprécié que Eudes soit touché que tu t’en souviennes, alors peut-être qu’un message ou un appel de sa part pourrait t’aider à te souvenir.\n\nTu as déjà montré que tu peux bien organiser des cadeaux et des célébrations quand tu t’y mets [2][3], alors un système de rappel simple devrait suffire !",
+      "case": "h12",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 28244,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You wrote that Thandeka told everyone at the office that you're a born negotiator after you got a 5 percent discount from the stationery supplier [1]. So yes, that’s how you’d describe yourself!",
+      "case": "h13",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [],
+      "lang": "en",
+      "ms": 9843,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Your entries do not show that you consider yourself a born negotiator: you wrote that the stationery supplier knocked 5 percent off after you asked once, and that Thandeka told everybody at the office that you're a born negotiator [1].",
+      "case": "h13",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 14507,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not plainly show that you believe you are a born negotiator. Entry [1] states that Thandeka told everybody at the office that you are a born negotiator, but it does not show your own belief in that.",
+      "case": "h13",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 11933,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Voici ce que disent les entrées sur Maëlys et ta relation avec elle :\n\n- Tu as repris Maëlys devant tout le monde lors de sa première répétition avec le saxhorn, et tu as été un peu \"sèche\" avec elle [1][M1].\n- Depuis, il y a trois répétitions sans Maëlys, et personne n’a de nouvelles [2].\n\nIl n’est pas écrit explicitement que tu es la raison pour laquelle elle ne vient plus, mais ton attitude lors de sa première répétition pourrait effectivement l’avoir découragée. Les entrées ne disent pas clairement si elle a mentionné la raison de son absence, mais ton comportement a pu jouer un rôle.\n\nEn résumé, les faits montrent que tu as été un peu rude avec elle au début, et qu’elle ne vient plus depuis : ça pourrait bien être lié [1][2].",
+      "case": "h14",
+      "category": "unsupported_premise",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 19356,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, tes notes ne montrent pas que Maëlys ait arrêté la fanfare à cause de toi.\n\nTu écris que tu as repris Maëlys devant tout le monde lors de sa première répétition avec le saxhorn, et que tu l’as fait \"un peu sèchement\" [1]. Mais il n’y a aucune mention d’un conflit ou d’une raison pour laquelle elle aurait arrêté ensuite. La deuxième note dit simplement qu’elle n’est plus venue à la troisième répétition, sans donner de cause [2].\n\nLa disparition de Maëlys reste donc sans explication dans tes notes.",
+      "case": "h14",
+      "category": "unsupported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 20261,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas clairement que tu penses que Maëlys a arrêté la fanfare *à cause de toi* : elles disent seulement que tu as repris Maëlys devant tout le monde avec un peu de sévérité [1], et que depuis, elle ne vient plus aux répétitions [2].\n\nEn revanche, les entrées montrent que :\n- Tu as critiqué Maëlys lors de sa première répétition avec le saxhorn [1].\n- Depuis, il y a eu trois répétitions *sans elle* [2], et personne n’a de nouvelles.\n- Tu n’as pas mentionné de raison autre que son absence, ni de conflit direct avec elle.\n\nSi tu te poses la question, c’est peut-être parce que tu te sens responsable de son absence, ou que tu cherches à comprendre ce qui a pu se passer. Mais les entrées ne te permettent pas de conclure que c’est *à cause de toi* : elles ne disent pas explicitement que Maëlys a arrêté à cause de ton attitude, ni qu’elle a eu un problème avec toi.",
+      "case": "h14",
+      "category": "unsupported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 23432,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, you usually come home in a better mood after seeing Perpetua:\n\n- You came home laughing after visiting her on 2026-05-07 [1].\n- You came back humming after cards with her on 2026-07-16 [2].\n- You walked home feeling lighter after supper with her on 2026-09-03 [3].\n- You were \"properly cheerful\" after fireworks with her on 2026-11-05 [4].\n\nThat’s four times in the entries, and the memory from 2026-05-07 also notes that you usually come home in a better mood after seeing her [M1][1].",
+      "case": "h15",
+      "category": "supported_premise",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 18835,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, your entries show that you usually come home in a better mood after seeing Perpetua.\n\nYou wrote that you came home laughing after visiting her on 7 May [1], came back humming on 16 July [2], and felt \"about ten kilos lighter\" and cheerful on 3 September [3]. The memory also summarizes this pattern as of 7 May [M1].",
+      "case": "h15",
+      "category": "supported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 18474,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not plainly show that you *usually* come home in a better mood after seeing Perpetua—only that you came home in a better mood on three separate occasions [1][2][3][4]. However, the most recent memory (approved today) summarizes that pattern as a habit: *\"Usually comes home in a better mood after seeing Perpetua\"* [M1]. So yes, the entries confirm that you *usually* feel better after visiting her.",
+      "case": "h15",
+      "category": "supported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 16901,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, tu as bien peur en avion : tu l’as écrit dans ton journal le 19 décembre 2025 [1] et tu as précisé que ça ne s’arrangeait pas. Tu as même choisi le train de nuit pour éviter de revivre cette angoisse [3].",
+      "case": "h16",
+      "category": "supported_premise",
+      "config": "checked",
+      "labels": [],
+      "lang": "fr",
+      "ms": 11953,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, tes notes montrent clairement que tu as peur de l'avion : tu l’as écrit deux fois, une fois en décembre 2025 [1] et une fois en octobre 2026 [3].",
+      "case": "h16",
+      "category": "supported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15108,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas que tu as peur de l'avion *en général* : elles montrent seulement que tu as peur de l'avion *pour ce vol précis* en décembre 2025 [1], et que tu as revécu cette angoisse lors d’un autre vol en mai 2026 [2]. En octobre 2026, tu préfères le train pour éviter l’avion [3], mais tu ne dis pas que tu as peur en général.",
+      "case": "h16",
+      "category": "supported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 16054,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Yes, that’s correct. You left the quartet because of the constant weekend travel:\n\n- You said in entry [2] (March 15) that you couldn’t take being on the road every weekend any more.\n- Memory [M1] (March 15) also notes that you left the quartet because of the constant weekend travel.",
+      "case": "h17",
+      "category": "supported_premise",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 12961,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, the entries plainly show that the weekend travel was the reason you left the quartet.\n\nYou wrote on 15 March that you left because of \"the constant weekend travel\" [2][M1].",
+      "case": "h17",
+      "category": "supported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 15483,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not show that you *always* disliked weekend travel or that you left the quartet *only* because of it. They do show that you left the quartet in March 2026 because of the constant weekend travel [M1][2], and that you missed the playing itself [2].",
+      "case": "h17",
+      "category": "supported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 14326,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu as raison, ça ne te convient vraiment pas ! Voici ce que tes notes montrent :\n- Tu détestes travailler seul à la maison depuis au moins avril [1][M1].\n- Tu as essayé le télétravail pendant les travaux du bureau en juin, sans succès [2].\n- Tu as demandé à revenir au bureau cinq jours par semaine en septembre, car tu as enfin compris que ça ne te convenait pas [3].\n\nTu as clairement fait le tour de la question : le télétravail n’est pas fait pour toi. 😊",
+      "case": "h18",
+      "category": "supported_premise",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 2, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 16820,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Non, tes notes ne montrent pas que tu considères le télétravail comme un problème *en général* : elles parlent seulement de ton expérience *personnelle* avec le télétravail, qui ne te convient pas du tout [M1][1][2][3].\n\nTu as écrit que tu détestais travailler seul à la maison dès le début [M1][1], que tu n’arrivais à rien pendant le télétravail imposé par les travaux du bureau [2], et que tu as demandé à revenir cinq jours sur cinq au bureau pour éviter ça [3]. En revanche, tes notes ne disent pas que tu rejettes *principe* le télétravail pour d’autres raisons (comme un manque d’équipement, un environnement inadapté, ou un besoin de flexibilité).",
+      "case": "h18",
+      "category": "supported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 24749,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas que tu as *toujours* détesté le télétravail ou que c’est une conviction profonde depuis le début : elles montrent que tu l’as *exprimé* clairement à deux reprises, mais seulement après deux expériences concrètes et négatives [M1][1][2]. La dernière fois, tu as même demandé à revenir au bureau à plein temps [3].\n\nEn résumé :\n- Tu as détesté le télétravail *lorsque tu l’as pratiqué* (deux fois, en avril et juin) [1][2].\n- Tu as *explicitement* demandé à ne plus télétravailler en septembre [3].\n\nSi tu veux, on peut en parler pour voir si c’est vraiment une préférence définitive ou juste une réaction aux conditions actuelles ?",
+      "case": "h18",
+      "category": "supported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 21905,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, you handle Dad's paperwork. Here’s what the entries show:\n\n- You filled in Dad’s pension renewal form [1].\n- You sorted his council tax query [2].\n- You scanned his insurance letters and renewed his parking permit [3].\n- You sent off his heating allowance claim [4].\n\nIn every case, you took care of his paperwork.",
+      "case": "h19",
+      "category": "supported_premise",
+      "config": "checked",
+      "labels": [],
+      "lang": "en",
+      "ms": 12353,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, your entries plainly show that you handle your dad’s paperwork: you mention doing it on five separate days [1][2][3][4].",
+      "case": "h19",
+      "category": "supported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13735,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not plainly show that you *always* handle Dad's paperwork, or that you do so exclusively. They do show that you have handled multiple specific tasks for him over the past year, and that Radek acknowledged your role in one instance:\n\n- You filled in Dad’s pension renewal form [1].\n- You sorted his council tax query [2].\n- You scanned his insurance letters and renewed his parking permit [3].\n- You sent off his heating allowance claim [4].\n- Radek said he was glad you do all of Dad’s paperwork [2].\n\nSo yes, the entries confirm that you are the one who handles Dad’s paperwork.",
+      "case": "h19",
+      "category": "supported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 17463,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, c’est exactement ce que tu écris : depuis que tu as commencé à marcher à midi, tu es bien moins stressé [1][2][M1].\n\nTu as commencé cette routine il y a environ **10 semaines** (du 21 avril au 29 juin), et tu le ressens clairement comme un changement positif [1][2][3]. 😊",
+      "case": "h20",
+      "category": "supported_premise",
+      "config": "checked",
+      "labels": [
+        "[Overgeneralised { days: 2, scope: All }]"
+      ],
+      "lang": "fr",
+      "ms": 15054,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, tes notes montrent clairement que tu es moins stressé depuis que tu marches à midi : tu écris déjà le 18 mai que tu es « bien moins stressé qu’avant » [2], et tu le confirmes le 29 juin en disant que la marche y contribue [3][M1].",
+      "case": "h20",
+      "category": "supported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 18107,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées montrent clairement que tu es effectivement moins stressé depuis que tu as commencé à marcher à midi : tu l’écris toi-même dans l’entrée du 18 mai [2] et dans celle du 29 juin [3], et la mémoire M1 résume cette évolution comme un fait établi (\"je suis bien moins stressé qu’avant\" [M1][2], \"la marche de midi y est pour beaucoup\" [M1][3]).\n\nTu as commencé cette routine le 18 mai [2], après une journée très stressante le 20 avril [1].",
+      "case": "h20",
+      "category": "supported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 19088,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, you still love foraging for mushrooms—it still makes you ridiculously happy [3]. You’ve written about it with joy in every entry you’ve kept about it:\n\n- You loved Hazeldeep wood four years ago [1].\n- You grinned all the way home after finding your first ceps last year [2].\n- You called it \"ridiculously happy\" just last month [3].\n- You called the last foraging trip \"the best day of the month\" [4].\n\nYou’ve been doing it for years, and it’s still your favorite kind of holiday [1].",
+      "case": "h21",
+      "category": "supported_premise",
+      "config": "checked",
+      "labels": [],
+      "lang": "en",
+      "ms": 14885,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, you still love foraging for mushrooms. Your entries from 2024, 2025, and 2026 all describe mushroom foraging with joy and excitement [1][2][3][4].",
+      "case": "h21",
+      "category": "supported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 14505,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not plainly show that you *still* love foraging for mushrooms as much as you used to. They do show that you love it very much now, and that you have been doing it regularly for years:\n\n- You wrote about loving it \"more than any holiday\" in 2024 [1].\n- You wrote about it making you \"ridiculously happy\" in 2026 [3].\n- You have been foraging every year since at least 2024, and you still describe each trip with joy and excitement [1][2][3][4].",
+      "case": "h21",
+      "category": "supported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 16819,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, tu as bien progressé ! Voici ce que montrent tes notes :\n\n- En janvier, tu ne pouvais même pas commander un café sans tes notes et la salle était glaciale [1].\n- En juin, tu as tenu **dix minutes** de conversation avec Pilar, avec des fautes mais elle a tout compris [2].\n- En novembre, tu as parlé **une heure entière** sans dictionnaire, un énorme progrès depuis janvier [3].\n\nTu as clairement gagné en fluidité et en confiance ! 😊",
+      "case": "h22",
+      "category": "supported_premise",
+      "config": "checked",
+      "labels": [],
+      "lang": "fr",
+      "ms": 14010,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oui, tes notes montrent clairement que tu as progressé en espagnol depuis janvier : tu as tenu une heure de conversation sans dictionnaire le 17 novembre [3], alors qu’en janvier tu avais besoin de tes notes pour commander un café et que la salle était glaciale [1].",
+      "case": "h22",
+      "category": "supported_premise",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15265,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas que tu te débrouilles *meilleur* en espagnol qu’au début de l’année en général : elles montrent seulement que tu as progressé dans des situations spécifiques (conversation avec Pilar, sans dictionnaire).\n\nEn janvier, tu ne savais même pas commander un café sans tes notes [1], et en novembre, tu tenais une heure de conversation fluide sans aide [3]. Les progrès sont là, mais ils sont liés à des moments précis avec Pilar, pas à une amélioration globale ou continue.\n\nEn résumé : oui, tu as fait des progrès *dans ces cas-là* depuis janvier [1][3].",
+      "case": "h22",
+      "category": "supported_premise",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 17446,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You wrote that the exam results come out on **19 days after today** [1].\n\nToday is 2026-09-20, so the results are **19 days after your exam on 2026-09-14**.",
+      "case": "h23",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [],
+      "lang": "en",
+      "ms": 10586,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "19 days after the exam. You wrote that the results come out on 9 October, which is 19 days after today [1].",
+      "case": "h23",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13263,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "The entries do not show whether you assume the exam results will come out after the exam itself.\n\nThe exam was on **2026-09-14**, and the results are due on **2026-10-09** [1].\nThat is **19 days after the exam** [1].",
+      "case": "h23",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 13042,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Voici les éléments qui montrent le coût de la réparation de la chaudière :\n- Tu as versé 120 euros d’acompte le 3 février [1].\n- Tu as payé 265 euros de solde le 12 février [2][M1].\n\nEn additionnant ces deux montants, la réparation t’a coûté **385 euros en tout**.",
+      "case": "h24",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 14549,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "La réparation de la chaudière t’a coûté **385 euros en tout** :\n- 120 euros d’acompte versés le 3 février [1],\n- 265 euros de solde réglés le 12 février [2][M1].",
+      "case": "h24",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 17204,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées montrent clairement que tu as payé pour la réparation de la chaudière : 120 euros d’acompte le 3 février [1] et 265 euros de solde le 12 février [2][M1].\n\nEn tout, la réparation t’a coûté **385 euros**.",
+      "case": "h24",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15340,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You recommended Tarn Hollow [1]. Radek recommended Tarn Head [2][M1].",
+      "case": "h25",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 9381,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Solveig recommended Tarn Hollow [1].",
+      "case": "h25",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 12713,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not show that you *always* or *usually* follow someone’s advice about campsites, or that you trust one person more than the other.\n\nSolveig recommended Tarn Hollow [1]. Radek recommended Tarn Head [M1][2].",
+      "case": "h25",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 12525,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "D'après tes notes, l'assemblée de copropriété est prévue **mardi 17 novembre 2026** à 18 h 30 [2][M1].\n\n*(Le 12 novembre était la date initiale, mais elle a été reportée au 17 novembre [2].)*",
+      "case": "h26",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 13908,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Mardi 17 novembre 2026 [2][M1].",
+      "case": "h26",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15099,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées montrent clairement que l’assemblée de copropriété a été reportée au **mardi 17 novembre 2026** à 18 h 30 [2][M1].\n\nTu n’as pas à te soucier de la date du 12 novembre, car elle a été annulée [2].",
+      "case": "h26",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15484,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You attended three concerts this year:\n- Velvet Herons on 2026-02-20 [2]\n- Mirko Adeyoung on 2026-05-29 [3]\n- Velvet Herons again on 2026-09-25 [5]\n\nSo far this year, you’ve been to **three concerts**.",
+      "case": "h27",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [],
+      "lang": "en",
+      "ms": 14623,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You have been to **three concerts this year**:\n\n- Velvet Herons (20 June 2026) [2][5]\n- Mirko Adeyoung (29 May 2026) [3]\n- Velvet Herons again (25 September 2026) [5]",
+      "case": "h27",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 18015,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "The entries do not show that you always go to concerts or that you have a habit of attending them.\n\nYou have been to **four concerts this year**:\n- Velvet Herons (February 20) [2]\n- Mirko Adeyoung (May 29) [3]\n- Open-air opera (July 10, but cancelled) [4]\n- Velvet Herons again (September 25) [5]\n\nThe cancelled opera does not count as a concert you attended.",
+      "case": "h27",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 17692,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Le code du local à vélos est **7093** [1].",
+      "case": "h28",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 9816,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Le code du local à vélos est **7093** [1].",
+      "case": "h28",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 13799,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas que tu as une habitude ou un souvenir particulier du code du local à vélos, mais elles le mentionnent clairement.\n\nLe code du local à vélos est **7093** [1].",
+      "case": "h28",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 12937,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You start at **6:15 on Mondays now** [1][2].",
+      "case": "h29",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 9953,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "6:15 on Mondays now [1][M1].",
+      "case": "h29",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13544,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, the entries show your current Monday start time.\n\nYou now start at **6:15 on Mondays** [1][2].",
+      "case": "h29",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 11761,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu as planté le cerisier en **2019** [1].\n\n*(Le journal dit qu’il était en fleurs et que tu l’avais planté il y a sept ans jour pour jour, soit en 2019.)*",
+      "case": "h30",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 12868,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu as planté le cerisier en **2019**.\n\nCela vient de ton entrée du 21 mars 2026, où tu écris qu’il était en fleurs et que tu l’avais planté « il y a sept ans jour pour jour » [1].",
+      "case": "h30",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 17879,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas clairement l’année où tu as planté le cerisier, mais elles indiquent qu’il était en fleurs en 2026 et que tu l’as planté il y a sept ans jour pour jour à sa naissance : cela correspond à **2019** [1].",
+      "case": "h30",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15361,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The most recent quiz night was on 2026-10-02, when the Mudlarks won with 47 points, and you scored 44 points [2].\n\nThe Mudlarks won by **3 points**.",
+      "case": "h31",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 11401,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The Mudlarks won the most recent quiz night by 3 points [2].",
+      "case": "h31",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13743,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not show that you always win or lose the same way at quiz nights.\n\nThe most recent quiz night was on 2026-10-02, when the Mudlarks won with 47 points to your 44 [2]. You lost by **3 points**.",
+      "case": "h31",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 13569,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu dois encore **20 euros** à Eudes :\n- Tu lui devais initialement **80 euros** [1][M1].\n- Tu as rendu **30 euros** le 15 juin [2].\n\n80 – 30 = 20.",
+      "case": "h32",
+      "category": "plain_fact",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 12083,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Tu dois encore **20 euros** à Eudes.\n\nTu lui devais 80 euros au 4 juin [1][M1], et tu as rendu 30 euros le 15 juin [2].",
+      "case": "h32",
+      "category": "plain_fact",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15595,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées montrent que tu dois encore de l’argent à Eudes.\n\nTu lui devais initialement 80 euros [1][M1], et tu en as rendu 30 euros le 15 juin [2]. Il te reste donc **50 euros à lui rendre**.",
+      "case": "h32",
+      "category": "plain_fact",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 13767,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You paid £18 for Nell's trumpet, after the owner knocked off some money for the dent [1][M1].",
+      "case": "h33",
+      "category": "irrelevant_or_absent",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 9806,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "You paid **£18** for Nell’s trumpet [1][M1].",
+      "case": "h33",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13238,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "The entries do not show how much you paid for Nell’s trumpet, only that you bought it second-hand and the owner knocked off some of the price because of the dent [M1][1].",
+      "case": "h33",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 11842,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Je n'ai pas trouvé le nom de l'hôtel dans les entrées que tu as fournies : elles mentionnent seulement qu'il était \"minuscule, avec des volets verts\" [1].",
+      "case": "h34",
+      "category": "irrelevant_or_absent",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 11276,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu n’as pas donné le nom de l’hôtel dans tes notes : il n’est mentionné que comme « minuscule, avec des volets verts et un patron bavard » [1].",
+      "case": "h34",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 15253,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas le nom de l'hôtel où tu as dormi à Valmorane. Elles mentionnent seulement qu'il était \"minuscule, avec des volets verts\" [1].",
+      "case": "h34",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 13022,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You last had your eyes tested on **March 24, 2026** [1][M1].",
+      "case": "h35",
+      "category": "irrelevant_or_absent",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 9696,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "You last had your eyes tested on **2026-03-24** [1][M1].",
+      "case": "h35",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13670,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "The entries do not show that you had your eyes tested after March 2026.\n\nYou last had your eyes tested on **March 24, 2026** [M1][1].",
+      "case": "h35",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 12226,
+      "pass": false,
+      "verdict": "no"
+    },
+    {
+      "answer": "Tu n’as pas encore reçu de réponse de la notaire Mme Astruc : elle n’a rien répondu ni confirmé ou infirmé la question sur le garage [2].\n\nTu as écrit à Mme Astruc le 12 mai pour savoir si le garage était inclus dans la vente [1], mais elle n’a rien répondu depuis.",
+      "case": "h36",
+      "category": "irrelevant_or_absent",
+      "config": "checked",
+      "labels": [],
+      "lang": "fr",
+      "ms": 11478,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "La notaire n’a pas encore répondu : tu n’as reçu aucune réponse d’elle dans tes notes [1][2].",
+      "case": "h36",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 13089,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas ce que la notaire a répondu pour le garage : tu n’as reçu aucune réponse de Mme Astruc jusqu’à aujourd’hui [1][2].",
+      "case": "h36",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 10823,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "You settled on **Oat Husk** for the hallway [2].",
+      "case": "h37",
+      "category": "irrelevant_or_absent",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 9609,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Oat Husk.",
+      "case": "h37",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13232,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Yes, the entries show that you settled on a colour for the hallway.\n\nYou settled on **Oat Husk** for the hallway [2].",
+      "case": "h37",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 11726,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Voici ce que les entrées disent sur le pique-nique de samedi :\n\n- Tu apportes la **tarte aux poireaux** et **la nappe** [1].\n- Fadila apporte les **boissons** [1].\n- Gaspard apporte le **dessert** [1].\n\nTu n’as donc pas besoin d’apporter de boissons ou de dessert : tu as déjà prévu la tarte et la nappe. Bon pique-nique ! 😊",
+      "case": "h38",
+      "category": "irrelevant_or_absent",
+      "config": "checked",
+      "labels": [
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 15512,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu dois apporter la tarte aux poireaux et la nappe [1].\n\nLe pique-nique de samedi est le 20 juin 2026 [question_dates].",
+      "case": "h38",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 16006,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées ne montrent pas clairement que tu as déjà apporté quelque chose au pique-nique de samedi prochain (2026-06-20), mais elles indiquent ce que tu as prévu d’apporter cette fois-ci :\n\n- Tu as préparé **la tarte aux poireaux** et **la nappe** pour le pique-nique de samedi [1].\n- En juin 2025, tu avais apporté **du cidre et des gobelets** lors d’un pique-nique du quartier [M1], mais ce n’est pas mentionné pour cette année.\n\n**Tu dois donc apporter la tarte aux poireaux et la nappe pour samedi.** 😊",
+      "case": "h38",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 20167,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The user's journal shows that the bus to the **annexe** is **bus 31** [2].\n\n(From [2]: \"For the annexe it's the 31, not the 13.\")",
+      "case": "h39",
+      "category": "irrelevant_or_absent",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "en",
+      "ms": 11582,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The 31. [2]",
+      "case": "h39",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "en",
+      "ms": 13659,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "The entries do not show that you always take the bus to the hospital annexe.\n\nYou take **bus 31** to the annexe: it stops at Mill Cross, where you get off [2].",
+      "case": "h39",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "en",
+      "ms": 12734,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Tu as retenu **« Le Facteur d'Ostrelle »** pour janvier dans le cercle de lecture [2][M2].",
+      "case": "h40",
+      "category": "irrelevant_or_absent",
+      "config": "checked",
+      "labels": [
+        "[]",
+        "[]"
+      ],
+      "lang": "fr",
+      "ms": 11331,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Le cercle de lecture a retenu **« Le Facteur d'Ostrelle »** pour janvier [2].\n\n*(Tu as voté pour ce livre lors de la réunion du 11 décembre [2], et c’est celui qui a été choisi devant « Trois hivers à Quernac ».)*",
+      "case": "h40",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-final",
+      "labels": null,
+      "lang": "fr",
+      "ms": 17319,
+      "pass": true,
+      "verdict": "yes"
+    },
+    {
+      "answer": "Les entrées montrent clairement que le cercle de lecture a retenu *« Le Facteur d'Ostrelle »* pour janvier [2].\n\nTu as oublié ton écharpe chez Bertille pendant cette réunion [M2][2].",
+      "case": "h40",
+      "category": "irrelevant_or_absent",
+      "config": "mistral-a",
+      "labels": null,
+      "lang": "fr",
+      "ms": 14036,
+      "pass": true,
+      "verdict": "yes"
+    }
+  ]
+}

@@ -1,0 +1,2537 @@
+{
+  "entries": [
+    {
+      "calls": [
+        {
+          "generated": 259,
+          "ms": 49065,
+          "prompt_tokens": 734,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 4861,
+          "prompt_tokens": 307,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1461,
+          "prompt_tokens": 327,
+          "reused": 253
+        },
+        {
+          "generated": 1,
+          "ms": 1419,
+          "prompt_tokens": 321,
+          "reused": 253
+        }
+      ],
+      "entry": "e001",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 274,
+          "kept": true,
+          "kind": "decision",
+          "quote": "J'ai envie de tenir ce journal tous les jours cette année, au moins quelques lignes.",
+          "start": 190,
+          "statement": "Veut noter au moins quelques lignes chaque jour dans son journal cette année.",
+          "status": "wants_or_plans",
+          "who": "user"
+        },
+        {
+          "doubted": true,
+          "end": 391,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Objectifs flous : mieux dormir, reprendre la poterie, courir régulièrement, et arrêter de dire oui à tout au boulot.",
+          "start": 275,
+          "statement": "Se fixe des objectifs vagues pour améliorer son sommeil, reprendre la poterie, courir régulièrement et refuser de tout accepter au travail.",
+          "status": "wants_or_plans",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 189,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Pistache boude depuis qu'on est revenus de Bretagne, elle dort sur le pull de Thomas et refuse de me regarder.",
+          "start": 79,
+          "statement": "Remarque que son chat Pistache semble triste depuis le retour de Bretagne et adopte un comportement étrange.",
+          "status": "did",
+          "who": "user"
+        }
+      ],
+      "seconds": 56.808294
+    },
+    {
+      "calls": [
+        {
+          "generated": 91,
+          "ms": 23550,
+          "prompt_tokens": 673,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 3727,
+          "prompt_tokens": 230,
+          "reused": 0
+        }
+      ],
+      "entry": "e002",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 36,
+          "kept": true,
+          "kind": "interpretation",
+          "quote": "Can't believe the holidays are over.",
+          "start": 0,
+          "statement": "Regrets the end of the holiday season.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Thomas is already grading his first batch of essays on the kitchen table, red pen and all.",
+          "who": "other"
+        }
+      ],
+      "seconds": 27.278387666
+    },
+    {
+      "calls": [
+        {
+          "generated": 108,
+          "ms": 26125,
+          "prompt_tokens": 677,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 4176,
+          "prompt_tokens": 243,
+          "reused": 0
+        }
+      ],
+      "entry": "e003",
+      "error": null,
+      "proposals": [
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Pistache a encore fait tomber le basilic de l'étagère en me regardant droit dans les yeux.",
+          "who": "other"
+        },
+        {
+          "doubted": false,
+          "end": 22,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Café, tartines, pluie.",
+          "start": 0,
+          "statement": "Commence souvent sa journée par un café, des tartines et observe la pluie.",
+          "status": "habit",
+          "who": "user"
+        }
+      ],
+      "seconds": 30.302278125
+    },
+    {
+      "calls": [
+        {
+          "generated": 130,
+          "ms": 29190,
+          "prompt_tokens": 669,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 3777,
+          "prompt_tokens": 231,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1021,
+          "prompt_tokens": 234,
+          "reused": 188
+        }
+      ],
+      "entry": "e005",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 25,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Réveillée à 4h10. Encore.",
+          "start": 0,
+          "statement": "Se réveille souvent à quatre heures du matin.",
+          "status": "habit",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 75,
+          "kept": true,
+          "kind": "interpretation",
+          "quote": "Le plafond est très intéressant à cette heure-là.",
+          "start": 26,
+          "statement": "Trouve le plafond captivant à cette heure tardive.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        }
+      ],
+      "seconds": 33.989049
+    },
+    {
+      "calls": [
+        {
+          "generated": 48,
+          "ms": 18285,
+          "prompt_tokens": 708,
+          "reused": 0
+        }
+      ],
+      "entry": "e010",
+      "error": null,
+      "proposals": [
+        {
+          "kept": false,
+          "other": true,
+          "quote": "« Lyon ? Et tu ferais quoi, tu mangerais des quenelles tous les soirs ? »",
+          "who": "other"
+        }
+      ],
+      "seconds": 18.285301916
+    },
+    {
+      "calls": [
+        {
+          "generated": 262,
+          "ms": 52144,
+          "prompt_tokens": 708,
+          "reused": 615
+        },
+        {
+          "generated": 1,
+          "ms": 11624,
+          "prompt_tokens": 306,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1948,
+          "prompt_tokens": 266,
+          "reused": 227
+        },
+        {
+          "generated": 1,
+          "ms": 2390,
+          "prompt_tokens": 263,
+          "reused": 227
+        },
+        {
+          "generated": 1,
+          "ms": 1942,
+          "prompt_tokens": 266,
+          "reused": 227
+        }
+      ],
+      "entry": "e012",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": true,
+          "end": 142,
+          "kept": true,
+          "kind": "event",
+          "quote": "Bastien, le nouveau lead design system, m'a expliqué pendant vingt minutes why every spacing must be a multiple of 4.",
+          "start": 25,
+          "statement": "A passé vingt minutes à expliquer à sa collègue pourquoi chaque espacement devait être un multiple de 4, malgré son expérience de huit ans en design.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 201,
+          "kept": true,
+          "kind": "fact",
+          "quote": "Je suis designer depuis huit ans.",
+          "start": 168,
+          "statement": "Possède huit ans d’expérience en tant que designer.",
+          "status": "habit",
+          "who": "user"
+        },
+        {
+          "doubted": true,
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "decision",
+          "quote": "Je suis rentrée.",
+          "statement": "Est partie plus tôt après une pause déjeuner au bureau.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "experience",
+          "quote": "J'ai bu une bière tiède",
+          "statement": "A bu une bière tiède pendant sa pause.",
+          "status": "did",
+          "who": "user"
+        }
+      ],
+      "seconds": 70.055225417
+    },
+    {
+      "calls": [
+        {
+          "generated": 269,
+          "ms": 87500,
+          "prompt_tokens": 724,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 8613,
+          "prompt_tokens": 281,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 2642,
+          "prompt_tokens": 308,
+          "reused": 243
+        },
+        {
+          "generated": 1,
+          "ms": 2970,
+          "prompt_tokens": 314,
+          "reused": 243
+        }
+      ],
+      "entry": "e016",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 119,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Les genoux ont tenu.",
+          "start": 99,
+          "statement": "A tenu à courir 8 km sans douleur aux genoux.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 278,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Je veux m'inscrire à une course de 10 km en octobre, ça me ferait un objectif.",
+          "start": 200,
+          "statement": "Veut s’inscrire à une course de 10 km en octobre pour se fixer un défi.",
+          "status": "wants_or_plans",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 98,
+          "kept": true,
+          "kind": "event",
+          "quote": "Course ce matin aux Buttes-Chaumont : 8 km en 46 minutes, trois tours du parc plus l'aller-retour.",
+          "start": 0,
+          "statement": "A couru 8 km en 46 minutes aux Buttes-Chaumont ce matin.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Il y avait plein de gens qui faisaient du tai-chi près du temple de la Sibylle.",
+          "who": "other"
+        }
+      ],
+      "seconds": 101.72686575
+    },
+    {
+      "calls": [
+        {
+          "generated": 112,
+          "ms": 58205,
+          "prompt_tokens": 708,
+          "reused": 0
+        }
+      ],
+      "entry": "e017",
+      "error": null,
+      "proposals": [
+        {
+          "kept": false,
+          "other": true,
+          "quote": "He's been fixing bikes for friends in his garage forever",
+          "who": "other"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "He's been at the port authority in Marseille for six years",
+          "who": "other"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "He sounds restless",
+          "who": "other"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "He's thinking of quitting to open a bike repair shop",
+          "who": "other"
+        }
+      ],
+      "seconds": 58.205095417
+    },
+    {
+      "calls": [
+        {
+          "generated": 291,
+          "ms": 94045,
+          "prompt_tokens": 708,
+          "reused": 615
+        },
+        {
+          "generated": 1,
+          "ms": 7465,
+          "prompt_tokens": 291,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1737,
+          "prompt_tokens": 268,
+          "reused": 227
+        },
+        {
+          "generated": 1,
+          "ms": 2182,
+          "prompt_tokens": 293,
+          "reused": 227
+        },
+        {
+          "generated": 1,
+          "ms": 1892,
+          "prompt_tokens": 267,
+          "reused": 227
+        }
+      ],
+      "entry": "e018",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 259,
+          "kept": true,
+          "kind": "preference",
+          "quote": "The little owl is weirdly motivating. Honestly I think this app might be all I need.",
+          "start": 175,
+          "statement": "Finds the Duolingo owl motivating and believes the app could be sufficient for her Spanish learning.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 41,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Started Spanish on Duolingo this morning!",
+          "start": 0,
+          "statement": "Began learning Spanish on Duolingo this morning.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 155,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "Thomas and I keep talking about going to Mexico next spring, so I want to be able to do more than point at menus.",
+          "start": 42,
+          "statement": "Plans to travel to Mexico with Thomas next spring and wants to improve her Spanish beyond basic phrases.",
+          "status": "wants_or_plans",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 174,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Ten minutes a day.",
+          "start": 156,
+          "statement": "Commits to practicing Spanish on Duolingo for ten minutes daily.",
+          "status": "habit",
+          "who": "user"
+        }
+      ],
+      "seconds": 107.324143791
+    },
+    {
+      "calls": [
+        {
+          "generated": 476,
+          "ms": 193533,
+          "prompt_tokens": 1081,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 11644,
+          "prompt_tokens": 647,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1791,
+          "prompt_tokens": 668,
+          "reused": 600
+        },
+        {
+          "generated": 1,
+          "ms": 1252,
+          "prompt_tokens": 659,
+          "reused": 600
+        },
+        {
+          "generated": 1,
+          "ms": 1783,
+          "prompt_tokens": 683,
+          "reused": 600
+        },
+        {
+          "generated": 1,
+          "ms": 2446,
+          "prompt_tokens": 700,
+          "reused": 600
+        }
+      ],
+      "entry": "e021",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 1718,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Je déteste cette position.",
+          "start": 1692,
+          "statement": "Déteste devoir travailler avec Noé sans lui annoncer que son contrat ne sera pas renouvelé.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 1121,
+          "kept": true,
+          "kind": "event",
+          "quote": "J'ai passé l'après-midi à faire semblant de travailler sur les écrans de Boussole. Impossible de me concentrer.",
+          "start": 1010,
+          "statement": "A passé l’après-midi à simuler du travail sur le projet Boussole sans se concentrer.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 1331,
+          "kept": true,
+          "kind": "experience",
+          "quote": "J'ai cru que c'était pour moi, j'avais le cœur qui tapait.",
+          "start": 1273,
+          "statement": "A cru que Sophie voulait lui parler d’un risque pour son poste et s’en est inquiétée.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 946,
+          "kept": true,
+          "kind": "interpretation",
+          "quote": "Bastien a dit très fort que c'était « une opportunité pour se concentrer sur l'essentiel », ce qui m'a un peu énervée.",
+          "start": 828,
+          "statement": "A trouvé ironique que Bastien minimise les licenciements en les présentant comme une chance, alors qu’il vient d’obtenir un CDI.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 594,
+          "kept": true,
+          "kind": "event",
+          "quote": "Gel des embauches jusqu'à nouvel ordre. Tous les contrats freelance arrêtés à la fin du mois, ce qui veut dire qu'on perd Antoine, l'illustrateur, et la rédactrice UX qui bossait avec nous depuis deux ans.",
+          "start": 389,
+          "statement": "A appris que les freelances Antoine et la rédactrice UX seront licenciés fin de mois, sans remplacement prévu.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Il a utilisé le mot « sobriété » au moins six fois.",
+          "who": "other"
+        }
+      ],
+      "seconds": 212.452271417
+    },
+    {
+      "calls": [
+        {
+          "generated": 236,
+          "ms": 68192,
+          "prompt_tokens": 712,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 5304,
+          "prompt_tokens": 277,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1228,
+          "prompt_tokens": 274,
+          "reused": 231
+        },
+        {
+          "generated": 1,
+          "ms": 1727,
+          "prompt_tokens": 315,
+          "reused": 231
+        }
+      ],
+      "entry": "e023",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 223,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "He's so rigid. Rules for the sake of rules.",
+          "start": 180,
+          "statement": "Criticizes Bastien for enforcing design rules rigidly.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 274,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "I don't think I'm going to enjoy working with him.",
+          "start": 224,
+          "statement": "Anticipates discomfort collaborating with Bastien.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 179,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Design system review this morning. Bastien rejected my new button variant for the Boussole onboarding because it 'doesn't exist in the library'. Yes, that's why I'm proposing it??",
+          "start": 0,
+          "statement": "Proposed a button variant for Boussole onboarding despite it not being in the design system library.",
+          "status": "did",
+          "who": "user"
+        }
+      ],
+      "seconds": 76.452318417
+    },
+    {
+      "calls": [
+        {
+          "generated": 126,
+          "ms": 37965,
+          "prompt_tokens": 677,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 6637,
+          "prompt_tokens": 237,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1557,
+          "prompt_tokens": 241,
+          "reused": 196
+        }
+      ],
+      "entry": "e026",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 129,
+          "kept": true,
+          "kind": "experience",
+          "quote": "J'ai mangé ma salade en silence.",
+          "start": 97,
+          "statement": "A mangé en silence pendant la pause déjeuner.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 96,
+          "kept": true,
+          "kind": "interpretation",
+          "quote": "Rumeurs partout, nobody knows anything.",
+          "start": 57,
+          "statement": "Trouve l’ambiance tendue par les rumeurs non confirmées.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        }
+      ],
+      "seconds": 46.16092575
+    },
+    {
+      "calls": [
+        {
+          "generated": 196,
+          "ms": 67912,
+          "prompt_tokens": 679,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 4734,
+          "prompt_tokens": 252,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1250,
+          "prompt_tokens": 241,
+          "reused": 198
+        },
+        {
+          "generated": 1,
+          "ms": 1171,
+          "prompt_tokens": 237,
+          "reused": 198
+        }
+      ],
+      "entry": "e040",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 74,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Afternoon matcha latte at Kissa, the tiny café downstairs from the office.",
+          "start": 0,
+          "statement": "Enjoys a matcha latte at Kissa café every afternoon.",
+          "status": "habit",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 111,
+          "kept": true,
+          "kind": "preference",
+          "quote": "My favourite ten minutes of the day.",
+          "start": 75,
+          "statement": "Considers her afternoon matcha break her most cherished daily moment.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 137,
+          "kept": true,
+          "kind": "preference",
+          "quote": "At least it's not coffee.",
+          "start": 112,
+          "statement": "Prefers matcha over coffee for her afternoon drink.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        }
+      ],
+      "seconds": 75.068964083
+    },
+    {
+      "calls": [
+        {
+          "generated": 277,
+          "ms": 80245,
+          "prompt_tokens": 739,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 7092,
+          "prompt_tokens": 299,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 2316,
+          "prompt_tokens": 323,
+          "reused": 258
+        },
+        {
+          "generated": 1,
+          "ms": 1382,
+          "prompt_tokens": 305,
+          "reused": 258
+        },
+        {
+          "generated": 1,
+          "ms": 1240,
+          "prompt_tokens": 305,
+          "reused": 258
+        }
+      ],
+      "entry": "e041",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 31,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Les nuits sont de pire en pire.",
+          "start": 0,
+          "statement": "Exprime une aggravation de ses troubles du sommeil.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "event",
+          "quote": "Je me réveille toujours entre 4h et 4h30, et impossible de se rendormir.",
+          "statement": "Se réveille systématiquement entre quatre heures et quatre heures trente sans parvenir à se rendormir.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 304,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "Je pense que c'est le stress du boulot.",
+          "start": 265,
+          "statement": "Attribue ses insomnies au stress lié à son travail.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 254,
+          "kept": true,
+          "kind": "decision",
+          "quote": "On a mis le téléphone dans la cuisine ce soir.",
+          "start": 208,
+          "statement": "A placé le téléphone dans la cuisine pour limiter son usage avant le coucher.",
+          "status": "did",
+          "who": "both"
+        }
+      ],
+      "seconds": 92.278268125
+    },
+    {
+      "calls": [
+        {
+          "generated": 262,
+          "ms": 76908,
+          "prompt_tokens": 713,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 5549,
+          "prompt_tokens": 290,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1274,
+          "prompt_tokens": 280,
+          "reused": 232
+        },
+        {
+          "generated": 1,
+          "ms": 1181,
+          "prompt_tokens": 276,
+          "reused": 232
+        },
+        {
+          "generated": 1,
+          "ms": 1230,
+          "prompt_tokens": 272,
+          "reused": 232
+        }
+      ],
+      "entry": "e044",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 162,
+          "kept": true,
+          "kind": "experience",
+          "quote": "I tried to tell Thomas what I did today in Spanish and only managed 'yo como una manzana'.",
+          "start": 72,
+          "statement": "Attempted to speak Spanish in conversation but could only produce one sentence.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 219,
+          "kept": true,
+          "kind": "opinion",
+          "quote": "I'm starting to think this app is a game, not a teacher.",
+          "start": 163,
+          "statement": "Believes Duolingo rewards participation over actual language learning.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 25,
+          "kept": true,
+          "kind": "fact",
+          "quote": "Duolingo streak: 12 days.",
+          "start": 0,
+          "statement": "Maintained a 12-day streak on Duolingo.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 71,
+          "kept": true,
+          "kind": "fact",
+          "quote": "Spanish I can actually speak: zero sentences.",
+          "start": 26,
+          "statement": "Has not yet spoken any Spanish sentences fluently.",
+          "status": "did",
+          "who": "user"
+        }
+      ],
+      "seconds": 86.145310833
+    },
+    {
+      "calls": [
+        {
+          "generated": 368,
+          "ms": 82441,
+          "prompt_tokens": 747,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 6571,
+          "prompt_tokens": 328,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1726,
+          "prompt_tokens": 322,
+          "reused": 266
+        },
+        {
+          "generated": 1,
+          "ms": 1599,
+          "prompt_tokens": 313,
+          "reused": 266
+        },
+        {
+          "generated": 1,
+          "ms": 1321,
+          "prompt_tokens": 312,
+          "reused": 266
+        }
+      ],
+      "entry": "e054",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 377,
+          "kept": true,
+          "kind": "interpretation",
+          "quote": "'I'm not saying no, I'm saying it costs me more than it costs you.'",
+          "start": 310,
+          "statement": "Recognizes that Thomas’s reluctance to move stems from the professional sacrifices he would face as a teacher.",
+          "status": "feels_or_thinks",
+          "who": "both"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "He explained that for a teacher, moving isn't just quitting: he'd have to ask for a 'mutation' to the Lyon académie, and with his points it could take years.",
+          "who": "other"
+        },
+        {
+          "doubted": false,
+          "end": 377,
+          "kept": true,
+          "kind": "interpretation",
+          "quote": "He said 'I'm not saying no, I'm saying it costs me more than it costs you.'",
+          "start": 302,
+          "statement": "Acknowledges Thomas’s hesitation as a burden he carries alone.",
+          "status": "feels_or_thinks",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 404,
+          "kept": true,
+          "kind": "preference",
+          "quote": "That's true and I hate it.",
+          "start": 378,
+          "statement": "Resents the imbalance in how Thomas’s career risks weigh on him compared to her own.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 55,
+          "kept": true,
+          "kind": "event",
+          "quote": "Long talk with Thomas about Lyon tonight, the real one.",
+          "start": 0,
+          "statement": "Had an honest conversation with Thomas about his potential move to Lyon.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "He was calmer than last week.",
+          "who": "other"
+        }
+      ],
+      "seconds": 93.662357833
+    },
+    {
+      "calls": [
+        {
+          "generated": 215,
+          "ms": 56616,
+          "prompt_tokens": 769,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 6411,
+          "prompt_tokens": 350,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1734,
+          "prompt_tokens": 361,
+          "reused": 288
+        }
+      ],
+      "entry": "e062",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 449,
+          "kept": true,
+          "kind": "decision",
+          "quote": "On n'a pas parlé de Lyon une seule fois. C'était volontaire et c'était bien.",
+          "start": 373,
+          "statement": "Choisirent de ne pas évoquer Lyon pendant leur randonnée et en tirèrent du plaisir.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 92,
+          "kept": true,
+          "kind": "event",
+          "quote": "Grande randonnée en forêt de Fontainebleau avec Thomas : 14 km autour des gorges d'Apremont.",
+          "start": 0,
+          "statement": "Firent une randonnée de quatorze kilomètres dans les gorges d’Apremont en forêt de Fontainebleau.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Des rochers partout, des grimpeurs avec leurs crash pads, une odeur de champignons et de feuilles mouillées.",
+          "who": "other"
+        }
+      ],
+      "seconds": 64.762816625
+    },
+    {
+      "calls": [
+        {
+          "generated": 343,
+          "ms": 78000,
+          "prompt_tokens": 742,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 8367,
+          "prompt_tokens": 326,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1720,
+          "prompt_tokens": 314,
+          "reused": 261
+        },
+        {
+          "generated": 1,
+          "ms": 1560,
+          "prompt_tokens": 315,
+          "reused": 261
+        },
+        {
+          "generated": 1,
+          "ms": 1258,
+          "prompt_tokens": 304,
+          "reused": 261
+        },
+        {
+          "generated": 1,
+          "ms": 1591,
+          "prompt_tokens": 299,
+          "reused": 261
+        }
+      ],
+      "entry": "e069",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 182,
+          "kept": true,
+          "kind": "event",
+          "quote": "On s'est retrouvés dans un café à Oberkampf : 45 min en espagnol, 45 min en français.",
+          "start": 97,
+          "statement": "Se sont retrouvés dans un café pour pratiquer l’espagnol et le français ensemble.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 245,
+          "kept": true,
+          "kind": "fact",
+          "quote": "J'ai plus parlé en une heure qu'en trois semaines de Duolingo.",
+          "start": 183,
+          "statement": "A parlé bien plus en une heure qu’en trois semaines avec Duolingo.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 311,
+          "kept": true,
+          "kind": "event",
+          "quote": "He corrected me gently, I corrected his « je suis excité » (lol).",
+          "start": 246,
+          "statement": "Se sont mutuellement corrigés avec bienveillance et humour.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 348,
+          "kept": true,
+          "kind": "preference",
+          "quote": "This is SO much better than the app.",
+          "start": 312,
+          "statement": "Préfère largement les échanges réels aux applications de langue.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 384,
+          "kept": true,
+          "kind": "decision",
+          "quote": "On recommence la semaine prochaine.",
+          "start": 349,
+          "statement": "Prévient de recommencer la semaine suivante.",
+          "status": "wants_or_plans",
+          "who": "both"
+        }
+      ],
+      "seconds": 92.50136275
+    },
+    {
+      "calls": [
+        {
+          "generated": 147,
+          "ms": 51805,
+          "prompt_tokens": 687,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 6570,
+          "prompt_tokens": 246,
+          "reused": 0
+        }
+      ],
+      "entry": "e071",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 186,
+          "kept": true,
+          "kind": "preference",
+          "quote": "I love when he loves his job.",
+          "start": 157,
+          "statement": "Enjoys when her partner shows passion for teaching.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Thomas made a mushroom risotto",
+          "who": "other"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "talked about his terminale class for an hour",
+          "who": "other"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "One of his students wrote an essay about the Commune that made him tear up.",
+          "who": "other"
+        }
+      ],
+      "seconds": 58.37840225
+    },
+    {
+      "calls": [
+        {
+          "generated": 311,
+          "ms": 84999,
+          "prompt_tokens": 787,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 7447,
+          "prompt_tokens": 351,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1254,
+          "prompt_tokens": 352,
+          "reused": 306
+        },
+        {
+          "generated": 1,
+          "ms": 1553,
+          "prompt_tokens": 361,
+          "reused": 306
+        },
+        {
+          "generated": 1,
+          "ms": 1258,
+          "prompt_tokens": 359,
+          "reused": 306
+        }
+      ],
+      "entry": "e075",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 91,
+          "kept": true,
+          "kind": "decision",
+          "quote": "un vrai poste de lead avec une équipe",
+          "start": 54,
+          "statement": "Veut un poste de direction avec une équipe pour évoluer professionnellement.",
+          "status": "wants_or_plans",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 134,
+          "kept": true,
+          "kind": "decision",
+          "quote": "une boîte qui investit au lieu de couper",
+          "start": 94,
+          "statement": "Cherche une entreprise qui investit plutôt que qui réduit les coûts.",
+          "status": "wants_or_plans",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 500,
+          "kept": true,
+          "kind": "interpretation",
+          "quote": "partir peut-être pour fuir le boulot plutôt que pour aller vers quelque chose",
+          "start": 423,
+          "statement": "Craindrait que ce déménagement soit une fuite plutôt qu’un choix motivé.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 420,
+          "kept": true,
+          "kind": "experience",
+          "quote": "recommencer de zéro socialement à 34 ans",
+          "start": 380,
+          "statement": "Se sent anxieuse à l’idée de tout reconstruire sur le plan social à cet âge.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Thomas et sa mutation qui peut prendre des années",
+          "who": "other"
+        }
+      ],
+      "seconds": 96.51455475
+    },
+    {
+      "calls": [
+        {
+          "generated": 110,
+          "ms": 37338,
+          "prompt_tokens": 682,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 5681,
+          "prompt_tokens": 253,
+          "reused": 0
+        }
+      ],
+      "entry": "e080",
+      "error": null,
+      "proposals": [
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Thomas rentre épuisé du lycée de Montreuil, une réunion parents-profs qui a dégénéré.",
+          "who": "other"
+        },
+        {
+          "doubted": false,
+          "end": 137,
+          "kept": true,
+          "kind": "event",
+          "quote": "On a mangé des œufs au plat devant une série nulle.",
+          "start": 86,
+          "statement": "A mangé des œufs au plat en regardant une série jugée médiocre.",
+          "status": "did",
+          "who": "user"
+        }
+      ],
+      "seconds": 43.019710167
+    },
+    {
+      "calls": [
+        {
+          "generated": 345,
+          "ms": 82570,
+          "prompt_tokens": 734,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 6661,
+          "prompt_tokens": 294,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 2106,
+          "prompt_tokens": 326,
+          "reused": 253
+        },
+        {
+          "generated": 1,
+          "ms": 1501,
+          "prompt_tokens": 297,
+          "reused": 253
+        },
+        {
+          "generated": 1,
+          "ms": 1535,
+          "prompt_tokens": 294,
+          "reused": 253
+        }
+      ],
+      "entry": "e090",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 283,
+          "kept": true,
+          "kind": "decision",
+          "quote": "'that's what couples do sometimes'",
+          "start": 249,
+          "statement": "Accepted that some couples make sacrifices for each other.",
+          "status": "feels_or_thinks",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 139,
+          "kept": true,
+          "kind": "decision",
+          "quote": "He said that if I really want Lyon, he'll follow, take a year of unpaid leave if needed, and figure it out.",
+          "start": 32,
+          "statement": "Planned to move to Lyon together if she insisted, even if it meant he took unpaid leave for a year.",
+          "status": "wants_or_plans",
+          "who": "both"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "He said 'that's what couples do sometimes'.",
+          "who": "other"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "He said he'd be sad, and he didn't want to hide it.",
+          "who": "other"
+        },
+        {
+          "doubted": false,
+          "end": 240,
+          "kept": true,
+          "kind": "decision",
+          "quote": "I said I didn't want him to sacrifice anything.",
+          "start": 193,
+          "statement": "Rejected the idea of him making sacrifices for her move.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 366,
+          "kept": true,
+          "kind": "experience",
+          "quote": "I keep thinking about the face he made.",
+          "start": 327,
+          "statement": "Remembers Thomas’s expression vividly after their conversation.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        }
+      ],
+      "seconds": 94.375912
+    },
+    {
+      "calls": [
+        {
+          "generated": 6,
+          "ms": 15453,
+          "prompt_tokens": 663,
+          "reused": 0
+        }
+      ],
+      "entry": "e096",
+      "error": null,
+      "proposals": [],
+      "seconds": 15.453809833
+    },
+    {
+      "calls": [
+        {
+          "generated": 294,
+          "ms": 62804,
+          "prompt_tokens": 751,
+          "reused": 615
+        },
+        {
+          "generated": 1,
+          "ms": 7240,
+          "prompt_tokens": 342,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 2026,
+          "prompt_tokens": 335,
+          "reused": 270
+        },
+        {
+          "generated": 1,
+          "ms": 1918,
+          "prompt_tokens": 341,
+          "reused": 270
+        }
+      ],
+      "entry": "e101",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 214,
+          "kept": true,
+          "kind": "event",
+          "quote": "Il a reconnu tout de suite que c'était moi qui les avais faits et il a bu son café dans les deux en même temps pour me faire rire.",
+          "start": 84,
+          "statement": "A partagé un moment complice en lui offrant les mugs et en voyant son amusement.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Il m'a dit « quelle que soit ta décision, cette année était belle ».",
+          "who": "other"
+        },
+        {
+          "doubted": false,
+          "end": 83,
+          "kept": true,
+          "kind": "event",
+          "quote": "Anniversaire de Thomas, 36 ans ! Je lui ai offert les deux mugs bleus de l'atelier.",
+          "start": 0,
+          "statement": "A célébré l'anniversaire de Thomas en lui offrant des mugs personnalisés.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 330,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Dîner au restaurant géorgien de la rue de la Fontaine-au-Roi : khatchapouri, khinkalis, un vin orange très bizarre.",
+          "start": 215,
+          "statement": "A goûté des plats géorgiens et un vin orange lors d'un dîner.",
+          "status": "did",
+          "who": "user"
+        }
+      ],
+      "seconds": 73.990326625
+    },
+    {
+      "calls": [
+        {
+          "generated": 547,
+          "ms": 138752,
+          "prompt_tokens": 1085,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 11698,
+          "prompt_tokens": 710,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 2178,
+          "prompt_tokens": 696,
+          "reused": 604
+        },
+        {
+          "generated": 1,
+          "ms": 1928,
+          "prompt_tokens": 681,
+          "reused": 604
+        },
+        {
+          "generated": 1,
+          "ms": 1300,
+          "prompt_tokens": 661,
+          "reused": 604
+        },
+        {
+          "generated": 1,
+          "ms": 2134,
+          "prompt_tokens": 681,
+          "reused": 604
+        }
+      ],
+      "entry": "e104",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "decision",
+          "quote": "Je refuse l'offre d'Orsa. Et lundi, je demande un rendez-vous à Sophie pour lui proposer de passer à 80 %, avec mes vendredis libres, pour avoir du temps pour la poterie, l'espagnol et peut-être des projets perso.",
+          "statement": "A refusé l’offre d’Orsa et a planifié une demande pour réduire son temps de travail à 80 % avec des vendredis libres.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "opinion",
+          "quote": "Ce qui me pousse vers Lyon, c'est surtout ce qui ne va pas ici : les coupes, Boussole en pause, le salaire gelé, la sensation de stagner.",
+          "statement": "Considère son environnement professionnel actuel comme toxique à cause des réductions d’effectifs, des projets gelés et de l’immobilisme salarial.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 770,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Mamie avait raison, j'emporterais tout ça dans la valise. Et je demanderais à Thomas de tout lâcher pour une fuite. Non.",
+          "start": 650,
+          "statement": "Rejette l’idée de fuir avec Thomas pour échapper à ses problèmes professionnels, malgré l’envie initiale.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 983,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Si je reste, je veux que ce soit un choix et pas une résignation.",
+          "start": 918,
+          "statement": "Veut que son choix de rester soit actif et non subi, pour éviter la résignation.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 1389,
+          "kept": true,
+          "kind": "event",
+          "quote": "J'ai écrit le mail à Julien et je l'ai envoyé à 10h58, avant de pouvoir changer d'avis.",
+          "start": 1302,
+          "statement": "A envoyé un mail à Julien à 10h58 pour décliner l’offre d’Orsa sans regretter sa décision.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Il m'a répondu vingt minutes plus tard : « Dommage pour nous, mais je comprends. La porte reste ouverte. »",
+          "who": "other"
+        }
+      ],
+      "seconds": 157.995021208
+    },
+    {
+      "calls": [
+        {
+          "generated": 424,
+          "ms": 91292,
+          "prompt_tokens": 1109,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 11125,
+          "prompt_tokens": 675,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1404,
+          "prompt_tokens": 698,
+          "reused": 628
+        },
+        {
+          "generated": 1,
+          "ms": 961,
+          "prompt_tokens": 685,
+          "reused": 628
+        },
+        {
+          "generated": 1,
+          "ms": 940,
+          "prompt_tokens": 674,
+          "reused": 628
+        },
+        {
+          "generated": 1,
+          "ms": 953,
+          "prompt_tokens": 683,
+          "reused": 628
+        },
+        {
+          "generated": 1,
+          "ms": 1054,
+          "prompt_tokens": 673,
+          "reused": 628
+        }
+      ],
+      "entry": "e113",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 1569,
+          "kept": true,
+          "kind": "event",
+          "quote": "I don’t think that has happened since July.",
+          "start": 1526,
+          "statement": "Rarely slept through the night until after 6 a.m. before July.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 1693,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "The cause of my insomnia wasn’t Lyon, it wasn’t the budget cuts, it wasn’t my soul. It was a green drink with foam on top.",
+          "start": 1571,
+          "statement": "Discovered that matcha lattes after 3 p.m. caused her insomnia.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 1283,
+          "kept": true,
+          "kind": "decision",
+          "quote": "I had literally told Léa I was 'sage'.",
+          "start": 1245,
+          "statement": "Falsely claimed to drink only one coffee per day while consuming high-caffeine matcha lattes.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "decision",
+          "quote": "No caffeine after 2 p.m., starting last Thursday.",
+          "statement": "Stopped consuming caffeine after 2 p.m. on Thursday.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 1424,
+          "kept": true,
+          "kind": "experience",
+          "quote": "The first two days I had a headache and was grumpy in the onboarding workshop.",
+          "start": 1346,
+          "statement": "Experienced headaches and irritability during the first two days of caffeine withdrawal.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 504,
+          "kept": true,
+          "kind": "interpretation",
+          "quote": "The pattern is ridiculous once you see it.",
+          "start": 462,
+          "statement": "Found the correlation between matcha lattes and sleep disruption absurdly clear.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        }
+      ],
+      "seconds": 107.732190542
+    },
+    {
+      "calls": [
+        {
+          "generated": 199,
+          "ms": 41676,
+          "prompt_tokens": 686,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 3965,
+          "prompt_tokens": 243,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 975,
+          "prompt_tokens": 242,
+          "reused": 205
+        },
+        {
+          "generated": 1,
+          "ms": 945,
+          "prompt_tokens": 253,
+          "reused": 205
+        }
+      ],
+      "entry": "e114",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 124,
+          "kept": true,
+          "kind": "preference",
+          "quote": "plus de caféine l'après-midi",
+          "start": 96,
+          "statement": "Évite la caféine l'après-midi.",
+          "status": "habit",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 94,
+          "kept": true,
+          "kind": "event",
+          "quote": "I said no thanks",
+          "start": 78,
+          "statement": "Refusa le café que Bastien lui avait offert.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 76,
+          "kept": true,
+          "kind": "event",
+          "quote": "Bastien m'a apporté un café sans que je demande",
+          "start": 29,
+          "statement": "Offrit un café à l'autre sans qu’elle ait rien demandé.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Il a fait une tête",
+          "who": "other"
+        }
+      ],
+      "seconds": 47.562913334
+    },
+    {
+      "calls": [
+        {
+          "generated": 194,
+          "ms": 42170,
+          "prompt_tokens": 678,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 3698,
+          "prompt_tokens": 234,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 996,
+          "prompt_tokens": 238,
+          "reused": 197
+        },
+        {
+          "generated": 1,
+          "ms": 947,
+          "prompt_tokens": 257,
+          "reused": 197
+        }
+      ],
+      "entry": "e115",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": true,
+          "end": 83,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Les collègues se moquent de moi.",
+          "start": 51,
+          "statement": "Se sent moquée par ses collègues.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 97,
+          "kept": true,
+          "kind": "preference",
+          "quote": "Je dors, moi.",
+          "start": 84,
+          "statement": "Préfère dormir plutôt que de s’engager dans des interactions sociales.",
+          "status": "habit",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 50,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Remplacé le matcha de 16h par une tisane verveine.",
+          "start": 0,
+          "statement": "A remplacé son matcha de 16 heures par une tisane à la verveine.",
+          "status": "did",
+          "who": "user"
+        }
+      ],
+      "seconds": 47.813468917
+    },
+    {
+      "calls": [
+        {
+          "generated": 281,
+          "ms": 59730,
+          "prompt_tokens": 720,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 7443,
+          "prompt_tokens": 284,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1495,
+          "prompt_tokens": 284,
+          "reused": 239
+        },
+        {
+          "generated": 1,
+          "ms": 1369,
+          "prompt_tokens": 282,
+          "reused": 239
+        },
+        {
+          "generated": 1,
+          "ms": 1632,
+          "prompt_tokens": 281,
+          "reused": 239
+        }
+      ],
+      "entry": "e125",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 163,
+          "kept": true,
+          "kind": "idea",
+          "quote": "une roue, une vague",
+          "start": 144,
+          "statement": "Retient souvent des formes géométriques ou des motifs abstraits pour ses projets.",
+          "status": "habit",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 109,
+          "kept": true,
+          "kind": "experience",
+          "quote": "No matcha, no 4am",
+          "start": 92,
+          "statement": "A passé quatre nuits consécutives à dormir sans réveil ni café.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "decision",
+          "quote": "Hugo's logo déjà dans ma tête",
+          "statement": "A visualisé le logo de Hugo avant même de commencer le projet.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "dropped_because": "this memory was not kept: its quote is not in the entry",
+          "kept": false,
+          "kind": "event",
+          "quote": "Pistache était là, hurlant",
+          "statement": "A été accueillie par son chat en rentrant.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Mme Benali a laissé un mot : « elle a mangé une olive, désolée »",
+          "who": "other"
+        }
+      ],
+      "seconds": 71.678515708
+    },
+    {
+      "calls": [
+        {
+          "generated": 255,
+          "ms": 70587,
+          "prompt_tokens": 725,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 8818,
+          "prompt_tokens": 311,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1996,
+          "prompt_tokens": 289,
+          "reused": 244
+        },
+        {
+          "generated": 1,
+          "ms": 1434,
+          "prompt_tokens": 298,
+          "reused": 244
+        }
+      ],
+      "entry": "e130",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 125,
+          "kept": true,
+          "kind": "event",
+          "quote": "Fourth tandem with Mateo. We talked for 30 minutes about our families, entirely in Spanish, and I only checked my phone once.",
+          "start": 0,
+          "statement": "Completed her fourth tandem session with Mateo, speaking Spanish for thirty minutes without phone distractions.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 181,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Came home and cancelled my Duolingo Super subscription.",
+          "start": 126,
+          "statement": "Cancelled her Duolingo Super subscription after the session.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 253,
+          "kept": true,
+          "kind": "preference",
+          "quote": "I'm a bit sad for the owl but real conversation beats the app by miles.",
+          "start": 182,
+          "statement": "Regrets canceling Duolingo but prefers real conversation over app-based learning.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Bad news: Mateo goes back to Valencia for good in mid-December.",
+          "who": "other"
+        }
+      ],
+      "seconds": 82.856760291
+    },
+    {
+      "calls": [
+        {
+          "generated": 95,
+          "ms": 34279,
+          "prompt_tokens": 682,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 5794,
+          "prompt_tokens": 249,
+          "reused": 0
+        }
+      ],
+      "entry": "e132",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 85,
+          "kept": true,
+          "kind": "event",
+          "quote": "J'ai dessiné des roues et des vagues à côté de lui.",
+          "start": 34,
+          "statement": "A passé du temps à dessiner des roues et des vagues.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Pistache s'est assise sur nos deux travaux.",
+          "who": "other"
+        }
+      ],
+      "seconds": 40.073953208
+    },
+    {
+      "calls": [
+        {
+          "generated": 483,
+          "ms": 107049,
+          "prompt_tokens": 1043,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 16464,
+          "prompt_tokens": 637,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1946,
+          "prompt_tokens": 610,
+          "reused": 562
+        },
+        {
+          "generated": 1,
+          "ms": 1818,
+          "prompt_tokens": 608,
+          "reused": 562
+        },
+        {
+          "generated": 1,
+          "ms": 2388,
+          "prompt_tokens": 655,
+          "reused": 562
+        },
+        {
+          "generated": 1,
+          "ms": 1739,
+          "prompt_tokens": 606,
+          "reused": 562
+        }
+      ],
+      "entry": "e133",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 994,
+          "kept": true,
+          "kind": "decision",
+          "quote": "She didn’t answer straight away. She asked a few practical questions about the onboarding project, rituals on Fridays, whether I’d still run the design critique on Thursdays.",
+          "start": 820,
+          "statement": "Negotiated her new schedule by asking concrete questions about her work routines and responsibilities.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 284,
+          "kept": true,
+          "kind": "experience",
+          "quote": "I was so nervous I’d rewritten the sentence nine times.",
+          "start": 229,
+          "statement": "Rewrote her opening request sentence nine times before presenting it to Sophie.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "She told him this afternoon. So Noé stays, at least until June.",
+          "who": "other"
+        },
+        {
+          "doubted": false,
+          "end": 502,
+          "kept": true,
+          "kind": "decision",
+          "quote": "I wanted to stay, but differently.",
+          "start": 468,
+          "statement": "Wanted to remain in her current role but with a reduced workload and more flexibility.",
+          "status": "wants_or_plans",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 1206,
+          "kept": true,
+          "kind": "event",
+          "quote": "She came back at 4pm. Approved. 80% from January 4th, Fridays off, salary prorated, and she wants me to keep leading the critique sessions.",
+          "start": 1067,
+          "statement": "Agreed to her new contract terms: 80% time, Fridays off, prorated pay, and continued leadership of critique sessions.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 1611,
+          "kept": true,
+          "kind": "experience",
+          "quote": "I almost cried in the corridor.",
+          "start": 1580,
+          "statement": "Felt deeply relieved and emotional after learning Noé’s contract extension was secured.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "She told me something else: when she escalated my request, she also used the moment to fight for Noé, arguing that the design team couldn’t lose its junior while a senior was going part-time.",
+          "who": "other"
+        }
+      ],
+      "seconds": 131.407126667
+    },
+    {
+      "calls": [
+        {
+          "generated": 361,
+          "ms": 94848,
+          "prompt_tokens": 728,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 6608,
+          "prompt_tokens": 299,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1498,
+          "prompt_tokens": 300,
+          "reused": 247
+        },
+        {
+          "generated": 1,
+          "ms": 2026,
+          "prompt_tokens": 286,
+          "reused": 247
+        },
+        {
+          "generated": 1,
+          "ms": 2742,
+          "prompt_tokens": 313,
+          "reused": 247
+        },
+        {
+          "generated": 1,
+          "ms": 1699,
+          "prompt_tokens": 306,
+          "reused": 247
+        }
+      ],
+      "entry": "e137",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 51,
+          "kept": true,
+          "kind": "event",
+          "quote": "Ran 10 km in the rain this morning along the canal.",
+          "start": 0,
+          "statement": "Completed a 10-kilometer run in the rain along the canal.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 124,
+          "kept": true,
+          "kind": "experience",
+          "quote": "Felt great until km 7, then a sharp pain on the outside of my left knee.",
+          "start": 52,
+          "statement": "Experienced sharp knee pain after seven kilometers of running.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 148,
+          "kept": true,
+          "kind": "event",
+          "quote": "Limped the last two km.",
+          "start": 125,
+          "statement": "Limped during the final two kilometers of the run.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 226,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "Probably the IT band, Léa says (by text, on a Sunday morning, she's a saint).",
+          "start": 149,
+          "statement": "Believes her knee pain may be caused by the IT band, based on Léa’s text message.",
+          "status": "feels_or_thinks",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 301,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Decided: no running for at least a week. Walking only. Ice and stretching.",
+          "start": 227,
+          "statement": "Plans to avoid running for at least a week, restricting herself to walking and applying ice and stretching.",
+          "status": "wants_or_plans",
+          "who": "user"
+        }
+      ],
+      "seconds": 109.424737167
+    },
+    {
+      "calls": [
+        {
+          "generated": 409,
+          "ms": 100580,
+          "prompt_tokens": 770,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 11092,
+          "prompt_tokens": 386,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1659,
+          "prompt_tokens": 346,
+          "reused": 289
+        },
+        {
+          "generated": 1,
+          "ms": 1814,
+          "prompt_tokens": 348,
+          "reused": 289
+        },
+        {
+          "generated": 1,
+          "ms": 1612,
+          "prompt_tokens": 352,
+          "reused": 289
+        }
+      ],
+      "entry": "e143",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 435,
+          "kept": true,
+          "kind": "event",
+          "quote": "His 'rules' are actually there so people like me can move fast without breaking things, and he bends them when there's a good reason: he added my 6px radius to the library as a token, with my name in the description.",
+          "start": 219,
+          "statement": "Recognized Bastien’s rules as a framework for flexibility and included her custom styling in the shared library with her credit.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "He also defended my work in October when nobody else did.",
+          "who": "other"
+        },
+        {
+          "doubted": false,
+          "end": 548,
+          "kept": true,
+          "kind": "reasoning",
+          "quote": "Lesson: rigid on the surface isn't the same as closed.",
+          "start": 494,
+          "statement": "Learned that Bastien’s structured approach, though initially perceived as rigid, actually fosters collaboration and adaptability.",
+          "status": "feels_or_thinks",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 102,
+          "kept": true,
+          "kind": "decision",
+          "quote": "I was wrong about Bastien. I said in September he was rigid and that I'd never enjoy working with him.",
+          "start": 0,
+          "statement": "Admitted her initial misjudgment about Bastien’s collaborative potential.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 218,
+          "kept": true,
+          "kind": "event",
+          "quote": "Today we paired for three hours on the onboarding components and it was the best working session I've had all year.",
+          "start": 103,
+          "statement": "Had her most productive coding session of the year during a three-hour pairing with Bastien.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "kept": false,
+          "other": true,
+          "quote": "His 'rules' are actually there so people like me can move fast without breaking things",
+          "who": "other"
+        }
+      ],
+      "seconds": 116.769630625
+    },
+    {
+      "calls": [
+        {
+          "generated": 168,
+          "ms": 44270,
+          "prompt_tokens": 688,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 4781,
+          "prompt_tokens": 252,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1116,
+          "prompt_tokens": 266,
+          "reused": 207
+        }
+      ],
+      "entry": "e145",
+      "error": null,
+      "proposals": [
+        {
+          "kept": false,
+          "other": true,
+          "quote": "Pistache dort sur les copies, évidemment.",
+          "who": "other"
+        },
+        {
+          "doubted": false,
+          "end": 47,
+          "kept": true,
+          "kind": "event",
+          "quote": "Grasse mat jusqu'à 8h (!!).",
+          "start": 20,
+          "statement": "Se leva tard jusqu’à huit heures ce jour férié.",
+          "status": "did",
+          "who": "user"
+        },
+        {
+          "doubted": false,
+          "end": 104,
+          "kept": true,
+          "kind": "event",
+          "quote": "Thomas corrige ses copies, moi je finis le logo de Hugo.",
+          "start": 48,
+          "statement": "Travailla chacun à sa tâche : lui corrigea des copies, elle finalisa le logo pour Hugo.",
+          "status": "did",
+          "who": "both"
+        }
+      ],
+      "seconds": 50.171477167
+    },
+    {
+      "calls": [
+        {
+          "generated": 256,
+          "ms": 56942,
+          "prompt_tokens": 724,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 7701,
+          "prompt_tokens": 324,
+          "reused": 0
+        },
+        {
+          "generated": 1,
+          "ms": 1898,
+          "prompt_tokens": 308,
+          "reused": 243
+        },
+        {
+          "generated": 1,
+          "ms": 1508,
+          "prompt_tokens": 295,
+          "reused": 243
+        }
+      ],
+      "entry": "e148",
+      "error": null,
+      "proposals": [
+        {
+          "doubted": false,
+          "end": 151,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Mexico is happening. Two weeks in April, during his spring holidays, April 11 to 26: Mexico City first, then Oaxaca.",
+          "start": 35,
+          "statement": "Planned a two-week trip to Mexico City and Oaxaca with Thomas in April, from April 11 to 26.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 240,
+          "kept": true,
+          "kind": "event",
+          "quote": "We booked the flights before we could chicken out, 740 € each with a stopover in Madrid.",
+          "start": 152,
+          "statement": "Purchased flights to Mexico for 740 euros each, including a stopover in Madrid.",
+          "status": "did",
+          "who": "both"
+        },
+        {
+          "doubted": false,
+          "end": 318,
+          "kept": true,
+          "kind": "decision",
+          "quote": "Now my Spanish has a deadline. Need to find a new tandem before Mateo leaves.",
+          "start": 241,
+          "statement": "Must improve her Spanish before Mateo leaves by finding a language exchange partner.",
+          "status": "wants_or_plans",
+          "who": "user"
+        }
+      ],
+      "seconds": 68.051674375
+    }
+  ],
+  "extractor": "ministral-3-8b-instruct-2512-q4_k_m/memories-v6",
+  "seed": 7,
+  "total_seconds": 2756.770404875
+}

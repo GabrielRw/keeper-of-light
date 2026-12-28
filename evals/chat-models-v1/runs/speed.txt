@@ -1,0 +1,12 @@
+Qwen3.5-4B-Q4_K_M [stats] prompt 70 tok, generated 41 tok, TTFT 321 ms, total 1675 ms, 30.3 tok/s
+Ministral-3-3B-Instruct-2512-Q4_K_M [stats] prompt 60 tok, generated 52 tok, TTFT 253 ms, total 1473 ms, 42.6 tok/s
+Ministral-3-8B-Instruct-2512-Q4_K_M [stats] prompt 60 tok, generated 39 tok, TTFT 566 ms, total 2540 ms, 19.8 tok/s
+Qwen3.5-9B-Q4_K_M [stats] prompt 70 tok, generated 67 tok, TTFT 563 ms, total 4307 ms, 17.9 tok/s
+Qwen3.5-4B-Q4_K_M [stats] prompt 70 tok, generated 41 tok, TTFT 321 ms, total 1676 ms, 30.3 tok/s
+Ministral-3-3B-Instruct-2512-Q4_K_M [stats] prompt 60 tok, generated 52 tok, TTFT 253 ms, total 1468 ms, 42.8 tok/s
+Ministral-3-8B-Instruct-2512-Q4_K_M [stats] prompt 60 tok, generated 39 tok, TTFT 558 ms, total 2524 ms, 19.8 tok/s
+Qwen3.5-9B-Q4_K_M [stats] prompt 70 tok, generated 67 tok, TTFT 560 ms, total 4250 ms, 18.2 tok/s
+Qwen3.5-4B-Q4_K_M [stats] prompt 70 tok, generated 41 tok, TTFT 315 ms, total 1669 ms, 30.3 tok/s
+Ministral-3-3B-Instruct-2512-Q4_K_M [stats] prompt 60 tok, generated 52 tok, TTFT 256 ms, total 1471 ms, 42.8 tok/s
+Ministral-3-8B-Instruct-2512-Q4_K_M [stats] prompt 60 tok, generated 39 tok, TTFT 556 ms, total 2522 ms, 19.8 tok/s
+Qwen3.5-9B-Q4_K_M [stats] prompt 70 tok, generated 67 tok, TTFT 562 ms, total 4261 ms, 18.1 tok/s
